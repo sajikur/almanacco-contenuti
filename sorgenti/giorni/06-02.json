@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "06-02",
+  "santo": {
+    "nome": "Santi Marcellino e Pietro",
+    "nota": "Un sacerdote e un esorcista romani martirizzati sotto Diocleziano nel 304. La loro storia la raccontò papa Damaso, che l'aveva sentita dal carnefice stesso. Le catacombe a loro dedicate sono sulla via Casilina.",
+    "altri": [
+      "Sant'Erasmo di Formia",
+      "San Nicola Pellegrino",
+      "Sant'Eugenio I papa"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa della Repubblica",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-02-1946",
+      "anno": 1946,
+      "titolo": "Nasce la Repubblica",
+      "testo": "Il 2 e il 3 giugno gli italiani votano al referendum: scelgono la Repubblica al posto della monarchia e eleggono l'Assemblea costituente. Per la prima volta votano anche le donne in elezioni nazionali.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Referendum istituzionale del 1946",
+      "tono": "storico",
+      "indizio": "Domani: gli italiani scelgono tra monarchia e repubblica."
+    },
+    {
+      "id": "06-02-1882",
+      "anno": 1882,
+      "titolo": "Muore Garibaldi",
+      "testo": "Nella sua casa di Caprera muore Giuseppe Garibaldi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Giuseppe Garibaldi",
+      "tono": "storico"
+    },
+    {
+      "id": "06-02-1953",
+      "anno": 1953,
+      "titolo": "L'incoronazione in televisione",
+      "testo": "A Westminster viene incoronata Elisabetta II: è la prima incoronazione trasmessa in diretta televisiva.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incoronazione di Elisabetta II",
+      "tono": "storico"
+    },
+    {
+      "id": "06-02-1897",
+      "anno": 1897,
+      "titolo": "Una notizia esagerata",
+      "testo": "A un giornalista che gli chiedeva della sua presunta morte, Mark Twain risponde che la notizia è stata esagerata.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 2,
+      "wiki": "Mark Twain",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-02-1928",
+      "anno": 1928,
+      "titolo": "Il record di Ferrarin e Del Prete",
+      "testo": "Arturo Ferrarin e Carlo Del Prete stabiliscono il record di distanza in circuito chiuso: più di 7600 chilometri girando tra Roma e Anzio.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Arturo Ferrarin",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-02-1886",
+      "anno": 1886,
+      "titolo": "Il presidente si sposa alla Casa Bianca",
+      "testo": "Grover Cleveland sposa Frances Folsom: è l'unico presidente americano a sposarsi alla Casa Bianca.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 2,
+      "wiki": "Grover Cleveland",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-02-1979",
+      "anno": 1979,
+      "titolo": "Il papa in Polonia",
+      "testo": "Giovanni Paolo II torna in Polonia: è il primo papa a visitare un paese comunista.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Papa Giovanni Paolo II",
+      "tono": "storico"
+    },
+    {
+      "id": "06-02-2003",
+      "anno": 2003,
+      "titolo": "Mars Express",
+      "testo": "Parte Mars Express, la prima missione europea verso un altro pianeta.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 2,
+      "wiki": "Mars Express",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-02-1858",
+      "anno": 1858,
+      "titolo": "La cometa Donati",
+      "testo": "Dall'osservatorio di Firenze Giovan Battista Donati scopre una cometa che diventerà una delle più belle dell'Ottocento.",
+      "ambito": "italia",
+      "categoria": "spazio",
+      "peso": 2,
+      "wiki": "Cometa Donati",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-02-1935",
+      "anno": 1935,
+      "titolo": "Babe Ruth si ritira",
+      "testo": "Babe Ruth annuncia il ritiro dal baseball.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Babe Ruth",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Pio X",
+      "anno": 1835,
+      "chi": "papa, nato a Riese",
+      "wiki": "Pio X"
+    },
+    {
+      "nome": "Thomas Hardy",
+      "anno": 1840,
+      "chi": "scrittore inglese",
+      "wiki": "Thomas Hardy"
+    },
+    {
+      "nome": "Edward Elgar",
+      "anno": 1857,
+      "chi": "compositore inglese",
+      "wiki": "Edward Elgar"
+    },
+    {
+      "nome": "Johnny Weissmuller",
+      "anno": 1904,
+      "chi": "nuotatore, Tarzan al cinema",
+      "wiki": "Johnny Weissmuller"
+    },
+    {
+      "nome": "Charlie Watts",
+      "anno": 1941,
+      "chi": "batterista dei Rolling Stones",
+      "wiki": "Charlie Watts"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Le ventuno madri costituenti",
+      "testo": "Nell'Assemblea costituente eletta il 2 giugno 1946 entrarono ventuno donne su cinquecentocinquantasei deputati. Cinque di loro fecero parte della commissione che scrisse la Costituzione."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La festa che cambia data",
+      "testo": "La festa della Repubblica fu spostata alla prima domenica di giugno negli anni dell'austerità, dal 1977. Tornò al 2 giugno, giorno festivo, solo nel 2001."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Lo stesso giorno",
+      "testo": "Garibaldi morì a Caprera il 2 giugno 1882. Sessantaquattro anni dopo, lo stesso giorno, gli italiani scelsero la Repubblica, che lui aveva sognato da giovane mazziniano."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "L'Italia è una Repubblica democratica, fondata sul lavoro.",
+      "autore": "Costituzione della Repubblica italiana",
+      "fonte": "articolo 1"
+    },
+    {
+      "testo": "La notizia della mia morte è stata esagerata.",
+      "autore": "Mark Twain",
+      "fonte": "1897"
+    },
+    {
+      "testo": "Obbedisco.",
+      "autore": "Giuseppe Garibaldi",
+      "fonte": "telegramma di Bezzecca, 1866"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Pecore contate, il lupo se le mangia.",
+      "regione": "Toscana",
+      "traduzione": "Il lupo si mangia anche le pecore contate.",
+      "spiegazione": "I controlli e i conti non bastano a evitare le perdite: bisogna anche vigilare.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Este sa unẓa chi 'etta' su cantare.",
+      "regione": "Sardegna",
+      "traduzione": "È l'oncia che fa traboccare il cantaro.",
+      "spiegazione": "Anche il peso più piccolo, aggiunto all'ultimo, può far crollare tutto: come la goccia che fa traboccare il vaso.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "06-19",
+  "santo": {
+    "nome": "San Romualdo",
+    "nota": "Nobile ravennate nato verso il 952, si fece monaco dopo che il padre aveva ucciso un parente in duello. Girò l'Italia fondando eremi e monasteri; il più famoso è quello di Camaldoli, nel Casentino, dove i monaci vivono ognuno nella sua casetta.",
+    "altri": [
+      "Santi Gervasio e Protasio",
+      "Santa Giuliana Falconieri",
+      "Beata Michelina da Pesaro"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "06-19-1978",
+      "anno": 1978,
+      "titolo": "Nasce Garfield",
+      "testo": "Sui giornali americani esce la prima striscia di Garfield, il gatto arancione pigro e goloso di lasagne disegnato da Jim Davis.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Garfield",
+      "tono": "leggero",
+      "indizio": "Domani: appare sui giornali un gatto arancione che ama le lasagne."
+    },
+    {
+      "id": "06-19-1938",
+      "anno": 1938,
+      "titolo": "Il secondo mondiale",
+      "testo": "Allo stadio di Colombes, vicino a Parigi, l'Italia di Vittorio Pozzo batte l'Ungheria quattro a due e vince il suo secondo campionato del mondo di fila.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Campionato mondiale di calcio 1938",
+      "tono": "leggero",
+      "indizio": "Domani: l'Italia gioca a Parigi per vincere il secondo mondiale di fila."
+    },
+    {
+      "id": "06-19-1846",
+      "anno": 1846,
+      "titolo": "La prima partita di baseball moderno",
+      "testo": "Agli Elysian Fields di Hoboken, nel New Jersey, i Knickerbockers giocano la prima partita di baseball con regole scritte: perdono 23 a 1.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Knickerbocker Base Ball Club",
+      "tono": "leggero",
+      "indizio": "Domani: si gioca la prima partita di baseball con le regole scritte."
+    },
+    {
+      "id": "06-19-1918",
+      "anno": 1918,
+      "titolo": "Il cavallino di Baracca",
+      "testo": "Durante la battaglia del solstizio il maggiore Francesco Baracca, il più grande asso dell'aviazione italiana, viene abbattuto sul Montello. Sul suo aereo era dipinto un cavallino rampante.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Francesco Baracca",
+      "tono": "storico",
+      "indizio": "Domani: sul Montello cade l'asso che aveva un cavallino rampante sull'aereo."
+    },
+    {
+      "id": "06-19-1973",
+      "anno": 1973,
+      "titolo": "The Rocky Horror Show",
+      "testo": "In un piccolo teatro di Londra debutta The Rocky Horror Show, il musical che diventerà un film di culto.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "The Rocky Horror Show",
+      "tono": "leggero",
+      "indizio": "Domani: debutta a Londra un musical stravagante destinato al culto."
+    },
+    {
+      "id": "06-19-1946",
+      "anno": 1946,
+      "titolo": "Il tricolore senza stemma",
+      "testo": "Un decreto stabilisce che la bandiera della Repubblica è il tricolore verde, bianco e rosso, senza lo stemma dei Savoia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Bandiera d'Italia",
+      "tono": "storico",
+      "indizio": "Domani: la Repubblica sceglie la sua bandiera."
+    },
+    {
+      "id": "06-19-1976",
+      "anno": 1976,
+      "titolo": "Viking 1 su Marte",
+      "testo": "La sonda americana Viking 1 entra in orbita attorno a Marte: un mese dopo il suo lander toccherà il suolo.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Viking 1",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-19-1998",
+      "anno": 1998,
+      "titolo": "Mulan",
+      "testo": "Esce negli Stati Uniti Mulan, il cartone Disney sulla ragazza cinese che si traveste da soldato.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Mulan (film 1998)",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-19-1934",
+      "anno": 1934,
+      "titolo": "La FCC",
+      "testo": "Negli Stati Uniti nasce la Commissione federale per le comunicazioni, che regola radio e telefoni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 2,
+      "wiki": "Federal Communications Commission",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-19-1953",
+      "anno": 1953,
+      "titolo": "I Rosenberg",
+      "testo": "Ethel e Julius Rosenberg, condannati per spionaggio, vengono giustiziati a Sing Sing.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Julius ed Ethel Rosenberg",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Blaise Pascal",
+      "anno": 1623,
+      "chi": "matematico e filosofo",
+      "wiki": "Blaise Pascal"
+    },
+    {
+      "nome": "Lou Gehrig",
+      "anno": 1903,
+      "chi": "campione di baseball",
+      "wiki": "Lou Gehrig"
+    },
+    {
+      "nome": "Aung San Suu Kyi",
+      "anno": 1945,
+      "chi": "politica birmana, premio Nobel per la pace",
+      "wiki": "Aung San Suu Kyi"
+    },
+    {
+      "nome": "Salman Rushdie",
+      "anno": 1947,
+      "chi": "scrittore",
+      "wiki": "Salman Rushdie"
+    },
+    {
+      "nome": "Kathleen Turner",
+      "anno": 1954,
+      "chi": "attrice",
+      "wiki": "Kathleen Turner"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il cavallino di Maranello",
+      "testo": "Nel 1923 la madre di Baracca conobbe il giovane pilota Enzo Ferrari e gli propose di mettere il cavallino rampante del figlio sulle sue macchine, per fortuna. Ferrari lo mise su sfondo giallo, il colore di Modena."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il nonno di Garfield",
+      "testo": "Jim Davis diede al gatto il nome del nonno, James Garfield Davis, che a sua volta si chiamava come un presidente americano. Garfield è entrato nel Guinness come la striscia più diffusa nei giornali del mondo."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "La calcolatrice di un ragazzo",
+      "testo": "A diciannove anni Blaise Pascal, nato oggi, costruì una macchina a ingranaggi per aiutare il padre, esattore delle tasse, a fare le somme: la pascalina. Ne costruì una ventina di esemplari."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il cuore ha le sue ragioni che la ragione non conosce.",
+      "autore": "Blaise Pascal",
+      "fonte": "Pensieri"
+    },
+    {
+      "testo": "L'uomo è una canna, la più debole della natura, ma una canna pensante.",
+      "autore": "Blaise Pascal",
+      "fonte": "Pensieri"
+    },
+    {
+      "testo": "Chi la fa l'aspetti.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Pìzzichi e basc' nen fann' busc'.",
+      "regione": "Abruzzo",
+      "traduzione": "Pizzicotti e baci non fanno buchi.",
+      "spiegazione": "Le piccole affettuosità non fanno male a nessuno.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    },
+    {
+      "testo": "Ra cana a s' dubìja e ra rùa a s'astrussa.",
+      "regione": "Piemonte",
+      "traduzione": "La canna si piega e la rovere si spezza.",
+      "spiegazione": "Chi sa adattarsi resiste alle tempeste; chi è troppo rigido si rompe.",
+      "fonte": "Wikiquote, Proverbi monferrini"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "giorno": "06-25",
+  "santo": {
+    "nome": "San Guglielmo da Vercelli",
+    "nota": "Nato a Vercelli nel 1085, a quattordici anni partì pellegrino per Santiago. Si fermò poi in Irpinia, dove sul monte Partenio fondò il santuario di Montevergine, una delle mete di pellegrinaggio più amate del Sud. È il patrono dell'Irpinia.",
+    "altri": [
+      "San Massimo di Torino",
+      "San Prospero di Reggio",
+      "Sant'Eurosia"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata del marittimo",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-25-1967",
+      "anno": 1967,
+      "titolo": "Il primo programma in mondovisione",
+      "testo": "Va in onda Our World, il primo programma televisivo trasmesso in diretta via satellite in tutto il mondo. Per l'Inghilterra cantano i Beatles, che presentano All You Need Is Love.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Our World",
+      "tono": "leggero",
+      "indizio": "Domani: i Beatles cantano in diretta per tutto il mondo."
+    },
+    {
+      "id": "06-25-1183",
+      "anno": 1183,
+      "titolo": "La pace di Costanza",
+      "testo": "A Costanza l'imperatore Federico Barbarossa firma la pace con i comuni della Lega lombarda: le città italiane potranno governarsi da sole.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Pace di Costanza",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore riconosce la libertà dei comuni italiani."
+    },
+    {
+      "id": "06-25-1857",
+      "anno": 1857,
+      "titolo": "I fiori del male",
+      "testo": "A Parigi esce I fiori del male di Charles Baudelaire. Due mesi dopo il poeta è processato per oltraggio alla morale e sei poesie vengono censurate.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "I fiori del male",
+      "tono": "leggero",
+      "indizio": "Domani: esce un libro di poesie che finirà in tribunale."
+    },
+    {
+      "id": "06-25-1910",
+      "anno": 1910,
+      "titolo": "L'uccello di fuoco",
+      "testo": "All'Opéra di Parigi i Balletti russi di Djagilev presentano L'uccello di fuoco: il ventottenne Igor Stravinskij diventa famoso in una sera.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "L'uccello di fuoco",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane compositore russo diventa famoso in una sera."
+    },
+    {
+      "id": "06-25-1947",
+      "anno": 1947,
+      "titolo": "Il retro della casa",
+      "testo": "Ad Amsterdam esce, in tremila copie, Het Achterhuis, il retro della casa: è il diario di Anna Frank, pubblicato dal padre Otto.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Diario di Anna Frank",
+      "tono": "storico",
+      "indizio": "Domani: esce in poche copie il diario di una ragazza di Amsterdam."
+    },
+    {
+      "id": "06-25-1998",
+      "anno": 1998,
+      "titolo": "Windows 98",
+      "testo": "Microsoft mette in vendita Windows 98.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Windows 98",
+      "tono": "leggero",
+      "indizio": "Domani: esce un nuovo sistema operativo con il numero dell'anno."
+    },
+    {
+      "id": "06-25-1946",
+      "anno": 1946,
+      "titolo": "La Costituente",
+      "testo": "A Montecitorio si riunisce per la prima volta l'Assemblea costituente: il suo presidente è Giuseppe Saragat.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assemblea Costituente (Italia)",
+      "tono": "storico",
+      "indizio": "Domani: si riunisce per la prima volta l'Assemblea costituente."
+    },
+    {
+      "id": "06-25-1978",
+      "anno": 1978,
+      "titolo": "La bandiera arcobaleno",
+      "testo": "Al corteo del Pride di San Francisco sventola per la prima volta la bandiera arcobaleno disegnata da Gilbert Baker.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Bandiera arcobaleno",
+      "tono": "leggero",
+      "indizio": "Domani: sventola per la prima volta la bandiera arcobaleno."
+    },
+    {
+      "id": "06-25-2007",
+      "anno": 2007,
+      "titolo": "Quarantasette gradi",
+      "testo": "Durante un'ondata di caldo la stazione di Foggia Amendola registra quarantasette gradi.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Foggia",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-25-1876",
+      "anno": 1876,
+      "titolo": "Little Bighorn",
+      "testo": "Nel Montana sioux e cheyenne di Toro Seduto e Cavallo Pazzo sconfiggono il settimo cavalleggeri del generale Custer.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia del Little Bighorn",
+      "tono": "storico"
+    },
+    {
+      "id": "06-25-1950",
+      "anno": 1950,
+      "titolo": "La guerra di Corea",
+      "testo": "Le truppe della Corea del Nord attraversano il trentottesimo parallelo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Guerra di Corea",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Antoni Gaudí",
+      "anno": 1852,
+      "chi": "architetto della Sagrada Família",
+      "wiki": "Antoni Gaudí"
+    },
+    {
+      "nome": "George Orwell",
+      "anno": 1903,
+      "chi": "scrittore di 1984",
+      "wiki": "George Orwell"
+    },
+    {
+      "nome": "Carly Simon",
+      "anno": 1945,
+      "chi": "cantautrice",
+      "wiki": "Carly Simon"
+    },
+    {
+      "nome": "George Michael",
+      "anno": 1963,
+      "chi": "cantante",
+      "wiki": "George Michael"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Quattrocento milioni di spettatori",
+      "testo": "Our World fu trasmesso in ventiquattro paesi, con collegamenti dal vivo da quattordici, e lo videro circa quattrocento milioni di persone. I Beatles chiesero agli amici di sedersi a terra in studio a cantare il ritornello."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La Madonna di Montevergine",
+      "testo": "Il santuario di Montevergine, a più di milleduecento metri, conserva una grande Madonna bizantina detta Mamma Schiavona. A febbraio vi si celebra la Candelora, con una festa molto sentita anche dalla comunità dei femminielli napoletani."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Le poesie condannate",
+      "testo": "Le sei poesie censurate dei Fiori del male rimasero vietate in Francia fino al 1949, quando la Corte di cassazione annullò la condanna. Baudelaire era morto da più di ottant'anni."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ipocrita lettore, mio simile, mio fratello!",
+      "autore": "Charles Baudelaire",
+      "fonte": "I fiori del male"
+    },
+    {
+      "testo": "Tutti gli animali sono uguali, ma alcuni sono più uguali degli altri.",
+      "autore": "George Orwell",
+      "fonte": "La fattoria degli animali"
+    },
+    {
+      "testo": "Chi trova un amico trova un tesoro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Pu i' a Roma è it' a passà pu Nnapul'.",
+      "regione": "Lazio",
+      "traduzione": "Per andare a Roma è passato da Napoli.",
+      "spiegazione": "Detto di chi fa un giro lunghissimo per arrivare a una cosa semplice.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    },
+    {
+      "testo": "A cuinćā la salate a l'ūl un mat a metti il ueli e un savi a metti l'asēt.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Per condire l'insalata ci vuole un matto a mettere l'olio e un saggio a mettere l'aceto.",
+      "spiegazione": "L'olio va messo abbondante, l'aceto con misura: in cucina, e nella vita, serve il giusto equilibrio.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

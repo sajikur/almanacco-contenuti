@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "giorno": "06-20",
+  "santo": {
+    "nome": "San Giovanni da Matera",
+    "nota": "Monaco pugliese del XII secolo, girò a lungo come eremita e predicatore tra la Calabria, la Sicilia e la Puglia. Sul Gargano, vicino a Monte Sant'Angelo, fondò l'abbazia di Pulsano.",
+    "altri": [
+      "Sant'Ettore",
+      "Sant'Adalberto di Magdeburgo",
+      "Beata Margherita Ball"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale del rifugiato",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa della Consolata a Torino",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-20-1975",
+      "anno": 1975,
+      "titolo": "Lo squalo",
+      "testo": "Esce negli Stati Uniti Lo squalo di Steven Spielberg: è il primo film della storia a incassare più di cento milioni di dollari, e per un'estate la gente ha paura di fare il bagno.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Lo squalo (film)",
+      "tono": "leggero",
+      "indizio": "Domani: arriva al cinema uno squalo che toglie la voglia di fare il bagno."
+    },
+    {
+      "id": "06-20-1819",
+      "anno": 1819,
+      "titolo": "Il primo piroscafo sull'Atlantico",
+      "testo": "Il Savannah arriva a Liverpool dalla Georgia: è la prima nave a vapore ad attraversare l'Atlantico, anche se la sua macchina ha funzionato solo per una piccola parte del viaggio, il resto a vela.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "SS Savannah",
+      "tono": "leggero",
+      "indizio": "Domani: una nave a vapore attraversa per la prima volta l'Atlantico."
+    },
+    {
+      "id": "06-20-1877",
+      "anno": 1877,
+      "titolo": "Il primo servizio telefonico",
+      "testo": "A Hamilton, in Canada, l'imprenditore Hugh Cossart Baker avvia il primo servizio telefonico commerciale del paese, un anno dopo l'invenzione di Bell.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Telefono",
+      "tono": "leggero",
+      "indizio": "Domani: in Canada nasce un servizio telefonico a pagamento."
+    },
+    {
+      "id": "06-20-1791",
+      "anno": 1791,
+      "titolo": "La fuga di Varennes",
+      "testo": "Di notte, travestiti da domestici, Luigi XVI e Maria Antonietta lasciano le Tuileries in carrozza: vogliono raggiungere il confine, ma saranno riconosciuti e fermati a Varennes.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Fuga di Varennes",
+      "tono": "storico",
+      "indizio": "Domani: di notte un re travestito fugge da Parigi in carrozza."
+    },
+    {
+      "id": "06-20-1963",
+      "anno": 1963,
+      "titolo": "La linea diretta",
+      "testo": "Stati Uniti e Unione Sovietica firmano a Ginevra l'accordo per una linea diretta tra Washington e Mosca, per evitare una guerra per errore.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Linea rossa Washington-Mosca",
+      "tono": "storico",
+      "indizio": "Domani: Washington e Mosca decidono di collegarsi con una linea diretta."
+    },
+    {
+      "id": "06-20-1979",
+      "anno": 1979,
+      "titolo": "Nilde Iotti alla Camera",
+      "testo": "Nilde Iotti viene eletta presidente della Camera dei deputati: è la prima donna a ricoprire una delle tre più alte cariche dello Stato. Resterà in carica tredici anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Nilde Iotti",
+      "tono": "storico",
+      "indizio": "Domani: per la prima volta una donna viene eletta presidente della Camera."
+    },
+    {
+      "id": "06-20-1866",
+      "anno": 1866,
+      "titolo": "La terza guerra d'indipendenza",
+      "testo": "L'Italia, alleata della Prussia, dichiara guerra all'Austria per conquistare il Veneto.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Terza guerra d'indipendenza italiana",
+      "tono": "storico"
+    },
+    {
+      "id": "06-20-1991",
+      "anno": 1991,
+      "titolo": "Berlino capitale",
+      "testo": "Il parlamento tedesco decide di spostare la capitale da Bonn a Berlino.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Berlino",
+      "tono": "storico",
+      "indizio": "Domani: la Germania sceglie di nuovo Berlino come capitale."
+    },
+    {
+      "id": "06-20-1944",
+      "anno": 1944,
+      "titolo": "Perugia liberata",
+      "testo": "Le truppe alleate entrano a Perugia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Perugia",
+      "tono": "storico"
+    },
+    {
+      "id": "06-20-1977",
+      "anno": 1977,
+      "titolo": "Il petrolio dell'Alaska",
+      "testo": "Nel grande oleodotto dell'Alaska comincia a scorrere il petrolio.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 2,
+      "wiki": "Oleodotto Trans-Alaska",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jacques Offenbach",
+      "anno": 1819,
+      "chi": "compositore del can-can",
+      "wiki": "Jacques Offenbach"
+    },
+    {
+      "nome": "Errol Flynn",
+      "anno": 1909,
+      "chi": "attore",
+      "wiki": "Errol Flynn"
+    },
+    {
+      "nome": "Brian Wilson",
+      "anno": 1942,
+      "chi": "musicista dei Beach Boys",
+      "wiki": "Brian Wilson"
+    },
+    {
+      "nome": "Lionel Richie",
+      "anno": 1949,
+      "chi": "cantante",
+      "wiki": "Lionel Richie"
+    },
+    {
+      "nome": "Nicole Kidman",
+      "anno": 1967,
+      "chi": "attrice",
+      "wiki": "Nicole Kidman"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il telefono rosso che non era un telefono",
+      "testo": "La famosa linea rossa tra Washington e Mosca all'inizio non era un telefono ma una telescrivente: i messaggi si scrivevano, per evitare fraintendimenti. Il primo messaggio di prova fu una frase inglese che contiene tutte le lettere dell'alfabeto."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Bruce, lo squalo rotto",
+      "testo": "Lo squalo meccanico del film, che la troupe chiamava Bruce, si rompeva in continuazione nell'acqua salata. Spielberg fu costretto a mostrarlo poco: la paura nasce da quello che non si vede, accompagnata da due note di musica."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La Consolata",
+      "testo": "Il santuario della Consolata è il cuore religioso di Torino: secondo la tradizione nel 1104 un cieco di Briançon ritrovò la vista proprio dove fu ritrovata un'antica immagine della Madonna sepolta tra le rovine."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ogni promessa è debito.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il buon giorno si vede dal mattino.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Paese che vai, usanza che trovi.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "'U bonu juornu di la matina pari.",
+      "regione": "Calabria",
+      "traduzione": "Il buon giorno si vede dal mattino.",
+      "spiegazione": "Dall'inizio di una cosa si capisce già come andrà a finire.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "Su la val di Giosafat si saldin dug i cons.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Nella valle di Giosafat si saldano tutti i conti.",
+      "spiegazione": "Prima o poi, magari nel giorno del giudizio, ognuno paga per quello che ha fatto.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

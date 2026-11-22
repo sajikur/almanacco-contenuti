@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "giorno": "06-13",
+  "santo": {
+    "nome": "Sant'Antonio di Padova",
+    "nota": "Nato a Lisbona verso il 1195 come Fernando, si fece francescano dopo aver visto le reliquie dei primi martiri dell'ordine. Predicatore famosissimo, morì all'Arcella, alle porte di Padova, nel 1231 e fu fatto santo in meno di un anno. A Padova lo chiamano semplicemente il Santo, e lo si invoca per ritrovare le cose perdute.",
+    "altri": [
+      "Sant'Aventino",
+      "San Cetteo di Amiterno",
+      "Beato Gerardo di Chiaravalle"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di Sant'Antonio a Padova",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-13-313",
+      "anno": 313,
+      "titolo": "L'editto di Milano",
+      "testo": "Viene reso pubblico il rescritto concordato a Milano dagli imperatori Costantino e Licinio: ogni religione, compresa quella cristiana, potrà essere professata liberamente.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Editto di Milano",
+      "tono": "storico",
+      "indizio": "Domani: due imperatori concedono a tutti la libertà di culto."
+    },
+    {
+      "id": "06-13-1956",
+      "anno": 1956,
+      "titolo": "La prima Coppa dei Campioni",
+      "testo": "Al Parco dei Principi di Parigi il Real Madrid batte il Reims quattro a tre e vince la prima Coppa dei Campioni d'Europa. Ne vincerà cinque di fila.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Coppa dei Campioni 1955-1956",
+      "tono": "leggero",
+      "indizio": "Domani: si gioca la finale della prima Coppa dei Campioni."
+    },
+    {
+      "id": "06-13-1983",
+      "anno": 1983,
+      "titolo": "Oltre Nettuno",
+      "testo": "La sonda Pioneer 10, partita undici anni prima, supera l'orbita di Nettuno: è il primo oggetto costruito dall'uomo a uscire dalla zona dei pianeti.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Pioneer 10",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda supera per prima l'orbita di Nettuno."
+    },
+    {
+      "id": "06-13-2010",
+      "anno": 2010,
+      "titolo": "Hayabusa torna a casa",
+      "testo": "Dopo sette anni e sei miliardi di chilometri, la capsula della sonda giapponese Hayabusa atterra nel deserto australiano con i primi granelli raccolti su un asteroide.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Hayabusa",
+      "tono": "leggero",
+      "indizio": "Domani: torna sulla Terra una capsula con la polvere di un asteroide."
+    },
+    {
+      "id": "06-13-1948",
+      "anno": 1948,
+      "titolo": "Il numero 3 di Babe Ruth",
+      "testo": "Allo Yankee Stadium i New York Yankees ritirano la maglia numero 3 di Babe Ruth, già malato, che saluta per l'ultima volta il suo pubblico.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Babe Ruth",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-13-1946",
+      "anno": 1946,
+      "titolo": "Il re lascia l'Italia",
+      "testo": "Dopo il referendum, Umberto II parte dall'aeroporto di Ciampino per l'esilio in Portogallo: era stato re per poco più di un mese.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Umberto II di Savoia",
+      "tono": "storico",
+      "indizio": "Domani: l'ultimo re d'Italia parte per l'esilio."
+    },
+    {
+      "id": "06-13-1970",
+      "anno": 1970,
+      "titolo": "L'ultimo numero uno dei Beatles",
+      "testo": "The Long and Winding Road arriva in cima alla classifica americana: è l'ultimo numero uno dei Beatles, ormai divisi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "The Long and Winding Road",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-13-1971",
+      "anno": 1971,
+      "titolo": "I Pentagon Papers",
+      "testo": "Il New York Times comincia a pubblicare i documenti segreti del Pentagono sulla guerra del Vietnam.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Pentagon Papers",
+      "tono": "storico"
+    },
+    {
+      "id": "06-13-1898",
+      "anno": 1898,
+      "titolo": "Nasce lo Yukon",
+      "testo": "Nel pieno della corsa all'oro del Klondike il Canada crea il territorio dello Yukon, con capitale Dawson City.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Yukon",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-13-1944",
+      "anno": 1944,
+      "titolo": "L'Aquila liberata",
+      "testo": "Le truppe tedesche lasciano L'Aquila.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "L'Aquila",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Thomas Young",
+      "anno": 1773,
+      "chi": "scienziato, decifrò la stele di Rosetta",
+      "wiki": "Thomas Young"
+    },
+    {
+      "nome": "James Clerk Maxwell",
+      "anno": 1831,
+      "chi": "fisico dell'elettromagnetismo",
+      "wiki": "James Clerk Maxwell"
+    },
+    {
+      "nome": "William Butler Yeats",
+      "anno": 1865,
+      "chi": "poeta irlandese, premio Nobel",
+      "wiki": "William Butler Yeats"
+    },
+    {
+      "nome": "Christo",
+      "anno": 1935,
+      "chi": "artista degli impacchettamenti",
+      "wiki": "Christo"
+    },
+    {
+      "nome": "Malcolm McDowell",
+      "anno": 1943,
+      "chi": "attore",
+      "wiki": "Malcolm McDowell"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il santo delle cose perdute",
+      "testo": "Secondo una storia antica, un novizio rubò ad Antonio il libro dei salmi su cui lavorava. Il santo pregò e il ladro, pentito, glielo restituì. Da allora lo si invoca per ritrovare quello che si è perso."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Una lettera agli alieni",
+      "testo": "Pioneer 10 porta con sé una placca di alluminio dorato con il disegno di un uomo e di una donna e la posizione del Sole: un messaggio per chi un giorno la trovasse. Oggi è a più di venti miliardi di chilometri."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il pane di Sant'Antonio",
+      "testo": "Nelle chiese di Sant'Antonio si raccolgono offerte per il pane dei poveri, una tradizione nata a Tolone alla fine dell'Ottocento. Il 13 giugno si benedicono anche i gigli, simbolo del santo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Calpesta piano, perché calpesti i miei sogni.",
+      "autore": "William Butler Yeats",
+      "fonte": "Aedh desidera i panni del cielo"
+    },
+    {
+      "testo": "Dimmi con chi vai e ti dirò chi sei.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi ben comincia è a metà dell'opera.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A Anagni si n'n pórti n'n magni.",
+      "regione": "Lazio",
+      "traduzione": "Ad Anagni se non porti, non mangi.",
+      "spiegazione": "Detto scherzoso dei paesi vicini: chi va in visita ad Anagni farà bene a portarsi il pranzo.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    },
+    {
+      "testo": "Chi fugge la mola, scansa la farina.",
+      "regione": "Toscana",
+      "traduzione": "Chi sta lontano dalla macina evita di infarinarsi.",
+      "spiegazione": "Chi si tiene lontano dalle situazioni rischiose non si sporca le mani.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

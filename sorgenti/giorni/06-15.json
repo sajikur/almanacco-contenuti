@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "giorno": "06-15",
+  "santo": {
+    "nome": "San Vito",
+    "nota": "Giovane martire siciliano, secondo la tradizione nato a Mazara del Vallo e ucciso con il suo precettore Modesto e la nutrice Crescenzia durante la persecuzione di Diocleziano. È invocato contro l'epilessia e i disturbi nervosi, da cui il ballo di San Vito.",
+    "altri": [
+      "Santi Modesto e Crescenzia",
+      "San Bernardo d'Aosta",
+      "Santa Germana Cousin"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'Arma di artiglieria",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-15-1919",
+      "anno": 1919,
+      "titolo": "Il primo volo senza scalo sull'Atlantico",
+      "testo": "Dopo sedici ore tra nebbia e ghiaccio, John Alcock e Arthur Brown atterrano con il loro biplano in una palude irlandese: sono partiti dal Canada e hanno attraversato l'Atlantico senza fermarsi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Alcock e Brown",
+      "tono": "leggero",
+      "indizio": "Domani: due aviatori atterrano in una palude dopo aver attraversato l'Atlantico."
+    },
+    {
+      "id": "06-15-1215",
+      "anno": 1215,
+      "titolo": "La Magna Carta",
+      "testo": "Sul prato di Runnymede, vicino al Tamigi, re Giovanni Senzaterra appone il suo sigillo sulla Magna Carta: anche il re dovrà rispettare la legge.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Magna Carta",
+      "tono": "storico",
+      "indizio": "Domani: su un prato inglese un re accetta di sottostare alla legge."
+    },
+    {
+      "id": "06-15-1300",
+      "anno": 1300,
+      "titolo": "Dante priore",
+      "testo": "Dante Alighieri entra in carica come uno dei sei priori che governano Firenze. Lo racconterà come l'inizio dei suoi guai.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Dante Alighieri",
+      "tono": "storico",
+      "indizio": "Domani: a Firenze un poeta entra nel governo della città."
+    },
+    {
+      "id": "06-15-1844",
+      "anno": 1844,
+      "titolo": "La gomma vulcanizzata",
+      "testo": "Charles Goodyear ottiene il brevetto della vulcanizzazione: scaldata con lo zolfo, la gomma non si scioglie più al caldo e non si spacca al freddo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Charles Goodyear",
+      "tono": "leggero",
+      "indizio": "Domani: un inventore brevetta la gomma che non si scioglie al sole."
+    },
+    {
+      "id": "06-15-1963",
+      "anno": 1963,
+      "titolo": "Una canzone giapponese in vetta",
+      "testo": "Sukiyaki di Kyu Sakamoto arriva al primo posto della classifica americana: è l'unica canzone in giapponese mai riuscita a farlo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Ue o muite arukō",
+      "tono": "leggero",
+      "indizio": "Domani: una canzone in giapponese arriva in cima alla classifica americana."
+    },
+    {
+      "id": "06-15-1985",
+      "anno": 1985,
+      "titolo": "Nasce lo Studio Ghibli",
+      "testo": "Hayao Miyazaki e Isao Takahata fondano a Tokyo lo Studio Ghibli, che creerà Totoro e La città incantata.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Studio Ghibli",
+      "tono": "leggero",
+      "indizio": "Domani: in Giappone nasce uno studio di cartoni animati con un nome italiano."
+    },
+    {
+      "id": "06-15-1994",
+      "anno": 1994,
+      "titolo": "Il re leone",
+      "testo": "Esce negli Stati Uniti Il re leone, il cartone animato Disney di maggior successo del suo tempo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Il re leone",
+      "tono": "leggero",
+      "indizio": "Domani: arriva al cinema un leoncino destinato a diventare re."
+    },
+    {
+      "id": "06-15-1667",
+      "anno": 1667,
+      "titolo": "La prima trasfusione",
+      "testo": "Il medico francese Jean-Baptiste Denys trasfonde il sangue di un agnello in un ragazzo di quindici anni, che sopravvive.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Jean-Baptiste Denys",
+      "tono": "storico"
+    },
+    {
+      "id": "06-15-1991",
+      "anno": 1991,
+      "titolo": "Il Pinatubo",
+      "testo": "Nelle Filippine erutta il Pinatubo: la sua cenere abbasserà la temperatura di tutta la Terra per un anno.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Pinatubo",
+      "tono": "storico",
+      "indizio": "Domani: nelle Filippine erutta un vulcano che raffredderà la Terra."
+    },
+    {
+      "id": "06-15-2022",
+      "anno": 2022,
+      "titolo": "Addio Internet Explorer",
+      "testo": "Microsoft spegne Internet Explorer, il browser che per anni era stato il più usato del mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Internet Explorer",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-15-1961",
+      "anno": 1961,
+      "titolo": "Arriva Zagor",
+      "testo": "Esce in edicola la prima avventura di Zagor, lo spirito con la scure, creato da Guido Nolitta e Gallieno Ferri.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Zagor",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Edvard Grieg",
+      "anno": 1843,
+      "chi": "compositore norvegese",
+      "wiki": "Edvard Grieg"
+    },
+    {
+      "nome": "Saul Steinberg",
+      "anno": 1914,
+      "chi": "disegnatore",
+      "wiki": "Saul Steinberg"
+    },
+    {
+      "nome": "Helen Hunt",
+      "anno": 1963,
+      "chi": "attrice",
+      "wiki": "Helen Hunt"
+    },
+    {
+      "nome": "Courteney Cox",
+      "anno": 1964,
+      "chi": "attrice",
+      "wiki": "Courteney Cox"
+    },
+    {
+      "nome": "Neil Patrick Harris",
+      "anno": 1973,
+      "chi": "attore",
+      "wiki": "Neil Patrick Harris"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il vento del deserto",
+      "testo": "Ghibli è il nome di un vento caldo del Sahara, e anche di un aereo italiano della Caproni. Miyazaki, appassionato di aerei italiani, scelse questo nome per dire che il suo studio avrebbe portato un vento nuovo nell'animazione."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il premio del Daily Mail",
+      "testo": "Alcock e Brown vinsero le diecimila sterline messe in palio dal Daily Mail. Il loro aereo, un bombardiere Vickers Vimy, atterrò a muso in giù nella palude di Clifden, scambiata dall'alto per un bel prato."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il ballo di San Vito",
+      "testo": "Nel Medioevo, in Germania, si ballava davanti alle statue di san Vito per chiedere salute. Il suo nome restò legato a una malattia che provoca movimenti involontari, la corea."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Nessun uomo libero sarà arrestato se non per giudizio legale dei suoi pari.",
+      "autore": "Magna Carta",
+      "fonte": "1215"
+    },
+    {
+      "testo": "Tutti li mali e l'inconvenienti miei dalli infausti comizi del mio priorato ebbono cagione e principio.",
+      "autore": "Dante Alighieri",
+      "fonte": "lettera citata da Leonardo Bruni"
+    },
+    {
+      "testo": "Il tempo è galantuomo.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ogni sceccu si preggia di lu so ragghiu.",
+      "regione": "Sicilia",
+      "traduzione": "Ogni asino va fiero del suo raglio.",
+      "spiegazione": "Ognuno si vanta delle proprie qualità, anche quando sono modeste.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Ij brigant at pio la borsa ò la vita, la dòna at je pija tute e doe.",
+      "regione": "Piemonte",
+      "traduzione": "I briganti ti prendono la borsa o la vita, la donna te le prende tutte e due.",
+      "spiegazione": "Battuta scherzosa sul matrimonio, che conquista il cuore e il portafoglio.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

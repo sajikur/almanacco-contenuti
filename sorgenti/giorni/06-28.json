@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "giorno": "06-28",
+  "santo": {
+    "nome": "Sant'Ireneo di Lione",
+    "nota": "Nato a Smirne nel II secolo, da ragazzo ascoltò Policarpo, discepolo dell'apostolo Giovanni. Divenne vescovo di Lione e scrisse contro le eresie del suo tempo. È dottore della Chiesa, con il titolo di dottore dell'unità.",
+    "altri": [
+      "San Paolo I papa",
+      "Santa Vincenza Gerosa",
+      "Sant'Attilio"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "06-28-1846",
+      "anno": 1846,
+      "titolo": "Il sassofono",
+      "testo": "Il belga Adolphe Sax brevetta a Parigi il sassofono: uno strumento di ottone che si suona con l'ancia come un clarinetto.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Sassofono",
+      "tono": "leggero",
+      "indizio": "Domani: un inventore belga brevetta uno strumento d'ottone con l'ancia."
+    },
+    {
+      "id": "06-28-1883",
+      "anno": 1883,
+      "titolo": "La centrale di Santa Radegonda",
+      "testo": "A Milano, in via Santa Radegonda, accanto al Duomo, entra in funzione la prima centrale elettrica dell'Europa continentale, voluta da Giuseppe Colombo con la Edison.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Centrale elettrica di Santa Radegonda",
+      "tono": "leggero",
+      "indizio": "Domani: dietro il Duomo di Milano si accende una centrale elettrica."
+    },
+    {
+      "id": "06-28-1841",
+      "anno": 1841,
+      "titolo": "Giselle",
+      "testo": "All'Opéra di Parigi debutta il balletto Giselle, la contadina che muore d'amore e torna come spirito: è il capolavoro del balletto romantico.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Giselle",
+      "tono": "leggero",
+      "indizio": "Domani: debutta a Parigi il balletto romantico per eccellenza."
+    },
+    {
+      "id": "06-28-1919",
+      "anno": 1919,
+      "titolo": "Il trattato di Versailles",
+      "testo": "Nella Galleria degli specchi di Versailles la Germania firma la pace con gli alleati: sono passati esattamente cinque anni dall'attentato di Sarajevo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Versailles (1919)",
+      "tono": "storico",
+      "indizio": "Domani: nella Galleria degli specchi si firma la pace."
+    },
+    {
+      "id": "06-28-1914",
+      "anno": 1914,
+      "titolo": "Sarajevo",
+      "testo": "A Sarajevo lo studente Gavrilo Princip uccide l'erede al trono austriaco Francesco Ferdinando: un mese dopo scoppierà la prima guerra mondiale.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Attentato di Sarajevo",
+      "tono": "storico"
+    },
+    {
+      "id": "06-28-1838",
+      "anno": 1838,
+      "titolo": "L'incoronazione di Vittoria",
+      "testo": "A Westminster viene incoronata la diciannovenne regina Vittoria.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Regina Vittoria",
+      "tono": "storico",
+      "indizio": "Domani: una regina di diciannove anni viene incoronata a Londra."
+    },
+    {
+      "id": "06-28-1946",
+      "anno": 1946,
+      "titolo": "De Nicola capo dello Stato",
+      "testo": "L'Assemblea costituente elegge il giurista napoletano Enrico De Nicola capo provvisorio dello Stato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Enrico De Nicola",
+      "tono": "storico",
+      "indizio": "Domani: un giurista napoletano diventa capo provvisorio dello Stato."
+    },
+    {
+      "id": "06-28-1997",
+      "anno": 1997,
+      "titolo": "Il morso di Tyson",
+      "testo": "A Las Vegas Mike Tyson morde un orecchio a Evander Holyfield e viene squalificato.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Evander Holyfield contro Mike Tyson II",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-28-2006",
+      "anno": 2006,
+      "titolo": "Bargnani numero uno",
+      "testo": "Il romano Andrea Bargnani è scelto per primo al draft della NBA: è il primo europeo a riuscirci.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Andrea Bargnani",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-28-1519",
+      "anno": 1519,
+      "titolo": "Carlo V imperatore",
+      "testo": "A Francoforte Carlo d'Asburgo viene eletto imperatore: regnerà su un impero dove non tramonta mai il sole.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Carlo V d'Asburgo",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Pieter Paul Rubens",
+      "anno": 1577,
+      "chi": "pittore fiammingo",
+      "wiki": "Pieter Paul Rubens"
+    },
+    {
+      "nome": "Jean-Jacques Rousseau",
+      "anno": 1712,
+      "chi": "filosofo",
+      "wiki": "Jean-Jacques Rousseau"
+    },
+    {
+      "nome": "Luigi Pirandello",
+      "anno": 1867,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "Luigi Pirandello"
+    },
+    {
+      "nome": "Mel Brooks",
+      "anno": 1926,
+      "chi": "regista e attore comico",
+      "wiki": "Mel Brooks"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il giorno perfetto",
+      "testo": "Il 28 giugno è l'unica data scritta con due numeri perfetti, 28 e 6: numeri uguali alla somma dei loro divisori. Sei è uguale a uno più due più tre; ventotto a uno più due più quattro più sette più quattordici."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "La Scala illuminata",
+      "testo": "Qualche mese dopo l'apertura, la centrale di Santa Radegonda illuminò con le lampadine elettriche il Teatro alla Scala, al posto delle lampade a gas. Fu una delle prime volte in Europa per un grande teatro."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il Caos di Pirandello",
+      "testo": "Pirandello, nato oggi ad Agrigento, scherzava di essere figlio del Caos: la villa di campagna dove nacque si trovava in una contrada chiamata proprio Càvusu, Caos."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Io sono figlio del Caos.",
+      "autore": "Luigi Pirandello",
+      "fonte": "frammento autobiografico"
+    },
+    {
+      "testo": "L'uomo è nato libero, e ovunque è in catene.",
+      "autore": "Jean-Jacques Rousseau",
+      "fonte": "Il contratto sociale"
+    },
+    {
+      "testo": "Chi ha arte ha parte.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "'A navə caminə e 'a fafə sə cočə.",
+      "regione": "Puglia",
+      "traduzione": "La nave cammina e la fava cuoce.",
+      "spiegazione": "Mentre si va avanti con il lavoro, anche il resto si sistema: le cose procedono insieme.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "L'innamorato vuol esser solo, savio, sollecito e segreto.",
+      "regione": "Toscana",
+      "traduzione": "L'innamorato deve essere solo, saggio, premuroso e discreto.",
+      "spiegazione": "Le quattro esse dell'amore: fedeltà, giudizio, attenzione e riservatezza.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

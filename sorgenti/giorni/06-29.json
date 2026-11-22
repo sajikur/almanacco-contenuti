@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "giorno": "06-29",
+  "santo": {
+    "nome": "Santi Pietro e Paolo",
+    "nota": "Pietro, pescatore di Galilea, fu il primo degli apostoli; Paolo, ebreo di Tarso, l'apostolo delle genti. Secondo la tradizione furono martirizzati a Roma sotto Nerone: Pietro crocifisso a testa in giù, Paolo decapitato. Sono i patroni di Roma.",
+    "altri": [
+      "San Siro di Genova",
+      "San Cassio di Narni",
+      "Santa Emma di Gurk"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dei Santi Pietro e Paolo a Roma",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-29-1613",
+      "anno": 1613,
+      "titolo": "Il Globe va a fuoco",
+      "testo": "Durante una recita dell'Enrico VIII di Shakespeare un colpo di cannone di scena incendia il tetto di paglia del Globe di Londra: in un'ora il teatro brucia. Nessuno si fa male, solo un uomo ha i pantaloni in fiamme.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Globe Theatre",
+      "tono": "leggero",
+      "indizio": "Domani: un colpo di cannone di scena manda a fuoco il teatro di Shakespeare."
+    },
+    {
+      "id": "06-29-2007",
+      "anno": 2007,
+      "titolo": "Il primo iPhone",
+      "testo": "Negli Stati Uniti si mette in vendita il primo iPhone: davanti ai negozi Apple si fanno code di giorni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "iPhone (prima generazione)",
+      "tono": "leggero",
+      "indizio": "Domani: si fanno code di giorni per comprare un nuovo telefono."
+    },
+    {
+      "id": "06-29-1950",
+      "anno": 1950,
+      "titolo": "Il miracolo di Belo Horizonte",
+      "testo": "Ai mondiali in Brasile gli Stati Uniti, una squadra di dilettanti, battono uno a zero l'Inghilterra, considerata la più forte del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Inghilterra-Stati Uniti 0-1 (1950)",
+      "tono": "leggero",
+      "indizio": "Domani: una squadra di dilettanti batte i maestri del calcio."
+    },
+    {
+      "id": "06-29-1995",
+      "anno": 1995,
+      "titolo": "L'abbraccio nello spazio",
+      "testo": "Lo shuttle americano Atlantis si aggancia alla stazione spaziale russa Mir: è il primo attracco tra le due potenze spaziali dopo vent'anni.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "STS-71",
+      "tono": "leggero",
+      "indizio": "Domani: uno shuttle americano si aggancia a una stazione russa."
+    },
+    {
+      "id": "06-29-1966",
+      "anno": 1966,
+      "titolo": "I Beatles in Giappone",
+      "testo": "I Beatles atterrano a Tokyo per i loro concerti al Budōkan, il tempio delle arti marziali.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Nippon Budōkan",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-29-1807",
+      "anno": 1807,
+      "titolo": "I Sette Comuni",
+      "testo": "Napoleone abolisce la federazione dei Sette Comuni dell'altopiano di Asiago, autonoma da secoli.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Altopiano dei Sette Comuni",
+      "tono": "storico"
+    },
+    {
+      "id": "06-29-1931",
+      "anno": 1931,
+      "titolo": "Non abbiamo bisogno",
+      "testo": "Pio XI pubblica l'enciclica Non abbiamo bisogno, scritta in italiano, contro le violenze fasciste sull'Azione cattolica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Non abbiamo bisogno",
+      "tono": "storico",
+      "indizio": "Domani: un papa scrive un'enciclica contro le violenze fasciste."
+    },
+    {
+      "id": "06-29-1312",
+      "anno": 1312,
+      "titolo": "Enrico VII imperatore",
+      "testo": "Enrico VII di Lussemburgo, l'alto Arrigo di Dante, viene incoronato imperatore a Roma.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Enrico VII di Lussemburgo",
+      "tono": "storico"
+    },
+    {
+      "id": "06-29-1944",
+      "anno": 1944,
+      "titolo": "Civitella in Val di Chiana",
+      "testo": "Le truppe tedesche uccidono più di duecento civili a Civitella in Val di Chiana.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di Civitella in Val di Chiana",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giacomo Leopardi",
+      "anno": 1798,
+      "chi": "poeta",
+      "wiki": "Giacomo Leopardi"
+    },
+    {
+      "nome": "Antoine de Saint-Exupéry",
+      "anno": 1900,
+      "chi": "scrittore del Piccolo principe",
+      "wiki": "Antoine de Saint-Exupéry"
+    },
+    {
+      "nome": "Oriana Fallaci",
+      "anno": 1929,
+      "chi": "giornalista e scrittrice",
+      "wiki": "Oriana Fallaci"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La birra che salvò il Globe",
+      "testo": "Secondo le cronache, all'uomo con i pantaloni in fiamme spensero il fuoco con una bottiglia di birra. Il Globe fu ricostruito l'anno dopo con un tetto di tegole; quello di oggi, rifatto nel 1997, ha di nuovo la paglia."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La girandola di Castel Sant'Angelo",
+      "testo": "Per la festa di san Pietro e Paolo Roma accendeva sopra Castel Sant'Angelo la girandola, uno spettacolo di fuochi d'artificio che si dice disegnato anche da Michelangelo. Oggi la tradizione è tornata."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il passero solitario",
+      "testo": "Leopardi, nato oggi a Recanati, passò l'infanzia nella biblioteca del padre: a dieci anni scriveva già in latino. L'Infinito lo compose a ventun anni, guardando la siepe del monte Tabor."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Sempre caro mi fu quest'ermo colle.",
+      "autore": "Giacomo Leopardi",
+      "fonte": "L'infinito"
+    },
+    {
+      "testo": "Non si vede bene che col cuore.",
+      "autore": "Antoine de Saint-Exupéry",
+      "fonte": "Il piccolo principe"
+    },
+    {
+      "testo": "Tu es Petrus.",
+      "autore": "Vangelo di Matteo",
+      "fonte": "16,18"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi loda San Pietro, non biasima San Paolo.",
+      "regione": "Toscana",
+      "traduzione": "Chi loda san Pietro non disprezza san Paolo.",
+      "spiegazione": "Lodare una persona non vuol dire parlare male di un'altra.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Cummann' e fattl' tè.",
+      "regione": "Abruzzo",
+      "traduzione": "Comanda e fattelo da te.",
+      "spiegazione": "Se vuoi che una cosa sia fatta bene, falla da solo.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}

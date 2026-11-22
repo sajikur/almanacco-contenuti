@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "giorno": "06-12",
+  "santo": {
+    "nome": "Sant'Onofrio",
+    "nota": "Eremita egiziano del IV secolo, visse sessant'anni nel deserto, vestito solo della sua lunghissima barba e di foglie. È molto venerato nell'Italia del Sud e in Sardegna, dove gli sono dedicate chiese e feste.",
+    "altri": [
+      "San Gaspare Bertoni",
+      "San Leone III papa",
+      "Beata Florida Cevoli"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giorno della Russia",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Dia dos Namorados, festa degli innamorati in Brasile",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-12-1942",
+      "anno": 1942,
+      "titolo": "Il diario di Anna Frank",
+      "testo": "Per il suo tredicesimo compleanno ad Amsterdam Anna Frank riceve un quaderno a quadretti bianchi e rossi: diventerà il suo diario.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Diario di Anna Frank",
+      "tono": "storico",
+      "indizio": "Domani: una ragazza di Amsterdam riceve un diario per il compleanno."
+    },
+    {
+      "id": "06-12-1897",
+      "anno": 1897,
+      "titolo": "Il coltellino svizzero",
+      "testo": "Lo svizzero Karl Elsener brevetta il coltello dell'ufficiale con due lame, cavatappi, cacciavite, apriscatole e punteruolo: diventerà il coltellino svizzero.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Coltellino svizzero",
+      "tono": "leggero",
+      "indizio": "Domani: un coltellinaio svizzero brevetta un coltello con mille usi."
+    },
+    {
+      "id": "06-12-1979",
+      "anno": 1979,
+      "titolo": "La Manica a pedali",
+      "testo": "Bryan Allen attraversa la Manica su un aereo leggerissimo, il Gossamer Albatross, mosso solo dalla forza delle sue gambe: trentacinque chilometri in quasi tre ore.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Gossamer Albatross",
+      "tono": "leggero",
+      "indizio": "Domani: un uomo attraversa la Manica pedalando in aereo."
+    },
+    {
+      "id": "06-12-1963",
+      "anno": 1963,
+      "titolo": "Cleopatra",
+      "testo": "A New York debutta Cleopatra con Elizabeth Taylor: il film più costoso mai girato fino ad allora, in parte a Cinecittà.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Cleopatra (film 1963)",
+      "tono": "leggero",
+      "indizio": "Domani: esce il film più costoso del suo tempo."
+    },
+    {
+      "id": "06-12-1981",
+      "anno": 1981,
+      "titolo": "I predatori dell'arca perduta",
+      "testo": "Esce negli Stati Uniti il primo film di Indiana Jones.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "I predatori dell'arca perduta",
+      "tono": "leggero",
+      "indizio": "Domani: arriva al cinema un archeologo con la frusta e il cappello."
+    },
+    {
+      "id": "06-12-1839",
+      "anno": 1839,
+      "titolo": "Il mito del baseball",
+      "testo": "Secondo una leggenda nata più tardi, oggi Abner Doubleday inventa a Cooperstown le regole del baseball. Gli storici dicono che non è vero.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Abner Doubleday",
+      "tono": "leggero",
+      "indizio": "Domani: secondo una leggenda nasce il baseball."
+    },
+    {
+      "id": "06-12-1859",
+      "anno": 1859,
+      "titolo": "Bologna lascia il papa",
+      "testo": "Il cardinale legato lascia Bologna: finisce il governo pontificio sulla città.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Legazioni pontificie",
+      "tono": "storico"
+    },
+    {
+      "id": "06-12-1967",
+      "anno": 1967,
+      "titolo": "Parte Venera 4",
+      "testo": "Parte la sonda sovietica Venera 4: sarà la prima a mandare dati dall'atmosfera di un altro pianeta.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Venera 4",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-12-1550",
+      "anno": 1550,
+      "titolo": "Nasce Helsinki",
+      "testo": "Il re di Svezia Gustavo I fonda la città di Helsinki.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Helsinki",
+      "tono": "storico"
+    },
+    {
+      "id": "06-12-1798",
+      "anno": 1798,
+      "titolo": "Napoleone a Malta",
+      "testo": "I Cavalieri di Malta consegnano l'isola a Napoleone, dopo 268 anni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Occupazione francese di Malta",
+      "tono": "storico"
+    },
+    {
+      "id": "06-12-1849",
+      "anno": 1849,
+      "titolo": "La maschera antigas",
+      "testo": "L'americano Lewis Haslett brevetta un respiratore per proteggere dalla polvere: è l'antenato della maschera antigas.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 2,
+      "wiki": "Maschera antigas",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Charles Kingsley",
+      "anno": 1819,
+      "chi": "scrittore inglese",
+      "wiki": "Charles Kingsley"
+    },
+    {
+      "nome": "Egon Schiele",
+      "anno": 1890,
+      "chi": "pittore austriaco",
+      "wiki": "Egon Schiele"
+    },
+    {
+      "nome": "George H. W. Bush",
+      "anno": 1924,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "George H. W. Bush"
+    },
+    {
+      "nome": "Anna Frank",
+      "anno": 1929,
+      "chi": "autrice del Diario",
+      "wiki": "Anna Frank"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Cara Kitty",
+      "testo": "Anna Frank scriveva il suo diario come lettere a un'amica immaginaria, Kitty. Nascosta per più di due anni con la famiglia in un alloggio segreto dietro una libreria, voleva diventare scrittrice."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il nome inglese",
+      "testo": "Il nome coltellino svizzero, Swiss Army knife, lo inventarono i soldati americani dopo la guerra: per loro il nome tedesco Offiziersmesser era impronunciabile."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il premio Kremer",
+      "testo": "Il Gossamer Albatross pesava meno di quaranta chili. Bryan Allen, ciclista, arrivò in Francia sfinito e quasi a pelo d'acqua, ma vinse il premio di centomila sterline per il primo volo a forza umana sulla Manica."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Nonostante tutto, credo ancora che la gente sia buona di cuore.",
+      "autore": "Anna Frank",
+      "fonte": "Diario, 15 luglio 1944"
+    },
+    {
+      "testo": "Non c'è rosa senza spine.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il buon giorno si vede dal mattino.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A tempus ismentigadu si còjuant sas battias.",
+      "regione": "Sardegna",
+      "traduzione": "Passato il tempo, le vedove si risposano.",
+      "spiegazione": "Il tempo guarisce ogni ferita e la vita riprende il suo corso.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "'A bona campana se sente 'a luntano.",
+      "regione": "Campania",
+      "traduzione": "La buona campana si sente da lontano.",
+      "spiegazione": "Le persone e le cose di valore si fanno riconoscere anche a distanza.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

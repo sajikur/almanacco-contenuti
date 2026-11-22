@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "06-11",
+  "santo": {
+    "nome": "San Barnaba",
+    "nota": "Apostolo nato a Cipro, levita ebreo, vendette il suo campo e ne diede il ricavato agli apostoli. Accompagnò san Paolo nel primo viaggio missionario. La tradizione lo vuole anche fondatore della Chiesa di Milano.",
+    "altri": [
+      "Santa Paola Frassinetti",
+      "San Rimberto di Brema",
+      "San Giovanni da San Facondo"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "06-11-2002",
+      "anno": 2002,
+      "titolo": "Meucci inventore del telefono",
+      "testo": "Il Congresso degli Stati Uniti riconosce che il primo inventore del telefono fu il fiorentino Antonio Meucci, morto povero nel 1889.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Antonio Meucci",
+      "tono": "leggero",
+      "indizio": "Domani: l'America riconosce che il telefono l'aveva inventato un italiano."
+    },
+    {
+      "id": "06-11-1962",
+      "anno": 1962,
+      "titolo": "La fuga da Alcatraz",
+      "testo": "Tre detenuti scappano da Alcatraz lasciando nelle brande teste finte di cartapesta con capelli veri. Scavano con cucchiai e fuggono su un gommone di impermeabili: di loro non si saprà più nulla.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Fuga da Alcatraz",
+      "tono": "leggero",
+      "indizio": "Domani: tre detenuti lasciano teste finte nei letti e spariscono dall'isola."
+    },
+    {
+      "id": "06-11-1289",
+      "anno": 1289,
+      "titolo": "Campaldino",
+      "testo": "Nella piana di Campaldino, nel Casentino, i guelfi fiorentini sconfiggono i ghibellini di Arezzo. Tra i cavalieri fiorentini c'è un ventiquattrenne, Dante Alighieri.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Campaldino",
+      "tono": "storico",
+      "indizio": "Domani: nel Casentino combatte un giovane cavaliere che diventerà il più grande poeta d'Italia."
+    },
+    {
+      "id": "06-11-1770",
+      "anno": 1770,
+      "titolo": "Cook sulla barriera corallina",
+      "testo": "Di notte l'Endeavour di James Cook si incaglia sulla Grande barriera corallina: per salvare la nave buttano a mare i cannoni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "James Cook",
+      "tono": "storico",
+      "indizio": "Domani: la nave di Cook si incaglia sulla barriera corallina."
+    },
+    {
+      "id": "06-11-1982",
+      "anno": 1982,
+      "titolo": "E.T.",
+      "testo": "Esce negli Stati Uniti E.T. l'extra-terrestre di Steven Spielberg: il piccolo alieno che vuole tornare a casa conquista il mondo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "E.T. l'extra-terrestre",
+      "tono": "leggero",
+      "indizio": "Domani: arriva al cinema un piccolo alieno che vuole telefonare a casa."
+    },
+    {
+      "id": "06-11-1993",
+      "anno": 1993,
+      "titolo": "Jurassic Park",
+      "testo": "Esce Jurassic Park di Spielberg: i dinosauri al computer sembrano veri come mai prima.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Jurassic Park (film)",
+      "tono": "leggero",
+      "indizio": "Domani: i dinosauri tornano a camminare, al cinema."
+    },
+    {
+      "id": "06-11-1509",
+      "anno": 1509,
+      "titolo": "Enrico VIII sposa Caterina",
+      "testo": "Enrico VIII sposa Caterina d'Aragona, vedova di suo fratello Arturo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Caterina d'Aragona",
+      "tono": "storico"
+    },
+    {
+      "id": "06-11-1775",
+      "anno": 1775,
+      "titolo": "Luigi XVI incoronato",
+      "testo": "A Reims viene incoronato Luigi XVI.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Luigi XVI di Francia",
+      "tono": "storico"
+    },
+    {
+      "id": "06-11-1944",
+      "anno": 1944,
+      "titolo": "La repubblica della Valsesia",
+      "testo": "I partigiani proclamano la repubblica libera della Valsesia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Repubblica partigiana della Valsesia",
+      "tono": "storico"
+    },
+    {
+      "id": "06-11-1955",
+      "anno": 1955,
+      "titolo": "Le Mans",
+      "testo": "Durante la 24 Ore di Le Mans una Mercedes vola tra il pubblico.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Disastro di Le Mans",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Ben Jonson",
+      "anno": 1572,
+      "chi": "drammaturgo inglese",
+      "wiki": "Ben Jonson"
+    },
+    {
+      "nome": "John Constable",
+      "anno": 1776,
+      "chi": "pittore inglese",
+      "wiki": "John Constable"
+    },
+    {
+      "nome": "Richard Strauss",
+      "anno": 1864,
+      "chi": "compositore tedesco",
+      "wiki": "Richard Strauss"
+    },
+    {
+      "nome": "Jacques Cousteau",
+      "anno": 1910,
+      "chi": "esploratore dei mari",
+      "wiki": "Jacques Cousteau"
+    },
+    {
+      "nome": "Gene Wilder",
+      "anno": 1933,
+      "chi": "attore",
+      "wiki": "Gene Wilder"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "Dieci dollari",
+      "testo": "Meucci depositò nel 1871 un brevetto provvisorio del suo telettrofono, ma non aveva i dieci dollari per rinnovarlo. Nel 1876 Bell ottenne il brevetto del telefono."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le teste di cartapesta",
+      "testo": "Gli evasi di Alcatraz fecero le teste finte con sapone, carta igienica e cemento, con capelli presi dal barbiere del carcere. Le guardie, passando di notte, videro dormire tre uomini che non c'erano più."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "San Barnaba e la falce",
+      "testo": "Nel vecchio calendario l'11 giugno era vicino al giorno più lungo dell'anno: per san Barnaba si diceva che era ora di portare la falce nei prati per il fieno."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Per San Barnabà la falce al prà.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    },
+    {
+      "testo": "E.T. telefono casa.",
+      "autore": "E.T. l'extra-terrestre",
+      "fonte": "1982"
+    },
+    {
+      "testo": "Chi la fa l'aspetti.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Com dess la vóulp ol u: zò l'an me pias.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Come disse la volpe all'uva: non mi piace.",
+      "spiegazione": "Si disprezza quello che non si riesce a ottenere, come la volpe della favola.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    },
+    {
+      "testo": "R' paról' sò r' fogli', i fatt' i frutt'.",
+      "regione": "Basilicata",
+      "traduzione": "Le parole sono le foglie, i fatti sono i frutti.",
+      "spiegazione": "Contano le azioni, non le chiacchiere.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    }
+  ],
+  "prima_pagina": null
+}

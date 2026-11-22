@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "06-26",
+  "santo": {
+    "nome": "San Vigilio",
+    "nota": "Nobile romano del IV secolo, divenne vescovo di Trento e predicò il Vangelo nelle valli del Trentino. Fu ucciso in val Rendena mentre abbatteva una statua pagana. È il patrono di Trento, che lo festeggia con le Feste vigiliane.",
+    "altri": [
+      "Santi Giovanni e Paolo",
+      "San Josemaría Escrivá",
+      "Beato Andrea Giacinto Longhin"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Feste vigiliane a Trento",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-26-1974",
+      "anno": 1974,
+      "titolo": "Il primo codice a barre",
+      "testo": "In un supermercato di Troy, nell'Ohio, una cassiera passa sullo scanner un pacchetto di gomme da masticare: è il primo prodotto venduto leggendo il codice a barre.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Codice a barre",
+      "tono": "leggero",
+      "indizio": "Domani: una cassiera passa sullo scanner un pacchetto di gomme da masticare."
+    },
+    {
+      "id": "06-26-1997",
+      "anno": 1997,
+      "titolo": "Harry Potter",
+      "testo": "A Londra esce Harry Potter e la pietra filosofale di J. K. Rowling: la prima tiratura è di cinquecento copie.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Harry Potter e la pietra filosofale",
+      "tono": "leggero",
+      "indizio": "Domani: esce in cinquecento copie un libro su un maghetto."
+    },
+    {
+      "id": "06-26-1284",
+      "anno": 1284,
+      "titolo": "Il pifferaio di Hamelin",
+      "testo": "Secondo le antiche cronache di Hamelin, in Germania, centotrenta bambini scompaiono dalla città: nascerà la leggenda del pifferaio magico.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Pifferaio di Hamelin",
+      "tono": "storico",
+      "indizio": "Domani: da una città tedesca spariscono centotrenta bambini, dice la leggenda."
+    },
+    {
+      "id": "06-26-1826",
+      "anno": 1826,
+      "titolo": "La fine della Repubblica di Cospaia",
+      "testo": "Finisce la Repubblica di Cospaia, un minuscolo paese tra Toscana e Stato della Chiesa rimasto indipendente per quasi quattro secoli per un errore nei confini. Viveva coltivando tabacco.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Repubblica di Cospaia",
+      "tono": "leggero",
+      "indizio": "Domani: finisce una minuscola repubblica nata da un errore di confine."
+    },
+    {
+      "id": "06-26-1945",
+      "anno": 1945,
+      "titolo": "La Carta delle Nazioni Unite",
+      "testo": "A San Francisco cinquanta paesi firmano la Carta delle Nazioni Unite.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Carta delle Nazioni Unite",
+      "tono": "storico",
+      "indizio": "Domani: cinquanta paesi firmano la Carta dell'ONU."
+    },
+    {
+      "id": "06-26-1963",
+      "anno": 1963,
+      "titolo": "Ich bin ein Berliner",
+      "testo": "Davanti al municipio di Berlino Ovest il presidente Kennedy dice ai berlinesi di sentirsi uno di loro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Ich bin ein Berliner",
+      "tono": "storico",
+      "indizio": "Domani: un presidente americano dice in tedesco di essere berlinese."
+    },
+    {
+      "id": "06-26-1870",
+      "anno": 1870,
+      "titolo": "La Valchiria",
+      "testo": "A Monaco di Baviera debutta La Valchiria di Wagner, con la celebre cavalcata.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "La Valchiria",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-26-1936",
+      "anno": 1936,
+      "titolo": "Il primo elicottero",
+      "testo": "In Germania vola il Focke-Wulf Fw 61, il primo elicottero davvero manovrabile.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Focke-Wulf Fw 61",
+      "tono": "leggero",
+      "indizio": "Domani: vola il primo elicottero davvero manovrabile."
+    },
+    {
+      "id": "06-26-1976",
+      "anno": 1976,
+      "titolo": "La CN Tower",
+      "testo": "A Toronto apre al pubblico la CN Tower, per trent'anni la costruzione più alta del mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "CN Tower",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-26-1977",
+      "anno": 1977,
+      "titolo": "L'ultimo concerto di Elvis",
+      "testo": "A Indianapolis Elvis Presley tiene il suo ultimo concerto.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Elvis Presley",
+      "tono": "leggero",
+      "indizio": "Domani: Elvis tiene il suo ultimo concerto."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "William Thomson, lord Kelvin",
+      "anno": 1824,
+      "chi": "fisico",
+      "wiki": "William Thomson, lord Kelvin"
+    },
+    {
+      "nome": "Pearl S. Buck",
+      "anno": 1892,
+      "chi": "scrittrice, premio Nobel",
+      "wiki": "Pearl S. Buck"
+    },
+    {
+      "nome": "Claudio Abbado",
+      "anno": 1933,
+      "chi": "direttore d'orchestra",
+      "wiki": "Claudio Abbado"
+    },
+    {
+      "nome": "Paolo Maldini",
+      "anno": 1968,
+      "chi": "calciatore",
+      "wiki": "Paolo Maldini"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il paese del tabacco",
+      "testo": "Nel 1440 Firenze e il papa tracciarono il confine lungo un torrente, ma i due documenti indicavano due torrenti diversi. La striscia di terra in mezzo, Cospaia, non era di nessuno: si dichiarò libera, con il motto Perpetua et firma libertas, e campò coltivando tabacco senza tasse."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Dieci pacchetti al museo",
+      "testo": "Il pacchetto di gomme Wrigley's da dieci stecche passato allo scanner nel 1974 costava 67 centesimi. Oggi è conservato in un museo di storia americana, lo Smithsonian."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Le iniziali",
+      "testo": "L'editore di Harry Potter chiese all'autrice di firmarsi con le iniziali: temeva che i ragazzi non leggessero un libro scritto da una donna. Lei aggiunse la K della nonna Kathleen."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Perpetua et firma libertas.",
+      "autore": "Motto della Repubblica di Cospaia",
+      "fonte": "1440"
+    },
+    {
+      "testo": "Ich bin ein Berliner.",
+      "autore": "John F. Kennedy",
+      "fonte": "Berlino, 1963"
+    },
+    {
+      "testo": "Il tempo è denaro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quannu u stiavuccu, o a canistra, và e veni, si manteni.",
+      "regione": "Basilicata",
+      "traduzione": "Quando il cesto va e viene, l'amicizia si mantiene.",
+      "spiegazione": "I legami durano se ci si scambia doni e favori: dare e ricevere tiene viva l'amicizia.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Chi è gran nemico, è anche grande amico.",
+      "regione": "Toscana",
+      "traduzione": "Chi è un grande nemico può essere anche un grande amico.",
+      "spiegazione": "Le persone capaci di sentimenti forti sanno odiare e amare con la stessa intensità.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

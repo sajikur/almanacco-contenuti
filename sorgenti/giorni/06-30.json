@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "giorno": "06-30",
+  "santo": {
+    "nome": "Santi primi martiri della Chiesa romana",
+    "nota": "Sono i cristiani di Roma uccisi dopo l'incendio del 64, quando Nerone diede loro la colpa del fuoco. Tacito racconta che furono gettati alle belve o arsi come torce nei giardini dell'imperatore, sul colle Vaticano.",
+    "altri": [
+      "San Teobaldo",
+      "San Marziale di Limoges",
+      "Sant'Ottone di Bamberga"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale degli asteroidi",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-30-1908",
+      "anno": 1908,
+      "titolo": "Tunguska",
+      "testo": "Nella taiga siberiana, vicino al fiume Tunguska, un'esplosione nell'aria abbatte ottanta milioni di alberi su duemila chilometri quadrati. Probabilmente è un piccolo asteroide o una cometa esplosi prima di toccare terra.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Evento di Tunguska",
+      "tono": "leggero",
+      "indizio": "Domani: in Siberia un'esplosione dal cielo abbatte milioni di alberi."
+    },
+    {
+      "id": "06-30-1973",
+      "anno": 1973,
+      "titolo": "L'eclissi più lunga",
+      "testo": "Un'eclissi totale di Sole attraversa l'Africa e dura più di sette minuti, la più lunga del secolo. Il Concorde 001 la insegue a duemila all'ora e la tiene per settantaquattro minuti.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Eclissi solare del 30 giugno 1973",
+      "tono": "leggero",
+      "indizio": "Domani: un Concorde insegue un'eclissi di Sole sopra l'Africa."
+    },
+    {
+      "id": "06-30-1894",
+      "anno": 1894,
+      "titolo": "Il Tower Bridge",
+      "testo": "A Londra apre il Tower Bridge, con le due parti della strada che si alzano per far passare le navi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Tower Bridge",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra apre un ponte che si alza per far passare le navi."
+    },
+    {
+      "id": "06-30-1905",
+      "anno": 1905,
+      "titolo": "La relatività ristretta",
+      "testo": "La rivista Annalen der Physik riceve l'articolo di un impiegato dell'ufficio brevetti di Berna, Albert Einstein: è la teoria della relatività ristretta.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Relatività ristretta",
+      "tono": "leggero",
+      "indizio": "Domani: un impiegato dell'ufficio brevetti spedisce un articolo che cambierà la fisica."
+    },
+    {
+      "id": "06-30-1860",
+      "anno": 1860,
+      "titolo": "Il dibattito di Oxford",
+      "testo": "A Oxford il vescovo Wilberforce chiede al naturalista Thomas Huxley se discende dalla scimmia per parte di nonno o di nonna. Huxley risponde che preferisce una scimmia a chi usa l'ingegno per ridicolizzare la scienza.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Dibattito sull'evoluzione di Oxford del 1860",
+      "tono": "leggero",
+      "indizio": "Domani: a Oxford un vescovo e uno scienziato litigano sulle scimmie."
+    },
+    {
+      "id": "06-30-1972",
+      "anno": 1972,
+      "titolo": "Il secondo in più",
+      "testo": "Per la prima volta si aggiunge un secondo intercalare agli orologi atomici: dopo le 23:59:59 viene un 23:59:60, per tenere il tempo al passo con la rotazione della Terra.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Secondo intercalare",
+      "tono": "leggero",
+      "indizio": "Domani: il giorno dura un secondo in più del solito."
+    },
+    {
+      "id": "06-30-1936",
+      "anno": 1936,
+      "titolo": "Via col vento",
+      "testo": "Negli Stati Uniti esce Via col vento di Margaret Mitchell.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Via col vento (romanzo)",
+      "tono": "leggero",
+      "indizio": "Domani: esce un romanzo che vincerà il Pulitzer e diventerà un film leggendario."
+    },
+    {
+      "id": "06-30-1932",
+      "anno": 1932,
+      "titolo": "Nasce Littoria",
+      "testo": "Nelle paludi pontine bonificate si posa la prima pietra di Littoria, che dal 1945 si chiamerà Latina.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Latina",
+      "tono": "storico",
+      "indizio": "Domani: nelle paludi bonificate si posa la prima pietra di una città nuova."
+    },
+    {
+      "id": "06-30-1643",
+      "anno": 1643,
+      "titolo": "L'Illustre Théâtre",
+      "testo": "A Parigi il giovane Jean-Baptiste Poquelin, non ancora Molière, fonda con Madeleine Béjart la compagnia dell'Illustre Théâtre.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Molière",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane attore fonda una compagnia: diventerà Molière."
+    },
+    {
+      "id": "06-30-1864",
+      "anno": 1864,
+      "titolo": "Yosemite",
+      "testo": "Lincoln firma la legge che affida la valle di Yosemite alla California per proteggerla.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Parco nazionale di Yosemite",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-30-1963",
+      "anno": 1963,
+      "titolo": "L'ultima tiara",
+      "testo": "Paolo VI è l'ultimo papa incoronato con la tiara: la donerà poi ai poveri.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Tiara papale",
+      "tono": "storico"
+    },
+    {
+      "id": "06-30-1409",
+      "anno": 1409,
+      "titolo": "Sanluri",
+      "testo": "A Sanluri gli aragonesi sconfiggono il giudicato di Arborea, l'ultimo regno sardo indipendente.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia di Sanluri",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Czesław Miłosz",
+      "anno": 1911,
+      "chi": "poeta polacco, premio Nobel",
+      "wiki": "Czesław Miłosz"
+    },
+    {
+      "nome": "Lena Horne",
+      "anno": 1917,
+      "chi": "cantante e attrice",
+      "wiki": "Lena Horne"
+    },
+    {
+      "nome": "Mike Tyson",
+      "anno": 1966,
+      "chi": "pugile",
+      "wiki": "Mike Tyson"
+    },
+    {
+      "nome": "Michael Phelps",
+      "anno": 1985,
+      "chi": "nuotatore",
+      "wiki": "Michael Phelps"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "La notte bianca di Londra",
+      "testo": "Nelle notti dopo Tunguska il cielo d'Europa fu così luminoso che a Londra si poteva leggere il giornale a mezzanotte senza lampade. La prima spedizione scientifica arrivò sul posto solo nel 1927."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Il giorno degli asteroidi",
+      "testo": "La giornata mondiale degli asteroidi, voluta dall'ONU, si celebra il 30 giugno proprio in ricordo di Tunguska, per ricordare quanto sia importante sorvegliare i sassi che girano vicino alla Terra."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La tiara venduta",
+      "testo": "Paolo VI depose la sua tiara sull'altare di San Pietro nel 1964 e la donò per i poveri. Oggi è conservata a Washington, nel santuario nazionale dell'Immacolata Concezione."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Preferisco essere una scimmia evoluta che un uomo degenerato.",
+      "autore": "attribuita a Thomas Huxley",
+      "fonte": "Oxford, 1860"
+    },
+    {
+      "testo": "Domani è un altro giorno.",
+      "autore": "Via col vento",
+      "fonte": "1936"
+    },
+    {
+      "testo": "Chi semina vento raccoglie tempesta.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Luj, la terra la buj.",
+      "regione": "Lombardia",
+      "traduzione": "Luglio, la terra bolle.",
+      "spiegazione": "A luglio arriva il gran caldo: la terra brucia sotto il sole.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "A giugnu 'u ranu 'n pugnu, a giugnettu 'u ranu è nettu.",
+      "regione": "Calabria",
+      "traduzione": "A giugno il grano in pugno, a luglio il grano è pulito.",
+      "spiegazione": "A giugno si miete, a luglio si trebbia: il raccolto arriva a compimento.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

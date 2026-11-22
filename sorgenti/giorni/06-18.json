@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "giorno": "06-18",
+  "santo": {
+    "nome": "San Gregorio Barbarigo",
+    "nota": "Nobile veneziano del Seicento, fu vescovo di Bergamo e poi di Padova per più di trent'anni. Fondò un seminario con una tipografia che stampava libri in arabo, ebraico e altre lingue orientali, e visitò una per una tutte le parrocchie della diocesi.",
+    "altri": [
+      "San Calogero",
+      "Santa Marina di Bitinia",
+      "Beata Osanna Andreasi"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dei Bersaglieri",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-18-1836",
+      "anno": 1836,
+      "titolo": "Nascono i Bersaglieri",
+      "testo": "Il capitano Alessandro La Marmora fonda nell'esercito piemontese il corpo dei Bersaglieri: tiratori scelti che si muovono di corsa, con un cappello piumato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Bersaglieri",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un corpo di soldati che va sempre di corsa."
+    },
+    {
+      "id": "06-18-1178",
+      "anno": 1178,
+      "titolo": "I monaci e la Luna",
+      "testo": "Cinque monaci di Canterbury vedono dopo il tramonto la falce della Luna spaccarsi e lanciare fiamme. Qualcuno pensa che abbiano assistito alla nascita di un cratere.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Gervasio di Canterbury",
+      "tono": "leggero",
+      "indizio": "Domani: cinque monaci vedono qualcosa di strano sulla Luna."
+    },
+    {
+      "id": "06-18-1815",
+      "anno": 1815,
+      "titolo": "Waterloo",
+      "testo": "In Belgio il duca di Wellington e i prussiani di Blücher sconfiggono Napoleone a Waterloo: è la sua ultima battaglia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Waterloo",
+      "tono": "storico",
+      "indizio": "Domani: Napoleone combatte la sua ultima battaglia."
+    },
+    {
+      "id": "06-18-1858",
+      "anno": 1858,
+      "titolo": "La lettera di Wallace",
+      "testo": "Darwin riceve dall'isola di Ternate una lettera del giovane naturalista Alfred Russel Wallace, che ha avuto da solo la sua stessa idea sull'evoluzione: deve pubblicare in fretta.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Alfred Russel Wallace",
+      "tono": "leggero",
+      "indizio": "Domani: Darwin riceve una lettera che lo costringe a pubblicare."
+    },
+    {
+      "id": "06-18-1928",
+      "anno": 1928,
+      "titolo": "Amelia Earhart sull'Atlantico",
+      "testo": "Amelia Earhart atterra in Galles: è la prima donna ad attraversare l'Atlantico in aereo, anche se come passeggera. Quattro anni dopo lo farà ai comandi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Amelia Earhart",
+      "tono": "leggero",
+      "indizio": "Domani: una donna attraversa per la prima volta l'Atlantico in aereo."
+    },
+    {
+      "id": "06-18-1983",
+      "anno": 1983,
+      "titolo": "Sally Ride",
+      "testo": "Con lo shuttle Challenger parte Sally Ride, la prima astronauta americana.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Sally Ride",
+      "tono": "leggero",
+      "indizio": "Domani: parte la prima astronauta americana."
+    },
+    {
+      "id": "06-18-1155",
+      "anno": 1155,
+      "titolo": "Barbarossa imperatore",
+      "testo": "A Roma papa Adriano IV incorona imperatore Federico Barbarossa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Federico Barbarossa",
+      "tono": "storico"
+    },
+    {
+      "id": "06-18-1946",
+      "anno": 1946,
+      "titolo": "I risultati del referendum",
+      "testo": "La Corte di cassazione proclama ufficialmente i risultati del referendum del 2 giugno.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Referendum istituzionale del 1946",
+      "tono": "storico",
+      "indizio": "Domani: la Cassazione proclama i risultati del referendum."
+    },
+    {
+      "id": "06-18-1873",
+      "anno": 1873,
+      "titolo": "Multata per aver votato",
+      "testo": "Susan B. Anthony viene condannata a cento dollari di multa per aver votato alle presidenziali. Non li pagherà mai.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Susan B. Anthony",
+      "tono": "storico"
+    },
+    {
+      "id": "06-18-1923",
+      "anno": 1923,
+      "titolo": "Il taxi a scacchi",
+      "testo": "A New York entra in servizio il primo taxi della Checker, con la fascia a scacchi sulle fiancate.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Checker Motors Corporation",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-18-1767",
+      "anno": 1767,
+      "titolo": "Tahiti",
+      "testo": "Il capitano inglese Samuel Wallis è il primo europeo ad arrivare a Tahiti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Samuel Wallis",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Ivan Gončarov",
+      "anno": 1812,
+      "chi": "scrittore russo, autore di Oblomov",
+      "wiki": "Ivan Gončarov"
+    },
+    {
+      "nome": "Paul McCartney",
+      "anno": 1942,
+      "chi": "musicista dei Beatles",
+      "wiki": "Paul McCartney"
+    },
+    {
+      "nome": "Raffaella Carrà",
+      "anno": 1943,
+      "chi": "cantante e conduttrice",
+      "wiki": "Raffaella Carrà"
+    },
+    {
+      "nome": "Isabella Rossellini",
+      "anno": 1952,
+      "chi": "attrice",
+      "wiki": "Isabella Rossellini"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il cappello piumato",
+      "testo": "Le piume del cappello dei bersaglieri erano in origine di gallo cedrone. I bersaglieri non marciano: anche alle parate passano di corsa, al ritmo della loro fanfara."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il giovane rivale",
+      "testo": "Darwin e Wallace non litigarono: il 1° luglio 1858 i loro lavori furono letti insieme alla Linnean Society di Londra. Il presidente della società, quell'anno, scrisse che non c'erano state scoperte importanti."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Tuca tuca",
+      "testo": "Raffaella Carrà, nata oggi a Bologna, si chiamava Raffaella Pelloni. Il nome d'arte lo prese da Raffaello, il pittore, e dal pittore Carlo Carrà."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Chi ha tempo non aspetti tempo.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Tra il dire e il fare c'è di mezzo il mare.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi tardi arriva male alloggia.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Sa beffe sezzit plus de su frastimu.",
+      "regione": "Sardegna",
+      "traduzione": "La beffa ferisce più della maledizione.",
+      "spiegazione": "Essere presi in giro fa più male di un insulto.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "Gl'asin' porta la paglia i gl'asin' s' la r'magna.",
+      "regione": "Lazio",
+      "traduzione": "L'asino porta la paglia e l'asino se la mangia.",
+      "spiegazione": "Chi lavora spesso non gode i frutti del suo lavoro, oppure ognuno consuma ciò che si procura.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

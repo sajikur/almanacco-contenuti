@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "giorno": "06-17",
+  "santo": {
+    "nome": "San Ranieri",
+    "nota": "Figlio di un ricco mercante di Pisa, nel XII secolo passò da una giovinezza allegra di musica e feste a una vita di penitenza in Terrasanta. Tornato a Pisa, vi morì nel 1161. È il patrono della città, che la sera prima della festa accende sui lungarni migliaia di lumini.",
+    "altri": [
+      "Sant'Avito",
+      "Sant'Agrippino di Como",
+      "San Botulfo"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Palio di San Ranieri a Pisa",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Festa nazionale dell'Islanda",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-17-1885",
+      "anno": 1885,
+      "titolo": "La Statua della Libertà arriva a New York",
+      "testo": "La nave francese Isère arriva a New York con la Statua della Libertà smontata in più di trecento pezzi, chiusi in duecentoquattordici casse.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Statua della Libertà",
+      "tono": "leggero",
+      "indizio": "Domani: una nave porta a New York una statua gigante divisa in casse."
+    },
+    {
+      "id": "06-17-1970",
+      "anno": 1970,
+      "titolo": "La partita del secolo",
+      "testo": "Allo stadio Azteca di Città del Messico, in semifinale ai mondiali, l'Italia batte la Germania Ovest quattro a tre dopo i supplementari: cinque gol in mezz'ora, il decisivo di Gianni Rivera.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Italia-Germania 4-3",
+      "tono": "leggero",
+      "indizio": "Domani: a Città del Messico si gioca la partita del secolo."
+    },
+    {
+      "id": "06-17-1789",
+      "anno": 1789,
+      "titolo": "L'Assemblea nazionale",
+      "testo": "A Versailles i deputati del Terzo Stato si proclamano Assemblea nazionale: è l'inizio della Rivoluzione francese.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Assemblea nazionale (Rivoluzione francese)",
+      "tono": "storico",
+      "indizio": "Domani: a Versailles il Terzo Stato si proclama Assemblea nazionale."
+    },
+    {
+      "id": "06-17-1972",
+      "anno": 1972,
+      "titolo": "Il Watergate",
+      "testo": "A Washington cinque uomini vengono arrestati nella sede del Partito democratico al Watergate: lo scandalo porterà alle dimissioni del presidente Nixon.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Scandalo Watergate",
+      "tono": "storico",
+      "indizio": "Domani: cinque uomini vengono sorpresi di notte negli uffici del Watergate."
+    },
+    {
+      "id": "06-17-2001",
+      "anno": 2001,
+      "titolo": "Il terzo scudetto della Roma",
+      "testo": "Battendo il Parma tre a uno all'Olimpico, la Roma di Capello e Totti vince il suo terzo scudetto.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Associazione Sportiva Roma 2000-2001",
+      "tono": "leggero",
+      "indizio": "Domani: la Roma vince il suo terzo scudetto."
+    },
+    {
+      "id": "06-17-1579",
+      "anno": 1579,
+      "titolo": "Drake in California",
+      "testo": "Il corsaro inglese Francis Drake sbarca sulla costa della California e la reclama per la regina Elisabetta con il nome di Nova Albion.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Francis Drake",
+      "tono": "storico",
+      "indizio": "Domani: un corsaro inglese sbarca in California."
+    },
+    {
+      "id": "06-17-1967",
+      "anno": 1967,
+      "titolo": "Barbra Streisand a Central Park",
+      "testo": "Barbra Streisand canta gratis a Central Park davanti a più di centomila persone.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Barbra Streisand",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-17-1775",
+      "anno": 1775,
+      "titolo": "Bunker Hill",
+      "testo": "Vicino a Boston si combatte la battaglia di Bunker Hill, una delle prime della guerra d'indipendenza americana.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia di Bunker Hill",
+      "tono": "storico"
+    },
+    {
+      "id": "06-17-1974",
+      "anno": 1974,
+      "titolo": "Padova",
+      "testo": "A Padova le Brigate rosse uccidono due militanti del MSI.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Brigate Rosse",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "John Wesley",
+      "anno": 1703,
+      "chi": "fondatore del metodismo",
+      "wiki": "John Wesley"
+    },
+    {
+      "nome": "Charles Gounod",
+      "anno": 1818,
+      "chi": "compositore del Faust",
+      "wiki": "Charles Gounod"
+    },
+    {
+      "nome": "Igor Stravinskij",
+      "anno": 1882,
+      "chi": "compositore",
+      "wiki": "Igor Stravinskij"
+    },
+    {
+      "nome": "Maurits Cornelis Escher",
+      "anno": 1898,
+      "chi": "artista delle figure impossibili",
+      "wiki": "Maurits Cornelis Escher"
+    },
+    {
+      "nome": "Venus Williams",
+      "anno": 1980,
+      "chi": "tennista",
+      "wiki": "Venus Williams"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La Luminara",
+      "testo": "La sera del 16 giugno Pisa spegne le luci elettriche e accende circa settantamila lumini sui palazzi dei lungarni, sul ponte e sulle chiese. Il giorno dopo i quattro rioni si sfidano in barca sull'Arno nel palio di San Ranieri."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "La targa dell'Azteca",
+      "testo": "Allo stadio Azteca c'è una targa che ricorda Italia-Germania quattro a tre come la partita del secolo. Il tedesco Beckenbauer giocò i supplementari con un braccio fasciato al collo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La statua che aspettava il piedistallo",
+      "testo": "Le casse della Statua della Libertà restarono quasi un anno in un magazzino: l'America non aveva ancora finito di raccogliere i soldi per il piedistallo. Li trovò il giornalista Joseph Pulitzer, con una colletta tra i lettori."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il mondo è la mia parrocchia.",
+      "autore": "John Wesley",
+      "fonte": "Diario, 1739"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "L'abito non fa il monaco.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Canə c'abbajə no mozzəchə.",
+      "regione": "Puglia",
+      "traduzione": "Cane che abbaia non morde.",
+      "spiegazione": "Chi fa molto rumore spesso non passa ai fatti.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Quel che no ingossa, ingrassa.",
+      "regione": "Veneto",
+      "traduzione": "Quello che non soffoca, ingrassa.",
+      "spiegazione": "Detto di chi mangia di tutto senza fare storie: se va giù, fa bene.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

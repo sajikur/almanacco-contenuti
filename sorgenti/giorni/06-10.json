@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "giorno": "06-10",
+  "santo": {
+    "nome": "Santa Oliva di Palermo",
+    "nota": "Giovane palermitana martire, secondo la leggenda portata a Tunisi dai Vandali e uccisa per la sua fede. Prima di santa Rosalia era una delle patrone di Palermo: la sua festa è ancora sentita in città.",
+    "altri": [
+      "Sant'Asterio di Petra",
+      "San Landerico di Parigi",
+      "Beata Diana degli Andalò"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata della Marina militare",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-10-1907",
+      "anno": 1907,
+      "titolo": "La Pechino-Parigi",
+      "testo": "Da Pechino partono cinque automobili per una corsa di quasi quindicimila chilometri fino a Parigi, attraverso il deserto dei Gobi e la Siberia. La vincerà il principe Scipione Borghese con l'italiana Itala.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Pechino-Parigi",
+      "tono": "leggero",
+      "indizio": "Domani: da Pechino partono cinque automobili per Parigi."
+    },
+    {
+      "id": "06-10-1934",
+      "anno": 1934,
+      "titolo": "L'Italia campione del mondo",
+      "testo": "A Roma la Nazionale di Vittorio Pozzo batte la Cecoslovacchia due a uno ai supplementari e vince il suo primo campionato del mondo.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Campionato mondiale di calcio 1934",
+      "tono": "leggero",
+      "indizio": "Domani: l'Italia gioca la finale del suo primo mondiale di calcio."
+    },
+    {
+      "id": "06-10-1829",
+      "anno": 1829,
+      "titolo": "La prima regata Oxford-Cambridge",
+      "testo": "Sul Tamigi, a Henley, si corre la prima regata tra gli equipaggi di Oxford e Cambridge: vince Oxford.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "The Boat Race",
+      "tono": "leggero",
+      "indizio": "Domani: due università inglesi si sfidano per la prima volta in barca."
+    },
+    {
+      "id": "06-10-1865",
+      "anno": 1865,
+      "titolo": "Tristano e Isotta",
+      "testo": "A Monaco di Baviera debutta Tristano e Isotta di Richard Wagner: il suo primo accordo cambierà la musica.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Tristano e Isotta",
+      "tono": "leggero",
+      "indizio": "Domani: debutta un'opera d'amore con un accordo che cambierà la musica."
+    },
+    {
+      "id": "06-10-1918",
+      "anno": 1918,
+      "titolo": "L'impresa di Premuda",
+      "testo": "Al largo dell'isola di Premuda il comandante Luigi Rizzo, con due piccoli motoscafi, affonda la corazzata austriaca Szent István: per questo oggi è la festa della Marina.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Impresa di Premuda",
+      "tono": "storico",
+      "indizio": "Domani: due piccoli motoscafi italiani attaccano una corazzata."
+    },
+    {
+      "id": "06-10-2003",
+      "anno": 2003,
+      "titolo": "Parte Spirit",
+      "testo": "La NASA lancia il rover Spirit verso Marte: doveva durare tre mesi, lavorerà per più di sei anni.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Spirit (rover)",
+      "tono": "leggero",
+      "indizio": "Domani: parte per Marte un piccolo robot su ruote."
+    },
+    {
+      "id": "06-10-1935",
+      "anno": 1935,
+      "titolo": "Gli Alcolisti anonimi",
+      "testo": "Ad Akron, nell'Ohio, un agente di borsa e un medico fondano gli Alcolisti anonimi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Alcolisti Anonimi",
+      "tono": "storico",
+      "indizio": "Domani: un medico e un agente di borsa fondano un'associazione di mutuo aiuto."
+    },
+    {
+      "id": "06-10-1947",
+      "anno": 1947,
+      "titolo": "La prima Saab",
+      "testo": "In Svezia la Saab, che costruiva aerei, presenta la sua prima automobile.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Saab Automobile",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-10-1995",
+      "anno": 1995,
+      "titolo": "Pocahontas a Central Park",
+      "testo": "A Central Park, davanti a centomila persone, si proietta in anteprima il film Disney Pocahontas.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Pocahontas (film 1995)",
+      "tono": "leggero",
+      "indizio": "Domani: centomila persone guardano un cartone animato a Central Park."
+    },
+    {
+      "id": "06-10-1940",
+      "anno": 1940,
+      "titolo": "L'Italia entra in guerra",
+      "testo": "Dal balcone di Palazzo Venezia Mussolini annuncia la dichiarazione di guerra a Francia e Inghilterra.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Entrata dell'Italia nella seconda guerra mondiale",
+      "tono": "storico",
+      "indizio": "Domani: da un balcone di Roma si annuncia l'entrata in guerra."
+    },
+    {
+      "id": "06-10-1924",
+      "anno": 1924,
+      "titolo": "Il rapimento di Matteotti",
+      "testo": "A Roma Giacomo Matteotti viene rapito da una squadra fascista e ucciso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Delitto Matteotti",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Gustave Courbet",
+      "anno": 1819,
+      "chi": "pittore francese",
+      "wiki": "Gustave Courbet"
+    },
+    {
+      "nome": "Hattie McDaniel",
+      "anno": 1893,
+      "chi": "prima afroamericana premio Oscar",
+      "wiki": "Hattie McDaniel"
+    },
+    {
+      "nome": "Saul Bellow",
+      "anno": 1915,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "Saul Bellow"
+    },
+    {
+      "nome": "Filippo d'Edimburgo",
+      "anno": 1921,
+      "chi": "principe consorte",
+      "wiki": "Filippo d'Edimburgo"
+    },
+    {
+      "nome": "Judy Garland",
+      "anno": 1922,
+      "chi": "attrice e cantante",
+      "wiki": "Judy Garland"
+    },
+    {
+      "nome": "Maurice Sendak",
+      "anno": 1928,
+      "chi": "autore di Nel paese dei mostri selvaggi",
+      "wiki": "Maurice Sendak"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Sessanta giorni",
+      "testo": "Il principe Borghese arrivò a Parigi il 10 agosto, sessanta giorni dopo la partenza e tre settimane prima degli altri. Con lui c'era il giornalista Luigi Barzini, che mandava i suoi articoli via telegrafo dalle stazioni lungo la strada."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il primo mondiale in casa",
+      "testo": "Il mondiale del 1934 si giocò in Italia, in otto città. In finale, allo stadio del Partito nazionale fascista di Roma, l'Italia andò sotto, pareggiò con Orsi e vinse con un gol di Schiavio."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Una ruota rotta",
+      "testo": "Spirit lavorò su Marte per sei anni, ben oltre i novanta giorni previsti. Negli ultimi tempi aveva una ruota bloccata e la trascinava, scavando così per caso un solco che rivelò tracce di acqua antica."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il mondo è fatto a scale: chi le scende e chi le sale.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi va per mare naviga a ogni vento.",
+      "autore": "Proverbio",
+      "fonte": "proverbio marinaro"
+    },
+    {
+      "testo": "L'unione fa la forza.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Pigghia cunsigghiu di prudenti chi mai ti nni penti.",
+      "regione": "Sicilia",
+      "traduzione": "Prendi consiglio da chi è prudente e non te ne pentirai mai.",
+      "spiegazione": "Ascoltare le persone sagge evita molti errori.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "L'acqua e giugnu leva u pane d'u furnu.",
+      "regione": "Calabria",
+      "traduzione": "L'acqua di giugno toglie il pane dal forno.",
+      "spiegazione": "La pioggia a giugno, quando il grano è maturo, rovina il raccolto e quindi il pane.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

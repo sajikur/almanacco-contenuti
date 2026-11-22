@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "giorno": "06-21",
+  "santo": {
+    "nome": "San Luigi Gonzaga",
+    "nota": "Primogenito del marchese di Castiglione delle Stiviere, nato nel 1568, rinunciò al titolo e all'eredità per farsi gesuita. A Roma, durante un'epidemia del 1591, si ammalò curando i malati e morì a ventitré anni. È il patrono della gioventù e degli studenti.",
+    "altri": [
+      "San Raoul di Bourges",
+      "Sant'Ursicino di Pavia",
+      "Santa Demetria"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Solstizio d'estate",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa della musica",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata internazionale dello yoga",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa della Guardia di Finanza",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-21-1948",
+      "anno": 1948,
+      "titolo": "Il primo programma in memoria",
+      "testo": "All'Università di Manchester un computer sperimentale chiamato Baby esegue per la prima volta un programma conservato nella sua memoria elettronica: ci mette 52 minuti a trovare il divisore più grande di un numero.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Manchester Small-Scale Experimental Machine",
+      "tono": "leggero",
+      "indizio": "Domani: a Manchester un computer esegue il primo programma salvato in memoria."
+    },
+    {
+      "id": "06-21-1919",
+      "anno": 1919,
+      "titolo": "L'autoaffondamento di Scapa Flow",
+      "testo": "Nella baia scozzese di Scapa Flow l'ammiraglio von Reuter ordina di aprire le valvole della flotta tedesca prigioniera: cinquantadue navi affondano per non essere consegnate agli inglesi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Autoaffondamento della flotta tedesca a Scapa Flow",
+      "tono": "storico",
+      "indizio": "Domani: un ammiraglio fa affondare apposta la sua flotta."
+    },
+    {
+      "id": "06-21-1963",
+      "anno": 1963,
+      "titolo": "Paolo VI",
+      "testo": "Il cardinale Giovanni Battista Montini, arcivescovo di Milano, viene eletto papa con il nome di Paolo VI: porterà a termine il Concilio Vaticano II.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Papa Paolo VI",
+      "tono": "storico",
+      "indizio": "Domani: l'arcivescovo di Milano diventa papa."
+    },
+    {
+      "id": "06-21-2004",
+      "anno": 2004,
+      "titolo": "Il primo astronauta privato",
+      "testo": "Nel deserto del Mojave lo SpaceShipOne, costruito con fondi privati, porta Mike Melvill oltre i cento chilometri di quota: è il primo volo spaziale senza un governo dietro.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "SpaceShipOne",
+      "tono": "leggero",
+      "indizio": "Domani: un piccolo razzo privato porta un uomo ai confini dello spazio."
+    },
+    {
+      "id": "06-21-1970",
+      "anno": 1970,
+      "titolo": "Brasile-Italia 4-1",
+      "testo": "Allo stadio Azteca il Brasile di Pelé batte l'Italia quattro a uno e vince il suo terzo mondiale: si tiene per sempre la Coppa Rimet.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Campionato mondiale di calcio 1970",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-21-1774",
+      "anno": 1774,
+      "titolo": "La Legione truppe leggere",
+      "testo": "Il re di Sardegna Vittorio Amedeo III crea la Legione truppe leggere, per sorvegliare i confini e combattere il contrabbando: è l'antenata della Guardia di Finanza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Guardia di Finanza",
+      "tono": "storico"
+    },
+    {
+      "id": "06-21-1788",
+      "anno": 1788,
+      "titolo": "La Costituzione americana",
+      "testo": "Il New Hampshire è il nono stato a ratificare la Costituzione degli Stati Uniti, che così entra in vigore.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Costituzione degli Stati Uniti d'America",
+      "tono": "storico",
+      "indizio": "Domani: entra in vigore la Costituzione americana."
+    },
+    {
+      "id": "06-21-1890",
+      "anno": 1890,
+      "titolo": "Morte e trasfigurazione",
+      "testo": "Si esegue per la prima volta il poema sinfonico Morte e trasfigurazione di Richard Strauss.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 2,
+      "wiki": "Tod und Verklärung",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jean-Paul Sartre",
+      "anno": 1905,
+      "chi": "filosofo e scrittore",
+      "wiki": "Jean-Paul Sartre"
+    },
+    {
+      "nome": "Françoise Sagan",
+      "anno": 1935,
+      "chi": "scrittrice",
+      "wiki": "Françoise Sagan"
+    },
+    {
+      "nome": "Ray Davies",
+      "anno": 1944,
+      "chi": "musicista dei Kinks",
+      "wiki": "Ray Davies"
+    },
+    {
+      "nome": "Michel Platini",
+      "anno": 1955,
+      "chi": "calciatore",
+      "wiki": "Michel Platini"
+    },
+    {
+      "nome": "William del Galles",
+      "anno": 1982,
+      "chi": "principe",
+      "wiki": "William del Galles"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "spazio",
+      "titolo": "Il giorno più lungo",
+      "testo": "Al solstizio d'estate il Sole sorge e tramonta nei punti più a nord dell'orizzonte. A Belluno o a Milano il giorno dura più di quindici ore e mezza; al circolo polare artico il Sole non tramonta affatto."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il bambino di Manchester",
+      "testo": "Il computer di Manchester si chiamava Baby perché era piccolo e sperimentale, anche se occupava una stanza. Aveva una memoria di trentadue parole, fatte di puntini luminosi su un tubo catodico."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La festa della musica",
+      "testo": "La festa della musica nacque in Francia il 21 giugno 1982 da un'idea del ministro Jack Lang: tutti, professionisti e dilettanti, possono suonare gratis per strada. Oggi si festeggia in tutto il mondo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Giugno, la falce in pugno.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    },
+    {
+      "testo": "L'inferno sono gli altri.",
+      "autore": "Jean-Paul Sartre",
+      "fonte": "A porte chiuse"
+    },
+    {
+      "testo": "Il sole quando nasce, nasce per tutti.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "'A bbona paròle ònge, 'a triste pònge.",
+      "regione": "Puglia",
+      "traduzione": "La buona parola unge, la cattiva punge.",
+      "spiegazione": "Una parola gentile ammorbidisce, una cattiva ferisce.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Chi fa le fave senza concio, le raccoglie senza baccelli.",
+      "regione": "Toscana",
+      "traduzione": "Chi semina le fave senza concime, le raccoglie senza baccelli.",
+      "spiegazione": "Senza fatica e cura non si ottiene raccolto: ogni lavoro va preparato bene.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

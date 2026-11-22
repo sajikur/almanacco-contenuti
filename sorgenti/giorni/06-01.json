@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "giorno": "06-01",
+  "santo": {
+    "nome": "San Giustino",
+    "nota": "Filosofo nato in Palestina nel II secolo, cercò la verità tra stoici, aristotelici e platonici prima di diventare cristiano. Aprì a Roma una scuola e fu martirizzato verso il 165. È il patrono dei filosofi.",
+    "altri": [
+      "San Giovanni Battista Scalabrini",
+      "Sant'Annibale Maria Di Francia",
+      "San Procolo di Bologna"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "06-01-1869",
+      "anno": 1869,
+      "titolo": "Il primo brevetto di Edison",
+      "testo": "Il ventiduenne Thomas Edison ottiene il suo primo brevetto: una macchina per contare i voti in Parlamento. Nessuno la vuole: i politici preferiscono votare con calma.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Thomas Edison",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane inventore brevetta una macchina che nessuno vuole."
+    },
+    {
+      "id": "06-01-1890",
+      "anno": 1890,
+      "titolo": "Il censimento a schede perforate",
+      "testo": "Negli Stati Uniti si comincia il censimento con le macchine a schede perforate di Herman Hollerith: i risultati arrivano in pochi mesi invece che in anni. Dalla sua ditta nascerà l'IBM.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Herman Hollerith",
+      "tono": "leggero",
+      "indizio": "Domani: l'America conta i suoi abitanti con una macchina a schede perforate."
+    },
+    {
+      "id": "06-01-1955",
+      "anno": 1955,
+      "titolo": "La conferenza di Messina",
+      "testo": "A Messina i ministri degli esteri di sei paesi si riuniscono per rilanciare l'unione europea: è il primo passo verso i Trattati di Roma.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Conferenza di Messina",
+      "tono": "storico",
+      "indizio": "Domani: a Messina sei ministri rilanciano l'Europa unita."
+    },
+    {
+      "id": "06-01-1969",
+      "anno": 1969,
+      "titolo": "Una possibilità alla pace",
+      "testo": "Nella stanza 1742 di un albergo di Montréal, durante la loro protesta a letto per la pace, John Lennon e Yoko Ono registrano Give Peace a Chance insieme a decine di amici.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Give Peace a Chance",
+      "tono": "leggero",
+      "indizio": "Domani: in una camera d'albergo si registra una canzone per la pace."
+    },
+    {
+      "id": "06-01-1980",
+      "anno": 1980,
+      "titolo": "Nasce la CNN",
+      "testo": "Ad Atlanta comincia a trasmettere la CNN di Ted Turner, il primo canale televisivo di sole notizie, ventiquattro ore su ventiquattro.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "CNN",
+      "tono": "leggero",
+      "indizio": "Domani: nasce il primo canale tv di sole notizie, giorno e notte."
+    },
+    {
+      "id": "06-01-1973",
+      "anno": 1973,
+      "titolo": "Chiude Telebiella",
+      "testo": "Il ministero fa chiudere Telebiella, la prima televisione privata italiana, che trasmetteva via cavo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Telebiella",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-01-1764",
+      "anno": 1764,
+      "titolo": "L'ammasso di Ercole",
+      "testo": "L'astronomo francese Charles Messier aggiunge al suo catalogo l'ammasso globulare di Ercole, M13.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Ammasso Globulare di Ercole",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-01-1998",
+      "anno": 1998,
+      "titolo": "La Banca centrale europea",
+      "testo": "A Francoforte nasce la Banca centrale europea.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Banca centrale europea",
+      "tono": "storico"
+    },
+    {
+      "id": "06-01-1970",
+      "anno": 1970,
+      "titolo": "Muore Ungaretti",
+      "testo": "A Milano muore Giuseppe Ungaretti, il poeta delle trincee del Carso.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Giuseppe Ungaretti",
+      "tono": "storico"
+    },
+    {
+      "id": "06-01-1971",
+      "anno": 1971,
+      "titolo": "La casa di Elvis",
+      "testo": "A Tupelo, nel Mississippi, la casetta dove era nato Elvis Presley apre ai visitatori.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 2,
+      "wiki": "Elvis Presley",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-01-1479",
+      "anno": 1479,
+      "titolo": "L'Università di Copenaghen",
+      "testo": "Nasce l'Università di Copenaghen, la più antica della Danimarca.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 2,
+      "wiki": "Università di Copenaghen",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Brigham Young",
+      "anno": 1801,
+      "chi": "capo dei mormoni",
+      "wiki": "Brigham Young"
+    },
+    {
+      "nome": "Michail Glinka",
+      "anno": 1804,
+      "chi": "padre della musica russa",
+      "wiki": "Michail Glinka"
+    },
+    {
+      "nome": "Marilyn Monroe",
+      "anno": 1926,
+      "chi": "attrice",
+      "wiki": "Marilyn Monroe"
+    },
+    {
+      "nome": "Morgan Freeman",
+      "anno": 1937,
+      "chi": "attore",
+      "wiki": "Morgan Freeman"
+    },
+    {
+      "nome": "Alanis Morissette",
+      "anno": 1974,
+      "chi": "cantautrice",
+      "wiki": "Alanis Morissette"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "La lezione di Edison",
+      "testo": "Dopo il fiasco della macchina per i voti, Edison si fece una regola: non inventare mai più qualcosa che nessuno vuole comprare. Alla fine della vita aveva più di mille brevetti."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La tv nel garage",
+      "testo": "Telebiella nacque nel 1972 da un'idea del giornalista Giuseppe Sacchi: trasmetteva via cavo a poche famiglie di Biella. La sua chiusura aprì la battaglia che portò alle televisioni private."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Norma Jeane",
+      "testo": "Marilyn Monroe, nata oggi a Los Angeles, si chiamava Norma Jeane Mortenson. Il nome d'arte le fu dato dalla casa di produzione: Marilyn, e il cognome da ragazza della madre, Monroe."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "M'illumino d'immenso.",
+      "autore": "Giuseppe Ungaretti",
+      "fonte": "Mattina"
+    },
+    {
+      "testo": "Il genio è un per cento ispirazione e novantanove per cento sudore.",
+      "autore": "Thomas Edison",
+      "fonte": "1903"
+    },
+    {
+      "testo": "Ogni giorno ha la sua pena.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Giugn, ol scighezz in pugn.",
+      "regione": "Lombardia",
+      "traduzione": "Giugno, il falcetto in pugno.",
+      "spiegazione": "A giugno comincia la stagione della falce: fieno e grano da tagliare.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Giugno 'a otto, nun te levà 'o cappotto.",
+      "regione": "Campania",
+      "traduzione": "Anche se giugno arriva fra otto giorni, non toglierti ancora il cappotto.",
+      "spiegazione": "Non bisogna fidarsi troppo presto del caldo: il fresco può tornare.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

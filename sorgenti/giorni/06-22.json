@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "giorno": "06-22",
+  "santo": {
+    "nome": "San Paolino di Nola",
+    "nota": "Ricco senatore romano nato a Bordeaux nel IV secolo, donò i suoi beni ai poveri e si ritirò a Nola, vicino alla tomba di san Felice, di cui poi fu vescovo. In suo onore Nola celebra la festa dei Gigli, enormi torri di legno portate a spalla per le strade.",
+    "altri": [
+      "San Tommaso Moro",
+      "San John Fisher",
+      "Sant'Albano"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa del voto ad Assisi",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-22-1633",
+      "anno": 1633,
+      "titolo": "L'abiura di Galileo",
+      "testo": "Nel convento di Santa Maria sopra Minerva, a Roma, il quasi settantenne Galileo Galilei, in ginocchio davanti ai cardinali dell'Inquisizione, è costretto a rinnegare la teoria che la Terra giri intorno al Sole.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Galileo Galilei",
+      "tono": "storico",
+      "indizio": "Domani: a Roma uno scienziato è costretto a dire che la Terra sta ferma."
+    },
+    {
+      "id": "06-22-1978",
+      "anno": 1978,
+      "titolo": "Caronte, la luna di Plutone",
+      "testo": "Esaminando foto di Plutone, l'astronomo James Christy nota una piccola gobba: è Caronte, la sua luna più grande.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Caronte (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: un astronomo vede una gobba su Plutone: è una luna."
+    },
+    {
+      "id": "06-22-1986",
+      "anno": 1986,
+      "titolo": "La mano de Dios",
+      "testo": "Ai mondiali del Messico Diego Maradona segna all'Inghilterra un gol di mano e poi, quattro minuti dopo, il gol più bello del secolo, saltando mezza squadra.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Argentina-Inghilterra (1986)",
+      "tono": "leggero",
+      "indizio": "Domani: Maradona segna due gol che non si dimenticheranno."
+    },
+    {
+      "id": "06-22-1955",
+      "anno": 1955,
+      "titolo": "Lilli e il vagabondo",
+      "testo": "Esce negli Stati Uniti Lilli e il vagabondo, con la cena romantica a base di spaghetti in un vicolo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Lilli e il vagabondo",
+      "tono": "leggero",
+      "indizio": "Domani: due cani si dividono un piatto di spaghetti al cinema."
+    },
+    {
+      "id": "06-22-1990",
+      "anno": 1990,
+      "titolo": "Via il Checkpoint Charlie",
+      "testo": "A Berlino una gru solleva la casetta del Checkpoint Charlie, il posto di frontiera più famoso della guerra fredda.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Checkpoint Charlie",
+      "tono": "storico",
+      "indizio": "Domani: a Berlino una gru porta via il posto di frontiera più famoso."
+    },
+    {
+      "id": "06-22--207",
+      "anno": -207,
+      "titolo": "La battaglia del Metauro",
+      "testo": "Sul fiume Metauro, nelle Marche, i Romani sconfiggono Asdrubale, che portava rinforzi al fratello Annibale. La testa di Asdrubale viene gettata nell'accampamento di Annibale.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia del Metauro",
+      "tono": "storico",
+      "indizio": "Domani: sul fiume Metauro Roma ferma il fratello di Annibale."
+    },
+    {
+      "id": "06-22-1241",
+      "anno": 1241,
+      "titolo": "Santa Chiara salva Assisi",
+      "testo": "Secondo la tradizione le preghiere di santa Chiara e delle sue consorelle fanno ritirare le truppe che assediano Assisi: la città ancora ringrazia con la festa del voto.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Chiara d'Assisi",
+      "tono": "storico",
+      "indizio": "Domani: le preghiere di una santa salvano Assisi, dice la tradizione."
+    },
+    {
+      "id": "06-22-2009",
+      "anno": 2009,
+      "titolo": "Addio Kodachrome",
+      "testo": "Kodak smette di produrre la pellicola a colori Kodachrome, nata nel 1935.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Kodachrome",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-22-1925",
+      "anno": 1925,
+      "titolo": "La torre solare di Arcetri",
+      "testo": "All'osservatorio di Arcetri, a Firenze, si inaugura la prima torre solare italiana.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 2,
+      "wiki": "Osservatorio astrofisico di Arcetri",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giuseppe Mazzini",
+      "anno": 1805,
+      "chi": "patriota",
+      "wiki": "Giuseppe Mazzini"
+    },
+    {
+      "nome": "Erich Maria Remarque",
+      "anno": 1898,
+      "chi": "scrittore di Niente di nuovo sul fronte occidentale",
+      "wiki": "Erich Maria Remarque"
+    },
+    {
+      "nome": "Billy Wilder",
+      "anno": 1906,
+      "chi": "regista",
+      "wiki": "Billy Wilder"
+    },
+    {
+      "nome": "Meryl Streep",
+      "anno": 1949,
+      "chi": "attrice",
+      "wiki": "Meryl Streep"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Eppur si muove",
+      "testo": "Una leggenda dice che Galileo, rialzandosi dopo l'abiura, mormorò eppur si muove. È quasi certamente inventata, ma la frase compare già in un quadro spagnolo dipinto pochi anni dopo la sua morte. La Chiesa ha riconosciuto l'errore nel 1992."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Il nome di Caronte",
+      "testo": "Caronte è il traghettatore dei morti verso il regno di Plutone. Christy scelse il nome anche perché cominciava come quello di sua moglie, Charlene."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "I Gigli di Nola",
+      "testo": "I gigli di Nola sono otto obelischi di legno e cartapesta alti venticinque metri, portati a spalla da più di cento uomini ciascuno, che li fanno ballare al ritmo della musica. La festa è patrimonio dell'UNESCO."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Eppur si muove.",
+      "autore": "attribuita a Galileo Galilei",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Pensiero e azione.",
+      "autore": "Giuseppe Mazzini",
+      "fonte": "motto"
+    },
+    {
+      "testo": "Nessuno è perfetto.",
+      "autore": "A qualcuno piace caldo",
+      "fonte": "1959"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Meglie cape re saraca e no cora re lione.",
+      "regione": "Basilicata",
+      "traduzione": "Meglio testa di salacca che coda di leone.",
+      "spiegazione": "Meglio essere il primo in un piccolo posto che l'ultimo in uno grande.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Ẓente cun ẓente e faa cun lardu.",
+      "regione": "Sardegna",
+      "traduzione": "Gente con gente e fave con lardo.",
+      "spiegazione": "Ogni cosa sta bene con la sua simile: chi si somiglia si piglia.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

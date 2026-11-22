@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "giorno": "06-06",
+  "santo": {
+    "nome": "San Norberto",
+    "nota": "Nobile tedesco dell'XI secolo, viveva da cortigiano finché un fulmine lo sbalzò da cavallo. Cambiò vita, fondò a Prémontré l'ordine dei canonici premostratensi e divenne arcivescovo di Magdeburgo.",
+    "altri": [
+      "San Marcellino Champagnat",
+      "San Claudio di Besançon",
+      "San Gerardo dei Tintori"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa nazionale della Svezia",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-06-1984",
+      "anno": 1984,
+      "titolo": "Nasce Tetris",
+      "testo": "A Mosca il programmatore Aleksej Pažitnov finisce un gioco per computer con mattoncini che cadono e si incastrano: è Tetris.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Tetris",
+      "tono": "leggero",
+      "indizio": "Domani: a Mosca un programmatore inventa un gioco di mattoncini che cadono."
+    },
+    {
+      "id": "06-06-1933",
+      "anno": 1933,
+      "titolo": "Il primo drive-in",
+      "testo": "A Camden, nel New Jersey, apre il primo cinema drive-in, dove si guarda il film seduti in macchina.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Drive-in",
+      "tono": "leggero",
+      "indizio": "Domani: apre il primo cinema dove si guarda il film dalla macchina."
+    },
+    {
+      "id": "06-06-1944",
+      "anno": 1944,
+      "titolo": "Lo sbarco in Normandia",
+      "testo": "All'alba migliaia di navi e di soldati alleati sbarcano sulle spiagge della Normandia: è il D-Day.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sbarco in Normandia",
+      "tono": "storico",
+      "indizio": "Domani: all'alba migliaia di navi arrivano sulle spiagge della Normandia."
+    },
+    {
+      "id": "06-06-1946",
+      "anno": 1946,
+      "titolo": "Nasce il basket professionistico",
+      "testo": "A New York nasce la Basketball Association of America, che tre anni dopo diventerà la NBA.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "National Basketball Association",
+      "tono": "leggero",
+      "indizio": "Domani: nasce il campionato di basket che diventerà la NBA."
+    },
+    {
+      "id": "06-06-2012",
+      "anno": 2012,
+      "titolo": "Il transito di Venere",
+      "testo": "Venere passa davanti al Sole come un puntino nero: è l'ultima volta in questo secolo. La prossima sarà nel 2117.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Transito di Venere",
+      "tono": "leggero",
+      "indizio": "Domani: Venere passa davanti al Sole, e non lo rifarà per più di cento anni."
+    },
+    {
+      "id": "06-06-1844",
+      "anno": 1844,
+      "titolo": "Nasce la YMCA",
+      "testo": "A Londra un commesso di un negozio di stoffe, George Williams, fonda con undici amici l'Associazione cristiana dei giovani.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "YMCA",
+      "tono": "leggero",
+      "indizio": "Domani: un commesso di Londra fonda un'associazione per i giovani."
+    },
+    {
+      "id": "06-06-1925",
+      "anno": 1925,
+      "titolo": "La Chrysler",
+      "testo": "Walter Chrysler fonda la casa automobilistica che porta il suo nome.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Chrysler",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-06-1951",
+      "anno": 1951,
+      "titolo": "Il primo festival di Berlino",
+      "testo": "Nella Berlino divisa si apre il primo festival internazionale del cinema.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Festival internazionale del cinema di Berlino",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-06-1453",
+      "anno": 1453,
+      "titolo": "Il miracolo di Torino",
+      "testo": "Secondo la tradizione, a Torino un'ostia rubata in una chiesa si alza in cielo dal dorso di un mulo: lì sorgerà la chiesa del Corpus Domini.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Miracolo eucaristico di Torino",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-06-1833",
+      "anno": 1833,
+      "titolo": "Il presidente in treno",
+      "testo": "Andrew Jackson è il primo presidente americano a viaggiare in treno.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 2,
+      "wiki": "Andrew Jackson",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-06-1912",
+      "anno": 1912,
+      "titolo": "Il Novarupta",
+      "testo": "In Alaska erutta il Novarupta: è la più grande eruzione del Novecento.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Novarupta",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Diego Velázquez",
+      "anno": 1599,
+      "chi": "pittore spagnolo",
+      "wiki": "Diego Velázquez"
+    },
+    {
+      "nome": "Pierre Corneille",
+      "anno": 1606,
+      "chi": "drammaturgo francese",
+      "wiki": "Pierre Corneille"
+    },
+    {
+      "nome": "Aleksandr Puškin",
+      "anno": 1799,
+      "chi": "poeta russo",
+      "wiki": "Aleksandr Puškin"
+    },
+    {
+      "nome": "Thomas Mann",
+      "anno": 1875,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "Thomas Mann"
+    },
+    {
+      "nome": "Björn Borg",
+      "anno": 1956,
+      "chi": "tennista svedese",
+      "wiki": "Björn Borg"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Tetra e tennis",
+      "testo": "Il nome Tetris unisce tetra, quattro in greco, perché ogni pezzo è fatto di quattro quadratini, e tennis, lo sport preferito del suo inventore. Pažitnov per anni non guadagnò nulla dal suo gioco."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il lenzuolo e l'automobile",
+      "testo": "Il drive-in lo inventò Richard Hollingshead provando nel giardino di casa: un lenzuolo appeso agli alberi, un proiettore sul cofano della macchina e una radio dietro lo schermo."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Due alla volta",
+      "testo": "I transiti di Venere arrivano a coppie, a otto anni di distanza, e poi non si ripetono per più di un secolo: gli ultimi furono nel 2004 e nel 2012, i prossimi nel 2117 e nel 2125."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "A vincere senza pericolo si trionfa senza gloria.",
+      "autore": "Pierre Corneille",
+      "fonte": "Il Cid"
+    },
+    {
+      "testo": "Il cuore vive nel futuro.",
+      "autore": "Aleksandr Puškin",
+      "fonte": "Se la vita ti inganna"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cu nesci, arrinesci.",
+      "regione": "Sicilia",
+      "traduzione": "Chi esce, riesce.",
+      "spiegazione": "Chi ha il coraggio di partire e di mettersi alla prova trova la sua strada: detto caro agli emigrati.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Il vin di ćāse nol inćoche.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Il vino di casa non ubriaca.",
+      "spiegazione": "Scherzoso: il vino fatto in casa, genuino, si beve senza paura.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

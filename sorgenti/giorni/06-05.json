@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "giorno": "06-05",
+  "santo": {
+    "nome": "San Bonifacio",
+    "nota": "Monaco inglese dell'VIII secolo, il suo vero nome era Winfrid. Evangelizzò la Germania, fondò l'abbazia di Fulda e fu ucciso in Frisia mentre preparava un battesimo. È l'apostolo della Germania.",
+    "altri": [
+      "San Franco da Assergi",
+      "Sant'Eutichio di Como",
+      "San Doroteo di Tiro"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale dell'ambiente",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa dell'Arma dei Carabinieri",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-05-1224",
+      "anno": 1224,
+      "titolo": "L'Università di Napoli",
+      "testo": "Federico II fonda a Napoli lo Studium, la prima università statale d'Europa: doveva formare i funzionari del suo regno senza dipendere dalla Chiesa.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Università degli Studi di Napoli Federico II",
+      "tono": "leggero",
+      "indizio": "Domani: un imperatore fonda la prima università statale d'Europa."
+    },
+    {
+      "id": "06-05-1833",
+      "anno": 1833,
+      "titolo": "Ada incontra Babbage",
+      "testo": "A una festa a Londra la diciassettenne Ada Lovelace conosce Charles Babbage, che le mostra la sua macchina calcolatrice. Lei scriverà il primo programma per un computer.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ada Lovelace",
+      "tono": "leggero",
+      "indizio": "Domani: una ragazza conosce l'inventore di una macchina che calcola."
+    },
+    {
+      "id": "06-05-1947",
+      "anno": 1947,
+      "titolo": "Il piano Marshall",
+      "testo": "All'Università di Harvard il segretario di Stato George Marshall propone un grande piano di aiuti per ricostruire l'Europa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Piano Marshall",
+      "tono": "storico",
+      "indizio": "Domani: un discorso a Harvard promette di ricostruire l'Europa."
+    },
+    {
+      "id": "06-05-1995",
+      "anno": 1995,
+      "titolo": "Un nuovo stato della materia",
+      "testo": "In un laboratorio del Colorado Eric Cornell e Carl Wieman ottengono il condensato di Bose-Einstein, previsto settant'anni prima: atomi raffreddati quasi allo zero assoluto si comportano come uno solo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Condensato di Bose-Einstein",
+      "tono": "leggero",
+      "indizio": "Domani: in un laboratorio nasce un nuovo stato della materia."
+    },
+    {
+      "id": "06-05-1662",
+      "anno": 1662,
+      "titolo": "Il Re Sole",
+      "testo": "Durante un grande torneo a cavallo alle Tuileries, Luigi XIV si presenta vestito da imperatore romano con il sole come emblema: diventerà il Re Sole.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Luigi XIV di Francia",
+      "tono": "storico"
+    },
+    {
+      "id": "06-05-1841",
+      "anno": 1841,
+      "titolo": "Don Bosco sacerdote",
+      "testo": "A Torino Giovanni Bosco viene ordinato sacerdote.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Giovanni Bosco",
+      "tono": "storico",
+      "indizio": "Domani: a Torino viene ordinato prete un giovane che amerà i ragazzi di strada."
+    },
+    {
+      "id": "06-05-1741",
+      "anno": 1741,
+      "titolo": "Bering verso l'Alaska",
+      "testo": "L'esploratore danese Vitus Bering parte dalla Kamčatka per cercare l'America.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Vitus Bering",
+      "tono": "storico",
+      "indizio": "Domani: un esploratore danese parte per cercare l'America dalla Siberia."
+    },
+    {
+      "id": "06-05-1981",
+      "anno": 1981,
+      "titolo": "I primi casi",
+      "testo": "I medici americani descrivono i primi casi di una nuova malattia che sarà chiamata AIDS.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "AIDS",
+      "tono": "storico",
+      "indizio": "Domani: i medici descrivono i primi casi di una malattia nuova."
+    },
+    {
+      "id": "06-05-1989",
+      "anno": 1989,
+      "titolo": "L'uomo davanti ai carri armati",
+      "testo": "A Pechino un uomo con le borse della spesa si ferma davanti a una colonna di carri armati: la foto fa il giro del mondo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Rivoltoso sconosciuto",
+      "tono": "storico",
+      "indizio": "Domani: un uomo con le borse della spesa ferma una colonna di carri armati."
+    },
+    {
+      "id": "06-05-2002",
+      "anno": 2002,
+      "titolo": "Mozilla 1.0",
+      "testo": "Esce Mozilla 1.0, il browser libero da cui nascerà Firefox.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 2,
+      "wiki": "Mozilla Application Suite",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-05-1968",
+      "anno": 1968,
+      "titolo": "Robert Kennedy",
+      "testo": "A Los Angeles viene colpito Robert Kennedy, che morirà il giorno dopo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Assassinio di Robert Kennedy",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Adam Smith",
+      "anno": 1723,
+      "chi": "economista scozzese",
+      "wiki": "Adam Smith"
+    },
+    {
+      "nome": "Pancho Villa",
+      "anno": 1878,
+      "chi": "rivoluzionario messicano",
+      "wiki": "Pancho Villa"
+    },
+    {
+      "nome": "John Maynard Keynes",
+      "anno": 1883,
+      "chi": "economista",
+      "wiki": "John Maynard Keynes"
+    },
+    {
+      "nome": "Federico García Lorca",
+      "anno": 1898,
+      "chi": "poeta spagnolo",
+      "wiki": "Federico García Lorca"
+    },
+    {
+      "nome": "Mark Wahlberg",
+      "anno": 1971,
+      "chi": "attore",
+      "wiki": "Mark Wahlberg"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "La nota G",
+      "testo": "Ada Lovelace, figlia del poeta Byron, tradusse un articolo sulla macchina analitica di Babbage e aggiunse note più lunghe dell'originale. Nella nota G descrisse come calcolare i numeri di Bernoulli: è considerato il primo programma della storia."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La festa dei Carabinieri",
+      "testo": "I Carabinieri festeggiano il 5 giugno perché in questo giorno, nel 1920, la loro bandiera ricevette la prima medaglia d'oro al valor militare, per la guerra appena finita."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Stoccolma 1972",
+      "testo": "La giornata mondiale dell'ambiente si celebra dal 1974, in ricordo della prima conferenza dell'ONU sull'ambiente umano, che si aprì a Stoccolma il 5 giugno 1972."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non è dalla benevolenza del macellaio che ci aspettiamo il nostro pranzo.",
+      "autore": "Adam Smith",
+      "fonte": "La ricchezza delle nazioni"
+    },
+    {
+      "testo": "Nel lungo periodo saremo tutti morti.",
+      "autore": "John Maynard Keynes",
+      "fonte": "1923"
+    },
+    {
+      "testo": "Verde che ti voglio verde.",
+      "autore": "Federico García Lorca",
+      "fonte": "Romancero gitano"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Acquə də sciugnə, ruvinə p'u mulənarə.",
+      "regione": "Puglia",
+      "traduzione": "Acqua di giugno, rovina per il mugnaio.",
+      "spiegazione": "La pioggia di giugno rovina il grano maturo, e con lui il lavoro del mulino.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Al'amigo pèlighe 'l figo, al nemigo 'l persego.",
+      "regione": "Veneto",
+      "traduzione": "All'amico pela il fico, al nemico la pesca.",
+      "spiegazione": "Al fico conviene togliere la buccia, alla pesca no: agli amici si dà il meglio.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

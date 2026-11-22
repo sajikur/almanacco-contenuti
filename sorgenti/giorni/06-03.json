@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "giorno": "06-03",
+  "santo": {
+    "nome": "San Carlo Lwanga e compagni",
+    "nota": "Carlo Lwanga era il capo dei paggi alla corte del re del Buganda. Nel 1886 lui e ventun giovani compagni, che si erano fatti cattolici, furono uccisi per non aver rinnegato la fede. Sono i martiri dell'Uganda.",
+    "altri": [
+      "Santa Clotilde",
+      "San Kevin di Glendalough",
+      "Santa Oliva di Anagni"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "06-03-1257",
+      "anno": 1257,
+      "titolo": "Il Liber Paradisus",
+      "testo": "Il comune di Bologna libera tutti i servi della gleba del suo territorio, pagando i loro padroni: i nomi dei 5855 liberati sono scritti nel Liber Paradisus.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Liber Paradisus",
+      "tono": "storico",
+      "indizio": "Domani: Bologna libera migliaia di servi della gleba."
+    },
+    {
+      "id": "06-03-1928",
+      "anno": 1928,
+      "titolo": "L'SOS della Tenda rossa",
+      "testo": "Un radioamatore russo, Nikolaj Šmidt, capta in un villaggio della Russia il debole SOS dei naufraghi del dirigibile Italia di Umberto Nobile, dispersi sul pack: comincia il soccorso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Tenda rossa",
+      "tono": "storico",
+      "indizio": "Domani: un radioamatore russo capta un SOS dal Polo Nord."
+    },
+    {
+      "id": "06-03-1844",
+      "anno": 1844,
+      "titolo": "Gli ultimi due pinguini del nord",
+      "testo": "Sull'isolotto di Eldey, in Islanda, tre pescatori uccidono una coppia di alche impenni e rompono il loro uovo: erano gli ultimi esemplari di un uccello che non volava.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Alca impenne",
+      "tono": "storico",
+      "indizio": "Domani: su uno scoglio d'Islanda sparisce per sempre un uccello."
+    },
+    {
+      "id": "06-03-1948",
+      "anno": 1948,
+      "titolo": "Il telescopio di Monte Palomar",
+      "testo": "In California si inaugura il telescopio Hale di Monte Palomar, con lo specchio di cinque metri: per trent'anni il più grande del mondo.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Telescopio Hale",
+      "tono": "leggero",
+      "indizio": "Domani: in California si inaugura il telescopio più grande del mondo."
+    },
+    {
+      "id": "06-03-1950",
+      "anno": 1950,
+      "titolo": "Il primo ottomila",
+      "testo": "Una spedizione francese guidata da Maurice Herzog arriva in cima all'Annapurna: è la prima montagna di oltre ottomila metri mai scalata.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Annapurna",
+      "tono": "leggero",
+      "indizio": "Domani: per la prima volta un uomo sale su una vetta di ottomila metri."
+    },
+    {
+      "id": "06-03-1965",
+      "anno": 1965,
+      "titolo": "Una passeggiata americana",
+      "testo": "Dalla Gemini 4 Edward White è il primo astronauta americano a uscire nello spazio: per rientrare deve quasi essere trascinato, tanto si diverte.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Gemini 4",
+      "tono": "leggero",
+      "indizio": "Domani: un astronauta americano esce a passeggiare nello spazio."
+    },
+    {
+      "id": "06-03-1956",
+      "anno": 1956,
+      "titolo": "Addio alla terza classe",
+      "testo": "Le ferrovie europee aboliscono la terza classe: restano la prima e la seconda.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Classi di viaggio",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-03-1935",
+      "anno": 1935,
+      "titolo": "Il nastro azzurro della Normandie",
+      "testo": "Il transatlantico francese Normandie vince il Nastro azzurro, attraversando l'Atlantico in quattro giorni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Normandie (transatlantico)",
+      "tono": "leggero",
+      "indizio": "Domani: un transatlantico francese attraversa l'oceano in quattro giorni."
+    },
+    {
+      "id": "06-03-1800",
+      "anno": 1800,
+      "titolo": "Il presidente in taverna",
+      "testo": "John Adams è il primo presidente a stabilirsi a Washington: la Casa Bianca non è pronta e lui alloggia in una taverna.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "John Adams",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-03-1969",
+      "anno": 1969,
+      "titolo": "L'ultimo Star Trek",
+      "testo": "Negli Stati Uniti va in onda l'ultimo episodio della prima serie di Star Trek.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 2,
+      "wiki": "Star Trek (serie televisiva)",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-03-1998",
+      "anno": 1998,
+      "titolo": "Eschede",
+      "testo": "In Germania un treno ad alta velocità deraglia a Eschede.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incidente ferroviario di Eschede",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Raoul Dufy",
+      "anno": 1877,
+      "chi": "pittore francese",
+      "wiki": "Raoul Dufy"
+    },
+    {
+      "nome": "Josephine Baker",
+      "anno": 1906,
+      "chi": "ballerina e cantante",
+      "wiki": "Josephine Baker"
+    },
+    {
+      "nome": "Tony Curtis",
+      "anno": 1925,
+      "chi": "attore",
+      "wiki": "Tony Curtis"
+    },
+    {
+      "nome": "Allen Ginsberg",
+      "anno": 1926,
+      "chi": "poeta della beat generation",
+      "wiki": "Allen Ginsberg"
+    },
+    {
+      "nome": "Rafael Nadal",
+      "anno": 1986,
+      "chi": "tennista",
+      "wiki": "Rafael Nadal"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il paradiso dei servi",
+      "testo": "Il Liber Paradisus si apre con le parole «Paradisum voluptatis», il paradiso delle delizie: i bolognesi spiegavano che Dio aveva creato gli uomini liberi. È conservato nell'Archivio di Stato di Bologna."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il primo pinguino",
+      "testo": "Il primo uccello chiamato pinguino era proprio l'alca impenne dei mari del Nord. Quando gli esploratori trovarono nel Sud uccelli simili, gli diedero lo stesso nome."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La tenda rossa",
+      "testo": "I naufraghi dell'Italia dipinsero di rosso la loro tenda con l'anilina dei segnalatori, per farsi vedere dagli aerei sul ghiaccio. Il loro SOS fu ascoltato nove giorni dopo il disastro."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Paradisum voluptatis plantavit Dominus Deus a principio.",
+      "autore": "Liber Paradisus",
+      "fonte": "Bologna, 1257"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi trova un amico trova un tesoro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Méi al vén féss che l'âcua cèra.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Meglio il vino torbido che l'acqua chiara.",
+      "spiegazione": "Scherzoso: un vino anche mediocre è sempre meglio dell'acqua.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    },
+    {
+      "testo": "Sìmina quandu voi, c' a giugnu meti.",
+      "regione": "Calabria",
+      "traduzione": "Semina quando vuoi, che a giugno mieti.",
+      "spiegazione": "Qualunque sia il momento della semina, la mietitura arriva a giugno: alla fine i conti si fanno tutti insieme.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

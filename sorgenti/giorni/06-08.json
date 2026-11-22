@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "giorno": "06-08",
+  "santo": {
+    "nome": "San Medardo",
+    "nota": "Vescovo di Noyon, in Francia, nel VI secolo. Secondo la leggenda, da bambino un'aquila aprì le ali sopra di lui per ripararlo dalla pioggia: per questo è il santo del tempo atmosferico, e si dice che se piove nel suo giorno pioverà per quaranta giorni.",
+    "altri": [
+      "San Guglielmo di York",
+      "San Fortunato di Fano",
+      "Beato Nicola da Gesturi"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "06-08-1959",
+      "anno": 1959,
+      "titolo": "La posta con il missile",
+      "testo": "Dal sommergibile americano Barbero viene lanciato un missile Regulus con a bordo tremila lettere: atterra in Florida ventidue minuti dopo. È la prima e ultima posta via missile.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Posta via missile",
+      "tono": "leggero",
+      "indizio": "Domani: un sommergibile spedisce tremila lettere con un missile."
+    },
+    {
+      "id": "06-08-1859",
+      "anno": 1859,
+      "titolo": "Napoleone III e il re a Milano",
+      "testo": "Dopo la vittoria di Magenta l'imperatore Napoleone III e Vittorio Emanuele II entrano a Milano tra la folla in festa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Seconda guerra d'indipendenza italiana",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore e un re entrano in trionfo a Milano."
+    },
+    {
+      "id": "06-08-1937",
+      "anno": 1937,
+      "titolo": "Carmina Burana",
+      "testo": "A Francoforte si esegue per la prima volta la cantata Carmina Burana di Carl Orff, sui canti medievali di studenti e monaci vagabondi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Carmina Burana (Orff)",
+      "tono": "leggero",
+      "indizio": "Domani: debutta una cantata con il coro più potente del Novecento."
+    },
+    {
+      "id": "06-08-1984",
+      "anno": 1984,
+      "titolo": "Ghostbusters",
+      "testo": "Esce negli Stati Uniti Ghostbusters, la commedia dei quattro acchiappafantasmi di New York.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Ghostbusters - Acchiappafantasmi",
+      "tono": "leggero",
+      "indizio": "Domani: arrivano al cinema quattro scienziati che danno la caccia ai fantasmi."
+    },
+    {
+      "id": "06-08-2004",
+      "anno": 2004,
+      "titolo": "Venere davanti al Sole",
+      "testo": "Venere passa davanti al Sole: non succedeva dal 1882 e nessuno vivo l'aveva mai visto.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Transito di Venere",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-08-1987",
+      "anno": 1987,
+      "titolo": "Telefono Azzurro",
+      "testo": "A Bologna nasce Telefono Azzurro, il numero per i bambini in difficoltà.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Telefono Azzurro",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un numero di telefono per i bambini in difficoltà."
+    },
+    {
+      "id": "06-08-1995",
+      "anno": 1995,
+      "titolo": "Nasce PHP",
+      "testo": "Il programmatore Rasmus Lerdorf annuncia PHP, il linguaggio con cui verranno costruiti moltissimi siti web.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "PHP",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un linguaggio con cui si costruiranno moltissimi siti web."
+    },
+    {
+      "id": "06-08-1509",
+      "anno": 1509,
+      "titolo": "Pisa si arrende",
+      "testo": "Dopo anni di assedio Pisa si arrende a Firenze.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assedio di Pisa (1499-1509)",
+      "tono": "storico"
+    },
+    {
+      "id": "06-08-1783",
+      "anno": 1783,
+      "titolo": "Il vulcano Laki",
+      "testo": "In Islanda comincia l'eruzione del Laki: le sue nubi oscureranno il cielo d'Europa per mesi.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Laki",
+      "tono": "storico",
+      "indizio": "Domani: in Islanda si risveglia un vulcano che oscurerà il cielo d'Europa."
+    },
+    {
+      "id": "06-08-793",
+      "anno": 793,
+      "titolo": "I vichinghi a Lindisfarne",
+      "testo": "I vichinghi assaltano il monastero di Lindisfarne, in Inghilterra: è il loro primo raid documentato.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incursione su Lindisfarne",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giovanni Domenico Cassini",
+      "anno": 1625,
+      "chi": "astronomo ligure",
+      "wiki": "Giovanni Domenico Cassini"
+    },
+    {
+      "nome": "Tomaso Albinoni",
+      "anno": 1671,
+      "chi": "compositore veneziano",
+      "wiki": "Tomaso Albinoni"
+    },
+    {
+      "nome": "Robert Schumann",
+      "anno": 1810,
+      "chi": "compositore tedesco",
+      "wiki": "Robert Schumann"
+    },
+    {
+      "nome": "Frank Lloyd Wright",
+      "anno": 1867,
+      "chi": "architetto",
+      "wiki": "Frank Lloyd Wright"
+    },
+    {
+      "nome": "Francis Crick",
+      "anno": 1916,
+      "chi": "biologo del DNA",
+      "wiki": "Francis Crick"
+    },
+    {
+      "nome": "Tim Berners-Lee",
+      "anno": 1955,
+      "chi": "inventore del Web",
+      "wiki": "Tim Berners-Lee"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La posta del futuro",
+      "testo": "Il direttore delle poste americane, assistendo al lancio, disse che prima che l'uomo arrivasse sulla Luna le lettere sarebbero viaggiate con i missili tra New York e l'Australia. Costava troppo: non si fece più."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "La divisione di Cassini",
+      "testo": "Giovanni Domenico Cassini, nato oggi a Perinaldo, in Liguria, scoprì quattro lune di Saturno e lo spazio scuro tra i suoi anelli, che si chiama divisione di Cassini. Da lui prende il nome la sonda che ha esplorato Saturno."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Quaranta giorni di pioggia",
+      "testo": "Il proverbio di san Medardo, nato in Francia, dice che se piove l'8 giugno pioverà per quaranta giorni. Ha un fondo di verità: a inizio giugno in Europa il tempo tende a restare simile per alcune settimane."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "O Fortuna, come la luna, sempre mutevole.",
+      "autore": "Carmina Burana",
+      "fonte": "XIII secolo"
+    },
+    {
+      "testo": "Lo spazio è il respiro dell'arte.",
+      "autore": "attribuita a Frank Lloyd Wright",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Se piove per San Medardo, piove quaranta giorni più tardo.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "La speranza xe verde.",
+      "regione": "Veneto",
+      "traduzione": "La speranza è verde.",
+      "spiegazione": "Come le foglie di primavera, la speranza rinasce sempre.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Chi semina buon grano, ha poi buon pane; chi semina il lupino, non ha né pan né vino.",
+      "regione": "Toscana",
+      "traduzione": "Chi semina buon grano avrà buon pane; chi semina lupini non avrà né pane né vino.",
+      "spiegazione": "Si raccoglie quello che si semina: chi investe bene ottiene risultati.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

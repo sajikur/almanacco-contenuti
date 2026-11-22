@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "giorno": "06-23",
+  "santo": {
+    "nome": "San Giuseppe Cafasso",
+    "nota": "Sacerdote di Castelnuovo d'Asti, nell'Ottocento guidò a Torino il convitto dove si formavano i giovani preti, tra cui don Bosco. Visitava i carcerati e accompagnava i condannati a morte fino al patibolo: lo chiamavano il prete della forca.",
+    "altri": [
+      "Sant'Agrippina di Mineo",
+      "San Lanfranco di Pavia",
+      "Sant'Eteldreda"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Notte di San Giovanni",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata olimpica",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-23-1894",
+      "anno": 1894,
+      "titolo": "Nasce il Comitato olimpico",
+      "testo": "Alla Sorbona di Parigi, su proposta del barone Pierre de Coubertin, nasce il Comitato olimpico internazionale: le prime Olimpiadi moderne si faranno ad Atene due anni dopo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Comitato Olimpico Internazionale",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi un barone fa rinascere le Olimpiadi."
+    },
+    {
+      "id": "06-23-1868",
+      "anno": 1868,
+      "titolo": "La macchina per scrivere",
+      "testo": "Christopher Latham Sholes ottiene il brevetto della macchina per scrivere: sarà lui a inventare la tastiera QWERTY.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Christopher Latham Sholes",
+      "tono": "leggero",
+      "indizio": "Domani: viene brevettata la macchina per scrivere."
+    },
+    {
+      "id": "06-23-1991",
+      "anno": 1991,
+      "titolo": "Arriva Sonic",
+      "testo": "Esce Sonic the Hedgehog, il videogioco del porcospino blu velocissimo, la risposta della Sega a Super Mario.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Sonic the Hedgehog (videogioco 1991)",
+      "tono": "leggero",
+      "indizio": "Domani: arriva nei videogiochi un porcospino blu velocissimo."
+    },
+    {
+      "id": "06-23-1996",
+      "anno": 1996,
+      "titolo": "Il Nintendo 64",
+      "testo": "In Giappone esce il Nintendo 64, con Super Mario 64: Mario corre per la prima volta in tre dimensioni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Nintendo 64",
+      "tono": "leggero",
+      "indizio": "Domani: Super Mario corre per la prima volta in tre dimensioni."
+    },
+    {
+      "id": "06-23-1905",
+      "anno": 1905,
+      "titolo": "Il Flyer III",
+      "testo": "Vola per la prima volta il Flyer III dei fratelli Wright, il primo aereo davvero pilotabile.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Wright Flyer III",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-23-1887",
+      "anno": 1887,
+      "titolo": "Il parco di Banff",
+      "testo": "Nelle Montagne Rocciose nasce il parco di Banff, il primo parco nazionale del Canada.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Parco nazionale di Banff",
+      "tono": "leggero",
+      "indizio": "Domani: nelle Montagne Rocciose nasce il primo parco nazionale del Canada."
+    },
+    {
+      "id": "06-23-1858",
+      "anno": 1858,
+      "titolo": "Il caso Mortara",
+      "testo": "A Bologna i gendarmi del papa portano via alla sua famiglia ebrea il piccolo Edgardo Mortara, battezzato di nascosto da una domestica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Caso Mortara",
+      "tono": "storico"
+    },
+    {
+      "id": "06-23-2016",
+      "anno": 2016,
+      "titolo": "Il referendum sulla Brexit",
+      "testo": "Gli elettori britannici votano per uscire dall'Unione europea.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Referendum sulla permanenza del Regno Unito nell'Unione europea",
+      "tono": "storico"
+    },
+    {
+      "id": "06-23-1607",
+      "anno": 1607,
+      "titolo": "La Madonna di Ardesio",
+      "testo": "Ad Ardesio, in Val Seriana, durante un temporale due bambine dicono di vedere la Madonna: nasce un santuario.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 2,
+      "wiki": "Ardesio",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-23-1565",
+      "anno": 1565,
+      "titolo": "Il forte Sant'Elmo",
+      "testo": "A Malta i turchi conquistano il forte Sant'Elmo, ma l'assedio dell'isola fallirà.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Grande assedio di Malta",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giambattista Vico",
+      "anno": 1668,
+      "chi": "filosofo napoletano",
+      "wiki": "Giambattista Vico"
+    },
+    {
+      "nome": "Giuseppina di Beauharnais",
+      "anno": 1763,
+      "chi": "moglie di Napoleone",
+      "wiki": "Giuseppina di Beauharnais"
+    },
+    {
+      "nome": "Alan Turing",
+      "anno": 1912,
+      "chi": "matematico, padre dell'informatica",
+      "wiki": "Alan Turing"
+    },
+    {
+      "nome": "Wilma Rudolph",
+      "anno": 1940,
+      "chi": "velocista",
+      "wiki": "Wilma Rudolph"
+    },
+    {
+      "nome": "Zinédine Zidane",
+      "anno": 1972,
+      "chi": "calciatore",
+      "wiki": "Zinédine Zidane"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Le noci di San Giovanni",
+      "testo": "Secondo la tradizione emiliana le noci per il nocino vanno raccolte nella notte di San Giovanni, ancora verdi e bagnate dalla rugiada, che quella notte avrebbe poteri speciali. Si lasciano poi in infusione fino all'autunno."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Perché QWERTY",
+      "testo": "Le prime macchine di Sholes si inceppavano se si battevano di seguito lettere vicine. La tastiera QWERTY allontanava le coppie di lettere più frequenti: la usiamo ancora sui telefoni, dove nulla può incepparsi."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il test di Turing",
+      "testo": "Alan Turing, nato oggi a Londra, propose nel 1950 un gioco per capire se una macchina pensa: se una persona che chatta con lei non riesce a distinguerla da un essere umano, la macchina ha superato la prova."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Verum ipsum factum.",
+      "autore": "Giambattista Vico",
+      "fonte": "De antiquissima Italorum sapientia"
+    },
+    {
+      "testo": "L'importante non è vincere, ma partecipare.",
+      "autore": "attribuita a Pierre de Coubertin",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "La notte porta consiglio.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Meglio sulo, che male accompagnato.",
+      "regione": "Campania",
+      "traduzione": "Meglio solo che male accompagnato.",
+      "spiegazione": "Meglio restare da soli che stare con persone che portano guai.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Chini ha fuocu allu cori mangia nivi, chi teni gelusia rùsica fafi.",
+      "regione": "Calabria",
+      "traduzione": "Chi ha il fuoco nel cuore mangia neve, chi è geloso rosicchia fave.",
+      "spiegazione": "Chi è innamorato cerca sollievo come può; il geloso si consuma rodendosi.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

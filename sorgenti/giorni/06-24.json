@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "giorno": "06-24",
+  "santo": {
+    "nome": "San Giovanni Battista",
+    "nota": "Figlio di Zaccaria ed Elisabetta, cugino di Gesù, visse nel deserto vestito di pelle di cammello e battezzava nel Giordano. È l'unico santo di cui si festeggia la nascita oltre alla Madonna. È il patrono di Firenze, Genova e Torino, che oggi fanno festa con fuochi e falò.",
+    "altri": [
+      "San Simplicio di Autun",
+      "San Rombaldo",
+      "Beato Ivano"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "San Giovanni a Firenze, Genova e Torino",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-24-1910",
+      "anno": 1910,
+      "titolo": "Nasce l'Alfa Romeo",
+      "testo": "A Milano nasce l'A.L.F.A., Anonima Lombarda Fabbrica Automobili: qualche anno dopo l'ingegnere napoletano Nicola Romeo ne prenderà il controllo e le darà il suo nome.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Alfa Romeo",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano nasce una fabbrica di automobili con il biscione nello stemma."
+    },
+    {
+      "id": "06-24-1947",
+      "anno": 1947,
+      "titolo": "I dischi volanti",
+      "testo": "Volando sopra lo stato di Washington, l'aviatore Kenneth Arnold vede nove oggetti luminosi velocissimi che saltano come piattini sull'acqua. I giornali li chiamano dischi volanti.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Avvistamento di Kenneth Arnold",
+      "tono": "leggero",
+      "indizio": "Domani: un aviatore vede nove oggetti luminosi e nasce l'espressione disco volante."
+    },
+    {
+      "id": "06-24-1859",
+      "anno": 1859,
+      "titolo": "Solferino e San Martino",
+      "testo": "Nelle colline a sud del lago di Garda francesi e piemontesi battono gli austriaci in una delle più grandi battaglie del secolo. Lo svizzero Henry Dunant vede i feriti abbandonati e penserà alla Croce Rossa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Solferino e San Martino",
+      "tono": "storico",
+      "indizio": "Domani: a sud del Garda si combatte una battaglia che farà nascere la Croce Rossa."
+    },
+    {
+      "id": "06-24-1965",
+      "anno": 1965,
+      "titolo": "I Beatles a Milano",
+      "testo": "Al velodromo Vigorelli di Milano i Beatles suonano per la prima volta in Italia. Nel pomeriggio lo stadio è mezzo vuoto: i biglietti costano troppo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Beatles in Italia",
+      "tono": "leggero",
+      "indizio": "Domani: i Beatles suonano per la prima volta in Italia."
+    },
+    {
+      "id": "06-24-2010",
+      "anno": 2010,
+      "titolo": "La partita infinita",
+      "testo": "A Wimbledon finisce dopo tre giorni la partita di tennis più lunga della storia: John Isner batte Nicolas Mahut dopo undici ore e cinque minuti. Il quinto set finisce settanta a sessantotto.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Isner contro Mahut",
+      "tono": "leggero",
+      "indizio": "Domani: a Wimbledon finisce una partita durata tre giorni."
+    },
+    {
+      "id": "06-24-1497",
+      "anno": 1497,
+      "titolo": "Caboto in America",
+      "testo": "Il navigatore veneziano Giovanni Caboto, al servizio dell'Inghilterra, sbarca sulle coste del Nord America, probabilmente a Terranova.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Giovanni Caboto",
+      "tono": "storico",
+      "indizio": "Domani: un navigatore veneziano sbarca in Nord America."
+    },
+    {
+      "id": "06-24-1901",
+      "anno": 1901,
+      "titolo": "La prima mostra di Picasso",
+      "testo": "A Parigi il mercante Ambroise Vollard espone i quadri di un diciannovenne spagnolo: Pablo Picasso.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Pablo Picasso",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-24-1916",
+      "anno": 1916,
+      "titolo": "Il contratto da un milione",
+      "testo": "Mary Pickford, la fidanzatina d'America, è la prima attrice a firmare un contratto da un milione di dollari.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Mary Pickford",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-24-1948",
+      "anno": 1948,
+      "titolo": "Il blocco di Berlino",
+      "testo": "I sovietici chiudono strade e ferrovie per Berlino Ovest: gli alleati la riforniranno per un anno con gli aerei.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Blocco di Berlino",
+      "tono": "storico"
+    },
+    {
+      "id": "06-24-1950",
+      "anno": 1950,
+      "titolo": "Santa Maria Goretti",
+      "testo": "Pio XII proclama santa Maria Goretti in piazza San Pietro.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Maria Goretti",
+      "tono": "storico"
+    },
+    {
+      "id": "06-24-1985",
+      "anno": 1985,
+      "titolo": "Cossiga presidente",
+      "testo": "Francesco Cossiga viene eletto presidente della Repubblica al primo scrutinio.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Francesco Cossiga",
+      "tono": "storico",
+      "indizio": "Domani: viene eletto un presidente della Repubblica al primo scrutinio."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Ambrose Bierce",
+      "anno": 1842,
+      "chi": "scrittore del Dizionario del diavolo",
+      "wiki": "Ambrose Bierce"
+    },
+    {
+      "nome": "Jack Dempsey",
+      "anno": 1895,
+      "chi": "pugile",
+      "wiki": "Jack Dempsey"
+    },
+    {
+      "nome": "Juan Manuel Fangio",
+      "anno": 1911,
+      "chi": "pilota, cinque volte campione del mondo",
+      "wiki": "Juan Manuel Fangio"
+    },
+    {
+      "nome": "Jeff Beck",
+      "anno": 1944,
+      "chi": "chitarrista",
+      "wiki": "Jeff Beck"
+    },
+    {
+      "nome": "Lionel Messi",
+      "anno": 1987,
+      "chi": "calciatore",
+      "wiki": "Lionel Messi"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il calcio storico",
+      "testo": "A Firenze il 24 giugno si gioca in piazza Santa Croce la finale del calcio storico, un misto di calcio, rugby e lotta in costume del Cinquecento. Il premio era una vitella bianca; la sera si accendono i fuochi."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La notte delle streghe",
+      "testo": "Nella notte tra il 23 e il 24 giugno, secondo la tradizione, si raccolgono le erbe di San Giovanni e si lascia fuori una bacinella d'acqua con fiori e foglie: la mattina ci si lava il viso con l'acqua di San Giovanni."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Le note di Guido d'Arezzo",
+      "testo": "Le note musicali ut, re, mi, fa, sol, la vengono dalle prime sillabe di un inno medievale a san Giovanni Battista. Guido d'Arezzo le usò per insegnare a cantare; più tardi ut diventò do."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ut queant laxis resonare fibris.",
+      "autore": "Inno a san Giovanni",
+      "fonte": "Paolo Diacono"
+    },
+    {
+      "testo": "Pazienza: una forma minore di disperazione travestita da virtù.",
+      "autore": "Ambrose Bierce",
+      "fonte": "Dizionario del diavolo"
+    },
+    {
+      "testo": "Chi ben comincia è a metà dell'opera.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "S'el pioeuv per San Giovann el succ el fà pocch dann.",
+      "regione": "Lombardia",
+      "traduzione": "Se piove per San Giovanni la siccità fa poco danno.",
+      "spiegazione": "Una pioggia a fine giugno basta a salvare i raccolti dall'estate secca.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Tuttu lu gran sirenu di lu mari 'na vampidda d'amuri 'un pò astutari.",
+      "regione": "Sicilia",
+      "traduzione": "Tutta l'umidità del mare non può spegnere una fiammella d'amore.",
+      "spiegazione": "L'amore vero non si spegne, qualunque cosa gli si opponga.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    }
+  ],
+  "prima_pagina": null
+}

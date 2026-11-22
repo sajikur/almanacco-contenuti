@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "giorno": "06-16",
+  "santo": {
+    "nome": "Santi Quirico e Giulitta",
+    "nota": "Giulitta, vedova di Iconio, fuggì a Tarso con il figlio Quirico, di tre anni, durante la persecuzione di Diocleziano. Il bambino fu ucciso davanti al giudice e la madre martirizzata subito dopo. Molti paesi italiani portano il nome di San Quirico.",
+    "altri": [
+      "San Ceccardo di Luni",
+      "San Benno di Meißen",
+      "Santa Lutgarda"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Bloomsday a Dublino",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-16-1884",
+      "anno": 1884,
+      "titolo": "Le prime montagne russe",
+      "testo": "A Coney Island, vicino a New York, apre la Switchback Railway di LaMarcus Thompson: un vagoncino scende per gravità lungo un binario ondulato. Costa cinque centesimi ed è un successo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Montagne russe",
+      "tono": "leggero",
+      "indizio": "Domani: a Coney Island si inaugurano le prime montagne russe d'America."
+    },
+    {
+      "id": "06-16-1963",
+      "anno": 1963,
+      "titolo": "La prima donna nello spazio",
+      "testo": "A bordo della Vostok 6 parte Valentina Tereškova, ex operaia tessile e paracadutista: è la prima donna nello spazio. Farà quarantotto giri della Terra.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Valentina Tereškova",
+      "tono": "storico",
+      "indizio": "Domani: parte la prima donna nello spazio."
+    },
+    {
+      "id": "06-16-1904",
+      "anno": 1904,
+      "titolo": "Il giorno dell'Ulisse",
+      "testo": "A Dublino Leopold Bloom passa la giornata raccontata da James Joyce nell'Ulisse: ogni anno i suoi lettori la festeggiano come Bloomsday.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Bloomsday",
+      "tono": "leggero",
+      "indizio": "Domani: a Dublino passa la giornata più famosa della letteratura."
+    },
+    {
+      "id": "06-16-1903",
+      "anno": 1903,
+      "titolo": "Nasce la Ford",
+      "testo": "A Detroit Henry Ford e undici soci fondano la Ford Motor Company.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ford Motor Company",
+      "tono": "leggero",
+      "indizio": "Domani: Henry Ford fonda la sua casa automobilistica."
+    },
+    {
+      "id": "06-16-1961",
+      "anno": 1961,
+      "titolo": "Il salto di Nureyev",
+      "testo": "All'aeroporto di Parigi il ballerino sovietico Rudolf Nureyev sfugge agli agenti del KGB e chiede asilo alla Francia: è il primo artista a lasciare così l'URSS.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Rudolf Nureyev",
+      "tono": "storico",
+      "indizio": "Domani: un ballerino sovietico sfugge ai suoi accompagnatori a Parigi."
+    },
+    {
+      "id": "06-16-1978",
+      "anno": 1978,
+      "titolo": "Grease",
+      "testo": "Esce negli Stati Uniti Grease, con John Travolta e Olivia Newton-John.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Grease (film)",
+      "tono": "leggero",
+      "indizio": "Domani: arriva al cinema la storia di Danny e Sandy."
+    },
+    {
+      "id": "06-16-2002",
+      "anno": 2002,
+      "titolo": "San Pio da Pietrelcina",
+      "testo": "In piazza San Pietro Giovanni Paolo II proclama santo Padre Pio, davanti a trecentomila fedeli.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Pio da Pietrelcina",
+      "tono": "storico",
+      "indizio": "Domani: Padre Pio viene proclamato santo."
+    },
+    {
+      "id": "06-16-1846",
+      "anno": 1846,
+      "titolo": "Pio IX eletto papa",
+      "testo": "Viene eletto papa Giovanni Maria Mastai Ferretti, Pio IX: il suo sarà il pontificato più lungo della storia dopo quello di Pietro.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Pio IX",
+      "tono": "storico",
+      "indizio": "Domani: viene eletto il papa del pontificato più lungo."
+    },
+    {
+      "id": "06-16-1972",
+      "anno": 1972,
+      "titolo": "Ziggy Stardust",
+      "testo": "David Bowie pubblica l'album di Ziggy Stardust, la rockstar venuta dallo spazio.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-16-1918",
+      "anno": 1918,
+      "titolo": "Il Col Moschin",
+      "testo": "Sul monte Grappa gli arditi del maggiore Giovanni Messe riconquistano il Col Moschin.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia del solstizio",
+      "tono": "storico"
+    },
+    {
+      "id": "06-16-1944",
+      "anno": 1944,
+      "titolo": "Gli operai di Genova",
+      "testo": "Più di mille operai genovesi vengono deportati in Germania.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Deportazione degli operai genovesi",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Stan Laurel",
+      "anno": 1890,
+      "chi": "attore, lo Stanlio di Stanlio e Ollio",
+      "wiki": "Stan Laurel"
+    },
+    {
+      "nome": "Barbara McClintock",
+      "anno": 1902,
+      "chi": "genetista, premio Nobel",
+      "wiki": "Barbara McClintock"
+    },
+    {
+      "nome": "Katharine Graham",
+      "anno": 1917,
+      "chi": "editrice del Washington Post",
+      "wiki": "Katharine Graham"
+    },
+    {
+      "nome": "Joyce Carol Oates",
+      "anno": 1938,
+      "chi": "scrittrice",
+      "wiki": "Joyce Carol Oates"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il primo appuntamento",
+      "testo": "Joyce scelse il 16 giugno 1904 perché era il giorno del suo primo appuntamento con Nora Barnacle, la cameriera di Galway che diventò sua moglie. Oggi a Dublino ci si veste da inizio Novecento e si rifà il percorso di Bloom."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Il gabbiano",
+      "testo": "Il nome in codice di Tereškova era Čajka, gabbiano. Per anni rimase l'unica donna ad aver volato da sola nello spazio: la seconda donna, Svetlana Savickaja, partì solo nel 1982."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "San Benno e le chiavi",
+      "testo": "Si racconta che il vescovo Benno, cacciato da Meißen, gettò nel fiume le chiavi della cattedrale. Al ritorno le ritrovò nella pancia di un pesce. È il patrono di Monaco di Baviera."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Sono il Gabbiano. Tutto bene.",
+      "autore": "Valentina Tereškova",
+      "fonte": "1963"
+    },
+    {
+      "testo": "Sì, ho detto sì, lo voglio, sì.",
+      "autore": "James Joyce",
+      "fonte": "Ulisse, ultime parole"
+    },
+    {
+      "testo": "Il mattino ha l'oro in bocca.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Lu ciucce ca porta cientevinte porta cientetrenta.",
+      "regione": "Basilicata",
+      "traduzione": "L'asino che porta centoventi porta anche centotrenta.",
+      "spiegazione": "A chi lavora tanto si finisce per dare sempre più carico.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Cuant che e ciape fûc la cjase, no bisugne scjaldâsi.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Quando la casa prende fuoco, non bisogna scaldarsi.",
+      "spiegazione": "Gioco di parole: nelle emergenze non bisogna agitarsi, ma mantenere la calma.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

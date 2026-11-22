@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "giorno": "06-14",
+  "santo": {
+    "nome": "Sant'Eliseo profeta",
+    "nota": "Contadino che arava con dodici paia di buoi, fu scelto dal profeta Elia come suo discepolo e ne raccolse il mantello quando Elia salì al cielo su un carro di fuoco. La Bibbia gli attribuisce molti prodigi, come l'olio che non finiva mai nell'orcio di una vedova.",
+    "altri": [
+      "San Metodio I di Costantinopoli",
+      "San Proto di Aquileia",
+      "Beato Mario Ciceri"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale del donatore di sangue",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa della bandiera negli Stati Uniti",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-14-1800",
+      "anno": 1800,
+      "titolo": "La battaglia di Marengo",
+      "testo": "Nella pianura vicino ad Alessandria Napoleone, che nel pomeriggio sembrava sconfitto, batte gli austriaci grazie all'arrivo delle truppe di Desaix. L'Italia del nord torna ai francesi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Marengo",
+      "tono": "storico",
+      "indizio": "Domani: vicino ad Alessandria una battaglia persa a mezzogiorno si vince la sera."
+    },
+    {
+      "id": "06-14-1822",
+      "anno": 1822,
+      "titolo": "La macchina delle differenze",
+      "testo": "Charles Babbage presenta alla Società astronomica di Londra l'idea di una macchina che calcola e stampa da sola le tavole matematiche, senza gli errori dei calcolatori umani.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Macchina differenziale",
+      "tono": "leggero",
+      "indizio": "Domani: un matematico propone una macchina che fa i calcoli da sola."
+    },
+    {
+      "id": "06-14-1777",
+      "anno": 1777,
+      "titolo": "Stelle e strisce",
+      "testo": "Il Congresso americano adotta la bandiera con tredici strisce rosse e bianche e tredici stelle su fondo blu.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Bandiera degli Stati Uniti d'America",
+      "tono": "storico",
+      "indizio": "Domani: l'America sceglie una bandiera a stelle e strisce."
+    },
+    {
+      "id": "06-14-1951",
+      "anno": 1951,
+      "titolo": "Il primo computer in vendita",
+      "testo": "L'UNIVAC I, il primo computer commerciale americano, entra in servizio all'Ufficio del censimento degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "UNIVAC I",
+      "tono": "leggero",
+      "indizio": "Domani: il primo computer commerciale americano comincia a lavorare."
+    },
+    {
+      "id": "06-14-1965",
+      "anno": 1965,
+      "titolo": "Yesterday",
+      "testo": "Negli studi di Abbey Road Paul McCartney registra Yesterday da solo con la chitarra, accompagnato da un quartetto d'archi: nessun altro Beatle suona nel brano.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Yesterday (Beatles)",
+      "tono": "leggero",
+      "indizio": "Domani: un Beatle registra da solo una delle canzoni più famose di sempre."
+    },
+    {
+      "id": "06-14-1985",
+      "anno": 1985,
+      "titolo": "Gli accordi di Schengen",
+      "testo": "Su un battello sulla Mosella, vicino al paesino lussemburghese di Schengen, cinque paesi firmano l'accordo per abolire i controlli alle frontiere.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Accordo di Schengen",
+      "tono": "storico",
+      "indizio": "Domani: su un battello cinque paesi decidono di togliere le dogane."
+    },
+    {
+      "id": "06-14-1834",
+      "anno": 1834,
+      "titolo": "La carta vetrata",
+      "testo": "L'americano Isaac Fischer brevetta la carta vetrata.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Carta vetrata",
+      "tono": "leggero",
+      "indizio": "Domani: viene brevettata una carta che serve a levigare."
+    },
+    {
+      "id": "06-14-1959",
+      "anno": 1959,
+      "titolo": "La monorotaia di Disneyland",
+      "testo": "A Disneyland apre la prima monorotaia per passeggeri dell'emisfero occidentale.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Disneyland Monorail",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-14-1970",
+      "anno": 1970,
+      "titolo": "Italia-Messico 4-1",
+      "testo": "Ai mondiali del Messico l'Italia batte i padroni di casa quattro a uno nei quarti di finale, con una doppietta di Gigi Riva.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Campionato mondiale di calcio 1970",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-14-1971",
+      "anno": 1971,
+      "titolo": "Il primo Hard Rock Cafe",
+      "testo": "Due giovani americani aprono a Londra il primo Hard Rock Cafe.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Hard Rock Cafe",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-14-1923",
+      "anno": 1923,
+      "titolo": "Il presidente alla radio",
+      "testo": "Warren Harding è il primo presidente americano a parlare alla radio.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 2,
+      "wiki": "Warren G. Harding",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Charles-Augustin de Coulomb",
+      "anno": 1736,
+      "chi": "fisico francese",
+      "wiki": "Charles-Augustin de Coulomb"
+    },
+    {
+      "nome": "Harriet Beecher Stowe",
+      "anno": 1811,
+      "chi": "autrice della Capanna dello zio Tom",
+      "wiki": "Harriet Beecher Stowe"
+    },
+    {
+      "nome": "Alois Alzheimer",
+      "anno": 1864,
+      "chi": "medico tedesco",
+      "wiki": "Alois Alzheimer"
+    },
+    {
+      "nome": "Karl Landsteiner",
+      "anno": 1868,
+      "chi": "scopritore dei gruppi sanguigni",
+      "wiki": "Karl Landsteiner"
+    },
+    {
+      "nome": "Che Guevara",
+      "anno": 1928,
+      "chi": "rivoluzionario",
+      "wiki": "Che Guevara"
+    },
+    {
+      "nome": "Steffi Graf",
+      "anno": 1969,
+      "chi": "tennista",
+      "wiki": "Steffi Graf"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il pollo alla Marengo",
+      "testo": "Si racconta che la sera della battaglia il cuoco di Napoleone, senza provviste, preparò un pollo con quello che trovò nei dintorni: pomodori, uova, gamberi di fiume. Napoleone lo trovò così buono da volerlo dopo ogni battaglia."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il compleanno dei donatori",
+      "testo": "La giornata del donatore di sangue si celebra il 14 giugno perché è il compleanno di Karl Landsteiner, il medico austriaco che nel 1901 scoprì i gruppi sanguigni A, B e 0. Ebbe il premio Nobel nel 1930."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Uova strapazzate",
+      "testo": "Prima di trovare le parole, McCartney cantava la melodia di Yesterday con un testo provvisorio sulle uova strapazzate. Era convinto di averla sentita da qualcun altro, tanto gli sembrava già nota."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Chi canta prega due volte.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il sangue non è acqua.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi dona, riceve.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Addezz' mezza bellezz'.",
+      "regione": "Abruzzo",
+      "traduzione": "L'acconciatura è mezza bellezza.",
+      "spiegazione": "Curarsi e vestirsi bene fa metà del lavoro: anche l'aspetto conta.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    },
+    {
+      "testo": "Dassa stari lu cani chi dormi.",
+      "regione": "Calabria",
+      "traduzione": "Lascia stare il cane che dorme.",
+      "spiegazione": "Non andare a cercare guai dove tutto è tranquillo.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

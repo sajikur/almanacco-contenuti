@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "giorno": "06-07",
+  "santo": {
+    "nome": "Sant'Antonio Maria Gianelli",
+    "nota": "Sacerdote ligure di Cerreta, vicino a Chiavari, nell'Ottocento fondò le Figlie di Maria Santissima dell'Orto e diventò vescovo di Bobbio. Si dedicò ai poveri e all'istruzione delle ragazze.",
+    "altri": [
+      "San Roberto di Newminster",
+      "San Coloman",
+      "Beata Anna di San Bartolomeo"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale della sicurezza alimentare",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "06-07-1494",
+      "anno": 1494,
+      "titolo": "Il trattato di Tordesillas",
+      "testo": "Spagna e Portogallo si dividono il mondo ancora da scoprire con una linea da polo a polo, a ovest delle isole di Capo Verde: per questo in Brasile si parla portoghese.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Tordesillas",
+      "tono": "storico",
+      "indizio": "Domani: due regni si dividono il mondo con una riga sulla carta."
+    },
+    {
+      "id": "06-07-1929",
+      "anno": 1929,
+      "titolo": "Nasce lo Stato della Città del Vaticano",
+      "testo": "Entrano in vigore i Patti lateranensi: nasce lo Stato della Città del Vaticano, il più piccolo del mondo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Città del Vaticano",
+      "tono": "storico",
+      "indizio": "Domani: nasce lo stato più piccolo del mondo."
+    },
+    {
+      "id": "06-07-1927",
+      "anno": 1927,
+      "titolo": "Nasce la Roma",
+      "testo": "Dalla fusione di tre squadre della capitale nasce l'Associazione Sportiva Roma.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Associazione Sportiva Roma",
+      "tono": "leggero",
+      "indizio": "Domani: nasce una squadra di calcio con la lupa sullo stemma."
+    },
+    {
+      "id": "06-07-1993",
+      "anno": 1993,
+      "titolo": "Il simbolo impronunciabile",
+      "testo": "Il giorno del suo trentacinquesimo compleanno il cantante Prince cambia il suo nome in un simbolo grafico, senza pronuncia: i giornali lo chiameranno l'artista prima noto come Prince.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Prince (cantante)",
+      "tono": "leggero",
+      "indizio": "Domani: un cantante cambia il suo nome in un simbolo che non si può pronunciare."
+    },
+    {
+      "id": "06-07-1874",
+      "anno": 1874,
+      "titolo": "Il Politeama di Palermo",
+      "testo": "A Palermo si inaugura il teatro Politeama, con I Capuleti e i Montecchi di Bellini.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Teatro Politeama (Palermo)",
+      "tono": "leggero"
+    },
+    {
+      "id": "06-07-1926",
+      "anno": 1926,
+      "titolo": "Gaudí sotto il tram",
+      "testo": "A Barcellona l'architetto Antoni Gaudí viene investito da un tram. Vestito poveramente, viene scambiato per un mendicante e soccorso in ritardo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Antoni Gaudí",
+      "tono": "storico"
+    },
+    {
+      "id": "06-07-1938",
+      "anno": 1938,
+      "titolo": "Il Douglas DC-4",
+      "testo": "Vola per la prima volta il Douglas DC-4, uno dei primi grandi aerei di linea a quattro motori.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Douglas DC-4",
+      "tono": "leggero",
+      "indizio": "Domani: vola un grande aereo di linea a quattro motori."
+    },
+    {
+      "id": "06-07-1654",
+      "anno": 1654,
+      "titolo": "Luigi XIV incoronato",
+      "testo": "A Reims viene incoronato il quindicenne Luigi XIV.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Luigi XIV di Francia",
+      "tono": "storico"
+    },
+    {
+      "id": "06-07-1984",
+      "anno": 1984,
+      "titolo": "Berlinguer a Padova",
+      "testo": "Durante un comizio a Padova Enrico Berlinguer viene colto da un malore: morirà quattro giorni dopo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Enrico Berlinguer",
+      "tono": "storico",
+      "indizio": "Domani: un leader politico si sente male durante un comizio a Padova."
+    },
+    {
+      "id": "06-07-1945",
+      "anno": 1945,
+      "titolo": "Il re torna a Oslo",
+      "testo": "Re Haakon VII rientra in Norvegia dopo cinque anni di esilio a Londra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Haakon VII di Norvegia",
+      "tono": "storico"
+    },
+    {
+      "id": "06-07-1099",
+      "anno": 1099,
+      "titolo": "L'assedio di Gerusalemme",
+      "testo": "I crociati cominciano l'assedio di Gerusalemme.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Assedio di Gerusalemme (1099)",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Beau Brummell",
+      "anno": 1778,
+      "chi": "dandy inglese",
+      "wiki": "Beau Brummell"
+    },
+    {
+      "nome": "Paul Gauguin",
+      "anno": 1848,
+      "chi": "pittore francese",
+      "wiki": "Paul Gauguin"
+    },
+    {
+      "nome": "Dean Martin",
+      "anno": 1917,
+      "chi": "cantante e attore",
+      "wiki": "Dean Martin"
+    },
+    {
+      "nome": "Tom Jones",
+      "anno": 1940,
+      "chi": "cantante gallese",
+      "wiki": "Tom Jones"
+    },
+    {
+      "nome": "Liam Neeson",
+      "anno": 1952,
+      "chi": "attore",
+      "wiki": "Liam Neeson"
+    },
+    {
+      "nome": "Prince",
+      "anno": 1958,
+      "chi": "cantante e musicista",
+      "wiki": "Prince"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Meno di mezzo chilometro quadrato",
+      "testo": "La Città del Vaticano misura 0,44 chilometri quadrati: sta circa otto volte dentro il Central Park di New York. Ha un suo francobollo, una sua radio, una sua stazione ferroviaria e un esercito di guardie svizzere."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il mendicante della Sagrada Família",
+      "testo": "Gaudí, ormai anziano, si vestiva in modo così trasandato che dopo l'incidente nessun taxi volle portarlo all'ospedale. Morì tre giorni dopo. È sepolto nella cripta della Sagrada Família, ancora in costruzione."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il re dell'eleganza",
+      "testo": "Beau Brummell, nato oggi, inventò l'eleganza maschile moderna: abito scuro, camicia bianca, cravatta annodata con cura. Si diceva che passasse ore a vestirsi e che lucidasse gli stivali con lo champagne."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "L'arte è plagio o rivoluzione.",
+      "autore": "attribuita a Paul Gauguin",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi si contenta gode.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Tutte le strade portano a Roma.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Aggiuttâ i tô e i atru se ti pô.",
+      "regione": "Liguria",
+      "traduzione": "Aiuta i tuoi, e gli altri se puoi.",
+      "spiegazione": "Prima la famiglia, poi, se resta qualcosa, gli altri: saggezza pratica ligure.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    },
+    {
+      "testo": "Bon vino fa bbon sangue.",
+      "regione": "Lazio",
+      "traduzione": "Il buon vino fa buon sangue.",
+      "spiegazione": "Un bicchiere di vino buono mette allegria e fa bene alla salute.",
+      "fonte": "Wikiquote, Proverbi romani"
+    }
+  ],
+  "prima_pagina": null
+}
