@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "giorno": "05-08",
+  "santo": {
+    "nome": "San Vittore il Moro",
+    "nota": "Soldato africano della Mauritania al servizio di Roma, fu martirizzato a Milano nel 303. È uno dei santi più antichi venerati in città: a lui è dedicata la basilica di San Vittore al Corpo.",
+    "altri": [
+      "Sant'Amato Ronconi",
+      "San Bonifacio IV papa",
+      "Beata Giuliana di Norwich"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale della Croce Rossa",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Supplica alla Madonna di Pompei",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Giorno della vittoria in Europa",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-08-1886",
+      "anno": 1886,
+      "titolo": "Nasce la Coca-Cola",
+      "testo": "Ad Atlanta il farmacista John Pemberton vende per la prima volta la Coca-Cola, come bevanda tonica, nella farmacia Jacobs: cinque centesimi a bicchiere.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Coca-Cola",
+      "tono": "leggero",
+      "indizio": "Domani: in una farmacia di Atlanta si vende il primo bicchiere di una bibita scura."
+    },
+    {
+      "id": "05-08-1898",
+      "anno": 1898,
+      "titolo": "Il primo campionato di calcio",
+      "testo": "A Torino, in una sola giornata, si gioca il primo campionato italiano di calcio, tra quattro squadre: vince il Genoa.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Campionato italiano di calcio 1898",
+      "tono": "leggero",
+      "indizio": "Domani: a Torino si gioca in un solo giorno il primo campionato di calcio."
+    },
+    {
+      "id": "05-08-1978",
+      "anno": 1978,
+      "titolo": "L'Everest senza ossigeno",
+      "testo": "Reinhold Messner e Peter Habeler arrivano in cima all'Everest senza bombole d'ossigeno: i medici dicevano che era impossibile.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Reinhold Messner",
+      "tono": "leggero",
+      "indizio": "Domani: due alpinisti salgono sull'Everest respirando solo l'aria della montagna."
+    },
+    {
+      "id": "05-08-1980",
+      "anno": 1980,
+      "titolo": "Sconfitto il vaiolo",
+      "testo": "L'Assemblea mondiale della sanità dichiara che il vaiolo è stato eliminato dalla Terra: è la prima malattia umana sconfitta dalla medicina.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Vaiolo",
+      "tono": "leggero",
+      "indizio": "Domani: il mondo annuncia di aver sconfitto per sempre una malattia."
+    },
+    {
+      "id": "05-08-1945",
+      "anno": 1945,
+      "titolo": "La vittoria in Europa",
+      "testo": "A Berlino la Germania firma la resa definitiva: in tutta Europa si festeggia la fine della guerra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Giorno della vittoria in Europa",
+      "tono": "storico",
+      "indizio": "Domani: l'Europa festeggia la fine della guerra."
+    },
+    {
+      "id": "05-08-1970",
+      "anno": 1970,
+      "titolo": "Let It Be",
+      "testo": "Esce Let It Be, l'ultimo album pubblicato dei Beatles, un mese dopo il loro scioglimento.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Let It Be (album)",
+      "tono": "leggero",
+      "indizio": "Domani: esce l'ultimo album dei Beatles."
+    },
+    {
+      "id": "05-08-1904",
+      "anno": 1904,
+      "titolo": "Il museo dello zucchero",
+      "testo": "A Berlino apre il primo museo del mondo dedicato allo zucchero.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Zuckermuseum",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-08-1927",
+      "anno": 1927,
+      "titolo": "L'Uccello bianco",
+      "testo": "I francesi Nungesser e Coli partono da Parigi per il primo volo senza scalo verso New York con l'aereo L'Oiseau Blanc: scompaiono nell'Atlantico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "L'Oiseau Blanc",
+      "tono": "storico",
+      "indizio": "Domani: due aviatori francesi partono per New York e spariscono nell'oceano."
+    },
+    {
+      "id": "05-08-1541",
+      "anno": 1541,
+      "titolo": "De Soto vede il Mississippi",
+      "testo": "L'esploratore spagnolo Hernando de Soto arriva sulle rive del Mississippi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Hernando de Soto",
+      "tono": "storico",
+      "indizio": "Domani: un esploratore spagnolo arriva sulle rive di un fiume immenso."
+    },
+    {
+      "id": "05-08-1948",
+      "anno": 1948,
+      "titolo": "Il primo Parlamento",
+      "testo": "Si riuniscono per la prima volta la Camera e il Senato della Repubblica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "I legislatura della Repubblica Italiana",
+      "tono": "storico"
+    },
+    {
+      "id": "05-08-1969",
+      "anno": 1969,
+      "titolo": "Easy Rider a Cannes",
+      "testo": "Al festival di Cannes Easy Rider di Dennis Hopper vince il premio per la migliore opera prima.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Easy Rider",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-08-1794",
+      "anno": 1794,
+      "titolo": "Lavoisier ghigliottinato",
+      "testo": "A Parigi viene ghigliottinato Antoine Lavoisier, il padre della chimica moderna.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 2,
+      "wiki": "Antoine-Laurent de Lavoisier",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Henry Dunant",
+      "anno": 1828,
+      "chi": "fondatore della Croce Rossa",
+      "wiki": "Henry Dunant"
+    },
+    {
+      "nome": "Harry Truman",
+      "anno": 1884,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "Harry Truman"
+    },
+    {
+      "nome": "Roberto Rossellini",
+      "anno": 1906,
+      "chi": "regista",
+      "wiki": "Roberto Rossellini"
+    },
+    {
+      "nome": "David Attenborough",
+      "anno": 1926,
+      "chi": "naturalista e divulgatore",
+      "wiki": "David Attenborough"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Tutti fratelli",
+      "testo": "Henry Dunant, nato oggi a Ginevra, vide nel 1859 il campo di battaglia di Solferino pieno di feriti abbandonati. Le donne di Castiglione delle Stiviere li curavano tutti, di qualunque esercito, ripetendo «tutti fratelli». Da lì nacque l'idea della Croce Rossa."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Nove bicchieri al giorno",
+      "testo": "Nel suo primo anno la Coca-Cola si vendeva in media a nove bicchieri al giorno. Il nome lo inventò il contabile di Pemberton, Frank Robinson, che scrisse anche il famoso logo in corsivo."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Tutti i quattordici",
+      "testo": "Messner fu poi il primo a salire tutte le quattordici montagne del mondo più alte di ottomila metri, sempre senza ossigeno: finì nel 1986."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tutti fratelli.",
+      "autore": "Le donne di Castiglione",
+      "fonte": "Solferino, 1859"
+    },
+    {
+      "testo": "La Repubblica non ha bisogno di scienziati.",
+      "autore": "attribuita al giudice di Lavoisier",
+      "fonte": "leggenda"
+    },
+    {
+      "testo": "Chi va al mulino s'infarina.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ndò sput' lu pópil' s' fac' na funtàn' ca nun assécch' mai'.",
+      "regione": "Basilicata",
+      "traduzione": "Dove sputa il popolo nasce una fontana che non si secca mai.",
+      "spiegazione": "Quando un popolo intero si mette insieme può fare cose grandiose.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Primma de fà on amis mangia insemma on carr de ris.",
+      "regione": "Lombardia",
+      "traduzione": "Prima di farti un amico mangiaci insieme un carro di riso.",
+      "spiegazione": "L'amicizia vera si conosce solo con il tempo e le esperienze condivise.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    }
+  ],
+  "prima_pagina": null
+}

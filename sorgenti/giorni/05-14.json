@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "giorno": "05-14",
+  "santo": {
+    "nome": "San Mattia",
+    "nota": "Il discepolo scelto dagli apostoli, tirando a sorte, per prendere il posto di Giuda Iscariota. Secondo la tradizione predicò in Giudea e in Etiopia. Le sue reliquie sono venerate a Treviri e a Padova.",
+    "altri": [
+      "Santa Maria Domenica Mazzarello",
+      "San Costanzo di Capri",
+      "San Michele Garicoïts"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-14-1796",
+      "anno": 1796,
+      "titolo": "Il primo vaccino",
+      "testo": "Il medico inglese Edward Jenner graffia il braccio di un bambino di otto anni, James Phipps, con il pus del vaiolo delle mucche preso dalla mano di una mungitrice: è la prima vaccinazione.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Edward Jenner",
+      "tono": "leggero",
+      "indizio": "Domani: un medico di campagna inglese fa la prima vaccinazione."
+    },
+    {
+      "id": "05-14-1804",
+      "anno": 1804,
+      "titolo": "Lewis e Clark",
+      "testo": "Da Camp Dubois, vicino a St. Louis, parte la spedizione di Lewis e Clark per esplorare l'Ovest americano fino all'oceano Pacifico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Spedizione di Lewis e Clark",
+      "tono": "storico",
+      "indizio": "Domani: parte una spedizione per attraversare l'America fino al Pacifico."
+    },
+    {
+      "id": "05-14-1900",
+      "anno": 1900,
+      "titolo": "Le Olimpiadi delle donne",
+      "testo": "Si aprono a Parigi i Giochi della II Olimpiade, insieme all'Esposizione universale: per la prima volta gareggiano anche le donne.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Giochi della II Olimpiade",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi si aprono le prime Olimpiadi con le donne."
+    },
+    {
+      "id": "05-14-1931",
+      "anno": 1931,
+      "titolo": "Lo schiaffo a Toscanini",
+      "testo": "A Bologna un gruppo di fascisti schiaffeggia Arturo Toscanini, che si era rifiutato di dirigere l'inno Giovinezza prima di un concerto. Poco dopo lascerà l'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Arturo Toscanini",
+      "tono": "storico",
+      "indizio": "Domani: un grande direttore d'orchestra viene aggredito per non aver suonato un inno."
+    },
+    {
+      "id": "05-14-1973",
+      "anno": 1973,
+      "titolo": "Lo Skylab",
+      "testo": "Gli Stati Uniti mettono in orbita lo Skylab, la loro prima stazione spaziale, lanciata con l'ultimo razzo Saturn V.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Skylab",
+      "tono": "leggero",
+      "indizio": "Domani: l'America lancia la sua prima stazione spaziale."
+    },
+    {
+      "id": "05-14-1706",
+      "anno": 1706,
+      "titolo": "L'assedio di Torino",
+      "testo": "I francesi cominciano l'assedio di Torino: durerà quattro mesi, fino alla vittoria sabauda di settembre.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assedio di Torino (1706)",
+      "tono": "storico"
+    },
+    {
+      "id": "05-14-1509",
+      "anno": 1509,
+      "titolo": "Agnadello",
+      "testo": "Ad Agnadello, vicino a Cremona, i francesi sconfiggono duramente l'esercito di Venezia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Agnadello",
+      "tono": "storico"
+    },
+    {
+      "id": "05-14-1787",
+      "anno": 1787,
+      "titolo": "La Convenzione di Filadelfia",
+      "testo": "A Filadelfia cominciano ad arrivare i delegati che scriveranno la Costituzione degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Convenzione di Filadelfia",
+      "tono": "storico",
+      "indizio": "Domani: a Filadelfia arrivano i padri della Costituzione americana."
+    },
+    {
+      "id": "05-14-1832",
+      "anno": 1832,
+      "titolo": "Le Ebridi",
+      "testo": "A Londra Felix Mendelssohn dirige per la prima volta l'ouverture Le Ebridi, ispirata a una grotta scozzese.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Le Ebridi (Mendelssohn)",
+      "tono": "leggero",
+      "indizio": "Domani: Mendelssohn dirige un'ouverture ispirata a una grotta scozzese."
+    },
+    {
+      "id": "05-14-1926",
+      "anno": 1926,
+      "titolo": "Il Norge in Alaska",
+      "testo": "Dopo il volo sopra il Polo, il dirigibile Norge di Umberto Nobile atterra a Teller, in Alaska: ha attraversato l'Artico.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Norge (dirigibile)",
+      "tono": "storico"
+    },
+    {
+      "id": "05-14-1948",
+      "anno": 1948,
+      "titolo": "Nasce Israele",
+      "testo": "A Tel Aviv David Ben Gurion proclama la nascita dello Stato d'Israele.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dichiarazione d'indipendenza israeliana",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Gabriel Fahrenheit",
+      "anno": 1686,
+      "chi": "inventore del termometro a mercurio",
+      "wiki": "Gabriel Fahrenheit"
+    },
+    {
+      "nome": "Thomas Gainsborough",
+      "anno": 1727,
+      "chi": "pittore inglese",
+      "wiki": "Thomas Gainsborough"
+    },
+    {
+      "nome": "Robert Owen",
+      "anno": 1771,
+      "chi": "riformatore sociale",
+      "wiki": "Robert Owen"
+    },
+    {
+      "nome": "George Lucas",
+      "anno": 1944,
+      "chi": "regista di Guerre stellari",
+      "wiki": "George Lucas"
+    },
+    {
+      "nome": "Mark Zuckerberg",
+      "anno": 1984,
+      "chi": "fondatore di Facebook",
+      "wiki": "Mark Zuckerberg"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "La parola vaccino",
+      "testo": "Vaccino viene dal latino vacca: Jenner aveva notato che le mungitrici che prendevano il vaiolo delle mucche, una malattia leggera, non si ammalavano di quello umano."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Lo zero di Fahrenheit",
+      "testo": "Fahrenheit, nato oggi a Danzica, mise lo zero della sua scala alla temperatura di una miscela di ghiaccio, acqua e sale, la più fredda che sapesse ottenere. Gli americani la usano ancora."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il ritorno alla Scala",
+      "testo": "Dopo lo schiaffo di Bologna a Toscanini tolsero il passaporto. Lasciò l'Italia e tornò a dirigere alla Scala solo nel 1946, per la riapertura del teatro ricostruito."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Prevenire è meglio che curare.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il sapere non occupa spazio.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Meglio tardi che mai.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Mangé e bèive a fà piasì, a l'è paghé ca fa pianze.",
+      "regione": "Piemonte",
+      "traduzione": "Mangiare e bere fa piacere, è pagare che fa piangere.",
+      "spiegazione": "I piaceri sono belli finché non arriva il conto.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    },
+    {
+      "testo": "Amice puverielle, casecavalle perdute.",
+      "regione": "Campania",
+      "traduzione": "Amici poveri, caciocavalli persi.",
+      "spiegazione": "Chi presta a chi non ha niente sa già che non rivedrà il suo.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

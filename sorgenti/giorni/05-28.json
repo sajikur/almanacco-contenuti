@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "giorno": "05-28",
+  "santo": {
+    "nome": "San Germano di Parigi",
+    "nota": "Abate e poi vescovo di Parigi nel VI secolo, famoso per la sua generosità con i poveri e i prigionieri. È sepolto nell'abbazia che porta il suo nome, Saint-Germain-des-Prés.",
+    "altri": [
+      "San Guglielmo di Gellone",
+      "Santi Emilio, Felice, Priamo e Feliciano",
+      "Beato Luigi Biraghi"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale del gioco",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata mondiale dell'hamburger",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-28--585",
+      "anno": -585,
+      "titolo": "L'eclissi di Talete",
+      "testo": "Durante una battaglia tra Lidi e Medi il Sole si oscura in pieno giorno. Spaventati, i due eserciti smettono di combattere e fanno la pace. Secondo Erodoto l'eclissi l'aveva prevista il filosofo Talete.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Eclissi di Talete",
+      "tono": "leggero",
+      "indizio": "Domani: un'eclissi ferma una battaglia, e un filosofo l'aveva prevista."
+    },
+    {
+      "id": "05-28-1987",
+      "anno": 1987,
+      "titolo": "Atterraggio sulla Piazza Rossa",
+      "testo": "Il tedesco Mathias Rust, diciannove anni, vola da Helsinki a Mosca con un piccolo Cessna senza essere fermato e atterra vicino alla Piazza Rossa, sotto il Cremlino.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Mathias Rust",
+      "tono": "leggero",
+      "indizio": "Domani: un ragazzo con un piccolo aereo atterra sotto le mura del Cremlino."
+    },
+    {
+      "id": "05-28-1606",
+      "anno": 1606,
+      "titolo": "Caravaggio in fuga",
+      "testo": "A Roma, durante una rissa in un campo da pallacorda, Caravaggio ferisce a morte Ranuccio Tomassoni. Condannato a morte, il pittore fugge e non tornerà più a Roma.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Caravaggio",
+      "tono": "storico",
+      "indizio": "Domani: un grande pittore uccide un uomo e fugge da Roma."
+    },
+    {
+      "id": "05-28-1934",
+      "anno": 1934,
+      "titolo": "Le gemelle Dionne",
+      "testo": "In una fattoria dell'Ontario nascono cinque gemelle identiche, le Dionne: sono le prime quintuplette a sopravvivere.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Quintuplette Dionne",
+      "tono": "leggero",
+      "indizio": "Domani: in Canada nascono cinque gemelle."
+    },
+    {
+      "id": "05-28-1936",
+      "anno": 1936,
+      "titolo": "La macchina di Turing",
+      "testo": "Il giovane matematico Alan Turing consegna l'articolo in cui descrive una macchina immaginaria capace di fare ogni calcolo: è l'idea del computer.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Macchina di Turing",
+      "tono": "leggero",
+      "indizio": "Domani: un matematico inglese immagina la macchina che farà tutti i calcoli."
+    },
+    {
+      "id": "05-28-1955",
+      "anno": 1955,
+      "titolo": "La Traviata di Callas e Visconti",
+      "testo": "Alla Scala Maria Callas canta La traviata con la regia di Luchino Visconti: resterà una delle serate più famose del teatro.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Maria Callas",
+      "tono": "leggero",
+      "indizio": "Domani: alla Scala Maria Callas e Visconti portano in scena la Traviata."
+    },
+    {
+      "id": "05-28-1961",
+      "anno": 1961,
+      "titolo": "Nasce Amnesty",
+      "testo": "Sul giornale Observer l'avvocato inglese Peter Benenson pubblica l'articolo I prigionieri dimenticati: è l'inizio di Amnesty International.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Amnesty International",
+      "tono": "storico",
+      "indizio": "Domani: un articolo su due studenti incarcerati fa nascere un movimento mondiale."
+    },
+    {
+      "id": "05-28-1999",
+      "anno": 1999,
+      "titolo": "Il Cenacolo restaurato",
+      "testo": "A Milano riapre l'Ultima Cena di Leonardo, dopo ventidue anni di restauro.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Ultima Cena (Leonardo)",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano riappare l'Ultima Cena di Leonardo dopo un lunghissimo restauro."
+    },
+    {
+      "id": "05-28-2003",
+      "anno": 2003,
+      "titolo": "La finale tutta italiana",
+      "testo": "All'Old Trafford di Manchester il Milan batte la Juventus ai rigori in finale di Champions League.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "UEFA Champions League 2002-2003",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-28-2013",
+      "anno": 2013,
+      "titolo": "Parmitano nello spazio",
+      "testo": "L'astronauta siciliano Luca Parmitano parte per la Stazione spaziale internazionale.",
+      "ambito": "italia",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Luca Parmitano",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-28-1892",
+      "anno": 1892,
+      "titolo": "Il Sierra Club",
+      "testo": "A San Francisco il naturalista John Muir fonda il Sierra Club, per proteggere le montagne della California.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Sierra Club",
+      "tono": "leggero",
+      "indizio": "Domani: nasce il club che protegge le montagne americane."
+    },
+    {
+      "id": "05-28-1974",
+      "anno": 1974,
+      "titolo": "Piazza della Loggia",
+      "testo": "A Brescia una bomba esplode durante una manifestazione antifascista in piazza della Loggia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Strage di piazza della Loggia",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "William Pitt il Giovane",
+      "anno": 1759,
+      "chi": "primo ministro inglese a 24 anni",
+      "wiki": "William Pitt il Giovane"
+    },
+    {
+      "nome": "Jim Thorpe",
+      "anno": 1887,
+      "chi": "atleta olimpico",
+      "wiki": "Jim Thorpe"
+    },
+    {
+      "nome": "Ian Fleming",
+      "anno": 1908,
+      "chi": "creatore di James Bond",
+      "wiki": "Ian Fleming"
+    },
+    {
+      "nome": "Gladys Knight",
+      "anno": 1944,
+      "chi": "cantante soul",
+      "wiki": "Gladys Knight"
+    },
+    {
+      "nome": "Kylie Minogue",
+      "anno": 1968,
+      "chi": "cantante australiana",
+      "wiki": "Kylie Minogue"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il volo di Rust",
+      "testo": "Mathias Rust volò per cinque ore sopra l'Unione Sovietica, più volte avvistato dai radar. Il caso costò il posto al ministro della difesa sovietico e a centinaia di ufficiali."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il nome di James Bond",
+      "testo": "Ian Fleming, nato oggi, prese il nome del suo agente segreto da un ornitologo americano, James Bond, autore di una guida agli uccelli dei Caraibi: voleva un nome il più banale possibile."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "La prima eclissi prevista",
+      "testo": "L'eclissi di Talete è la più antica di cui si conosce la data esatta, grazie ai calcoli degli astronomi moderni: il 28 maggio del 585 avanti Cristo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Conosci te stesso.",
+      "autore": "attribuita a Talete",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Si vive solo due volte.",
+      "autore": "Ian Fleming",
+      "fonte": "titolo di un romanzo"
+    },
+    {
+      "testo": "Chi gioca col fuoco si brucia.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Biadu quie ischeddat in palas anzenas.",
+      "regione": "Sardegna",
+      "traduzione": "Beato chi impara a spese degli altri.",
+      "spiegazione": "Fortunato chi impara dagli errori altrui senza doverli fare lui stesso.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "Cavol riscaldato e garzon ritornato, non fu mai buono.",
+      "regione": "Toscana",
+      "traduzione": "Cavolo riscaldato e garzone tornato non sono mai buoni.",
+      "spiegazione": "Le cose che ritornano dopo essere andate via raramente sono come prima.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

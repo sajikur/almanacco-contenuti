@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "giorno": "05-23",
+  "santo": {
+    "nome": "San Giovanni Battista de' Rossi",
+    "nota": "Sacerdote ligure di Voltaggio, nel Settecento a Roma passò la vita tra i poveri, i malati, i carcerati e le ragazze di strada. Era chiamato il secondo Filippo Neri.",
+    "altri": [
+      "San Desiderio di Langres",
+      "Sant'Onorato di Subiaco",
+      "Santi Eutizio e Fiorenzo"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata della legalità",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Giornata mondiale delle tartarughe",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-23-1995",
+      "anno": 1995,
+      "titolo": "Nasce Java",
+      "testo": "La Sun Microsystems presenta Java, il linguaggio di programmazione che funziona su qualunque computer: verrà usato da miliardi di dispositivi, telefoni compresi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Java (linguaggio di programmazione)",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un linguaggio per computer che si chiama come un caffè."
+    },
+    {
+      "id": "05-23-1099",
+      "anno": 1099,
+      "titolo": "Il Duomo di Modena",
+      "testo": "A Modena comincia la costruzione del Duomo progettato dall'architetto Lanfranco, con le sculture di Wiligelmo: è uno dei capolavori del romanico.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Duomo di Modena",
+      "tono": "leggero",
+      "indizio": "Domani: a Modena si posa la prima pietra di un capolavoro romanico."
+    },
+    {
+      "id": "05-23-1618",
+      "anno": 1618,
+      "titolo": "La defenestrazione di Praga",
+      "testo": "A Praga i nobili protestanti gettano dalla finestra del castello due funzionari dell'imperatore: cadono su un mucchio di letame e si salvano. È l'inizio della guerra dei Trent'anni.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Seconda defenestrazione di Praga",
+      "tono": "storico",
+      "indizio": "Domani: dei nobili boemi buttano dalla finestra due funzionari imperiali."
+    },
+    {
+      "id": "05-23-1873",
+      "anno": 1873,
+      "titolo": "Le giubbe rosse",
+      "testo": "Il Canada istituisce la polizia a cavallo del Nord-Ovest: diventeranno le famose giubbe rosse.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Royal Canadian Mounted Police",
+      "tono": "storico",
+      "indizio": "Domani: nascono i poliziotti a cavallo con la giubba rossa."
+    },
+    {
+      "id": "05-23-1915",
+      "anno": 1915,
+      "titolo": "L'Italia in guerra",
+      "testo": "Il Regno d'Italia dichiara guerra all'Austria-Ungheria ed entra nella prima guerra mondiale.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Fronte italiano (1915-1918)",
+      "tono": "storico",
+      "indizio": "Domani: l'Italia entra nella Grande guerra."
+    },
+    {
+      "id": "05-23-2003",
+      "anno": 2003,
+      "titolo": "L'Everest in dodici ore",
+      "testo": "Lo sherpa Pemba Dorje sale dal campo base alla cima dell'Everest in dodici ore e quarantacinque minuti.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Pemba Dorje",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-23-1592",
+      "anno": 1592,
+      "titolo": "L'arresto di Giordano Bruno",
+      "testo": "A Venezia viene arrestato il filosofo Giordano Bruno, denunciato da un nobile che lo ospitava.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Giordano Bruno",
+      "tono": "storico",
+      "indizio": "Domani: a Venezia viene arrestato un filosofo scomodo."
+    },
+    {
+      "id": "05-23-1430",
+      "anno": 1430,
+      "titolo": "Giovanna d'Arco catturata",
+      "testo": "A Compiègne i borgognoni catturano Giovanna d'Arco e la vendono agli inglesi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Giovanna d'Arco",
+      "tono": "storico",
+      "indizio": "Domani: Giovanna d'Arco cade prigioniera."
+    },
+    {
+      "id": "05-23-1949",
+      "anno": 1949,
+      "titolo": "La Germania Ovest",
+      "testo": "Nasce la Repubblica Federale di Germania, con capitale Bonn.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Germania Ovest",
+      "tono": "storico"
+    },
+    {
+      "id": "05-23-1498",
+      "anno": 1498,
+      "titolo": "Il rogo di Savonarola",
+      "testo": "In piazza della Signoria, a Firenze, Girolamo Savonarola viene impiccato e bruciato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Girolamo Savonarola",
+      "tono": "storico"
+    },
+    {
+      "id": "05-23-1992",
+      "anno": 1992,
+      "titolo": "Capaci",
+      "testo": "Sull'autostrada vicino a Capaci un'esplosione della mafia uccide il giudice Giovanni Falcone, la moglie e tre uomini della scorta.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Strage di Capaci",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Carlo Linneo",
+      "anno": 1707,
+      "chi": "naturalista svedese",
+      "wiki": "Carlo Linneo"
+    },
+    {
+      "nome": "Franz Anton Mesmer",
+      "anno": 1734,
+      "chi": "medico del magnetismo animale",
+      "wiki": "Franz Anton Mesmer"
+    },
+    {
+      "nome": "Douglas Fairbanks",
+      "anno": 1883,
+      "chi": "attore del cinema muto",
+      "wiki": "Douglas Fairbanks"
+    },
+    {
+      "nome": "Joan Collins",
+      "anno": 1933,
+      "chi": "attrice",
+      "wiki": "Joan Collins"
+    },
+    {
+      "nome": "Anatolij Karpov",
+      "anno": 1951,
+      "chi": "campione del mondo di scacchi",
+      "wiki": "Anatolij Karpov"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il caffè di Java",
+      "testo": "Il linguaggio doveva chiamarsi Oak, quercia, come l'albero fuori dall'ufficio, ma il nome era già preso. Scelsero Java, un modo americano di chiamare il caffè, che viene dall'isola di Giava. Il logo è una tazzina fumante."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Mesmerizzare",
+      "testo": "Franz Mesmer, nato oggi, curava i malati con le calamite e con il «magnetismo animale», facendoli cadere in trance. Una commissione con Benjamin Franklin e Lavoisier lo smentì, ma in inglese mesmerize vuol dire ancora ipnotizzare, incantare."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Dio creò, Linneo ordinò",
+      "testo": "Linneo, nato oggi, era così sicuro del suo sistema di nomi per piante e animali che diceva: «Dio creò, Linneo ordinò». Diede il nome scientifico anche all'uomo: Homo sapiens."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Gli uomini passano, le idee restano.",
+      "autore": "Giovanni Falcone",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Deus creavit, Linnaeus disposuit.",
+      "autore": "Carlo Linneo",
+      "fonte": "motto"
+    },
+    {
+      "testo": "L'unione fa la forza.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Campa sumeri, finu chi maju veni!",
+      "regione": "Calabria",
+      "traduzione": "Campa, asino, finché arriva maggio!",
+      "spiegazione": "Si dice a chi promette cose lontane: intanto bisogna sopravvivere fino ad allora, come l'asino che aspetta l'erba di maggio.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "A sam cum in trii su una scrana e un c'al cocià.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Siamo come in tre su una sedia e uno che spinge.",
+      "spiegazione": "Si dice quando si sta stretti e scomodi, e c'è pure chi spinge.",
+      "fonte": "Wikiquote, Proverbi modenesi"
+    }
+  ],
+  "prima_pagina": null
+}

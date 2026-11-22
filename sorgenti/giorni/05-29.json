@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "giorno": "05-29",
+  "santo": {
+    "nome": "San Paolo VI",
+    "nota": "Giovanni Battista Montini, bresciano di Concesio, fu papa dal 1963 al 1978. Portò a termine il Concilio Vaticano II e fu il primo papa a viaggiare in aereo in tutti i continenti. È santo dal 2018.",
+    "altri": [
+      "Santa Bona di Pisa",
+      "Santi Sisinnio, Martirio e Alessandro",
+      "San Massimo di Verona"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Palio di Legnano",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-29-1176",
+      "anno": 1176,
+      "titolo": "La battaglia di Legnano",
+      "testo": "A Legnano i comuni della Lega lombarda, raccolti intorno al Carroccio, sconfiggono l'esercito dell'imperatore Federico Barbarossa: è la battaglia ricordata nell'inno di Mameli.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Legnano",
+      "tono": "storico",
+      "indizio": "Domani: i comuni lombardi difendono il Carroccio contro il Barbarossa."
+    },
+    {
+      "id": "05-29-1953",
+      "anno": 1953,
+      "titolo": "In cima all'Everest",
+      "testo": "Alle undici e mezza del mattino il neozelandese Edmund Hillary e lo sherpa Tenzing Norgay sono i primi uomini sulla cima dell'Everest.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Prima ascensione dell'Everest",
+      "tono": "leggero",
+      "indizio": "Domani: due uomini arrivano per la prima volta sul tetto del mondo."
+    },
+    {
+      "id": "05-29-1913",
+      "anno": 1913,
+      "titolo": "La sagra della primavera",
+      "testo": "Al Théâtre des Champs-Élysées di Parigi debutta La sagra della primavera di Stravinskij con i Balletti russi: il pubblico fischia, ride e litiga così forte che i ballerini non sentono l'orchestra.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "La sagra della primavera",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi un balletto fa scoppiare una rissa in teatro."
+    },
+    {
+      "id": "05-29-1919",
+      "anno": 1919,
+      "titolo": "Eddington e l'eclissi",
+      "testo": "Durante un'eclissi di Sole, sull'isola di Príncipe, Arthur Eddington fotografa le stelle vicine al Sole: la loro luce è deviata, come prevedeva Einstein.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Esperimento di Eddington",
+      "tono": "leggero",
+      "indizio": "Domani: un astronomo fotografa le stelle durante un'eclissi e dà ragione a Einstein."
+    },
+    {
+      "id": "05-29-1940",
+      "anno": 1940,
+      "titolo": "La prima maglia rosa di Coppi",
+      "testo": "Fausto Coppi, ventenne gregario di Bartali, vince la tappa Firenze-Modena del Giro e veste la prima maglia rosa: vincerà il Giro.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Fausto Coppi",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane gregario si prende la maglia rosa."
+    },
+    {
+      "id": "05-29-1886",
+      "anno": 1886,
+      "titolo": "La prima pubblicità della Coca-Cola",
+      "testo": "Sull'Atlanta Journal compare la prima pubblicità della Coca-Cola, delizioso e rinfrescante.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Coca-Cola",
+      "tono": "leggero",
+      "indizio": "Domani: compare la prima pubblicità della Coca-Cola."
+    },
+    {
+      "id": "05-29-1660",
+      "anno": 1660,
+      "titolo": "Il ritorno di Carlo II",
+      "testo": "Nel giorno del suo trentesimo compleanno Carlo II rientra a Londra: la monarchia torna in Inghilterra dopo Cromwell.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Restaurazione inglese",
+      "tono": "storico"
+    },
+    {
+      "id": "05-29-1977",
+      "anno": 1977,
+      "titolo": "Una donna a Indianapolis",
+      "testo": "Janet Guthrie è la prima donna a correre la 500 Miglia di Indianapolis.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Janet Guthrie",
+      "tono": "leggero",
+      "indizio": "Domani: una donna corre per la prima volta a Indianapolis."
+    },
+    {
+      "id": "05-29-1453",
+      "anno": 1453,
+      "titolo": "La caduta di Costantinopoli",
+      "testo": "Gli ottomani di Maometto II conquistano Costantinopoli: finisce l'Impero romano d'Oriente.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Caduta di Costantinopoli",
+      "tono": "storico"
+    },
+    {
+      "id": "05-29-1985",
+      "anno": 1985,
+      "titolo": "L'Heysel",
+      "testo": "A Bruxelles, prima della finale di Coppa dei Campioni Juventus-Liverpool, crolla un muro dello stadio Heysel.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Strage dell'Heysel",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Carlo II d'Inghilterra",
+      "anno": 1630,
+      "chi": "re della restaurazione",
+      "wiki": "Carlo II d'Inghilterra"
+    },
+    {
+      "nome": "Patrick Henry",
+      "anno": 1736,
+      "chi": "patriota americano",
+      "wiki": "Patrick Henry"
+    },
+    {
+      "nome": "Gilbert Keith Chesterton",
+      "anno": 1874,
+      "chi": "scrittore di padre Brown",
+      "wiki": "Gilbert Keith Chesterton"
+    },
+    {
+      "nome": "Bob Hope",
+      "anno": 1903,
+      "chi": "comico",
+      "wiki": "Bob Hope"
+    },
+    {
+      "nome": "John F. Kennedy",
+      "anno": 1917,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "John F. Kennedy"
+    },
+    {
+      "nome": "Peter Higgs",
+      "anno": 1929,
+      "chi": "fisico del bosone",
+      "wiki": "Peter Higgs"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il Carroccio",
+      "testo": "Il Carroccio era un grande carro con l'altare e le insegne del comune, trainato da buoi, intorno a cui si stringevano i soldati. Il guerriero con la spada alzata sullo stemma di Legnano è Alberto da Giussano, un eroe probabilmente leggendario."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "La notizia per l'incoronazione",
+      "testo": "La notizia della conquista dell'Everest arrivò a Londra la mattina del 2 giugno 1953, il giorno dell'incoronazione di Elisabetta II: i giornali la annunciarono come un regalo per la regina."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "I fischi della primavera",
+      "testo": "Alla prima della Sagra della primavera Stravinskij lasciò la sala furioso e il coreografo Nižinskij, in piedi su una sedia dietro le quinte, gridava i tempi ai ballerini. Un anno dopo, in concerto, il pubblico la applaudì in trionfo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Dall'Alpi a Sicilia, dovunque è Legnano.",
+      "autore": "Goffredo Mameli",
+      "fonte": "Il Canto degli Italiani"
+    },
+    {
+      "testo": "Il mondo non morirà per mancanza di meraviglie, ma per mancanza di meraviglia.",
+      "autore": "Gilbert Keith Chesterton",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Perché è lì.",
+      "autore": "George Mallory",
+      "fonte": "sull'Everest, 1923"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Mai fidass d'on scalin ròtt, de la coa del can e de chi va in gesa tucc i doman.",
+      "regione": "Lombardia",
+      "traduzione": "Mai fidarsi di uno scalino rotto, della coda di un cane e di chi va in chiesa tutte le mattine.",
+      "spiegazione": "Scherzosa diffidenza verso chi ostenta troppa devozione.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Chi non mette esca a ll'ammo, non piglia maje pesce.",
+      "regione": "Campania",
+      "traduzione": "Chi non mette l'esca all'amo non prende mai pesci.",
+      "spiegazione": "Senza investire qualcosa non si ottengono risultati.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

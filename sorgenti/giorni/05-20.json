@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "giorno": "05-20",
+  "santo": {
+    "nome": "San Bernardino da Siena",
+    "nota": "Frate francescano del Quattrocento, il più grande predicatore del suo tempo: parlava nelle piazze per ore. Faceva baciare una tavoletta con il monogramma IHS al posto delle carte e dei dadi che faceva bruciare. È il patrono dei pubblicitari.",
+    "altri": [
+      "Sant'Arcangelo Tadini",
+      "San Lucifero di Cagliari",
+      "San Teodoro di Pavia"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale delle api",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata mondiale della metrologia",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-20-1498",
+      "anno": 1498,
+      "titolo": "Vasco da Gama in India",
+      "testo": "Il navigatore portoghese Vasco da Gama arriva a Calicut, sulla costa dell'India, dopo aver doppiato l'Africa: è aperta la via del mare per le spezie.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Vasco da Gama",
+      "tono": "storico",
+      "indizio": "Domani: una flotta portoghese arriva in India girando intorno all'Africa."
+    },
+    {
+      "id": "05-20-1873",
+      "anno": 1873,
+      "titolo": "I jeans",
+      "testo": "Il commerciante Levi Strauss e il sarto Jacob Davis brevettano i pantaloni da lavoro di tela con i rivetti di rame sulle tasche: nascono i jeans.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Jeans",
+      "tono": "leggero",
+      "indizio": "Domani: un sarto e un commerciante brevettano i pantaloni con i rivetti."
+    },
+    {
+      "id": "05-20-1570",
+      "anno": 1570,
+      "titolo": "Il primo atlante",
+      "testo": "Ad Anversa Abraham Ortelius pubblica il Theatrum Orbis Terrarum: è il primo atlante moderno, con tutte le carte dello stesso formato.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Theatrum Orbis Terrarum",
+      "tono": "leggero",
+      "indizio": "Domani: esce il primo atlante del mondo."
+    },
+    {
+      "id": "05-20-1875",
+      "anno": 1875,
+      "titolo": "La Convenzione del metro",
+      "testo": "A Parigi diciassette paesi, tra cui l'Italia, firmano la Convenzione del metro: nasce l'ufficio internazionale dei pesi e delle misure.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Convenzione del metro",
+      "tono": "leggero",
+      "indizio": "Domani: diciassette paesi si accordano sulle misure del mondo."
+    },
+    {
+      "id": "05-20-1927",
+      "anno": 1927,
+      "titolo": "Lindbergh decolla",
+      "testo": "Alle 7,52 Charles Lindbergh decolla da New York con lo Spirit of St. Louis, carico di benzina, diretto a Parigi senza scalo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Spirit of St. Louis",
+      "tono": "storico",
+      "indizio": "Domani: un giovane pilota decolla da New York per Parigi da solo."
+    },
+    {
+      "id": "05-20-1954",
+      "anno": 1954,
+      "titolo": "Rock Around the Clock",
+      "testo": "Esce Rock Around the Clock di Bill Haley and His Comets: un anno dopo, grazie a un film, diventerà l'inno del rock and roll.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Rock Around the Clock",
+      "tono": "leggero",
+      "indizio": "Domani: esce una canzone che farà ballare il mondo intorno all'orologio."
+    },
+    {
+      "id": "05-20-1970",
+      "anno": 1970,
+      "titolo": "Lo Statuto dei lavoratori",
+      "testo": "Viene promulgato lo Statuto dei lavoratori, la legge che garantisce i diritti nelle fabbriche e negli uffici.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Statuto dei lavoratori",
+      "tono": "storico",
+      "indizio": "Domani: l'Italia scrive i diritti dei lavoratori in una legge."
+    },
+    {
+      "id": "05-20-2010",
+      "anno": 2010,
+      "titolo": "La cellula sintetica",
+      "testo": "Il genetista Craig Venter annuncia di aver creato un batterio con un DNA interamente costruito in laboratorio.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Mycoplasma laboratorium",
+      "tono": "leggero",
+      "indizio": "Domani: in laboratorio nasce una cellula con il DNA scritto al computer."
+    },
+    {
+      "id": "05-20-1497",
+      "anno": 1497,
+      "titolo": "Caboto parte da Bristol",
+      "testo": "Il navigatore veneziano Giovanni Caboto salpa da Bristol per conto del re d'Inghilterra: arriverà in Nord America.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Giovanni Caboto",
+      "tono": "storico"
+    },
+    {
+      "id": "05-20-1920",
+      "anno": 1920,
+      "titolo": "La radio regolare",
+      "testo": "A Montréal la stazione XWA comincia le prime trasmissioni radiofoniche regolari del Nord America.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "CINW",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-20-325",
+      "anno": 325,
+      "titolo": "Il concilio di Nicea",
+      "testo": "Si apre a Nicea il primo concilio di tutta la Chiesa, convocato da Costantino.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Primo concilio di Nicea",
+      "tono": "storico"
+    },
+    {
+      "id": "05-20-2006",
+      "anno": 2006,
+      "titolo": "La diga delle Tre Gole",
+      "testo": "In Cina si completa il muro della diga delle Tre Gole, la più grande centrale idroelettrica del mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Diga delle Tre Gole",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Anton Janša",
+      "anno": 1734,
+      "chi": "apicoltore sloveno",
+      "wiki": "Anton Janša"
+    },
+    {
+      "nome": "Honoré de Balzac",
+      "anno": 1799,
+      "chi": "scrittore francese",
+      "wiki": "Honoré de Balzac"
+    },
+    {
+      "nome": "John Stuart Mill",
+      "anno": 1806,
+      "chi": "filosofo inglese",
+      "wiki": "John Stuart Mill"
+    },
+    {
+      "nome": "James Stewart",
+      "anno": 1908,
+      "chi": "attore",
+      "wiki": "James Stewart"
+    },
+    {
+      "nome": "Cher",
+      "anno": 1946,
+      "chi": "cantante e attrice",
+      "wiki": "Cher"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Blu di Genova",
+      "testo": "La parola jeans viene da Gênes, il nome francese di Genova, dove si tingeva in blu una tela robusta per i marinai. Il denim invece viene da Nîmes, de Nîmes."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "La giornata delle api",
+      "testo": "La giornata mondiale delle api cade il 20 maggio, compleanno di Anton Janša, apicoltore sloveno del Settecento che insegnò alla corte di Vienna. La propose la Slovenia, dove quasi una famiglia su duecento alleva api."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Cinquanta caffè",
+      "testo": "Balzac, nato oggi, scriveva di notte per ore, bevendo un caffè dopo l'altro: si dice fino a cinquanta tazze in una giornata. Scrisse più di novanta romanzi e racconti."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Meglio essere un Socrate insoddisfatto che un maiale soddisfatto.",
+      "autore": "John Stuart Mill",
+      "fonte": "L'utilitarismo"
+    },
+    {
+      "testo": "Dietro ogni grande fortuna c'è un delitto.",
+      "autore": "attribuita a Honoré de Balzac",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Vale più la pratica della grammatica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Al maggiore deesi l'onore.",
+      "regione": "Toscana",
+      "traduzione": "Al più anziano si deve l'onore.",
+      "spiegazione": "Rispetto per chi è più grande d'età o di grado.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "A bella de Torriggia tutti a vêuan, ma nesciûn a piggia.",
+      "regione": "Liguria",
+      "traduzione": "La bella di Torriglia tutti la vogliono, ma nessuno la prende.",
+      "spiegazione": "Si dice di una cosa o di una persona che tutti ammirano, ma che nessuno si decide a scegliere.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    }
+  ],
+  "prima_pagina": null
+}

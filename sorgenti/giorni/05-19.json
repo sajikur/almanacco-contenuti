@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "giorno": "05-19",
+  "santo": {
+    "nome": "San Celestino V",
+    "nota": "Pietro da Morrone, eremita abruzzese, fu eletto papa a ottantaquattro anni nel 1294. Dopo cinque mesi si dimise, cosa rarissima, e tornò a fare l'eremita. A lui si deve la Perdonanza dell'Aquila, dove è sepolto.",
+    "altri": [
+      "Sant'Ivo di Bretagna",
+      "San Crispino da Viterbo",
+      "San Dunstano di Canterbury"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-19-1962",
+      "anno": 1962,
+      "titolo": "Happy Birthday, Mr. President",
+      "testo": "Al Madison Square Garden di New York Marilyn Monroe, in un abito di cristalli cucito addosso, canta Happy Birthday al presidente John Kennedy per i suoi quarantacinque anni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Happy Birthday, Mr. President",
+      "tono": "leggero",
+      "indizio": "Domani: una diva canta tanti auguri al presidente degli Stati Uniti."
+    },
+    {
+      "id": "05-19-1802",
+      "anno": 1802,
+      "titolo": "La Legion d'onore",
+      "testo": "Napoleone istituisce la Legion d'onore, la più alta onorificenza francese, per premiare insieme militari e civili.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Legion d'onore",
+      "tono": "storico",
+      "indizio": "Domani: Napoleone inventa una medaglia per i civili e i soldati."
+    },
+    {
+      "id": "05-19-1995",
+      "anno": 1995,
+      "titolo": "Medico a diciassette anni",
+      "testo": "Negli Stati Uniti Balamurali Ambati si laurea in medicina a diciassette anni: è il medico più giovane della storia.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Balamurali Ambati",
+      "tono": "leggero",
+      "indizio": "Domani: un ragazzo di diciassette anni diventa medico."
+    },
+    {
+      "id": "05-19-1999",
+      "anno": 1999,
+      "titolo": "La minaccia fantasma",
+      "testo": "Esce Guerre stellari - Episodio I: in un solo giorno incassa quasi trenta milioni di dollari negli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Star Wars: Episodio I - La minaccia fantasma",
+      "tono": "leggero",
+      "indizio": "Domani: torna al cinema la saga delle guerre stellari."
+    },
+    {
+      "id": "05-19-2018",
+      "anno": 2018,
+      "titolo": "Harry e Meghan",
+      "testo": "Nella cappella di San Giorgio a Windsor il principe Harry sposa l'attrice americana Meghan Markle.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Matrimonio del principe Harry e Meghan Markle",
+      "tono": "leggero",
+      "indizio": "Domani: un principe inglese sposa un'attrice americana."
+    },
+    {
+      "id": "05-19-1769",
+      "anno": 1769,
+      "titolo": "Clemente XIV",
+      "testo": "Viene eletto papa il francescano Lorenzo Ganganelli: quattro anni dopo scioglierà la Compagnia di Gesù.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Clemente XIV",
+      "tono": "storico"
+    },
+    {
+      "id": "05-19-1897",
+      "anno": 1897,
+      "titolo": "Wilde esce di prigione",
+      "testo": "Oscar Wilde esce dal carcere di Reading dopo due anni di lavori forzati e parte subito per la Francia.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Oscar Wilde",
+      "tono": "storico"
+    },
+    {
+      "id": "05-19-1961",
+      "anno": 1961,
+      "titolo": "Venera 1 passa Venere",
+      "testo": "La sonda sovietica Venera 1 passa vicino a Venere: è il primo oggetto umano a sorvolare un altro pianeta, ma era muta da settimane.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Venera 1",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-19-1971",
+      "anno": 1971,
+      "titolo": "Mars 2",
+      "testo": "L'Unione Sovietica lancia la sonda Mars 2, che a novembre sarà il primo oggetto umano a toccare Marte.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mars 2",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-19-1848",
+      "anno": 1848,
+      "titolo": "Il Messico cede la California",
+      "testo": "Il Messico ratifica il trattato che cede agli Stati Uniti la California e gran parte del Sud-ovest.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Trattato di Guadalupe Hidalgo",
+      "tono": "storico"
+    },
+    {
+      "id": "05-19-1536",
+      "anno": 1536,
+      "titolo": "Anna Bolena",
+      "testo": "Nella Torre di Londra viene decapitata Anna Bolena, la seconda moglie di Enrico VIII.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Anna Bolena",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Johann Gottlieb Fichte",
+      "anno": 1762,
+      "chi": "filosofo tedesco",
+      "wiki": "Johann Gottlieb Fichte"
+    },
+    {
+      "nome": "Nellie Melba",
+      "anno": 1861,
+      "chi": "soprano australiano",
+      "wiki": "Nellie Melba"
+    },
+    {
+      "nome": "Ho Chi Minh",
+      "anno": 1890,
+      "chi": "leader vietnamita",
+      "wiki": "Ho Chi Minh"
+    },
+    {
+      "nome": "Malcolm X",
+      "anno": 1925,
+      "chi": "attivista americano",
+      "wiki": "Malcolm X"
+    },
+    {
+      "nome": "Pete Townshend",
+      "anno": 1945,
+      "chi": "chitarrista degli Who",
+      "wiki": "Pete Townshend"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il gran rifiuto",
+      "testo": "Celestino V è il papa che, secondo molti, Dante mette all'Antinferno tra gli ignavi come colui «che fece per viltade il gran rifiuto». Petrarca invece ammirava il suo coraggio. Prima di lui solo pochissimi papi avevano lasciato."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La pesca Melba",
+      "testo": "Il grande cuoco Auguste Escoffier inventò per il soprano Nellie Melba, nata oggi, la pesca Melba, con gelato alla vaniglia e salsa di lamponi, e i sottilissimi toast Melba, per quando lei era a dieta."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "L'abito più caro",
+      "testo": "L'abito che Marilyn indossava quella sera era color carne, coperto di migliaia di cristalli, e così attillato che glielo cucirono addosso. Nel 2016 è stato venduto all'asta per quasi cinque milioni di dollari."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Colui che fece per viltade il gran rifiuto.",
+      "autore": "Dante Alighieri",
+      "fonte": "Inferno, III"
+    },
+    {
+      "testo": "Il futuro appartiene a chi si prepara oggi.",
+      "autore": "attribuita a Malcolm X",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi lascia la via vecchia per la nuova sa quel che lascia ma non sa quel che trova.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Mitte lu cappèll'à 'nu crapόne, la fémmene ce se 'nnammόre.",
+      "regione": "Abruzzo",
+      "traduzione": "Metti il cappello a un caprone e le donne se ne innamorano.",
+      "spiegazione": "Scherzoso: basta un po' di eleganza per fare colpo, anche se sotto c'è poco.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    },
+    {
+      "testo": "Chi attende al suo, non perde mai nulla.",
+      "regione": "Toscana",
+      "traduzione": "Chi bada alle proprie cose non perde mai niente.",
+      "spiegazione": "Chi si occupa con cura dei propri affari non subisce danni.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

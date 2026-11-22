@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "giorno": "05-26",
+  "santo": {
+    "nome": "San Filippo Neri",
+    "nota": "Fiorentino trapiantato a Roma nel Cinquecento, prete allegrissimo che giocava con i ragazzi di strada e fondò l'Oratorio. Con i suoi scherzi e la sua carità conquistò la città: lo chiamavano Pippo buono. È il patrono degli educatori e degli umoristi.",
+    "altri": [
+      "Sant'Eleuterio papa",
+      "Sant'Andrea Kaggwa",
+      "Santa Mariana de Paredes"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale della sclerosi multipla",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-26-1897",
+      "anno": 1897,
+      "titolo": "Dracula",
+      "testo": "A Londra esce Dracula di Bram Stoker, il romanzo epistolare sul conte vampiro della Transilvania.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Dracula (romanzo)",
+      "tono": "leggero",
+      "indizio": "Domani: in libreria arriva un conte che non ama la luce del giorno."
+    },
+    {
+      "id": "05-26-1923",
+      "anno": 1923,
+      "titolo": "La prima 24 Ore di Le Mans",
+      "testo": "In Francia si corre la prima 24 Ore di Le Mans, un giorno e una notte di gara: trentatré auto al via, sotto la pioggia.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "24 Ore di Le Mans 1923",
+      "tono": "leggero",
+      "indizio": "Domani: si corre per la prima volta una gara di automobili che dura un giorno intero."
+    },
+    {
+      "id": "05-26-1828",
+      "anno": 1828,
+      "titolo": "Kaspar Hauser",
+      "testo": "Per le strade di Norimberga compare un ragazzo di sedici anni che sa dire solo poche parole e scrivere il suo nome: Kaspar Hauser. Racconta di essere stato chiuso al buio per tutta la vita.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Kaspar Hauser",
+      "tono": "leggero",
+      "indizio": "Domani: a Norimberga compare un ragazzo misterioso che non sa niente del mondo."
+    },
+    {
+      "id": "05-26-1805",
+      "anno": 1805,
+      "titolo": "La Corona ferrea",
+      "testo": "Nel Duomo di Milano Napoleone si mette in testa da solo la Corona ferrea dei re longobardi e diventa re d'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Corona ferrea",
+      "tono": "storico",
+      "indizio": "Domani: nel Duomo di Milano Napoleone si incorona re."
+    },
+    {
+      "id": "05-26-1967",
+      "anno": 1967,
+      "titolo": "Sgt. Pepper",
+      "testo": "In Gran Bretagna esce con qualche giorno di anticipo Sgt. Pepper's Lonely Hearts Club Band dei Beatles.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Sgt. Pepper's Lonely Hearts Club Band",
+      "tono": "leggero",
+      "indizio": "Domani: esce l'album della banda del sergente Pepe."
+    },
+    {
+      "id": "05-26-1986",
+      "anno": 1986,
+      "titolo": "La bandiera europea",
+      "testo": "La Comunità europea adotta come bandiera il cerchio di dodici stelle d'oro su sfondo blu.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Bandiera dell'Europa",
+      "tono": "storico",
+      "indizio": "Domani: l'Europa sceglie la sua bandiera con le stelle."
+    },
+    {
+      "id": "05-26-1851",
+      "anno": 1851,
+      "titolo": "Il primo torneo di scacchi",
+      "testo": "A Londra comincia il primo torneo internazionale di scacchi della storia: lo vince il tedesco Adolf Anderssen.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Torneo di scacchi di Londra 1851",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-26-1889",
+      "anno": 1889,
+      "titolo": "L'ascensore della Torre Eiffel",
+      "testo": "Entra in funzione per il pubblico il primo ascensore della Torre Eiffel.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Torre Eiffel",
+      "tono": "leggero",
+      "indizio": "Domani: apre il primo ascensore della Torre Eiffel."
+    },
+    {
+      "id": "05-26-1751",
+      "anno": 1751,
+      "titolo": "Il meteorite di Hrašćina",
+      "testo": "In Croazia cade un meteorite davanti a molti testimoni: sarà uno dei primi a convincere gli scienziati che le pietre possono cadere dal cielo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Meteorite di Hrašćina",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-26-1970",
+      "anno": 1970,
+      "titolo": "Il Tupolev a Mach 2",
+      "testo": "L'aereo di linea supersonico sovietico Tu-144 supera per primo due volte la velocità del suono.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Tupolev Tu-144",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-26-1432",
+      "anno": 1432,
+      "titolo": "La Madonna di Caravaggio",
+      "testo": "Vicino a Caravaggio, nella pianura bergamasca, la contadina Giannetta de' Vacchi racconta di aver visto la Madonna presso una fonte.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Santuario di Caravaggio",
+      "tono": "storico",
+      "indizio": "Domani: una contadina racconta una visione presso una fonte."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Al Jolson",
+      "anno": 1886,
+      "chi": "cantante del primo film sonoro",
+      "wiki": "Al Jolson"
+    },
+    {
+      "nome": "John Wayne",
+      "anno": 1907,
+      "chi": "attore western",
+      "wiki": "John Wayne"
+    },
+    {
+      "nome": "Peggy Lee",
+      "anno": 1920,
+      "chi": "cantante jazz",
+      "wiki": "Peggy Lee"
+    },
+    {
+      "nome": "Miles Davis",
+      "anno": 1926,
+      "chi": "trombettista jazz",
+      "wiki": "Miles Davis"
+    },
+    {
+      "nome": "Stevie Nicks",
+      "anno": 1948,
+      "chi": "cantante dei Fleetwood Mac",
+      "wiki": "Stevie Nicks"
+    },
+    {
+      "nome": "Lenny Kravitz",
+      "anno": 1964,
+      "chi": "cantante e chitarrista",
+      "wiki": "Lenny Kravitz"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Pippo buono",
+      "testo": "San Filippo Neri metteva alla prova l'umiltà dei suoi preti con scherzi bizzarri: mandarli in giro con una coda di volpe attaccata alla tonaca, o con mezza barba rasata. Ai ragazzi rumorosi diceva: «State buoni, se potete»."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Guai a chi la tocca",
+      "testo": "Mettendosi in testa la Corona ferrea, che secondo la tradizione contiene un chiodo della croce di Cristo, Napoleone pronunciò la vecchia formula: «Dio me l'ha data, guai a chi la tocca»."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La prima 24 Ore",
+      "testo": "La prima 24 Ore di Le Mans non aveva un vincitore ufficiale: era la prima tappa di una sfida di tre anni. I più veloci furono André Lagache e René Léonard, con una Chenard & Walcker."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "State buoni, se potete.",
+      "autore": "San Filippo Neri",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Dio me l'ha data, guai a chi la tocca.",
+      "autore": "Napoleone Bonaparte",
+      "fonte": "Duomo di Milano, 1805"
+    },
+    {
+      "testo": "Benvenuto nella mia casa! Entri liberamente e di sua volontà!",
+      "autore": "Bram Stoker",
+      "fonte": "Dracula"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Er panno bbôno fino a la pezza, er vino bbôno fino a la feccia.",
+      "regione": "Lazio",
+      "traduzione": "Il panno buono fino alla pezza, il vino buono fino alla feccia.",
+      "spiegazione": "Le cose di qualità restano buone fino all'ultimo.",
+      "fonte": "Wikiquote, Proverbi romani"
+    },
+    {
+      "testo": "Qualchi volte dure plui une cite viere che une gnove.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Qualche volta dura più una pentola vecchia che una nuova.",
+      "spiegazione": "Le cose vecchie, fatte bene, spesso resistono meglio delle nuove.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

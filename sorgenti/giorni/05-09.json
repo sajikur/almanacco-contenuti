@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "giorno": "05-09",
+  "santo": {
+    "nome": "San Pacomio",
+    "nota": "Soldato egiziano del IV secolo, convertito dalla carità dei cristiani, si ritirò nel deserto della Tebaide e fondò i primi monasteri con una regola comune: è il padre della vita monastica in comunità.",
+    "altri": [
+      "San Gregorio di Ostia",
+      "Beato Benincasa da Montepulciano",
+      "Santa Maria Teresa Gerhardinger"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'Europa",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giorno della memoria delle vittime del terrorismo",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Festa di San Nicola a Bari",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-09-1950",
+      "anno": 1950,
+      "titolo": "La dichiarazione Schuman",
+      "testo": "A Parigi il ministro francese Robert Schuman propone di mettere in comune il carbone e l'acciaio di Francia e Germania: è l'atto di nascita dell'Europa unita, che oggi la festeggia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Dichiarazione Schuman",
+      "tono": "storico",
+      "indizio": "Domani: a Parigi un ministro propone di unire l'Europa."
+    },
+    {
+      "id": "05-09-1921",
+      "anno": 1921,
+      "titolo": "Sei personaggi in cerca d'autore",
+      "testo": "Al teatro Valle di Roma debutta Sei personaggi in cerca d'autore di Pirandello: il pubblico grida «manicomio!» e l'autore deve uscire da una porta laterale.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Sei personaggi in cerca d'autore",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma debutta una commedia che fa infuriare il pubblico."
+    },
+    {
+      "id": "05-09-1671",
+      "anno": 1671,
+      "titolo": "Il furto dei gioielli della corona",
+      "testo": "Il colonnello Thomas Blood, travestito da prete, prova a rubare i gioielli della corona dalla Torre di Londra. Viene preso, ma il re Carlo II lo perdona e gli regala delle terre.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Thomas Blood",
+      "tono": "leggero",
+      "indizio": "Domani: un falso prete prova a rubare la corona d'Inghilterra."
+    },
+    {
+      "id": "05-09-1087",
+      "anno": 1087,
+      "titolo": "San Nicola arriva a Bari",
+      "testo": "Sessantadue marinai baresi sbarcano a Bari con le ossa di san Nicola, portate via da Myra, in Asia Minore: per accoglierle si costruisce la grande basilica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Basilica di San Nicola",
+      "tono": "storico",
+      "indizio": "Domani: un gruppo di marinai porta a Bari le reliquie di un santo."
+    },
+    {
+      "id": "05-09-1941",
+      "anno": 1941,
+      "titolo": "La cattura dell'Enigma",
+      "testo": "La marina inglese cattura il sommergibile tedesco U-110 con a bordo una macchina Enigma e i suoi libri di codici: un tesoro per i decrittatori di Bletchley Park.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "U-110",
+      "tono": "storico",
+      "indizio": "Domani: dei marinai inglesi salgono su un sommergibile e trovano una macchina segreta."
+    },
+    {
+      "id": "05-09-1960",
+      "anno": 1960,
+      "titolo": "La pillola",
+      "testo": "Negli Stati Uniti si approva la vendita della prima pillola anticoncezionale.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Pillola anticoncezionale",
+      "tono": "leggero",
+      "indizio": "Domani: l'America approva una pillola che cambierà la vita delle donne."
+    },
+    {
+      "id": "05-09-1967",
+      "anno": 1967,
+      "titolo": "Il primo bypass",
+      "testo": "A Cleveland il chirurgo argentino René Favaloro esegue il primo intervento di bypass coronarico.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "René Favaloro",
+      "tono": "leggero",
+      "indizio": "Domani: un chirurgo argentino inventa un nuovo modo di salvare il cuore."
+    },
+    {
+      "id": "05-09-1887",
+      "anno": 1887,
+      "titolo": "Buffalo Bill a Londra",
+      "testo": "A Londra debutta il Wild West Show di Buffalo Bill: tra il pubblico ci sarà anche la regina Vittoria.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Buffalo Bill",
+      "tono": "leggero",
+      "indizio": "Domani: i cowboy di Buffalo Bill sbarcano a Londra."
+    },
+    {
+      "id": "05-09-1926",
+      "anno": 1926,
+      "titolo": "Sopra il Polo, forse",
+      "testo": "Gli americani Richard Byrd e Floyd Bennett dicono di aver sorvolato il Polo Nord in aereo. Dubbi sul loro diario lasciano pensare che non ci siano arrivati.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Richard Byrd",
+      "tono": "storico"
+    },
+    {
+      "id": "05-09-1956",
+      "anno": 1956,
+      "titolo": "Il Manaslu",
+      "testo": "Una spedizione giapponese sale per prima sul Manaslu, l'ottava montagna più alta del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Manaslu",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-09-2021",
+      "anno": 2021,
+      "titolo": "Il giudice beato",
+      "testo": "Ad Agrigento viene beatificato Rosario Livatino, il giudice ucciso dalla mafia nel 1990.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Rosario Livatino",
+      "tono": "storico"
+    },
+    {
+      "id": "05-09-1978",
+      "anno": 1978,
+      "titolo": "Aldo Moro",
+      "testo": "A Roma, in via Caetani, viene ritrovato il corpo di Aldo Moro. A Cinisi la mafia uccide Peppino Impastato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Omicidio di Aldo Moro",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giovanni Paisiello",
+      "anno": 1740,
+      "chi": "compositore tarantino",
+      "wiki": "Giovanni Paisiello"
+    },
+    {
+      "nome": "James Matthew Barrie",
+      "anno": 1860,
+      "chi": "scrittore di Peter Pan",
+      "wiki": "James Matthew Barrie"
+    },
+    {
+      "nome": "Howard Carter",
+      "anno": 1874,
+      "chi": "archeologo della tomba di Tutankhamon",
+      "wiki": "Howard Carter"
+    },
+    {
+      "nome": "Billy Joel",
+      "anno": 1949,
+      "chi": "cantautore statunitense",
+      "wiki": "Billy Joel"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Perdonato e pagato",
+      "testo": "Nessuno sa perché Carlo II perdonò Thomas Blood. Forse lo divertì la sua sfrontatezza: il ladro finì a corte, con una pensione e delle terre in Irlanda."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il regalo di Peter Pan",
+      "testo": "James Barrie, nato oggi, nel 1929 regalò i diritti di Peter Pan all'ospedale per bambini Great Ormond Street di Londra. L'ospedale li riceve ancora oggi, per legge."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Manicomio!",
+      "testo": "Alla prima dei Sei personaggi il pubblico litigò in sala e in strada, tra chi gridava al capolavoro e chi gridava al manicomio. Pochi anni dopo la commedia era rappresentata in tutto il mondo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "L'Europa non potrà farsi in una volta sola, né sarà costruita tutta insieme.",
+      "autore": "Robert Schuman",
+      "fonte": "dichiarazione, 1950"
+    },
+    {
+      "testo": "Tutti i bambini, tranne uno, crescono.",
+      "autore": "James Matthew Barrie",
+      "fonte": "Peter Pan"
+    },
+    {
+      "testo": "La vita o la si vive o la si scrive.",
+      "autore": "Luigi Pirandello",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'òmen' è lape, e la fémmen'è lu cupe.",
+      "regione": "Abruzzo",
+      "traduzione": "L'uomo è l'ape e la donna è l'alveare.",
+      "spiegazione": "L'uomo va e porta, la donna custodisce e fa crescere la casa.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    },
+    {
+      "testo": "A far i fat su an s'insporca mai el man.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "A farsi i fatti propri non ci si sporca mai le mani.",
+      "spiegazione": "Chi non si immischia negli affari altrui evita guai.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    }
+  ],
+  "prima_pagina": null
+}

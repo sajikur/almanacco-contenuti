@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "giorno": "05-21",
+  "santo": {
+    "nome": "Sant'Eugenio de Mazenod",
+    "nota": "Nobile provenzale, fuggito dalla Rivoluzione francese, visse esule a Venezia, Napoli e Palermo. Tornato in Francia, si fece prete per i poveri, fondò gli Oblati di Maria Immacolata e fu vescovo di Marsiglia.",
+    "altri": [
+      "San Pietro Parenzo",
+      "Santa Gisella di Rosenberg",
+      "San Godric di Finchale"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale della diversità culturale",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-21-1927",
+      "anno": 1927,
+      "titolo": "Lindbergh a Parigi",
+      "testo": "Dopo trentatré ore e mezza di volo da solo, Charles Lindbergh atterra a Le Bourget, vicino a Parigi, davanti a centomila persone: è la prima traversata dell'Atlantico senza scalo in solitaria.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Spirit of St. Louis",
+      "tono": "storico",
+      "indizio": "Domani: un aereo solitario atterra a Parigi dopo aver attraversato l'oceano."
+    },
+    {
+      "id": "05-21-1932",
+      "anno": 1932,
+      "titolo": "Amelia Earhart",
+      "testo": "Amelia Earhart atterra in un pascolo dell'Irlanda del Nord: è la prima donna a sorvolare l'Atlantico da sola.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Amelia Earhart",
+      "tono": "storico",
+      "indizio": "Domani: una donna attraversa l'Atlantico in aereo da sola."
+    },
+    {
+      "id": "05-21-1904",
+      "anno": 1904,
+      "titolo": "Nasce la FIFA",
+      "testo": "A Parigi sette federazioni di calcio europee fondano la FIFA.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "FIFA",
+      "tono": "leggero",
+      "indizio": "Domani: nasce la federazione mondiale del calcio."
+    },
+    {
+      "id": "05-21-1502",
+      "anno": 1502,
+      "titolo": "Sant'Elena",
+      "testo": "Il navigatore João da Nova scopre un'isola sperduta nell'Atlantico del Sud e la chiama Sant'Elena: tre secoli dopo vi morirà Napoleone.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sant'Elena (isola)",
+      "tono": "storico",
+      "indizio": "Domani: un navigatore trova un'isola sperduta nell'oceano."
+    },
+    {
+      "id": "05-21-1972",
+      "anno": 1972,
+      "titolo": "La Pietà ferita",
+      "testo": "Nella basilica di San Pietro un uomo colpisce a martellate la Pietà di Michelangelo, staccando un braccio e il naso alla Madonna. Verrà restaurata e protetta da un vetro.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Pietà vaticana",
+      "tono": "storico",
+      "indizio": "Domani: un uomo con un martello colpisce la Pietà di Michelangelo."
+    },
+    {
+      "id": "05-21-1845",
+      "anno": 1845,
+      "titolo": "La gomma vulcanizzata",
+      "testo": "In Inghilterra Thomas Hancock brevetta la gomma vulcanizzata, che non si scioglie al caldo e non si spezza al freddo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Vulcanizzazione",
+      "tono": "leggero",
+      "indizio": "Domani: si brevetta una gomma che resiste al caldo e al freddo."
+    },
+    {
+      "id": "05-21-1881",
+      "anno": 1881,
+      "titolo": "La Croce Rossa americana",
+      "testo": "A Washington l'infermiera Clara Barton fonda la Croce Rossa americana.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Croce Rossa americana",
+      "tono": "storico",
+      "indizio": "Domani: un'infermiera fonda la Croce Rossa americana."
+    },
+    {
+      "id": "05-21-1979",
+      "anno": 1979,
+      "titolo": "Elton John a Leningrado",
+      "testo": "Elton John suona a Leningrado: è il primo grande cantante pop occidentale in tournée in Unione Sovietica.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Elton John",
+      "tono": "leggero",
+      "indizio": "Domani: una popstar inglese suona in Unione Sovietica."
+    },
+    {
+      "id": "05-21-2000",
+      "anno": 2000,
+      "titolo": "I Carabinieri forza armata",
+      "testo": "L'Arma dei Carabinieri diventa la quarta forza armata italiana.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Arma dei Carabinieri",
+      "tono": "storico"
+    },
+    {
+      "id": "05-21-996",
+      "anno": 996,
+      "titolo": "Ottone III imperatore",
+      "testo": "A Roma il sedicenne Ottone III viene incoronato imperatore.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Ottone III di Sassonia",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore di sedici anni viene incoronato a Roma."
+    },
+    {
+      "id": "05-21-2006",
+      "anno": 2006,
+      "titolo": "Il Montenegro indipendente",
+      "testo": "Con un referendum il Montenegro si separa dalla Serbia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Montenegro",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Albrecht Dürer",
+      "anno": 1471,
+      "chi": "pittore e incisore tedesco",
+      "wiki": "Albrecht Dürer"
+    },
+    {
+      "nome": "Alexander Pope",
+      "anno": 1688,
+      "chi": "poeta inglese",
+      "wiki": "Alexander Pope"
+    },
+    {
+      "nome": "Henri Rousseau",
+      "anno": 1844,
+      "chi": "pittore, il Doganiere",
+      "wiki": "Henri Rousseau"
+    },
+    {
+      "nome": "Fats Waller",
+      "anno": 1904,
+      "chi": "pianista jazz",
+      "wiki": "Fats Waller"
+    },
+    {
+      "nome": "Andrej Sacharov",
+      "anno": 1921,
+      "chi": "fisico, premio Nobel per la pace",
+      "wiki": "Andrej Sacharov"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Cinque panini",
+      "testo": "Per risparmiare peso Lindbergh non portò né radio né paracadute. Aveva cinque panini, ma ne mangiò solo uno e mezzo. Per non addormentarsi volava basso sul mare, a volte a pochi metri dalle onde."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il rinoceronte di Dürer",
+      "testo": "Dürer, nato oggi a Norimberga, nel 1515 incise un rinoceronte senza averlo mai visto, solo da una descrizione. Era pieno di errori, ma per due secoli fu l'immagine del rinoceronte in tutti i libri."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il Doganiere",
+      "testo": "Henri Rousseau, nato oggi, era un impiegato del dazio di Parigi e cominciò a dipingere da solo, a quarant'anni passati. Dipinse giungle meravigliose senza aver mai lasciato la Francia: le studiava al giardino botanico."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Sbagliare è umano, perdonare è divino.",
+      "autore": "Alexander Pope",
+      "fonte": "Saggio sulla critica"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "A ogni uccello il suo nido è bello.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Nu' chiammà triste, ca pejo te vene! decette 'a vecchia a Nerone.",
+      "regione": "Campania",
+      "traduzione": "Non lamentarti delle disgrazie, che ti verrà di peggio! disse la vecchia a Nerone.",
+      "spiegazione": "Chi si lamenta troppo rischia di trovarsi peggio: meglio tenersi quel che si ha.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Sa paragula bolat che su cascu.",
+      "regione": "Sardegna",
+      "traduzione": "La parola vola come lo sbadiglio.",
+      "spiegazione": "Le voci girano in fretta e contagiano tutti, come uno sbadiglio.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

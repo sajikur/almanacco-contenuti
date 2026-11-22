@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "giorno": "05-18",
+  "santo": {
+    "nome": "San Felice da Cantalice",
+    "nota": "Contadino dell'alto Lazio, diventò frate cappuccino a Roma e per quarant'anni girò la città a chiedere l'elemosina per il convento. Ringraziava tutti dicendo «Deo gratias»: i romani lo chiamavano frate Deo gratias.",
+    "altri": [
+      "San Giovanni I papa",
+      "Sant'Erik di Svezia",
+      "San Venanzio di Camerino"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale dei musei",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-18-1910",
+      "anno": 1910,
+      "titolo": "La coda della cometa",
+      "testo": "La Terra passa dentro la coda della cometa di Halley. Molti temono che il gas della coda avveleni l'aria: c'è chi compra maschere e pillole anti-cometa.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Cometa di Halley",
+      "tono": "leggero",
+      "indizio": "Domani: la Terra attraversa la coda di una cometa, e qualcuno ha paura."
+    },
+    {
+      "id": "05-18-1198",
+      "anno": 1198,
+      "titolo": "Federico re a tre anni",
+      "testo": "Nella cattedrale di Palermo il piccolo Federico, di tre anni, viene incoronato re di Sicilia: diventerà l'imperatore Federico II, lo stupor mundi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Federico II di Svevia",
+      "tono": "storico",
+      "indizio": "Domani: a Palermo si incorona un re di tre anni."
+    },
+    {
+      "id": "05-18-1804",
+      "anno": 1804,
+      "titolo": "Napoleone imperatore",
+      "testo": "Il Senato francese proclama Napoleone Bonaparte imperatore dei francesi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Primo Impero francese",
+      "tono": "storico",
+      "indizio": "Domani: un generale diventa imperatore."
+    },
+    {
+      "id": "05-18-1944",
+      "anno": 1944,
+      "titolo": "La presa di Montecassino",
+      "testo": "I soldati polacchi del generale Anders issano la bandiera sulle rovine dell'abbazia di Montecassino, dopo quattro mesi di battaglia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Montecassino",
+      "tono": "storico",
+      "indizio": "Domani: la bandiera polacca sventola sulle rovine di Montecassino."
+    },
+    {
+      "id": "05-18-1953",
+      "anno": 1953,
+      "titolo": "La prima donna supersonica",
+      "testo": "L'aviatrice americana Jacqueline Cochran è la prima donna a superare la velocità del suono, con un caccia Sabre.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Jacqueline Cochran",
+      "tono": "leggero",
+      "indizio": "Domani: una donna vola per la prima volta più veloce del suono."
+    },
+    {
+      "id": "05-18-1969",
+      "anno": 1969,
+      "titolo": "Apollo 10",
+      "testo": "Parte l'Apollo 10, la prova generale dello sbarco sulla Luna: il modulo lunare scenderà a quindici chilometri dalla superficie.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Apollo 10",
+      "tono": "leggero",
+      "indizio": "Domani: parte la prova generale dello sbarco sulla Luna."
+    },
+    {
+      "id": "05-18-1990",
+      "anno": 1990,
+      "titolo": "Il treno a 515 all'ora",
+      "testo": "Un TGV francese raggiunge i 515,3 chilometri orari: è il record del mondo per un treno su rotaie.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "TGV",
+      "tono": "leggero",
+      "indizio": "Domani: un treno francese supera i cinquecento chilometri all'ora."
+    },
+    {
+      "id": "05-18-1652",
+      "anno": 1652,
+      "titolo": "Contro la schiavitù",
+      "testo": "Il Rhode Island approva la prima legge del Nord America che vieta la schiavitù.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Rhode Island",
+      "tono": "storico"
+    },
+    {
+      "id": "05-18-1998",
+      "anno": 1998,
+      "titolo": "Il processo a Microsoft",
+      "testo": "Il governo americano e venti stati fanno causa a Microsoft per abuso di posizione dominante.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "United States v. Microsoft Corp.",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-18-1848",
+      "anno": 1848,
+      "titolo": "Il Parlamento di Francoforte",
+      "testo": "Nella Paulskirche di Francoforte si apre la prima assemblea nazionale tedesca.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Parlamento di Francoforte",
+      "tono": "storico"
+    },
+    {
+      "id": "05-18-1980",
+      "anno": 1980,
+      "titolo": "Il Monte Sant'Elena",
+      "testo": "Nello stato di Washington esplode il vulcano Sant'Elena.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Eruzione del monte Sant'Elena del 1980",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Nicola II di Russia",
+      "anno": 1868,
+      "chi": "ultimo zar",
+      "wiki": "Nicola II di Russia"
+    },
+    {
+      "nome": "Bertrand Russell",
+      "anno": 1872,
+      "chi": "filosofo, premio Nobel",
+      "wiki": "Bertrand Russell"
+    },
+    {
+      "nome": "Walter Gropius",
+      "anno": 1883,
+      "chi": "architetto del Bauhaus",
+      "wiki": "Walter Gropius"
+    },
+    {
+      "nome": "Frank Capra",
+      "anno": 1897,
+      "chi": "regista di La vita è meravigliosa",
+      "wiki": "Frank Capra"
+    },
+    {
+      "nome": "Margot Fonteyn",
+      "anno": 1919,
+      "chi": "ballerina",
+      "wiki": "Margot Fonteyn"
+    },
+    {
+      "nome": "Giovanni Paolo II",
+      "anno": 1920,
+      "chi": "papa",
+      "wiki": "Giovanni Paolo II"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Le pillole anti-cometa",
+      "testo": "Gli astronomi avevano scoperto nella coda della cometa un gas velenoso. Non c'era alcun pericolo, ma i venditori di pillole e ombrelli anti-cometa fecero affari d'oro."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Snoopy e Charlie Brown",
+      "testo": "Gli astronauti dell'Apollo 10 chiamarono il modulo lunare Snoopy, perché doveva «annusare» la zona dello sbarco, e il modulo di comando Charlie Brown."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Un museo al giorno",
+      "testo": "La giornata internazionale dei musei si celebra dal 1977. In Italia ci sono più di quattromila musei: visitandone uno al giorno ci vorrebbero più di undici anni."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non abbiate paura! Aprite, anzi spalancate le porte a Cristo!",
+      "autore": "Giovanni Paolo II",
+      "fonte": "22 ottobre 1978"
+    },
+    {
+      "testo": "Gli stupidi sono sicurissimi, gli intelligenti pieni di dubbi.",
+      "autore": "attribuita a Bertrand Russell",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Le parole volano, gli scritti restano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi tè mamma, n'n piagni.",
+      "regione": "Lazio",
+      "traduzione": "Chi ha la mamma non piange.",
+      "spiegazione": "Finché c'è la mamma c'è sempre qualcuno pronto ad aiutarti.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    },
+    {
+      "testo": "Il passūt nol crōd al plen di fan.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Il sazio non crede all'affamato.",
+      "spiegazione": "Chi sta bene non riesce a capire chi è nel bisogno.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

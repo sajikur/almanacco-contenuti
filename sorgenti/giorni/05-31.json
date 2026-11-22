@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "giorno": "05-31",
+  "santo": {
+    "nome": "Visitazione della Beata Vergine Maria",
+    "nota": "Maria, appena saputo che sarebbe diventata madre, va a trovare la cugina Elisabetta, incinta di Giovanni Battista. È l'incontro in cui Maria canta il Magnificat. La festa chiude il mese di maggio, dedicato alla Madonna.",
+    "altri": [
+      "Santa Camilla Battista da Varano",
+      "Santa Petronilla",
+      "San Felice da Nicosia"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale senza tabacco",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-31-1911",
+      "anno": 1911,
+      "titolo": "Il varo del Titanic",
+      "testo": "A Belfast viene varato lo scafo del Titanic: centomila persone guardano scivolare in acqua la nave più grande del mondo, in sessantadue secondi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "RMS Titanic",
+      "tono": "leggero",
+      "indizio": "Domani: a Belfast scende in mare la nave più grande del mondo."
+    },
+    {
+      "id": "05-31-1859",
+      "anno": 1859,
+      "titolo": "Big Ben comincia a battere",
+      "testo": "A Londra il grande orologio della torre del Parlamento comincia a segnare l'ora: la sua campana più grande si chiama Big Ben.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Big Ben",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra comincia a battere l'orologio più famoso del mondo."
+    },
+    {
+      "id": "05-31-1678",
+      "anno": 1678,
+      "titolo": "La cavalcata di Lady Godiva",
+      "testo": "A Coventry si tiene la prima processione in ricordo di Lady Godiva, che secondo la leggenda attraversò la città nuda a cavallo per convincere il marito ad abbassare le tasse.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Lady Godiva",
+      "tono": "leggero",
+      "indizio": "Domani: Coventry ricorda una dama che cavalcò senza vestiti contro le tasse."
+    },
+    {
+      "id": "05-31-1997",
+      "anno": 1997,
+      "titolo": "Il ponte della Confederazione",
+      "testo": "In Canada si apre il ponte della Confederazione, lungo quasi tredici chilometri sopra un mare che d'inverno ghiaccia.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ponte della Confederazione",
+      "tono": "leggero",
+      "indizio": "Domani: in Canada si apre un ponte di tredici chilometri sul mare ghiacciato."
+    },
+    {
+      "id": "05-31-1998",
+      "anno": 1998,
+      "titolo": "Geri lascia le Spice Girls",
+      "testo": "Geri Halliwell, Ginger Spice, annuncia che lascia le Spice Girls, allora il gruppo pop più famoso del mondo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Geri Halliwell",
+      "tono": "leggero",
+      "indizio": "Domani: una delle ragazze pop più famose del mondo lascia il gruppo."
+    },
+    {
+      "id": "05-31-2005",
+      "anno": 2005,
+      "titolo": "Gola profonda",
+      "testo": "Mark Felt, ex vicedirettore dell'FBI, rivela di essere stato Gola profonda, la fonte segreta dei giornalisti del Watergate.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Mark Felt",
+      "tono": "storico",
+      "indizio": "Domani: dopo trent'anni si scopre chi era la fonte segreta del Watergate."
+    },
+    {
+      "id": "05-31-1759",
+      "anno": 1759,
+      "titolo": "Niente teatro in Pennsylvania",
+      "testo": "La colonia della Pennsylvania vieta tutti gli spettacoli teatrali, giudicati immorali.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Pennsylvania",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-31-1977",
+      "anno": 1977,
+      "titolo": "L'oleodotto dell'Alaska",
+      "testo": "Si completa l'oleodotto dell'Alaska, lungo milletrecento chilometri dal mare Artico al Pacifico.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Trans-Alaska Pipeline System",
+      "tono": "leggero",
+      "indizio": "Domani: si completa un oleodotto che attraversa l'Alaska."
+    },
+    {
+      "id": "05-31-1916",
+      "anno": 1916,
+      "titolo": "Lo Jutland",
+      "testo": "Nel mare del Nord si combatte la battaglia dello Jutland, la più grande battaglia navale della Grande guerra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia dello Jutland",
+      "tono": "storico"
+    },
+    {
+      "id": "05-31-1860",
+      "anno": 1860,
+      "titolo": "Catania insorge",
+      "testo": "Mentre i Mille avanzano in Sicilia, Catania insorge contro i borbonici.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Spedizione dei Mille",
+      "tono": "storico"
+    },
+    {
+      "id": "05-31-1962",
+      "anno": 1962,
+      "titolo": "Il disastro di Voghera",
+      "testo": "Vicino a Voghera un treno merci si scontra con un treno passeggeri.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incidente ferroviario di Voghera",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Walt Whitman",
+      "anno": 1819,
+      "chi": "poeta americano",
+      "wiki": "Walt Whitman"
+    },
+    {
+      "nome": "Pio XI",
+      "anno": 1857,
+      "chi": "papa, alpinista",
+      "wiki": "Pio XI"
+    },
+    {
+      "nome": "Clint Eastwood",
+      "anno": 1930,
+      "chi": "attore e regista",
+      "wiki": "Clint Eastwood"
+    },
+    {
+      "nome": "Brooke Shields",
+      "anno": 1965,
+      "chi": "attrice",
+      "wiki": "Brooke Shields"
+    },
+    {
+      "nome": "Colin Farrell",
+      "anno": 1976,
+      "chi": "attore irlandese",
+      "wiki": "Colin Farrell"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Big Ben è la campana",
+      "testo": "Big Ben non è la torre e nemmeno l'orologio, ma la campana più grande, di quasi quattordici tonnellate. La torre dal 2012 si chiama Elizabeth Tower. Il nome forse viene da Benjamin Hall, che sovrintese ai lavori."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Tom il guardone",
+      "testo": "Nella leggenda di Lady Godiva tutti gli abitanti di Coventry chiusero le finestre per rispetto, tranne un sarto, Tom, che sbirciò e diventò cieco. Da lui viene l'espressione inglese Peeping Tom."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il papa alpinista",
+      "testo": "Pio XI, nato oggi a Desio, da giovane prete era un alpinista esperto: salì il Monte Rosa e il Cervino e aprì una via sul Monte Bianco che porta ancora il suo nome."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Mi contraddico? Benissimo, mi contraddico: sono vasto, contengo moltitudini.",
+      "autore": "Walt Whitman",
+      "fonte": "Foglie d'erba"
+    },
+    {
+      "testo": "Chi vuol vivere sano e lesto, mangi poco e ceni presto.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Maggio ventoso, anno bello e prosperoso.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A chi ij pias nen ël vin, che Nosgnur aj fassa manchè 'dco l'eva.",
+      "regione": "Piemonte",
+      "traduzione": "A chi non piace il vino, il Signore faccia mancare anche l'acqua.",
+      "spiegazione": "Scherzosa maledizione contro gli astemi, in una terra di grandi vini.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    },
+    {
+      "testo": "In bocca sarà n'intran de mosche, chi no se fa avanti nisciun o conosce.",
+      "regione": "Liguria",
+      "traduzione": "In bocca chiusa non entrano mosche, ma chi non si fa avanti nessuno lo conosce.",
+      "spiegazione": "Tacere è prudente, ma chi non si fa sentire resta sconosciuto.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    }
+  ],
+  "prima_pagina": null
+}

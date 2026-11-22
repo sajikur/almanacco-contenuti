@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "giorno": "05-17",
+  "santo": {
+    "nome": "San Pasquale Baylón",
+    "nota": "Pastore spagnolo del Cinquecento, diventò frate francescano e lavorò in cucina e alla porta del convento. La tradizione dice che inventò lo zabaione, che in Piemonte si chiama ancora sanbajon: è il patrono dei cuochi.",
+    "altri": [
+      "Santa Giulia Salzano",
+      "Sant'Emiliano di Vercelli",
+      "Beata Antonia Mesina"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale delle telecomunicazioni",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata internazionale contro l'omofobia",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-17-1890",
+      "anno": 1890,
+      "titolo": "Cavalleria rusticana",
+      "testo": "Al teatro Costanzi di Roma debutta Cavalleria rusticana, l'opera in un atto del ventiseienne Pietro Mascagni, che aveva vinto un concorso: alla fine quaranta chiamate in scena.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Cavalleria rusticana (opera)",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma debutta l'opera di un giovane maestro di banda."
+    },
+    {
+      "id": "05-17-1902",
+      "anno": 1902,
+      "titolo": "La macchina di Anticitera",
+      "testo": "Guardando i resti di un relitto antico trovato a Anticitera, in Grecia, l'archeologo Spyridon Stais nota in un blocco di bronzo una ruota dentata: è il primo computer della storia.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Macchina di Anticitera",
+      "tono": "leggero",
+      "indizio": "Domani: un archeologo scopre in un pezzo di bronzo una ruota dentata di duemila anni."
+    },
+    {
+      "id": "05-17-1875",
+      "anno": 1875,
+      "titolo": "Il primo Kentucky Derby",
+      "testo": "A Louisville si corre il primo Kentucky Derby: vince il cavallo Aristides, con un fantino nero di diciannove anni, Oliver Lewis.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Kentucky Derby",
+      "tono": "leggero",
+      "indizio": "Domani: si corre la prima grande corsa di cavalli del Kentucky."
+    },
+    {
+      "id": "05-17-1642",
+      "anno": 1642,
+      "titolo": "Nasce Montréal",
+      "testo": "Sull'isola del fiume San Lorenzo i coloni francesi di Paul de Maisonneuve fondano Ville-Marie: diventerà Montréal.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Montréal",
+      "tono": "storico",
+      "indizio": "Domani: sul fiume San Lorenzo nasce la futura Montréal."
+    },
+    {
+      "id": "05-17-1953",
+      "anno": 1953,
+      "titolo": "Lo Stadio Olimpico",
+      "testo": "A Roma si inaugura lo Stadio Olimpico, allora chiamato stadio dei Centomila, con Italia-Ungheria: vince la grande Ungheria tre a zero.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Stadio Olimpico (Roma)",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma si apre lo stadio dei Centomila."
+    },
+    {
+      "id": "05-17-1970",
+      "anno": 1970,
+      "titolo": "La barca di papiro",
+      "testo": "Thor Heyerdahl parte dal Marocco con la barca di papiro Ra II: attraverserà l'Atlantico per dimostrare che gli antichi egizi avrebbero potuto farlo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Ra II",
+      "tono": "leggero",
+      "indizio": "Domani: un esploratore norvegese salpa su una barca di papiro."
+    },
+    {
+      "id": "05-17-1865",
+      "anno": 1865,
+      "titolo": "Nasce l'Unione telegrafica",
+      "testo": "A Parigi venti paesi fondano l'Unione telegrafica internazionale, la più antica organizzazione internazionale ancora attiva.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Unione internazionale delle telecomunicazioni",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-17-1673",
+      "anno": 1673,
+      "titolo": "Jolliet e Marquette",
+      "testo": "Il commerciante Louis Jolliet e il gesuita Jacques Marquette partono per esplorare il Mississippi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Jacques Marquette",
+      "tono": "storico"
+    },
+    {
+      "id": "05-17-547",
+      "anno": 547,
+      "titolo": "San Vitale a Ravenna",
+      "testo": "A Ravenna si consacra la basilica di San Vitale, con i mosaici di Giustiniano e Teodora.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Basilica di San Vitale",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-17-1990",
+      "anno": 1990,
+      "titolo": "Non è una malattia",
+      "testo": "L'Organizzazione mondiale della sanità toglie l'omosessualità dall'elenco delle malattie mentali.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Giornata internazionale contro l'omofobia, la bifobia e la transfobia",
+      "tono": "storico",
+      "indizio": "Domani: l'OMS cancella l'omosessualità dall'elenco delle malattie."
+    },
+    {
+      "id": "05-17-1973",
+      "anno": 1973,
+      "titolo": "Il Watergate in televisione",
+      "testo": "Al Senato americano cominciano le udienze sul Watergate, trasmesse in diretta televisiva.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Scandalo Watergate",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Edward Jenner",
+      "anno": 1749,
+      "chi": "medico inventore del vaccino",
+      "wiki": "Edward Jenner"
+    },
+    {
+      "nome": "Erik Satie",
+      "anno": 1866,
+      "chi": "compositore francese",
+      "wiki": "Erik Satie"
+    },
+    {
+      "nome": "Dennis Hopper",
+      "anno": 1936,
+      "chi": "attore e regista",
+      "wiki": "Dennis Hopper"
+    },
+    {
+      "nome": "Sugar Ray Leonard",
+      "anno": 1956,
+      "chi": "pugile",
+      "wiki": "Sugar Ray Leonard"
+    },
+    {
+      "nome": "Enya",
+      "anno": 1961,
+      "chi": "cantante irlandese",
+      "wiki": "Enya"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il sanbajon",
+      "testo": "Secondo la tradizione torinese, frate Pasquale consigliava alle donne con mariti stanchi una crema di tuorli, zucchero e vino. La chiamarono sanbajon, da San Bajon, e diventò lo zabaione."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il concorso Sonzogno",
+      "testo": "Mascagni scrisse Cavalleria rusticana per un concorso dell'editore Sonzogno riservato alle opere in un atto. La moglie spedì il manoscritto di nascosto, pare, quando lui voleva rinunciare."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il calendario di bronzo",
+      "testo": "La macchina di Anticitera, di circa duemila anni fa, aveva più di trenta ruote dentate e calcolava le posizioni del Sole e della Luna, le eclissi e perfino le date delle Olimpiadi."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Hanno ammazzato compare Turiddu!",
+      "autore": "Giovanni Targioni-Tozzetti e Guido Menasci",
+      "fonte": "Cavalleria rusticana"
+    },
+    {
+      "testo": "Prima di scrivere un'opera ci giro intorno più volte, accompagnato da me stesso.",
+      "autore": "Erik Satie",
+      "fonte": "Memorie di un amnesico"
+    },
+    {
+      "testo": "L'appetito vien mangiando.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Bisogna travagghiari comu si mai si murissi, e pinsari sempri chi s'avi a muriri.",
+      "regione": "Sicilia",
+      "traduzione": "Bisogna lavorare come se non si dovesse mai morire, e pensare sempre che si deve morire.",
+      "spiegazione": "Impegnarsi come se si avesse tutto il tempo, ma vivere sapendo che il tempo è limitato.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Ai cativi mainài tüti i venti i en contrai.",
+      "regione": "Liguria",
+      "traduzione": "Ai cattivi marinai tutti i venti sono contrari.",
+      "spiegazione": "Chi non sa fare il suo mestiere trova sempre una scusa.",
+      "fonte": "Wikiquote, Proverbi spezzini"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "giorno": "05-11",
+  "santo": {
+    "nome": "Sant'Ignazio da Laconi",
+    "nota": "Frate cappuccino sardo del Settecento, per quarant'anni girò le strade di Cagliari chiedendo l'elemosina per il convento e aiutando i poveri. Era famoso per i suoi miracoli semplici.",
+    "altri": [
+      "San Mamerto di Vienne",
+      "San Francesco de Geronimo",
+      "San Maiolo di Cluny"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-11-1860",
+      "anno": 1860,
+      "titolo": "Lo sbarco a Marsala",
+      "testo": "I Mille di Garibaldi sbarcano a Marsala, sotto gli occhi di due navi inglesi, mentre le navi borboniche arrivano troppo tardi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Spedizione dei Mille",
+      "tono": "storico",
+      "indizio": "Domani: i Mille sbarcano in Sicilia."
+    },
+    {
+      "id": "05-11-1997",
+      "anno": 1997,
+      "titolo": "Il computer batte il campione",
+      "testo": "Il computer Deep Blue della IBM batte Garri Kasparov, campione del mondo, in un incontro di sei partite a scacchi: è la prima volta.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Deep Blue",
+      "tono": "leggero",
+      "indizio": "Domani: un computer batte il campione del mondo di scacchi."
+    },
+    {
+      "id": "05-11-330",
+      "anno": 330,
+      "titolo": "Nasce Costantinopoli",
+      "testo": "L'imperatore Costantino inaugura sulla vecchia Bisanzio la nuova capitale dell'Impero, Costantinopoli: durerà più di mille anni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Costantinopoli",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore inaugura una nuova Roma sul Bosforo."
+    },
+    {
+      "id": "05-11-1927",
+      "anno": 1927,
+      "titolo": "L'Academy degli Oscar",
+      "testo": "A Los Angeles si presenta con un banchetto l'Academy of Motion Picture Arts and Sciences, che due anni dopo consegnerà i primi premi Oscar.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Academy of Motion Picture Arts and Sciences",
+      "tono": "leggero",
+      "indizio": "Domani: nasce l'Academy che assegnerà gli Oscar."
+    },
+    {
+      "id": "05-11-1928",
+      "anno": 1928,
+      "titolo": "La televisione tre volte a settimana",
+      "testo": "A Schenectady, nello Stato di New York, la stazione WGY comincia le prime trasmissioni televisive regolari: tre pomeriggi a settimana, su schermi grandi come una cartolina.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "WRGB",
+      "tono": "leggero",
+      "indizio": "Domani: cominciano le prime trasmissioni regolari della televisione."
+    },
+    {
+      "id": "05-11-1395",
+      "anno": 1395,
+      "titolo": "Il duca di Milano",
+      "testo": "Gian Galeazzo Visconti compra dall'imperatore il titolo di duca di Milano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Gian Galeazzo Visconti",
+      "tono": "storico",
+      "indizio": "Domani: un Visconti compra il titolo di duca di Milano."
+    },
+    {
+      "id": "05-11-1949",
+      "anno": 1949,
+      "titolo": "Il Siam diventa Thailandia",
+      "testo": "Il regno del Siam cambia ufficialmente nome in Thailandia, terra dei liberi.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Thailandia",
+      "tono": "storico"
+    },
+    {
+      "id": "05-11-1948",
+      "anno": 1948,
+      "titolo": "Einaudi presidente",
+      "testo": "Luigi Einaudi è eletto presidente della Repubblica: il primo eletto dal Parlamento.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Luigi Einaudi",
+      "tono": "storico"
+    },
+    {
+      "id": "05-11-1969",
+      "anno": 1969,
+      "titolo": "Lo scudetto della Fiorentina",
+      "testo": "La Fiorentina vince il suo secondo scudetto.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "ACF Fiorentina",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-11-1960",
+      "anno": 1960,
+      "titolo": "La cattura di Eichmann",
+      "testo": "A Buenos Aires agenti israeliani catturano il criminale nazista Adolf Eichmann.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Adolf Eichmann",
+      "tono": "storico"
+    },
+    {
+      "id": "05-11-1792",
+      "anno": 1792,
+      "titolo": "Il fiume Columbia",
+      "testo": "Il capitano americano Robert Gray entra con la sua nave nel grande fiume del Nord-ovest e lo chiama Columbia, come la nave.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Columbia (fiume)",
+      "tono": "storico",
+      "indizio": "Domani: un capitano americano dà il nome della sua nave a un grande fiume."
+    },
+    {
+      "id": "05-11-1985",
+      "anno": 1985,
+      "titolo": "Lo stadio di Bradford",
+      "testo": "In Inghilterra una tribuna di legno dello stadio di Bradford prende fuoco durante una partita.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Incendio dello stadio Valley Parade",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Irving Berlin",
+      "anno": 1888,
+      "chi": "compositore di White Christmas",
+      "wiki": "Irving Berlin"
+    },
+    {
+      "nome": "Martha Graham",
+      "anno": 1894,
+      "chi": "ballerina e coreografa",
+      "wiki": "Martha Graham"
+    },
+    {
+      "nome": "Salvador Dalí",
+      "anno": 1904,
+      "chi": "pittore surrealista",
+      "wiki": "Salvador Dalí"
+    },
+    {
+      "nome": "Richard Feynman",
+      "anno": 1918,
+      "chi": "fisico, premio Nobel",
+      "wiki": "Richard Feynman"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "Lo scassinatore di Los Alamos",
+      "testo": "Richard Feynman, nato oggi, durante la costruzione della bomba atomica a Los Alamos si divertiva ad aprire le casseforti dei colleghi indovinando le combinazioni, per dimostrare che i segreti non erano al sicuro."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "I baffi di Dalí",
+      "testo": "Dalí, nato oggi, teneva dritti i suoi baffi con la cera e diceva che erano le sue antenne per captare le idee. Diventarono famosi quasi quanto i suoi orologi molli."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "La rivincita della macchina",
+      "testo": "Deep Blue aveva perso contro Kasparov nel 1996. Nella rivincita del 1997 vinse: Kasparov sospettò che dietro ci fossero degli uomini. La IBM smontò la macchina e non accettò mai una nuova sfida."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non avere paura della perfezione: non la raggiungerai mai.",
+      "autore": "attribuita a Salvador Dalí",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Se pensi di capire la meccanica quantistica, non la capisci.",
+      "autore": "attribuita a Richard Feynman",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi tardi arriva male alloggia.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Su binu est bonu a biere, ma 'nde faghet a riere.",
+      "regione": "Sardegna",
+      "traduzione": "Il vino è buono da bere, ma fa ridere.",
+      "spiegazione": "Il vino rallegra, ma chi ne beve troppo diventa ridicolo.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "Duvi cantanu tanti gaḍḍi 'un fa mai jurnu.",
+      "regione": "Calabria",
+      "traduzione": "Dove cantano tanti galli non fa mai giorno.",
+      "spiegazione": "Quando comandano in troppi non si conclude niente.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

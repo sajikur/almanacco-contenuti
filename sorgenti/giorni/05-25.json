@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "giorno": "05-25",
+  "santo": {
+    "nome": "Santa Maria Maddalena de' Pazzi",
+    "nota": "Nobile fiorentina del Cinquecento, entrò a sedici anni nel Carmelo di Santa Maria degli Angeli a Firenze. Le sue estasi venivano trascritte dalle consorelle mentre parlava. Oggi si ricordano anche san Beda e san Gregorio VII.",
+    "altri": [
+      "San Beda il Venerabile",
+      "San Gregorio VII papa",
+      "Sant'Urbano I papa"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Towel Day, la giornata dell'asciugamano in onore di Douglas Adams",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata dell'Africa",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-25-1977",
+      "anno": 1977,
+      "titolo": "Guerre stellari",
+      "testo": "Negli Stati Uniti esce Guerre stellari di George Lucas, in appena trentadue cinema: in pochi mesi diventerà il film con più incassi della storia.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Guerre stellari (film)",
+      "tono": "leggero",
+      "indizio": "Domani: esce in pochi cinema un film di astronavi che conquisterà il mondo."
+    },
+    {
+      "id": "05-25-1961",
+      "anno": 1961,
+      "titolo": "Kennedy promette la Luna",
+      "testo": "Davanti al Congresso John Kennedy annuncia che gli Stati Uniti porteranno un uomo sulla Luna e lo riporteranno a casa entro la fine del decennio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Programma Apollo",
+      "tono": "storico",
+      "indizio": "Domani: un presidente promette di portare un uomo sulla Luna."
+    },
+    {
+      "id": "05-25-1935",
+      "anno": 1935,
+      "titolo": "Quarantacinque minuti di Jesse Owens",
+      "testo": "Ad Ann Arbor, nel Michigan, Jesse Owens, con la schiena dolorante, stabilisce o eguaglia quattro record del mondo in tre quarti d'ora.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Jesse Owens",
+      "tono": "leggero",
+      "indizio": "Domani: un atleta batte quattro record del mondo in tre quarti d'ora."
+    },
+    {
+      "id": "05-25-1935b",
+      "anno": 1935,
+      "titolo": "L'ultimo fuoricampo di Babe Ruth",
+      "testo": "A Pittsburgh, ormai a fine carriera, Babe Ruth batte il suo settecentoquattordicesimo e ultimo fuoricampo: il record resisterà quasi quarant'anni.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Babe Ruth",
+      "tono": "leggero",
+      "indizio": "Domani: il re del baseball batte l'ultimo dei suoi fuoricampo."
+    },
+    {
+      "id": "05-25-2001",
+      "anno": 2001,
+      "titolo": "Un cieco sull'Everest",
+      "testo": "L'americano Erik Weihenmayer, cieco dall'età di tredici anni, arriva in cima all'Everest.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Erik Weihenmayer",
+      "tono": "leggero",
+      "indizio": "Domani: un alpinista cieco arriva in cima alla montagna più alta del mondo."
+    },
+    {
+      "id": "05-25-2008",
+      "anno": 2008,
+      "titolo": "Phoenix su Marte",
+      "testo": "La sonda americana Phoenix atterra vicino al polo nord di Marte: con il suo braccio scaverà e troverà ghiaccio d'acqua sotto la sabbia.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Phoenix (sonda spaziale)",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda si posa vicino al polo nord di Marte."
+    },
+    {
+      "id": "05-25-1124",
+      "anno": 1124,
+      "titolo": "Il santuario di Montevergine",
+      "testo": "Si consacra in Irpinia il santuario di Montevergine, voluto da san Guglielmo da Vercelli.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Santuario di Montevergine",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-25-1913",
+      "anno": 1913,
+      "titolo": "Il primo Giro delle Fiandre",
+      "testo": "In Belgio si corre la prima edizione del Giro delle Fiandre: vince Paul Deman.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giro delle Fiandre",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-25-1979",
+      "anno": 1979,
+      "titolo": "Alien",
+      "testo": "Esce al cinema Alien di Ridley Scott: nello spazio nessuno può sentirti urlare.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Alien (film)",
+      "tono": "leggero",
+      "indizio": "Domani: arriva al cinema un mostro nello spazio profondo."
+    },
+    {
+      "id": "05-25-1992",
+      "anno": 1992,
+      "titolo": "Scalfaro presidente",
+      "testo": "Due giorni dopo la strage di Capaci, Oscar Luigi Scalfaro viene eletto presidente della Repubblica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Oscar Luigi Scalfaro",
+      "tono": "storico",
+      "indizio": "Domani: l'Italia elegge un nuovo presidente in giorni drammatici."
+    },
+    {
+      "id": "05-25-1521",
+      "anno": 1521,
+      "titolo": "L'editto di Worms",
+      "testo": "L'imperatore Carlo V mette al bando Martin Lutero.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Editto di Worms",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Ralph Waldo Emerson",
+      "anno": 1803,
+      "chi": "scrittore e filosofo americano",
+      "wiki": "Ralph Waldo Emerson"
+    },
+    {
+      "nome": "Igor Sikorsky",
+      "anno": 1889,
+      "chi": "pioniere dell'elicottero",
+      "wiki": "Igor Sikorsky"
+    },
+    {
+      "nome": "Ian McKellen",
+      "anno": 1939,
+      "chi": "attore, Gandalf",
+      "wiki": "Ian McKellen"
+    },
+    {
+      "nome": "Mike Myers",
+      "anno": 1963,
+      "chi": "attore comico",
+      "wiki": "Mike Myers"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "L'asciugamano",
+      "testo": "Nella Guida galattica per gli autostoppisti di Douglas Adams l'asciugamano è l'oggetto più utile per viaggiare nello spazio. Dal 2001, due settimane dopo la sua morte, i fan lo portano con sé ogni 25 maggio."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il mal di schiena",
+      "testo": "Pochi giorni prima di Ann Arbor Jesse Owens era caduto dalle scale e non riusciva quasi a piegarsi. Chiese di provare solo una gara: in quarantacinque minuti fece 100 yarde, salto in lungo, 220 yarde e 220 ostacoli."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il proverbio di sant'Urbano",
+      "testo": "Sant'Urbano si festeggia il 25 maggio: in Basilicata si dice che per quel giorno il frumento è ormai grano, cioè le spighe sono formate e il raccolto è vicino."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Questa nazione deve impegnarsi a far atterrare un uomo sulla Luna e a riportarlo sano e salvo sulla Terra.",
+      "autore": "John F. Kennedy",
+      "fonte": "discorso al Congresso, 1961"
+    },
+    {
+      "testo": "Niente panico.",
+      "autore": "Douglas Adams",
+      "fonte": "Guida galattica per gli autostoppisti"
+    },
+    {
+      "testo": "Chi semina vento raccoglie tempesta.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "P' Sant'Urbàn' ogn' frumént ié gran'.",
+      "regione": "Basilicata",
+      "traduzione": "Per Sant'Urbano ogni frumento è grano.",
+      "spiegazione": "Il 25 maggio le spighe sono ormai formate: il raccolto è assicurato.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Quanno l'ommo manco se lo ppenza, le grazie soje chiovelleca lo cielo.",
+      "regione": "Campania",
+      "traduzione": "Quando l'uomo neppure se lo immagina, il cielo fa piovere le sue grazie.",
+      "spiegazione": "Le cose belle arrivano spesso quando meno te le aspetti.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

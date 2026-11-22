@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "giorno": "05-05",
+  "santo": {
+    "nome": "Sant'Irene da Lecce",
+    "nota": "Vergine e martire dei primi secoli, è la più antica patrona di Lecce. Fu la protettrice della città prima che, nel Seicento, le si affiancasse sant'Oronzo.",
+    "altri": [
+      "Sant'Ilario di Arles",
+      "San Geronzio di Milano",
+      "Beata Caterina Cittadini"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Cinco de Mayo in Messico",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Kodomo no hi, giornata dei bambini in Giappone",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-05-1860",
+      "anno": 1860,
+      "titolo": "I Mille partono da Quarto",
+      "testo": "Nella notte Giuseppe Garibaldi salpa dallo scoglio di Quarto, vicino a Genova, con più di mille volontari sui piroscafi Piemonte e Lombardo, diretti in Sicilia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Spedizione dei Mille",
+      "tono": "storico",
+      "indizio": "Domani: da uno scoglio vicino a Genova partono mille volontari."
+    },
+    {
+      "id": "05-05-1821",
+      "anno": 1821,
+      "titolo": "Muore Napoleone",
+      "testo": "A Sant'Elena, un'isola sperduta nell'Atlantico, muore in esilio Napoleone Bonaparte. Quando la notizia arriva in Italia, Manzoni scrive Il cinque maggio.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Napoleone Bonaparte",
+      "tono": "storico",
+      "indizio": "Domani: su un'isola sperduta dell'Atlantico si spegne Napoleone."
+    },
+    {
+      "id": "05-05-1835",
+      "anno": 1835,
+      "titolo": "Il treno in Belgio",
+      "testo": "Tra Bruxelles e Malines corre il primo treno dell'Europa continentale.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ferrovia Bruxelles-Malines",
+      "tono": "leggero",
+      "indizio": "Domani: il treno arriva per la prima volta sul continente europeo."
+    },
+    {
+      "id": "05-05-1891",
+      "anno": 1891,
+      "titolo": "La Carnegie Hall",
+      "testo": "A New York apre la sala da concerti voluta da Andrew Carnegie: nella settimana di inaugurazione dirige Čajkovskij.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Carnegie Hall",
+      "tono": "leggero",
+      "indizio": "Domani: a New York si inaugura una sala da concerti con Čajkovskij sul podio."
+    },
+    {
+      "id": "05-05-1901",
+      "anno": 1901,
+      "titolo": "Il primo scudetto del Milan",
+      "testo": "A Genova il Milan batte il Genoa tre a zero in finale e vince il suo primo campionato italiano.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Associazione Calcio Milan",
+      "tono": "leggero",
+      "indizio": "Domani: il Milan vince il suo primo scudetto."
+    },
+    {
+      "id": "05-05-1946",
+      "anno": 1946,
+      "titolo": "La prima schedina",
+      "testo": "Si gioca la prima schedina della Sisal, la scommessa sui risultati delle partite di calcio che diventerà il Totocalcio.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Totocalcio",
+      "tono": "leggero",
+      "indizio": "Domani: gli italiani compilano la prima schedina del calcio."
+    },
+    {
+      "id": "05-05-1948",
+      "anno": 1948,
+      "titolo": "L'emblema della Repubblica",
+      "testo": "Il presidente De Nicola firma il decreto con l'emblema della Repubblica: una stella, una ruota dentata, un ramo d'ulivo e uno di quercia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Emblema della Repubblica Italiana",
+      "tono": "storico",
+      "indizio": "Domani: la Repubblica italiana riceve il suo stemma."
+    },
+    {
+      "id": "05-05-1961",
+      "anno": 1961,
+      "titolo": "Shepard nello spazio",
+      "testo": "Alan Shepard è il primo americano nello spazio: il suo volo, su e giù, dura quindici minuti.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Mercury-Redstone 3",
+      "tono": "leggero",
+      "indizio": "Domani: il primo americano sale nello spazio per un quarto d'ora."
+    },
+    {
+      "id": "05-05-1925",
+      "anno": 1925,
+      "titolo": "Il processo alla scimmia",
+      "testo": "Nel Tennessee il professore John Scopes viene accusato di aver insegnato in classe l'evoluzione di Darwin.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Processo Scopes",
+      "tono": "storico"
+    },
+    {
+      "id": "05-05-1949",
+      "anno": 1949,
+      "titolo": "Il Consiglio d'Europa",
+      "testo": "A Londra dieci paesi, tra cui l'Italia, fondano il Consiglio d'Europa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Consiglio d'Europa",
+      "tono": "storico"
+    },
+    {
+      "id": "05-05-1998",
+      "anno": 1998,
+      "titolo": "Sarno",
+      "testo": "Colate di fango travolgono Sarno e i paesi intorno, in Campania.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Frana di Sarno",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Søren Kierkegaard",
+      "anno": 1813,
+      "chi": "filosofo danese",
+      "wiki": "Søren Kierkegaard"
+    },
+    {
+      "nome": "Karl Marx",
+      "anno": 1818,
+      "chi": "filosofo ed economista",
+      "wiki": "Karl Marx"
+    },
+    {
+      "nome": "Nellie Bly",
+      "anno": 1864,
+      "chi": "giornalista, fece il giro del mondo in 72 giorni",
+      "wiki": "Nellie Bly"
+    },
+    {
+      "nome": "Michael Palin",
+      "anno": 1943,
+      "chi": "attore dei Monty Python",
+      "wiki": "Michael Palin"
+    },
+    {
+      "nome": "Adele",
+      "anno": 1988,
+      "chi": "cantante inglese",
+      "wiki": "Adele"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Tre giorni per un'ode",
+      "testo": "Manzoni lesse della morte di Napoleone sulla Gazzetta di Milano a luglio, mentre era in campagna a Brusuglio. Scrisse Il cinque maggio di getto in tre giorni. La censura austriaca la vietò, ma girò di mano in mano in tutta Europa."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il Piemonte e il Lombardo",
+      "testo": "I due piroscafi dei Mille furono presi alla compagnia Rubattino con un finto furto concordato. Si fermarono a Talamone per caricare armi e sbarcarono a Marsala l'11 maggio."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Una schedina da tredici",
+      "testo": "La prima schedina della Sisal aveva dodici partite. Il tredici, il sogno degli italiani, arrivò con le tredici partite della schedina del Totocalcio, dal 1951."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ei fu. Siccome immobile, dato il mortal sospiro...",
+      "autore": "Alessandro Manzoni",
+      "fonte": "Il cinque maggio"
+    },
+    {
+      "testo": "La vita può essere capita solo all'indietro, ma va vissuta in avanti.",
+      "autore": "Søren Kierkegaard",
+      "fonte": "Diari"
+    },
+    {
+      "testo": "Chi non risica non rosica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "D'a šcrascə s'accogghiə a rosə e d'a rosə s'accogghiə a šcrascə.",
+      "regione": "Puglia",
+      "traduzione": "Dal rovo si coglie la rosa e dalla rosa si coglie il rovo.",
+      "spiegazione": "Nel bene c'è sempre un po' di male, e nel male un po' di bene.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Fala anca el prete a dir messa.",
+      "regione": "Veneto",
+      "traduzione": "Sbaglia anche il prete a dir messa.",
+      "spiegazione": "Tutti possono sbagliare, anche chi fa una cosa tutti i giorni.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

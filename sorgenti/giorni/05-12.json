@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "giorno": "05-12",
+  "santo": {
+    "nome": "San Pancrazio",
+    "nota": "Ragazzo di quattordici anni, venuto a Roma dalla Frigia, fu martirizzato sotto Diocleziano sulla via Aurelia. Sulla sua tomba sorge la basilica di San Pancrazio, sul Gianicolo.",
+    "altri": [
+      "Santi Nereo e Achilleo",
+      "Sant'Epifanio di Salamina",
+      "Beata Imelda Lambertini"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale dell'infermiere",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-12-1797",
+      "anno": 1797,
+      "titolo": "Finisce la Serenissima",
+      "testo": "Il Maggior Consiglio di Venezia, minacciato da Napoleone, vota la propria fine: dopo più di mille anni la Repubblica di Venezia non esiste più.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Caduta della Repubblica di Venezia",
+      "tono": "storico",
+      "indizio": "Domani: dopo mille anni la Repubblica di Venezia vota la propria fine."
+    },
+    {
+      "id": "05-12-1926",
+      "anno": 1926,
+      "titolo": "Il Norge sul Polo Nord",
+      "testo": "Il dirigibile Norge, costruito e pilotato da Umberto Nobile con Roald Amundsen a bordo, sorvola il Polo Nord e lascia cadere le bandiere di Italia, Norvegia e Stati Uniti.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Norge (dirigibile)",
+      "tono": "storico",
+      "indizio": "Domani: un dirigibile italiano vola sopra il Polo Nord."
+    },
+    {
+      "id": "05-12-113",
+      "anno": 113,
+      "titolo": "La Colonna Traiana",
+      "testo": "A Roma si inaugura la Colonna Traiana, con un fregio a spirale lungo duecento metri che racconta come un fumetto le guerre contro i Daci.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Colonna Traiana",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma si inaugura una colonna con un fumetto di pietra."
+    },
+    {
+      "id": "05-12-1832",
+      "anno": 1832,
+      "titolo": "L'elisir d'amore",
+      "testo": "Al teatro della Canobbiana di Milano debutta L'elisir d'amore di Gaetano Donizetti, scritto in poche settimane.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "L'elisir d'amore",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano debutta un'opera su una pozione d'amore che è solo vino."
+    },
+    {
+      "id": "05-12-1974",
+      "anno": 1974,
+      "titolo": "Il referendum sul divorzio",
+      "testo": "Gli italiani votano se abolire la legge sul divorzio: vince il no con quasi il sessanta per cento.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Referendum abrogativo del 1974",
+      "tono": "storico",
+      "indizio": "Domani: gli italiani votano sul divorzio."
+    },
+    {
+      "id": "05-12-2000",
+      "anno": 2000,
+      "titolo": "La Tate Modern",
+      "testo": "A Londra apre la Tate Modern, il museo d'arte moderna ricavato in una vecchia centrale elettrica sul Tamigi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Tate Modern",
+      "tono": "leggero",
+      "indizio": "Domani: una centrale elettrica di Londra diventa un museo."
+    },
+    {
+      "id": "05-12-1967",
+      "anno": 1967,
+      "titolo": "Il primo concerto in quadrifonia",
+      "testo": "Alla Queen Elizabeth Hall di Londra i Pink Floyd suonano con un impianto che fa girare il suono intorno al pubblico.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Pink Floyd",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-12-1497",
+      "anno": 1497,
+      "titolo": "Savonarola scomunicato",
+      "testo": "Papa Alessandro VI scomunica il frate Girolamo Savonarola.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Girolamo Savonarola",
+      "tono": "storico"
+    },
+    {
+      "id": "05-12-1937",
+      "anno": 1937,
+      "titolo": "Giorgio VI",
+      "testo": "A Westminster viene incoronato il re Giorgio VI, il padre di Elisabetta II.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Giorgio VI del Regno Unito",
+      "tono": "storico",
+      "indizio": "Domani: Londra incorona il padre della futura Elisabetta II."
+    },
+    {
+      "id": "05-12-2017",
+      "anno": 2017,
+      "titolo": "WannaCry",
+      "testo": "Un virus informatico che chiede un riscatto blocca centinaia di migliaia di computer in tutto il mondo, compresi ospedali inglesi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "WannaCry",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-12-1957",
+      "anno": 1957,
+      "titolo": "L'ultima Mille Miglia",
+      "testo": "A Guidizzolo la Ferrari di Alfonso de Portago esce di strada: muoiono i due piloti e nove spettatori. È la fine della Mille Miglia di velocità.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Incidente di Guidizzolo",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Edward Lear",
+      "anno": 1812,
+      "chi": "poeta delle filastrocche nonsense",
+      "wiki": "Edward Lear"
+    },
+    {
+      "nome": "Florence Nightingale",
+      "anno": 1820,
+      "chi": "fondatrice dell'infermieristica moderna",
+      "wiki": "Florence Nightingale"
+    },
+    {
+      "nome": "Katharine Hepburn",
+      "anno": 1907,
+      "chi": "attrice, quattro Oscar",
+      "wiki": "Katharine Hepburn"
+    },
+    {
+      "nome": "Dorothy Hodgkin",
+      "anno": 1910,
+      "chi": "chimica, premio Nobel",
+      "wiki": "Dorothy Hodgkin"
+    },
+    {
+      "nome": "Yogi Berra",
+      "anno": 1925,
+      "chi": "campione di baseball",
+      "wiki": "Yogi Berra"
+    },
+    {
+      "nome": "Burt Bacharach",
+      "anno": 1928,
+      "chi": "compositore",
+      "wiki": "Burt Bacharach"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "La signora con la lampada",
+      "testo": "Florence Nightingale, nata oggi a Firenze, da cui prese il nome, nella guerra di Crimea girava di notte tra i letti dei feriti con una lampada. Era anche una brava statistica: inventò un grafico a petali per mostrare che i soldati morivano più di infezioni che di ferite."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La cagnolina del Polo",
+      "testo": "A bordo del Norge c'era anche Titina, la cagnolina di Umberto Nobile, che volò con lui sopra il Polo Nord. Sopravvisse anche al disastro del dirigibile Italia, due anni dopo."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il gufo e la gattina",
+      "testo": "Edward Lear, nato oggi, era un pittore di uccelli che per divertire i bambini scriveva filastrocche senza senso, i limerick. Nella più famosa un gufo e una gattina si sposano e mangiano con un cucchiaio a forma di forchetta."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non è finita finché non è finita.",
+      "autore": "Yogi Berra",
+      "fonte": "1973"
+    },
+    {
+      "testo": "Il gufo e la gattina andarono per mare in una bella barca verde pisello.",
+      "autore": "Edward Lear",
+      "fonte": "Il gufo e la gattina"
+    },
+    {
+      "testo": "Il diavolo fa le pentole ma non i coperchi.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Co 'l cavelo tira el bianchin, lassa la dona e tiente al vin.",
+      "regione": "Veneto",
+      "traduzione": "Quando i capelli imbiancano, lascia le donne e tieniti al vino.",
+      "spiegazione": "Scherzosa saggezza: con l'età cambiano i piaceri della vita.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Carestia prevista non venne mai.",
+      "regione": "Toscana",
+      "traduzione": "La carestia prevista non arriva mai.",
+      "spiegazione": "Chi prevede i tempi difficili e si prepara non li subisce.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "giorno": "05-10",
+  "santo": {
+    "nome": "San Cataldo",
+    "nota": "Monaco irlandese del VII secolo, di ritorno da un pellegrinaggio a Gerusalemme naufragò sulle coste della Puglia e diventò vescovo di Taranto, di cui è il patrono.",
+    "altri": [
+      "San Giovanni d'Avila",
+      "Santi Alfio, Filadelfo e Cirino",
+      "Sant'Antonino Pierozzi"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-10-1869",
+      "anno": 1869,
+      "titolo": "Il chiodo d'oro",
+      "testo": "A Promontory Summit, nello Utah, si pianta il chiodo d'oro che unisce i binari della prima ferrovia transcontinentale americana: da costa a costa in una settimana invece che in sei mesi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Prima ferrovia transcontinentale",
+      "tono": "leggero",
+      "indizio": "Domani: due binari si incontrano in mezzo all'America."
+    },
+    {
+      "id": "05-10-1752",
+      "anno": 1752,
+      "titolo": "Il parafulmine",
+      "testo": "A Marly, vicino a Parigi, il naturalista Thomas-François Dalibard prova con un'asta di ferro l'idea di Benjamin Franklin: il fulmine è elettricità e si può catturare.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Parafulmine",
+      "tono": "leggero",
+      "indizio": "Domani: un naturalista francese cattura l'elettricità di un temporale."
+    },
+    {
+      "id": "05-10-1503",
+      "anno": 1503,
+      "titolo": "Le isole delle tartarughe",
+      "testo": "Nel suo ultimo viaggio Cristoforo Colombo avvista due isolette piene di tartarughe marine e le chiama Las Tortugas: sono le Isole Cayman.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Isole Cayman",
+      "tono": "storico",
+      "indizio": "Domani: Colombo avvista due isole piene di tartarughe."
+    },
+    {
+      "id": "05-10-1872",
+      "anno": 1872,
+      "titolo": "La prima candidata presidente",
+      "testo": "Victoria Woodhull è la prima donna candidata alla presidenza degli Stati Uniti, quando le donne non potevano ancora votare.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Victoria Woodhull",
+      "tono": "storico",
+      "indizio": "Domani: una donna si candida a presidente quando le donne non possono ancora votare."
+    },
+    {
+      "id": "05-10-1908",
+      "anno": 1908,
+      "titolo": "La prima festa della mamma",
+      "testo": "A Grafton, nella Virginia Occidentale, Anna Jarvis celebra in chiesa la prima festa della mamma, in ricordo della sua.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Festa della mamma",
+      "tono": "leggero",
+      "indizio": "Domani: in una chiesa americana si festeggia per la prima volta la mamma."
+    },
+    {
+      "id": "05-10-1960",
+      "anno": 1960,
+      "titolo": "Il giro del mondo sott'acqua",
+      "testo": "Il sottomarino nucleare americano Triton completa il primo giro del mondo in immersione, in sessanta giorni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "USS Triton (SSRN-586)",
+      "tono": "leggero",
+      "indizio": "Domani: un sottomarino fa il giro del mondo senza mai emergere."
+    },
+    {
+      "id": "05-10-1941",
+      "anno": 1941,
+      "titolo": "Il volo di Hess",
+      "testo": "Rudolf Hess, il vice di Hitler, vola da solo in Scozia e si lancia col paracadute, dicendo di voler trattare la pace.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Rudolf Hess",
+      "tono": "storico",
+      "indizio": "Domani: il vice di Hitler vola da solo in Scozia."
+    },
+    {
+      "id": "05-10-1963",
+      "anno": 1963,
+      "titolo": "La Decca prende gli Stones",
+      "testo": "La casa discografica Decca, che aveva rifiutato i Beatles, mette sotto contratto i Rolling Stones, su consiglio di George Harrison.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "The Rolling Stones",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-10-1534",
+      "anno": 1534,
+      "titolo": "Cartier a Terranova",
+      "testo": "Il navigatore francese Jacques Cartier arriva a Terranova.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Jacques Cartier",
+      "tono": "storico",
+      "indizio": "Domani: un navigatore francese arriva a Terranova."
+    },
+    {
+      "id": "05-10-1796",
+      "anno": 1796,
+      "titolo": "Il ponte di Lodi",
+      "testo": "Napoleone vince gli austriaci al ponte di Lodi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Lodi",
+      "tono": "storico",
+      "indizio": "Domani: Napoleone vince al ponte di Lodi."
+    },
+    {
+      "id": "05-10-1981",
+      "anno": 1981,
+      "titolo": "Mitterrand presidente",
+      "testo": "François Mitterrand è il primo socialista eletto presidente della Francia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "François Mitterrand",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Rouget de Lisle",
+      "anno": 1760,
+      "chi": "autore della Marsigliese",
+      "wiki": "Rouget de Lisle"
+    },
+    {
+      "nome": "Augustin Fresnel",
+      "anno": 1788,
+      "chi": "fisico delle lenti dei fari",
+      "wiki": "Augustin Fresnel"
+    },
+    {
+      "nome": "Fred Astaire",
+      "anno": 1899,
+      "chi": "ballerino e attore",
+      "wiki": "Fred Astaire"
+    },
+    {
+      "nome": "David O. Selznick",
+      "anno": 1902,
+      "chi": "produttore di Via col vento",
+      "wiki": "David O. Selznick"
+    },
+    {
+      "nome": "Bono",
+      "anno": 1960,
+      "chi": "cantante degli U2",
+      "wiki": "Bono"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Done",
+      "testo": "Il chiodo d'oro era collegato al telegrafo: quando il martello lo colpì, a tutta l'America arrivò un'unica parola, «DONE», fatto. In realtà i primi colpi mancarono il chiodo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La mamma pentita",
+      "testo": "Anna Jarvis, che aveva inventato la festa della mamma, passò il resto della vita a combatterla: non sopportava che fosse diventata un'occasione per vendere fiori e biglietti."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Sa ballare un po'",
+      "testo": "Si racconta che dopo il primo provino di Fred Astaire, nato oggi, qualcuno scrisse: «Non sa recitare. Calvo. Sa ballare un po'». È diventato il ballerino più famoso della storia del cinema."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il tempo è denaro.",
+      "autore": "Benjamin Franklin",
+      "fonte": "Consigli a un giovane commerciante, 1748"
+    },
+    {
+      "testo": "Mamma è il nome di Dio sulle labbra e nel cuore dei bambini.",
+      "autore": "William Makepeace Thackeray",
+      "fonte": "La fiera della vanità"
+    },
+    {
+      "testo": "Non tutto il male vien per nuocere.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cavətə də pannə no ffačə majə dannə.",
+      "regione": "Puglia",
+      "traduzione": "Il caldo dei vestiti non fa mai danno.",
+      "spiegazione": "Meglio essere vestiti un po' di più che prendere freddo: anche a maggio.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Dui sunnu li putenti, cui tantu avi e cui nun avi nenti.",
+      "regione": "Sicilia",
+      "traduzione": "Due sono i potenti: chi ha tanto e chi non ha niente.",
+      "spiegazione": "Chi ha molto può tutto, e chi non ha nulla non ha niente da perdere.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    }
+  ],
+  "prima_pagina": null
+}

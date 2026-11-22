@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "giorno": "05-30",
+  "santo": {
+    "nome": "Santa Giovanna d'Arco",
+    "nota": "Contadina francese di Domrémy, a diciassette anni guidò l'esercito del re e liberò Orléans dagli inglesi. Catturata, fu processata come eretica e bruciata a Rouen il 30 maggio 1431, a diciannove anni. Fu dichiarata innocente e poi santa.",
+    "altri": [
+      "San Ferdinando III di Castiglia",
+      "San Giuseppe Marello",
+      "Santa Dinfna"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-30-1911",
+      "anno": 1911,
+      "titolo": "La prima 500 Miglia",
+      "testo": "Si corre la prima 500 Miglia di Indianapolis: vince Ray Harroun, che per correre da solo, senza il meccanico accanto, monta uno dei primi specchietti retrovisori.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "500 Miglia di Indianapolis 1911",
+      "tono": "leggero",
+      "indizio": "Domani: si corre la prima 500 Miglia, e il vincitore guarda in uno specchietto."
+    },
+    {
+      "id": "05-30-1924",
+      "anno": 1924,
+      "titolo": "Il discorso di Matteotti",
+      "testo": "Alla Camera il deputato socialista Giacomo Matteotti denuncia le violenze e i brogli fascisti delle elezioni. Undici giorni dopo verrà rapito e ucciso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Giacomo Matteotti",
+      "tono": "storico",
+      "indizio": "Domani: un deputato denuncia in Parlamento le violenze delle elezioni."
+    },
+    {
+      "id": "05-30-1879",
+      "anno": 1879,
+      "titolo": "Il Madison Square Garden",
+      "testo": "A New York il Gilmore's Garden prende il nome di Madison Square Garden, l'arena più famosa del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Madison Square Garden",
+      "tono": "leggero",
+      "indizio": "Domani: nasce il nome dell'arena più famosa di New York."
+    },
+    {
+      "id": "05-30-1922",
+      "anno": 1922,
+      "titolo": "Il Lincoln Memorial",
+      "testo": "A Washington si inaugura il Lincoln Memorial, con la grande statua del presidente seduto.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Lincoln Memorial",
+      "tono": "storico",
+      "indizio": "Domani: Washington inaugura il tempio dedicato a Lincoln."
+    },
+    {
+      "id": "05-30-1971",
+      "anno": 1971,
+      "titolo": "Mariner 9",
+      "testo": "Parte la sonda americana Mariner 9: sarà il primo oggetto umano a entrare in orbita intorno a un altro pianeta, Marte.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Mariner 9",
+      "tono": "leggero",
+      "indizio": "Domani: parte la prima sonda che girerà intorno a un altro pianeta."
+    },
+    {
+      "id": "05-30-1988",
+      "anno": 1988,
+      "titolo": "Nasce l'Agenzia spaziale italiana",
+      "testo": "Il Parlamento istituisce l'Agenzia spaziale italiana.",
+      "ambito": "italia",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Agenzia Spaziale Italiana",
+      "tono": "leggero",
+      "indizio": "Domani: nasce l'agenzia spaziale italiana."
+    },
+    {
+      "id": "05-30-1868",
+      "anno": 1868,
+      "titolo": "Il Decoration Day",
+      "testo": "Negli Stati Uniti si decorano per la prima volta in tutto il paese le tombe dei caduti della guerra civile: è l'origine del Memorial Day.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Memorial Day",
+      "tono": "storico"
+    },
+    {
+      "id": "05-30-1968",
+      "anno": 1968,
+      "titolo": "Il White Album",
+      "testo": "Negli studi di Abbey Road i Beatles cominciano a registrare il White Album.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "The Beatles (album)",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-30-1806",
+      "anno": 1806,
+      "titolo": "Il duello di Jackson",
+      "testo": "Il futuro presidente americano Andrew Jackson uccide in duello un uomo che aveva insultato sua moglie; lui stesso si tiene in corpo la pallottola per tutta la vita.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Andrew Jackson",
+      "tono": "storico"
+    },
+    {
+      "id": "05-30-1989",
+      "anno": 1989,
+      "titolo": "La dea della democrazia",
+      "testo": "In piazza Tienanmen gli studenti innalzano una statua di gesso e polistirolo alta dieci metri, la Dea della democrazia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dea della Democrazia",
+      "tono": "storico",
+      "indizio": "Domani: gli studenti di Pechino innalzano una dea di gesso."
+    },
+    {
+      "id": "05-30-1814",
+      "anno": 1814,
+      "titolo": "Il trattato di Parigi",
+      "testo": "Con il primo trattato di Parigi la Francia torna ai confini del 1792.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Trattato di Parigi (1814)",
+      "tono": "storico"
+    },
+    {
+      "id": "05-30-1431",
+      "anno": 1431,
+      "titolo": "Il rogo di Rouen",
+      "testo": "A Rouen Giovanna d'Arco viene bruciata sul rogo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Giovanna d'Arco",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Michail Bakunin",
+      "anno": 1814,
+      "chi": "anarchico russo",
+      "wiki": "Michail Bakunin"
+    },
+    {
+      "nome": "Peter Carl Fabergé",
+      "anno": 1846,
+      "chi": "gioielliere delle uova imperiali",
+      "wiki": "Peter Carl Fabergé"
+    },
+    {
+      "nome": "Howard Hawks",
+      "anno": 1896,
+      "chi": "regista",
+      "wiki": "Howard Hawks"
+    },
+    {
+      "nome": "Benny Goodman",
+      "anno": 1909,
+      "chi": "il re dello swing",
+      "wiki": "Benny Goodman"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Le uova di Fabergé",
+      "testo": "Peter Carl Fabergé, nato oggi, nel 1885 creò per lo zar un uovo di Pasqua smaltato che conteneva un tuorlo d'oro, dentro una gallina d'oro, dentro una corona. Ne fece cinquanta per la famiglia imperiale: alcuni sono ancora dispersi."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Lo specchietto",
+      "testo": "Nelle prime corse ogni pilota aveva accanto un meccanico che guardava indietro. Ray Harroun corse da solo, con uno specchietto montato su un supporto: gli altri protestarono, ma lui vinse."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Preparate il discorso funebre",
+      "testo": "Finito il suo intervento, tra urla e minacce, Matteotti disse ai compagni di partito: «Io il mio discorso l'ho fatto. Ora voi preparate il discorso funebre per me»."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Io il mio discorso l'ho fatto. Ora voi preparate il discorso funebre per me.",
+      "autore": "Giacomo Matteotti",
+      "fonte": "30 maggio 1924"
+    },
+    {
+      "testo": "Non ho paura: sono nata per questo.",
+      "autore": "attribuita a Giovanna d'Arco",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi si ferma è perduto.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Megio uno sbiro bon, che un prete bricon.",
+      "regione": "Veneto",
+      "traduzione": "Meglio uno sbirro buono che un prete briccone.",
+      "spiegazione": "Conta la persona, non la divisa: un poliziotto onesto vale più di un religioso disonesto.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Lu monac'virgugnos'arevè 'nghe la v'saccia svoite.",
+      "regione": "Abruzzo",
+      "traduzione": "Il frate che si vergogna torna con la bisaccia vuota.",
+      "spiegazione": "Chi è troppo timido non ottiene niente: bisogna sapersi fare avanti.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}

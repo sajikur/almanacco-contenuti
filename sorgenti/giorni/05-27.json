@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "giorno": "05-27",
+  "santo": {
+    "nome": "Sant'Agostino di Canterbury",
+    "nota": "Monaco romano, nel 597 fu mandato da papa Gregorio Magno con quaranta compagni a evangelizzare gli Angli. Battezzò il re del Kent e diventò il primo arcivescovo di Canterbury.",
+    "altri": [
+      "San Bruno di Würzburg",
+      "Santa Restituta di Sora",
+      "San Federico di Liegi"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-27-1964",
+      "anno": 1964,
+      "titolo": "La prima Coppa dei Campioni dell'Inter",
+      "testo": "Al Prater di Vienna l'Inter di Helenio Herrera batte il Real Madrid tre a uno e vince la sua prima Coppa dei Campioni.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Coppa dei Campioni 1963-1964",
+      "tono": "leggero",
+      "indizio": "Domani: a Vienna l'Inter batte il grande Real Madrid."
+    },
+    {
+      "id": "05-27-1937",
+      "anno": 1937,
+      "titolo": "Il Golden Gate",
+      "testo": "A San Francisco si apre ai pedoni il Golden Gate Bridge: duecentomila persone lo attraversano a piedi, sui pattini o sui trampoli.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Golden Gate Bridge",
+      "tono": "leggero",
+      "indizio": "Domani: a San Francisco si apre un ponte arancione sopra la baia."
+    },
+    {
+      "id": "05-27-1930",
+      "anno": 1930,
+      "titolo": "Il nastro adesivo",
+      "testo": "Richard Drew, ingegnere della 3M, chiede il brevetto del nastro adesivo trasparente: diventerà lo Scotch.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Nastro adesivo",
+      "tono": "leggero",
+      "indizio": "Domani: un ingegnere inventa il nastro adesivo trasparente."
+    },
+    {
+      "id": "05-27-1919",
+      "anno": 1919,
+      "titolo": "L'Atlantico in idrovolante",
+      "testo": "L'idrovolante NC-4 della marina americana arriva a Lisbona: è il primo aereo ad attraversare l'Atlantico, con varie tappe.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Curtiss NC-4",
+      "tono": "leggero",
+      "indizio": "Domani: un idrovolante americano arriva in Portogallo dopo l'oceano."
+    },
+    {
+      "id": "05-27-1860",
+      "anno": 1860,
+      "titolo": "I Mille a Palermo",
+      "testo": "All'alba Garibaldi entra a Palermo dal ponte dell'Ammiraglio e la città insorge contro i borbonici.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Insurrezione di Palermo",
+      "tono": "storico",
+      "indizio": "Domani: Garibaldi entra a Palermo."
+    },
+    {
+      "id": "05-27-1940",
+      "anno": 1940,
+      "titolo": "Il debutto del Quartetto Cetra",
+      "testo": "Al teatro Valle di Roma debutta un quartetto vocale che si chiama ancora Quartetto Egie: diventerà il Quartetto Cetra.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Quartetto Cetra",
+      "tono": "leggero",
+      "indizio": "Domani: debutta il quartetto vocale che diventerà il Cetra."
+    },
+    {
+      "id": "05-27-1977",
+      "anno": 1977,
+      "titolo": "God Save the Queen",
+      "testo": "I Sex Pistols pubblicano la loro God Save the Queen, nell'anno del giubileo della regina: le radio la boicottano.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "God Save the Queen (Sex Pistols)",
+      "tono": "leggero",
+      "indizio": "Domani: un gruppo punk pubblica un inno contro la regina."
+    },
+    {
+      "id": "05-27-1859",
+      "anno": 1859,
+      "titolo": "San Fermo",
+      "testo": "Garibaldi e i Cacciatori delle Alpi vincono gli austriaci a San Fermo ed entrano a Como.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia di San Fermo",
+      "tono": "storico"
+    },
+    {
+      "id": "05-27-2004",
+      "anno": 2004,
+      "titolo": "Il giorno di Meryl Streep",
+      "testo": "Il distretto di Manhattan proclama il 27 maggio Meryl Streep Day.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 2,
+      "wiki": "Meryl Streep",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-27-1941",
+      "anno": 1941,
+      "titolo": "La Bismarck",
+      "testo": "La corazzata tedesca Bismarck viene affondata dalla flotta inglese nell'Atlantico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Bismarck (nave da battaglia)",
+      "tono": "tragico"
+    },
+    {
+      "id": "05-27-1993",
+      "anno": 1993,
+      "titolo": "Via dei Georgofili",
+      "testo": "A Firenze un'autobomba della mafia esplode vicino agli Uffizi, in via dei Georgofili.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Strage di via dei Georgofili",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Wild Bill Hickok",
+      "anno": 1837,
+      "chi": "pistolero del Far West",
+      "wiki": "Wild Bill Hickok"
+    },
+    {
+      "nome": "Isadora Duncan",
+      "anno": 1877,
+      "chi": "ballerina",
+      "wiki": "Isadora Duncan"
+    },
+    {
+      "nome": "Dashiell Hammett",
+      "anno": 1894,
+      "chi": "giallista",
+      "wiki": "Dashiell Hammett"
+    },
+    {
+      "nome": "Rachel Carson",
+      "anno": 1907,
+      "chi": "biologa di Primavera silenziosa",
+      "wiki": "Rachel Carson"
+    },
+    {
+      "nome": "Christopher Lee",
+      "anno": 1922,
+      "chi": "attore, il conte Dracula",
+      "wiki": "Christopher Lee"
+    },
+    {
+      "nome": "Henry Kissinger",
+      "anno": 1923,
+      "chi": "politico americano",
+      "wiki": "Henry Kissinger"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Arancione internazionale",
+      "testo": "Il Golden Gate doveva essere grigio o a strisce gialle e nere, per essere visibile nella nebbia. All'architetto piacque il colore dell'antiruggine di fondo, un rosso arancio: si chiama ancora arancione internazionale."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Scozzese, cioè tirchio",
+      "testo": "Si racconta che un cliente si lamentò che il primo nastro di Drew avesse poca colla solo sui bordi e gli disse di andare a dirlo ai suoi capi «scozzesi», cioè tirchi. Da lì il nome Scotch."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Non Angli ma angeli",
+      "testo": "La tradizione racconta che Gregorio Magno, vedendo a Roma dei ragazzi biondi venduti come schiavi, chiese chi fossero. Gli risposero: Angli. E lui: «Non Angli, ma angeli». Anni dopo mandò Agostino in Inghilterra."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non Angli, ma angeli.",
+      "autore": "attribuita a Gregorio Magno",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi non risica non rosica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Tutti i nodi vengono al pettine.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ardét po' a de dré, che'l ghè argù che'l stà pègio de té.",
+      "regione": "Lombardia",
+      "traduzione": "Guardati anche alle spalle: c'è qualcuno che sta peggio di te.",
+      "spiegazione": "Quando ti sembra di stare male, ricordati di chi sta peggio.",
+      "fonte": "Wikiquote, Proverbi camuni"
+    },
+    {
+      "testo": "Quattru sunnu li nnimici di l'omu: Dimoniu, antimoniu, matrimoniu, e Tribunali di Patrimoniu.",
+      "regione": "Sicilia",
+      "traduzione": "Quattro sono i nemici dell'uomo: il demonio, l'antimonio, il matrimonio e il tribunale del fisco.",
+      "spiegazione": "Scherzosa lista dei guai della vita: il diavolo, i veleni, la moglie e le tasse.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    }
+  ],
+  "prima_pagina": null
+}

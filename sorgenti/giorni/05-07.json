@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "giorno": "05-07",
+  "santo": {
+    "nome": "Santa Rosa Venerini",
+    "nota": "Maestra di Viterbo, nel Seicento aprì la prima scuola pubblica per ragazze in Italia, insegnando a leggere, scrivere e cucire. Fondò le Maestre pie Venerini.",
+    "altri": [
+      "Santa Flavia Domitilla",
+      "Sant'Agostino Roscelli",
+      "San Giovanni di Beverley"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-07-1824",
+      "anno": 1824,
+      "titolo": "La Nona sinfonia",
+      "testo": "Al teatro di Porta Carinzia di Vienna si esegue per la prima volta la Nona sinfonia di Beethoven, con il coro dell'Inno alla gioia. Beethoven, ormai completamente sordo, è sul palco.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Sinfonia n. 9 (Beethoven)",
+      "tono": "leggero",
+      "indizio": "Domani: a Vienna risuona per la prima volta l'Inno alla gioia."
+    },
+    {
+      "id": "05-07-983",
+      "anno": 983,
+      "titolo": "Il primo comune d'Italia",
+      "testo": "L'imperatore Ottone II concede a Lazise, sul lago di Garda, il diritto di riscuotere dazi, pescare e costruire mura: per questo si vanta di essere il primo comune d'Italia.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Lazise",
+      "tono": "leggero",
+      "indizio": "Domani: un paese sul Garda riceve dall'imperatore i diritti di un comune."
+    },
+    {
+      "id": "05-07-1945",
+      "anno": 1945,
+      "titolo": "La resa di Reims",
+      "testo": "Nella notte, in una scuola di Reims, i generali tedeschi firmano la resa senza condizioni: la guerra in Europa finirà il giorno dopo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Resa della Germania",
+      "tono": "storico",
+      "indizio": "Domani: in una scuola di Reims si firma la fine della guerra in Europa."
+    },
+    {
+      "id": "05-07-1946",
+      "anno": 1946,
+      "titolo": "Nasce la Sony",
+      "testo": "A Tokyo, in un grande magazzino bombardato, una ventina di persone fondano un'azienda di telecomunicazioni: diventerà la Sony.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Sony",
+      "tono": "leggero",
+      "indizio": "Domani: in un magazzino distrutto di Tokyo nasce una piccola azienda di elettronica."
+    },
+    {
+      "id": "05-07-1934",
+      "anno": 1934,
+      "titolo": "La perla più grande",
+      "testo": "Nelle Filippine un pescatore trova dentro una tridacna gigante una perla di oltre sei chili: è la più grande mai trovata, detta perla di Lao Tzu.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Perla di Lao Tzu",
+      "tono": "leggero",
+      "indizio": "Domani: nel mare delle Filippine si trova una perla di sei chili."
+    },
+    {
+      "id": "05-07-1952",
+      "anno": 1952,
+      "titolo": "L'idea del chip",
+      "testo": "L'ingegnere inglese Geoffrey Dummer descrive per primo l'idea di un circuito elettronico in un unico blocco di materiale.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Geoffrey Dummer",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-07-558",
+      "anno": 558,
+      "titolo": "Crolla la cupola di Santa Sofia",
+      "testo": "A Costantinopoli, dopo un terremoto, crolla la grande cupola di Santa Sofia: Giustiniano la fa ricostruire più alta.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Santa Sofia (Istanbul)",
+      "tono": "storico"
+    },
+    {
+      "id": "05-07-1960",
+      "anno": 1960,
+      "titolo": "Il pilota dell'U-2",
+      "testo": "Chruščëv annuncia che il pilota americano dell'aereo spia U-2 abbattuto il primo maggio è vivo e prigioniero.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Incidente dell'U-2",
+      "tono": "storico"
+    },
+    {
+      "id": "05-07-1847",
+      "anno": 1847,
+      "titolo": "L'associazione dei medici",
+      "testo": "A Filadelfia nasce l'American Medical Association.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 2,
+      "wiki": "American Medical Association",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-07-1898",
+      "anno": 1898,
+      "titolo": "Bava Beccaris",
+      "testo": "A Milano i cannoni del generale Bava Beccaris sparano sulla folla che protesta per il prezzo del pane.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Moti di Milano",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Robert Browning",
+      "anno": 1812,
+      "chi": "poeta inglese",
+      "wiki": "Robert Browning"
+    },
+    {
+      "nome": "Johannes Brahms",
+      "anno": 1833,
+      "chi": "compositore tedesco",
+      "wiki": "Johannes Brahms"
+    },
+    {
+      "nome": "Pëtr Il'ič Čajkovskij",
+      "anno": 1840,
+      "chi": "compositore russo",
+      "wiki": "Pëtr Il'ič Čajkovskij"
+    },
+    {
+      "nome": "Rabindranath Tagore",
+      "anno": 1861,
+      "chi": "poeta indiano, premio Nobel",
+      "wiki": "Rabindranath Tagore"
+    },
+    {
+      "nome": "Gary Cooper",
+      "anno": 1901,
+      "chi": "attore",
+      "wiki": "Gary Cooper"
+    },
+    {
+      "nome": "Eva Perón",
+      "anno": 1919,
+      "chi": "Evita",
+      "wiki": "Eva Perón"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Voltati, maestro",
+      "testo": "Alla fine della Nona Beethoven, che non sentiva più nulla, continuava a guardare la partitura. La contralto Caroline Unger lo prese per la manica e lo fece voltare: solo così vide il pubblico che applaudiva."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Lo stesso compleanno",
+      "testo": "Brahms e Čajkovskij nacquero lo stesso giorno, il 7 maggio, a sette anni di distanza. Si conobbero nel 1888: le loro musiche non si piacevano molto, ma loro due sì."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il nome della Sony",
+      "testo": "Il nome Sony viene dal latino sonus, suono, e dall'inglese sonny, ragazzino: i fondatori volevano un nome corto, che si potesse leggere in tutte le lingue."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tutti gli uomini diventano fratelli.",
+      "autore": "Friedrich Schiller",
+      "fonte": "Inno alla gioia"
+    },
+    {
+      "testo": "La fede è l'uccello che sente la luce e canta quando l'alba è ancora buia.",
+      "autore": "Rabindranath Tagore",
+      "fonte": "Uccelli migranti"
+    },
+    {
+      "testo": "Chi trova un amico trova un tesoro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Casa fatta e vigna posta, mai si paga quanto costa.",
+      "regione": "Toscana",
+      "traduzione": "Casa costruita e vigna piantata non si pagano mai quanto sono costate.",
+      "spiegazione": "Chi compra trova già fatto un lavoro immenso, che non viene mai pagato per intero.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "I figlie songhe piezze 'i core.",
+      "regione": "Campania",
+      "traduzione": "I figli sono pezzi di cuore.",
+      "spiegazione": "Per un genitore i figli sono una parte di sé: ogni loro gioia e ogni loro dolore si sentono nel petto.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

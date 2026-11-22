@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "giorno": "05-24",
+  "santo": {
+    "nome": "Maria Ausiliatrice",
+    "nota": "Il titolo di Maria aiuto dei cristiani, diffuso da don Bosco. Si festeggia il 24 maggio da quando Pio VII, liberato dalla prigionia di Napoleone, rientrò a Roma in questo giorno del 1814. Il santuario di Torino è il cuore dei salesiani.",
+    "altri": [
+      "San Vincenzo di Lerino",
+      "San Davide I di Scozia",
+      "Santi Donaziano e Rogaziano"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Anniversario dell'entrata in guerra del 1915",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-24-1844",
+      "anno": 1844,
+      "titolo": "Il primo telegramma",
+      "testo": "Dal Campidoglio di Washington Samuel Morse batte in codice a Baltimora una frase della Bibbia: «Che cosa ha fatto Dio!». È il primo messaggio telegrafico a lunga distanza.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Telegrafo",
+      "tono": "leggero",
+      "indizio": "Domani: un pittore inventore manda un messaggio a sessanta chilometri in un istante."
+    },
+    {
+      "id": "05-24-1883",
+      "anno": 1883,
+      "titolo": "Il ponte di Brooklyn",
+      "testo": "A New York si apre il ponte di Brooklyn, il primo ponte sospeso con i cavi d'acciaio: per vent'anni il più lungo del mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Ponte di Brooklyn",
+      "tono": "leggero",
+      "indizio": "Domani: a New York si inaugura un ponte sospeso su cavi d'acciaio."
+    },
+    {
+      "id": "05-24-1956",
+      "anno": 1956,
+      "titolo": "Il primo Eurovision",
+      "testo": "Al Teatro Kursaal di Lugano si tiene il primo concorso dell'Eurovisione: sette paesi, due canzoni ciascuno. Vince la Svizzera con Lys Assia.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Eurovision Song Contest 1956",
+      "tono": "leggero",
+      "indizio": "Domani: a Lugano si tiene la prima gara di canzoni d'Europa."
+    },
+    {
+      "id": "05-24-1915",
+      "anno": 1915,
+      "titolo": "Il Piave",
+      "testo": "All'alba del 24 maggio i primi soldati italiani attraversano il confine e il fiume Piave: comincia la guerra sul fronte italiano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Fronte italiano (1915-1918)",
+      "tono": "storico",
+      "indizio": "Domani: i primi fanti passano il confine con l'Austria."
+    },
+    {
+      "id": "05-24-1683",
+      "anno": 1683,
+      "titolo": "L'Ashmolean",
+      "testo": "A Oxford apre l'Ashmolean Museum, il primo museo universitario del mondo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Ashmolean Museum",
+      "tono": "leggero",
+      "indizio": "Domani: a Oxford apre il primo museo universitario."
+    },
+    {
+      "id": "05-24-1930",
+      "anno": 1930,
+      "titolo": "Amy Johnson in Australia",
+      "testo": "L'aviatrice inglese Amy Johnson atterra a Darwin: è la prima donna a volare da sola dall'Inghilterra all'Australia, in diciannove giorni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Amy Johnson",
+      "tono": "storico",
+      "indizio": "Domani: una giovane inglese arriva in Australia in aereo da sola."
+    },
+    {
+      "id": "05-24-1970",
+      "anno": 1970,
+      "titolo": "Il buco più profondo",
+      "testo": "Nella penisola di Kola, in Unione Sovietica, comincia la trivellazione del pozzo più profondo mai scavato: arriverà a più di dodici chilometri.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Pozzo superprofondo di Kola",
+      "tono": "leggero",
+      "indizio": "Domani: i sovietici cominciano a scavare il buco più profondo del mondo."
+    },
+    {
+      "id": "05-24-2000",
+      "anno": 2000,
+      "titolo": "I problemi del millennio",
+      "testo": "A Parigi l'istituto Clay propone sette problemi matematici irrisolti, con un milione di dollari di premio per ciascuno.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Problemi per il millennio",
+      "tono": "leggero",
+      "indizio": "Domani: si mettono in palio sette milioni di dollari per sette problemi di matematica."
+    },
+    {
+      "id": "05-24-1671",
+      "anno": 1671,
+      "titolo": "Le furberie di Scapino",
+      "testo": "A Parigi debutta Le furberie di Scapino di Molière.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Le furberie di Scapino",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-24-1962",
+      "anno": 1962,
+      "titolo": "Aurora 7",
+      "testo": "Scott Carpenter compie tre giri intorno alla Terra con la capsula Aurora 7.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mercury-Atlas 7",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-24-2015",
+      "anno": 2015,
+      "titolo": "Laudato si'",
+      "testo": "Papa Francesco firma l'enciclica Laudato si' sulla cura della casa comune, il pianeta.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Laudato si'",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jean-Paul Marat",
+      "anno": 1743,
+      "chi": "rivoluzionario francese",
+      "wiki": "Jean-Paul Marat"
+    },
+    {
+      "nome": "Regina Vittoria",
+      "anno": 1819,
+      "chi": "regina del Regno Unito",
+      "wiki": "Regina Vittoria"
+    },
+    {
+      "nome": "Iosif Brodskij",
+      "anno": 1940,
+      "chi": "poeta russo, premio Nobel",
+      "wiki": "Iosif Brodskij"
+    },
+    {
+      "nome": "Bob Dylan",
+      "anno": 1941,
+      "chi": "cantautore, premio Nobel",
+      "wiki": "Bob Dylan"
+    },
+    {
+      "nome": "Priscilla Presley",
+      "anno": 1945,
+      "chi": "attrice",
+      "wiki": "Priscilla Presley"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "La frase della ragazza",
+      "testo": "La frase del primo telegramma la scelse Annie Ellsworth, la giovane figlia di un amico di Morse: un versetto del libro dei Numeri. Il nastro di carta originale è conservato a Washington."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Gli elefanti sul ponte",
+      "testo": "Un anno dopo l'apertura, per dimostrare che il ponte di Brooklyn era solido, l'impresario del circo P. T. Barnum lo fece attraversare da ventun elefanti."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Un problema risolto",
+      "testo": "Dei sette problemi del millennio ne è stato risolto uno solo, la congettura di Poincaré, dal russo Grigorij Perel'man. Ha rifiutato il milione di dollari e la medaglia Fields."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Che cosa ha fatto Dio!",
+      "autore": "Samuel Morse",
+      "fonte": "primo telegramma, 1844"
+    },
+    {
+      "testo": "Non siamo divertiti.",
+      "autore": "attribuita alla regina Vittoria",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi fa da sé fa per tre.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "El vin a l'è la pupa dii vei.",
+      "regione": "Piemonte",
+      "traduzione": "Il vino è il latte dei vecchi.",
+      "spiegazione": "Per la saggezza popolare un bicchiere di vino rinvigorisce gli anziani.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    },
+    {
+      "testo": "'A lenga longhə no ha fattə majə bbenə a nəsciunə.",
+      "regione": "Puglia",
+      "traduzione": "La lingua lunga non ha mai fatto bene a nessuno.",
+      "spiegazione": "Chi parla troppo, e sparla, finisce per fare danni a sé e agli altri.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    }
+  ],
+  "prima_pagina": null
+}

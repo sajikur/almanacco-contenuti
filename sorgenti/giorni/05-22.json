@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "giorno": "05-22",
+  "santo": {
+    "nome": "Santa Rita da Cascia",
+    "nota": "Moglie e madre umbra del Quattrocento, rimasta vedova e senza figli, entrò nel monastero agostiniano di Cascia. Sul letto di morte, in pieno inverno, chiese una rosa dall'orto di casa: la trovarono fiorita. È la santa dei casi impossibili.",
+    "altri": [
+      "Santa Umiltà di Faenza",
+      "Santa Giulia di Corsica",
+      "San Bovo di Voghera"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-22-1963",
+      "anno": 1963,
+      "titolo": "Il Milan campione d'Europa",
+      "testo": "A Wembley il Milan batte il Benfica due a uno e vince la Coppa dei Campioni: è la prima squadra italiana a farlo.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Coppa dei Campioni 1962-1963",
+      "tono": "leggero",
+      "indizio": "Domani: una squadra italiana vince per la prima volta la Coppa dei Campioni."
+    },
+    {
+      "id": "05-22-1980",
+      "anno": 1980,
+      "titolo": "Pac-Man",
+      "testo": "In Giappone arriva nelle sale giochi Pac-Man della Namco, il pallino giallo che mangia puntini inseguito dai fantasmi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Pac-Man",
+      "tono": "leggero",
+      "indizio": "Domani: nelle sale giochi arriva un pallino giallo che mangia tutto."
+    },
+    {
+      "id": "05-22-1906",
+      "anno": 1906,
+      "titolo": "Il brevetto dei Wright",
+      "testo": "I fratelli Wright ottengono il brevetto della loro macchina volante, con il sistema per piegare le ali e controllare il volo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Fratelli Wright",
+      "tono": "leggero",
+      "indizio": "Domani: due fratelli costruttori di biciclette brevettano l'aeroplano."
+    },
+    {
+      "id": "05-22-1819",
+      "anno": 1819,
+      "titolo": "La Savannah",
+      "testo": "Dalla Georgia parte la Savannah, un veliero con un motore a vapore e le ruote a pale: sarà la prima nave a vapore ad attraversare l'Atlantico, anche se lo fa quasi tutto a vela.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "SS Savannah",
+      "tono": "leggero",
+      "indizio": "Domani: parte la prima nave a vapore che attraverserà l'oceano."
+    },
+    {
+      "id": "05-22-1990",
+      "anno": 1990,
+      "titolo": "Windows 3.0",
+      "testo": "Microsoft pubblica Windows 3.0: con le finestre e il mouse, il computer diventa più facile per tutti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Windows 3.0",
+      "tono": "leggero",
+      "indizio": "Domani: arrivano le finestre colorate sui computer di tutto il mondo."
+    },
+    {
+      "id": "05-22-2010",
+      "anno": 2010,
+      "titolo": "Il Triplete dell'Inter",
+      "testo": "A Madrid l'Inter di José Mourinho batte il Bayern Monaco e vince la Champions League: con scudetto e Coppa Italia è il primo Triplete italiano.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Football Club Internazionale Milano 2009-2010",
+      "tono": "leggero",
+      "indizio": "Domani: una squadra italiana vince tre trofei in una sola stagione."
+    },
+    {
+      "id": "05-22-1987",
+      "anno": 1987,
+      "titolo": "La prima coppa del mondo di rugby",
+      "testo": "In Nuova Zelanda comincia la prima Coppa del mondo di rugby: la vinceranno gli All Blacks.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Coppa del Mondo di rugby 1987",
+      "tono": "leggero",
+      "indizio": "Domani: comincia la prima Coppa del mondo di rugby."
+    },
+    {
+      "id": "05-22-1996",
+      "anno": 1996,
+      "titolo": "La Juventus campione d'Europa",
+      "testo": "A Roma la Juventus batte l'Ajax ai rigori e vince la sua seconda Coppa dei Campioni.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "UEFA Champions League 1995-1996",
+      "tono": "leggero",
+      "indizio": "Domani: la Juventus vince la Champions ai rigori."
+    },
+    {
+      "id": "05-22-2024",
+      "anno": 2024,
+      "titolo": "L'Atalanta a Dublino",
+      "testo": "L'Atalanta batte il Bayer Leverkusen e vince l'Europa League, il suo primo trofeo europeo.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Atalanta Bergamasca Calcio",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-22-1972",
+      "anno": 1972,
+      "titolo": "Nasce lo Sri Lanka",
+      "testo": "L'isola di Ceylon diventa la Repubblica dello Sri Lanka.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Sri Lanka",
+      "tono": "storico"
+    },
+    {
+      "id": "05-22-1939",
+      "anno": 1939,
+      "titolo": "Il Patto d'acciaio",
+      "testo": "A Berlino Italia e Germania firmano un'alleanza militare, il Patto d'acciaio.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Patto d'Acciaio",
+      "tono": "storico"
+    },
+    {
+      "id": "05-22-1960",
+      "anno": 1960,
+      "titolo": "Il terremoto del Cile",
+      "testo": "Nel sud del Cile un terremoto di magnitudo 9,5 è il più forte mai registrato.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 2,
+      "wiki": "Terremoto di Valdivia del 1960",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Richard Wagner",
+      "anno": 1813,
+      "chi": "compositore tedesco",
+      "wiki": "Richard Wagner"
+    },
+    {
+      "nome": "Mary Cassatt",
+      "anno": 1844,
+      "chi": "pittrice impressionista",
+      "wiki": "Mary Cassatt"
+    },
+    {
+      "nome": "Arthur Conan Doyle",
+      "anno": 1859,
+      "chi": "creatore di Sherlock Holmes",
+      "wiki": "Arthur Conan Doyle"
+    },
+    {
+      "nome": "Laurence Olivier",
+      "anno": 1907,
+      "chi": "attore inglese",
+      "wiki": "Laurence Olivier"
+    },
+    {
+      "nome": "Charles Aznavour",
+      "anno": 1924,
+      "chi": "cantante francese",
+      "wiki": "Charles Aznavour"
+    },
+    {
+      "nome": "Naomi Campbell",
+      "anno": 1970,
+      "chi": "modella",
+      "wiki": "Naomi Campbell"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Paku paku",
+      "testo": "Il nome Pac-Man viene dal giapponese paku paku, il rumore di chi mangia a bocca aperta. Il suo creatore, Tōru Iwatani, disse di averlo pensato guardando una pizza a cui mancava una fetta."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le rose di santa Rita",
+      "testo": "Il 22 maggio a Cascia e in tutta Italia si benedicono le rose in ricordo del miracolo di santa Rita. Nel monastero si conserva ancora una vite che, secondo la tradizione, lei innaffiò per anni quando era un legno secco."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il creatore delle fate",
+      "testo": "Arthur Conan Doyle, nato oggi, creò l'investigatore più razionale della letteratura, ma da vecchio credette alle foto di due bambine inglesi che dicevano di aver fotografato le fate. Erano ritagli di carta."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Quando hai eliminato l'impossibile, ciò che resta, per quanto improbabile, deve essere la verità.",
+      "autore": "Arthur Conan Doyle",
+      "fonte": "Il segno dei quattro"
+    },
+    {
+      "testo": "Non c'è rosa senza spine.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Fimmina senza amuri è rosa senza oduri.",
+      "regione": "Sicilia",
+      "traduzione": "Donna senza amore è rosa senza profumo.",
+      "spiegazione": "L'amore dà alla vita il suo profumo, come il profumo alla rosa.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Chi gh'ha fen, gh'ha tutt i ben.",
+      "regione": "Lombardia",
+      "traduzione": "Chi ha il fieno ha tutti i beni.",
+      "spiegazione": "Per il contadino il fieno per le bestie è la vera ricchezza: senza quello non c'è latte né carne.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "giorno": "05-13",
+  "santo": {
+    "nome": "Beata Vergine di Fatima",
+    "nota": "Il 13 maggio 1917 tre pastorelli portoghesi, Lucia, Francesco e Giacinta, raccontarono di aver visto la Madonna sopra un leccio, nella Cova da Iria. Il santuario di Fatima è oggi uno dei più visitati del mondo.",
+    "altri": [
+      "San Servazio di Tongeren",
+      "Sant'Agnese di Poitiers",
+      "San Natale di Milano"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "05-13-1909",
+      "anno": 1909,
+      "titolo": "Il primo Giro d'Italia",
+      "testo": "Alle tre meno sette del mattino, da piazzale Loreto a Milano, partono 127 corridori per il primo Giro d'Italia, organizzato dalla Gazzetta dello Sport: vincerà Luigi Ganna, un muratore di Varese.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Giro d'Italia 1909",
+      "tono": "leggero",
+      "indizio": "Domani: all'alba da Milano parte la prima corsa a tappe d'Italia."
+    },
+    {
+      "id": "05-13-1950",
+      "anno": 1950,
+      "titolo": "La prima Formula 1",
+      "testo": "A Silverstone, davanti al re Giorgio VI, si corre il primo Gran Premio del campionato del mondo di Formula 1: vince l'italiano Nino Farina con l'Alfa Romeo, che a fine anno sarà il primo campione del mondo.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Gran Premio di Gran Bretagna 1950",
+      "tono": "leggero",
+      "indizio": "Domani: in Inghilterra si corre il primo Gran Premio di Formula 1."
+    },
+    {
+      "id": "05-13-1917",
+      "anno": 1917,
+      "titolo": "Le apparizioni di Fatima",
+      "testo": "A Fatima, in Portogallo, tre bambini che pascolano le pecore raccontano di aver visto una Signora vestita di luce.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Apparizioni di Fatima",
+      "tono": "storico",
+      "indizio": "Domani: tre pastorelli portoghesi raccontano una visione."
+    },
+    {
+      "id": "05-13-1787",
+      "anno": 1787,
+      "titolo": "La prima flotta per l'Australia",
+      "testo": "Da Portsmouth salpano undici navi con più di settecento detenuti: dopo otto mesi fonderanno la prima colonia inglese in Australia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "First Fleet",
+      "tono": "storico",
+      "indizio": "Domani: da Portsmouth partono undici navi cariche di detenuti per l'altro capo del mondo."
+    },
+    {
+      "id": "05-13-1888",
+      "anno": 1888,
+      "titolo": "Il Brasile abolisce la schiavitù",
+      "testo": "La principessa Isabella firma la Legge Aurea: il Brasile è l'ultimo paese delle Americhe ad abolire la schiavitù.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Lei Áurea",
+      "tono": "storico",
+      "indizio": "Domani: l'ultimo paese delle Americhe abolisce la schiavitù."
+    },
+    {
+      "id": "05-13-1958",
+      "anno": 1958,
+      "titolo": "Il velcro",
+      "testo": "Lo svizzero George de Mestral registra il marchio Velcro: aveva avuto l'idea guardando al microscopio i semi di bardana attaccati al pelo del suo cane.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Velcro",
+      "tono": "leggero",
+      "indizio": "Domani: un ingegnere svizzero registra un'invenzione nata da una passeggiata col cane."
+    },
+    {
+      "id": "05-13-1978",
+      "anno": 1978,
+      "titolo": "La legge Basaglia",
+      "testo": "Il Parlamento approva la legge che chiude i manicomi in Italia, voluta dallo psichiatra Franco Basaglia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Legge Basaglia",
+      "tono": "storico",
+      "indizio": "Domani: l'Italia decide di chiudere i manicomi."
+    },
+    {
+      "id": "05-13-1880",
+      "anno": 1880,
+      "titolo": "Il treno elettrico di Edison",
+      "testo": "A Menlo Park Thomas Edison prova il suo primo treno elettrico.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Thomas Edison",
+      "tono": "leggero",
+      "indizio": "Domani: Edison prova il suo treno elettrico."
+    },
+    {
+      "id": "05-13-1913",
+      "anno": 1913,
+      "titolo": "Il primo quadrimotore",
+      "testo": "In Russia Igor Sikorsky vola con il Russkij Vitjaz, il primo aereo con quattro motori.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Russkij Vitjaz'",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-13-1871",
+      "anno": 1871,
+      "titolo": "La legge delle guarentigie",
+      "testo": "Il Parlamento italiano approva la legge che regola i rapporti con il papa dopo la presa di Roma.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Legge delle guarentigie",
+      "tono": "storico"
+    },
+    {
+      "id": "05-13-1999",
+      "anno": 1999,
+      "titolo": "Ciampi presidente",
+      "testo": "Carlo Azeglio Ciampi è eletto presidente della Repubblica al primo scrutinio.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Carlo Azeglio Ciampi",
+      "tono": "storico"
+    },
+    {
+      "id": "05-13-1981",
+      "anno": 1981,
+      "titolo": "L'attentato al papa",
+      "testo": "In piazza San Pietro il turco Ali Ağca spara a Giovanni Paolo II, che sopravvive.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Attentato a Giovanni Paolo II",
+      "tono": "storico",
+      "indizio": "Domani: in piazza San Pietro qualcuno spara al papa."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Maria Teresa d'Austria",
+      "anno": 1717,
+      "chi": "imperatrice",
+      "wiki": "Maria Teresa d'Austria"
+    },
+    {
+      "nome": "Arthur Sullivan",
+      "anno": 1842,
+      "chi": "compositore inglese di operette",
+      "wiki": "Arthur Sullivan"
+    },
+    {
+      "nome": "Daphne du Maurier",
+      "anno": 1907,
+      "chi": "scrittrice di Rebecca",
+      "wiki": "Daphne du Maurier"
+    },
+    {
+      "nome": "Joe Louis",
+      "anno": 1914,
+      "chi": "campione dei pesi massimi",
+      "wiki": "Joe Louis"
+    },
+    {
+      "nome": "Harvey Keitel",
+      "anno": 1939,
+      "chi": "attore",
+      "wiki": "Harvey Keitel"
+    },
+    {
+      "nome": "Stevie Wonder",
+      "anno": 1950,
+      "chi": "cantante e musicista",
+      "wiki": "Stevie Wonder"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Il primo Giro",
+      "testo": "Il primo Giro d'Italia aveva otto tappe per quasi 2500 chilometri, su strade sterrate. I corridori si arrangiavano da soli in caso di foratura. La maglia rosa, del colore della Gazzetta, arrivò solo nel 1931."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Velluto e uncino",
+      "testo": "Il nome velcro unisce due parole francesi: velours, velluto, e crochet, uncino. Una delle due strisce è fatta di piccoli uncini, l'altra di piccoli anelli."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Sedici figli",
+      "testo": "Maria Teresa d'Austria, nata oggi, governò per quarant'anni e ebbe sedici figli. La più piccola delle figlie si chiamava Maria Antonietta e diventò regina di Francia."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Visto da vicino nessuno è normale.",
+      "autore": "attribuita a Franco Basaglia",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "La notte scorsa ho sognato di tornare a Manderley.",
+      "autore": "Daphne du Maurier",
+      "fonte": "Rebecca"
+    },
+    {
+      "testo": "Aprile e maggio sono la chiave di tutto l'anno.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Magg succ, gran per tucc.",
+      "regione": "Lombardia",
+      "traduzione": "Maggio asciutto, grano per tutti.",
+      "spiegazione": "Se a maggio non piove troppo il grano matura bene e il raccolto è abbondante.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Recette la vécchiarella: mò té voglie pé' monte a 'sta sagliuta.",
+      "regione": "Molise",
+      "traduzione": "Disse la vecchietta: ora ti voglio vedere su questa salita.",
+      "spiegazione": "Le difficoltà vere mettono alla prova: è lì che si vede chi vale.",
+      "fonte": "Wikiquote, Proverbi molisani"
+    }
+  ],
+  "prima_pagina": null
+}

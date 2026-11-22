@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "giorno": "05-15",
+  "santo": {
+    "nome": "Sant'Isidoro l'Agricoltore",
+    "nota": "Contadino di Madrid del XII secolo, lavorava i campi di un padrone e pregava molto. La leggenda dice che, mentre lui pregava, gli angeli aravano al suo posto. È il patrono di Madrid e dei contadini.",
+    "altri": [
+      "San Severino di Settempeda",
+      "Sant'Ellero di Galeata",
+      "San Simplicio di Olbia"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'Autonomia siciliana",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Corsa dei Ceri a Gubbio",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-15-1860",
+      "anno": 1860,
+      "titolo": "Calatafimi",
+      "testo": "Sul colle di Pianto Romano, a Calatafimi, i Mille di Garibaldi vincono la prima battaglia contro i borbonici.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Calatafimi",
+      "tono": "storico",
+      "indizio": "Domani: in Sicilia i Mille combattono la loro prima battaglia."
+    },
+    {
+      "id": "05-15-1910",
+      "anno": 1910,
+      "titolo": "La prima partita della Nazionale",
+      "testo": "All'Arena di Milano la Nazionale italiana di calcio gioca la prima partita, in maglia bianca, e batte la Francia sei a due.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Italia-Francia 6-2",
+      "tono": "leggero",
+      "indizio": "Domani: la Nazionale di calcio gioca la sua prima partita."
+    },
+    {
+      "id": "05-15-1928",
+      "anno": 1928,
+      "titolo": "Arriva Topolino",
+      "testo": "Negli Stati Uniti si proietta per la prima volta Plane Crazy, il cortometraggio in cui debuttano Topolino e Minni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "L'aereo impazzito",
+      "tono": "leggero",
+      "indizio": "Domani: debutta al cinema un topolino con i pantaloncini."
+    },
+    {
+      "id": "05-15-1905",
+      "anno": 1905,
+      "titolo": "Nasce Las Vegas",
+      "testo": "In mezzo al deserto del Nevada la ferrovia mette all'asta 110 acri di terreno vicino a una stazione: è la nascita di Las Vegas.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Las Vegas",
+      "tono": "leggero",
+      "indizio": "Domani: nel deserto si vendono all'asta dei terreni intorno a una stazione."
+    },
+    {
+      "id": "05-15-1891",
+      "anno": 1891,
+      "titolo": "La Rerum Novarum",
+      "testo": "Papa Leone XIII pubblica l'enciclica Rerum Novarum sulla condizione degli operai: è l'inizio della dottrina sociale della Chiesa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Rerum novarum",
+      "tono": "storico",
+      "indizio": "Domani: un papa scrive una lettera sui diritti degli operai."
+    },
+    {
+      "id": "05-15-1918",
+      "anno": 1918,
+      "titolo": "La posta aerea",
+      "testo": "Tra Washington, Filadelfia e New York comincia il primo servizio regolare di posta aerea.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Posta aerea",
+      "tono": "leggero",
+      "indizio": "Domani: le lettere cominciano a viaggiare in aereo."
+    },
+    {
+      "id": "05-15-1930",
+      "anno": 1930,
+      "titolo": "La prima hostess",
+      "testo": "Sul volo da San Francisco a Chicago l'infermiera Ellen Church è la prima assistente di volo della storia.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Ellen Church",
+      "tono": "leggero",
+      "indizio": "Domani: un'infermiera sale su un aereo per assistere i passeggeri."
+    },
+    {
+      "id": "05-15-1939",
+      "anno": 1939,
+      "titolo": "La Fiat Mirafiori",
+      "testo": "A Torino si inaugura lo stabilimento Fiat di Mirafiori, la più grande fabbrica d'Italia.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Stabilimento Fiat di Mirafiori",
+      "tono": "leggero",
+      "indizio": "Domani: a Torino si apre la fabbrica più grande d'Italia."
+    },
+    {
+      "id": "05-15-1940",
+      "anno": 1940,
+      "titolo": "Le calze di nylon",
+      "testo": "Negli Stati Uniti si vendono le prime calze di nylon: in pochi giorni ne vanno via quattro milioni di paia.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Nylon",
+      "tono": "leggero",
+      "indizio": "Domani: nei negozi americani le donne fanno la fila per un paio di calze."
+    },
+    {
+      "id": "05-15-1718",
+      "anno": 1718,
+      "titolo": "La mitragliatrice di Puckle",
+      "testo": "L'avvocato londinese James Puckle brevetta un fucile a tamburo che spara colpi in serie: è l'antenato della mitragliatrice.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Fucile di Puckle",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-15-1990",
+      "anno": 1990,
+      "titolo": "Il ritratto del dottor Gachet",
+      "testo": "Il Ritratto del dottor Gachet di Van Gogh viene venduto all'asta per oltre ottanta milioni di dollari, allora un record.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Ritratto del dottor Gachet",
+      "tono": "leggero",
+      "indizio": "Domani: un ritratto di Van Gogh batte il record d'asta."
+    },
+    {
+      "id": "05-15-1796",
+      "anno": 1796,
+      "titolo": "Napoleone a Milano",
+      "testo": "Napoleone entra a Milano dopo aver cacciato gli austriaci.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Campagna d'Italia (1796-1797)",
+      "tono": "storico",
+      "indizio": "Domani: Napoleone entra a Milano."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Claudio Monteverdi",
+      "anno": 1567,
+      "chi": "compositore cremonese",
+      "wiki": "Claudio Monteverdi"
+    },
+    {
+      "nome": "Lyman Frank Baum",
+      "anno": 1856,
+      "chi": "scrittore del Mago di Oz",
+      "wiki": "Lyman Frank Baum"
+    },
+    {
+      "nome": "Pierre Curie",
+      "anno": 1859,
+      "chi": "fisico, premio Nobel",
+      "wiki": "Pierre Curie"
+    },
+    {
+      "nome": "Madeleine Albright",
+      "anno": 1937,
+      "chi": "segretaria di Stato americana",
+      "wiki": "Madeleine Albright"
+    },
+    {
+      "nome": "Brian Eno",
+      "anno": 1948,
+      "chi": "musicista",
+      "wiki": "Brian Eno"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Proiettili tondi e quadrati",
+      "testo": "Nel brevetto di Puckle c'erano due tipi di proiettili: tondi per i nemici cristiani e quadrati, che facevano più male, per i turchi. Il suo fucile non ebbe successo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "I prati del deserto",
+      "testo": "Las Vegas in spagnolo vuol dire «i prati»: gli esploratori spagnoli avevano trovato in quella valle del deserto delle sorgenti e dell'erba verde."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "I Ceri di Gubbio",
+      "testo": "Il 15 maggio, vigilia di sant'Ubaldo, a Gubbio tre squadre di ceraioli corrono di corsa fino al monte Ingino portando sulle spalle tre enormi ceri di legno, alti quasi cinque metri, con in cima sant'Ubaldo, san Giorgio e sant'Antonio."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Qui si fa l'Italia o si muore.",
+      "autore": "attribuita a Giuseppe Garibaldi",
+      "fonte": "Calatafimi, 1860"
+    },
+    {
+      "testo": "Non c'è nessun posto come casa.",
+      "autore": "Lyman Frank Baum",
+      "fonte": "Il meraviglioso mago di Oz"
+    },
+    {
+      "testo": "Chi semina raccoglie.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Nun si divi lassari la bona terra pri lu mali riggituri.",
+      "regione": "Sicilia",
+      "traduzione": "Non si deve lasciare la terra buona per colpa di chi la governa male.",
+      "spiegazione": "Una terra bella non va abbandonata solo perché è mal governata.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Avaro agricoltor non fu mai ricco.",
+      "regione": "Toscana",
+      "traduzione": "Il contadino avaro non fu mai ricco.",
+      "spiegazione": "Chi risparmia sul seme e sul concime raccoglie poco: per guadagnare bisogna anche saper spendere.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

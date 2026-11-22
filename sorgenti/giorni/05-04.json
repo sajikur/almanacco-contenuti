@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "giorno": "05-04",
+  "santo": {
+    "nome": "San Floriano",
+    "nota": "Ufficiale romano nel Norico, l'Austria di oggi, nel IV secolo. Per non rinnegare la fede fu gettato nel fiume Enns con una pietra al collo. La leggenda dice che spense un incendio con un secchio d'acqua: è il patrono dei vigili del fuoco.",
+    "altri": [
+      "Sant'Afra di Brescia",
+      "San Ciriaco di Gerusalemme",
+      "Beato Tommaso da Olera"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'Esercito italiano",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Festa della Sacra Sindone a Torino",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Star Wars Day",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-04-1814",
+      "anno": 1814,
+      "titolo": "Napoleone all'Elba",
+      "testo": "Napoleone sbarca a Portoferraio, sull'isola d'Elba: per dieci mesi sarà il sovrano di un'isola di dodicimila abitanti, e la riempirà di strade e riforme.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Napoleone Bonaparte",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore sbarca su una piccola isola toscana."
+    },
+    {
+      "id": "05-04-1626",
+      "anno": 1626,
+      "titolo": "Manhattan",
+      "testo": "Peter Minuit arriva sull'isola di Manhattan per la Compagnia olandese delle Indie occidentali: poco dopo la comprerà dai nativi in cambio di merci per sessanta fiorini.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Peter Minuit",
+      "tono": "storico",
+      "indizio": "Domani: un olandese arriva su un'isola che diventerà il cuore di New York."
+    },
+    {
+      "id": "05-04-1861",
+      "anno": 1861,
+      "titolo": "Nasce l'Esercito italiano",
+      "testo": "Il ministro della guerra Manfredo Fanti decreta che l'Armata sarda diventi Esercito italiano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Esercito Italiano",
+      "tono": "storico",
+      "indizio": "Domani: nasce l'Esercito del nuovo Regno d'Italia."
+    },
+    {
+      "id": "05-04-1932",
+      "anno": 1932,
+      "titolo": "Al Capone in prigione",
+      "testo": "Al Capone, il re della malavita di Chicago, entra nel carcere di Atlanta: non l'hanno preso per i suoi delitti, ma per non aver pagato le tasse.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Al Capone",
+      "tono": "leggero",
+      "indizio": "Domani: il gangster più famoso d'America finisce in prigione per le tasse."
+    },
+    {
+      "id": "05-04-1959",
+      "anno": 1959,
+      "titolo": "I primi Grammy",
+      "testo": "Si consegnano i primi Grammy Award, i premi della musica americana.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Grammy Award",
+      "tono": "leggero",
+      "indizio": "Domani: nascono gli Oscar della musica."
+    },
+    {
+      "id": "05-04-2000",
+      "anno": 2000,
+      "titolo": "Il virus ILOVEYOU",
+      "testo": "Un'email con oggetto ILOVEYOU fa il giro del mondo e infetta milioni di computer: chi apriva la lettera d'amore lo mandava a tutti i suoi contatti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "ILOVEYOU",
+      "tono": "leggero",
+      "indizio": "Domani: milioni di persone ricevono una lettera d'amore molto pericolosa."
+    },
+    {
+      "id": "05-04-1979",
+      "anno": 1979,
+      "titolo": "Margaret Thatcher",
+      "testo": "Margaret Thatcher diventa la prima donna a guidare il governo britannico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Margaret Thatcher",
+      "tono": "storico",
+      "indizio": "Domani: per la prima volta una donna guida il governo britannico."
+    },
+    {
+      "id": "05-04-2018",
+      "anno": 2018,
+      "titolo": "Niente Nobel per la letteratura",
+      "testo": "Per uno scandalo interno, l'Accademia svedese rinvia di un anno il Nobel per la letteratura: non succedeva dalla guerra.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Premio Nobel per la letteratura",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-04-1919",
+      "anno": 1919,
+      "titolo": "Il Quattro maggio",
+      "testo": "A Pechino gli studenti protestano in piazza Tienanmen contro il trattato di Versailles.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Movimento del 4 maggio",
+      "tono": "storico"
+    },
+    {
+      "id": "05-04-1493",
+      "anno": 1493,
+      "titolo": "La bolla Inter caetera",
+      "testo": "Papa Alessandro VI divide il Nuovo Mondo tra Spagna e Portogallo con una linea sulla carta.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Inter caetera",
+      "tono": "storico",
+      "indizio": "Domani: un papa divide il Nuovo Mondo con una linea sulla carta."
+    },
+    {
+      "id": "05-04-1949",
+      "anno": 1949,
+      "titolo": "Superga",
+      "testo": "L'aereo del Grande Torino si schianta contro la basilica di Superga: muore tutta la squadra.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Tragedia di Superga",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Bartolomeo Cristofori",
+      "anno": 1655,
+      "chi": "inventore del pianoforte",
+      "wiki": "Bartolomeo Cristofori"
+    },
+    {
+      "nome": "Thomas Huxley",
+      "anno": 1825,
+      "chi": "biologo inglese",
+      "wiki": "Thomas Huxley"
+    },
+    {
+      "nome": "Audrey Hepburn",
+      "anno": 1929,
+      "chi": "attrice",
+      "wiki": "Audrey Hepburn"
+    },
+    {
+      "nome": "Keith Haring",
+      "anno": 1958,
+      "chi": "artista dei graffiti",
+      "wiki": "Keith Haring"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Che la Forza sia con te",
+      "testo": "Il 4 maggio è lo Star Wars Day perché in inglese «May the fourth», il quattro maggio, suona come «May the Force», che la Forza. Il gioco di parole comparve su un giornale inglese già nel 1979."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il piano e il forte",
+      "testo": "Bartolomeo Cristofori, nato oggi a Padova, costruì a Firenze verso il 1700 un clavicembalo che suonava piano o forte a seconda di come si premevano i tasti: lo chiamò gravicembalo col piano e forte. Da lì il nome pianoforte."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il re dell'Elba",
+      "testo": "All'Elba Napoleone si diede una bandiera bianca con una striscia rossa e tre api d'oro. È ancora oggi la bandiera dell'isola."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Che la Forza sia con te.",
+      "autore": "Guerre stellari",
+      "fonte": "1977"
+    },
+    {
+      "testo": "Niente è impossibile: la parola stessa dice «I'm possible».",
+      "autore": "attribuita ad Audrey Hepburn",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cu' fa comu la furmica, a sò tempu nun fatica.",
+      "regione": "Sicilia",
+      "traduzione": "Chi fa come la formica, a suo tempo non fatica.",
+      "spiegazione": "Chi lavora e mette da parte nella buona stagione può riposare quando arrivano i tempi difficili.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Pan' e mazzarèll' fà la moij' e li fij' bell'.",
+      "regione": "Abruzzo",
+      "traduzione": "Pane e mazzarelle fanno belli la moglie e i figli.",
+      "spiegazione": "Una cucina semplice e genuina, come le mazzarelle abruzzesi, fa star bene tutta la famiglia.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "giorno": "05-01",
+  "santo": {
+    "nome": "San Giuseppe lavoratore",
+    "nota": "Festa istituita da Pio XII nel 1955 per dare un santo patrono alla festa dei lavoratori: san Giuseppe, il falegname di Nazaret che insegnò il mestiere a Gesù.",
+    "altri": [
+      "San Pellegrino Laziosi",
+      "San Riccardo Pampuri",
+      "Santa Grata di Bergamo"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dei lavoratori",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Calendimaggio, feste di primavera e canti di maggio",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "05-01-1886",
+      "anno": 1886,
+      "titolo": "Le otto ore",
+      "testo": "Negli Stati Uniti centinaia di migliaia di lavoratori scioperano per la giornata di otto ore: da quei giorni nasce la festa del Primo maggio.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Festa dei lavoratori",
+      "tono": "storico",
+      "indizio": "Domani: in America si sciopera per una giornata di lavoro più corta."
+    },
+    {
+      "id": "05-01-1931",
+      "anno": 1931,
+      "titolo": "L'Empire State Building",
+      "testo": "A New York si inaugura l'Empire State Building, il grattacielo più alto del mondo: il presidente Hoover accende le luci premendo un bottone da Washington.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Empire State Building",
+      "tono": "leggero",
+      "indizio": "Domani: a New York si accendono le luci del grattacielo più alto del mondo."
+    },
+    {
+      "id": "05-01-1851",
+      "anno": 1851,
+      "titolo": "La Grande Esposizione",
+      "testo": "Nel Crystal Palace di Londra, un enorme palazzo di vetro e ferro, la regina Vittoria apre la Great Exhibition, la prima esposizione universale.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Grande Esposizione",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra apre un palazzo di cristallo pieno di meraviglie."
+    },
+    {
+      "id": "05-01-1786",
+      "anno": 1786,
+      "titolo": "Le nozze di Figaro",
+      "testo": "Al Burgtheater di Vienna debutta Le nozze di Figaro di Mozart, su libretto di Lorenzo Da Ponte: l'imperatore deve vietare i bis, tanti ne chiedeva il pubblico.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Le nozze di Figaro",
+      "tono": "leggero",
+      "indizio": "Domani: a Vienna debutta un'opera di Mozart con un barbiere furbo."
+    },
+    {
+      "id": "05-01-1840",
+      "anno": 1840,
+      "titolo": "Il primo francobollo",
+      "testo": "In Gran Bretagna si vende il Penny Black, il primo francobollo adesivo della storia, con il profilo della giovane regina Vittoria.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Penny Black",
+      "tono": "leggero",
+      "indizio": "Domani: in Inghilterra si vende il primo francobollo."
+    },
+    {
+      "id": "05-01-1753",
+      "anno": 1753,
+      "titolo": "I nomi delle piante",
+      "testo": "Linneo pubblica la Species Plantarum, dove dà a ogni pianta un nome di due parole latine: è l'inizio della nomenclatura scientifica.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Species Plantarum",
+      "tono": "leggero",
+      "indizio": "Domani: uno scienziato svedese dà un nome in latino a tutte le piante."
+    },
+    {
+      "id": "05-01-1941",
+      "anno": 1941,
+      "titolo": "Quarto potere",
+      "testo": "A New York debutta Quarto potere di Orson Welles, venticinquenne: molti lo considerano il più bel film della storia.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Quarto potere",
+      "tono": "leggero",
+      "indizio": "Domani: debutta il film di un ragazzo prodigio di Hollywood."
+    },
+    {
+      "id": "05-01-2015",
+      "anno": 2015,
+      "titolo": "L'Expo di Milano",
+      "testo": "Si apre l'Esposizione universale di Milano, dedicata al cibo: in sei mesi la visiteranno più di ventuno milioni di persone.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Expo 2015",
+      "tono": "leggero",
+      "indizio": "Domani: Milano apre al mondo l'Expo dedicata al cibo."
+    },
+    {
+      "id": "05-01-1967",
+      "anno": 1967,
+      "titolo": "Elvis si sposa",
+      "testo": "A Las Vegas Elvis Presley sposa Priscilla Beaulieu.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Priscilla Presley",
+      "tono": "leggero"
+    },
+    {
+      "id": "05-01-1707",
+      "anno": 1707,
+      "titolo": "Nasce la Gran Bretagna",
+      "testo": "Con l'Atto di Unione Inghilterra e Scozia diventano un solo regno: la Gran Bretagna.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Atto di Unione (1707)",
+      "tono": "storico"
+    },
+    {
+      "id": "05-01-1994",
+      "anno": 1994,
+      "titolo": "Ayrton Senna",
+      "testo": "A Imola, durante il Gran Premio di San Marino, muore Ayrton Senna.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Ayrton Senna",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Duca di Wellington",
+      "anno": 1769,
+      "chi": "il generale di Waterloo",
+      "wiki": "Duca di Wellington"
+    },
+    {
+      "nome": "Calamity Jane",
+      "anno": 1852,
+      "chi": "pistolera del Far West",
+      "wiki": "Calamity Jane"
+    },
+    {
+      "nome": "Giovannino Guareschi",
+      "anno": 1908,
+      "chi": "scrittore di Don Camillo",
+      "wiki": "Giovannino Guareschi"
+    },
+    {
+      "nome": "Glenn Ford",
+      "anno": 1916,
+      "chi": "attore statunitense",
+      "wiki": "Glenn Ford"
+    },
+    {
+      "nome": "Joseph Heller",
+      "anno": 1923,
+      "chi": "scrittore di Comma 22",
+      "wiki": "Joseph Heller"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il Calendimaggio",
+      "testo": "Calendimaggio vuol dire calende di maggio, il primo giorno del mese. In molti paesi si cantano ancora i canti del maggio, di casa in casa, per salutare la primavera; ad Assisi è una grande festa in costume medievale."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Senza il nome del paese",
+      "testo": "Il Regno Unito, che inventò il francobollo, è ancora oggi l'unico paese che non scrive il proprio nome sui francobolli: basta il profilo del sovrano."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Un piano a settimana",
+      "testo": "L'Empire State Building fu costruito in poco più di un anno: in certi periodi gli operai salivano di quattro piani a settimana. Resterà il grattacielo più alto del mondo per quarant'anni."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Otto ore di lavoro, otto di svago, otto di riposo.",
+      "autore": "Motto dei lavoratori",
+      "fonte": "Ottocento"
+    },
+    {
+      "testo": "Se vuol ballare, signor contino, il chitarrino le suonerò.",
+      "autore": "Lorenzo Da Ponte",
+      "fonte": "Le nozze di Figaro"
+    },
+    {
+      "testo": "Il lavoro nobilita l'uomo.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Magg l'è on gran bell mes: fior, magioster e scires.",
+      "regione": "Lombardia",
+      "traduzione": "Maggio è un gran bel mese: fiori, fragole e ciliegie.",
+      "spiegazione": "Maggio è il mese più generoso della primavera.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "A maju no' cambiari saju.",
+      "regione": "Calabria",
+      "traduzione": "A maggio non cambiare d'abito.",
+      "spiegazione": "Non bisogna fidarsi dei primi caldi: a maggio può ancora tornare il fresco.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}
