@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "giorno": "08-28",
+  "santo": {
+    "nome": "Sant'Agostino",
+    "nota": "Nato a Tagaste nel 354, fu un brillante professore di retorica a Cartagine, Roma e Milano. Ascoltando le prediche di sant'Ambrogio e leggendo san Paolo si convertì, e fu battezzato a Milano. Vescovo di Ippona, scrisse le Confessioni e La città di Dio. È dottore della Chiesa.",
+    "altri": [
+      "San Junípero Serra",
+      "San Mosè l'Etiope",
+      "San Vicinio di Sarsina"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-28-1963",
+      "anno": 1963,
+      "titolo": "Ho un sogno",
+      "testo": "Davanti al Lincoln Memorial di Washington, alla fine della grande marcia per i diritti civili, Martin Luther King parla a duecentocinquantamila persone e racconta il suo sogno di un'America dove i bambini neri e bianchi si tengano per mano.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "I have a dream",
+      "tono": "storico",
+      "indizio": "Domani: a Washington un pastore racconta il suo sogno a duecentomila persone."
+    },
+    {
+      "id": "08-28-1845",
+      "anno": 1845,
+      "titolo": "Scientific American",
+      "testo": "A New York esce il primo numero di Scientific American, un settimanale di quattro pagine sulle invenzioni: oggi è la più antica rivista americana ancora pubblicata senza interruzioni.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Scientific American",
+      "tono": "leggero",
+      "indizio": "Domani: a New York esce il primo numero di una rivista sulle invenzioni."
+    },
+    {
+      "id": "08-28-1859",
+      "anno": 1859,
+      "titolo": "La grande tempesta solare",
+      "testo": "Comincia la più forte tempesta solare mai registrata: l'aurora boreale si vede fino a Roma, a Cuba e alle Hawaii, e i telegrafi danno la scossa agli operatori e trasmettono anche staccati dalle batterie.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Evento di Carrington",
+      "tono": "leggero",
+      "indizio": "Domani: una tempesta solare porta l'aurora boreale fino a Roma."
+    },
+    {
+      "id": "08-28-1937",
+      "anno": 1937,
+      "titolo": "Nasce la Toyota",
+      "testo": "In Giappone la sezione automobili di una fabbrica di telai, la Toyoda, diventa una società a sé: la Toyota.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Toyota",
+      "tono": "leggero",
+      "indizio": "Domani: in Giappone una fabbrica di telai diventa una fabbrica di automobili."
+    },
+    {
+      "id": "08-28-1849",
+      "anno": 1849,
+      "titolo": "Gli austriaci tornano a Venezia",
+      "testo": "Dopo un lungo assedio, la fame e il colera, finisce la Repubblica di San Marco di Daniele Manin: gli austriaci rientrano a Venezia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Repubblica di San Marco",
+      "tono": "storico"
+    },
+    {
+      "id": "08-28-1913",
+      "anno": 1913,
+      "titolo": "Il Palazzo della Pace",
+      "testo": "All'Aia si inaugura il Palazzo della Pace, costruito con i soldi del miliardario americano Andrew Carnegie.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Palazzo della Pace",
+      "tono": "storico"
+    },
+    {
+      "id": "08-28-430",
+      "anno": 430,
+      "titolo": "La morte di Agostino",
+      "testo": "Ad Ippona, assediata dai Vandali, muore il vescovo Agostino.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Agostino d'Ippona",
+      "tono": "storico",
+      "indizio": "Domani: muore il vescovo di Ippona."
+    },
+    {
+      "id": "08-28-1988",
+      "anno": 1988,
+      "titolo": "Ramstein",
+      "testo": "Durante un'esibizione a Ramstein, in Germania, tre aerei delle Frecce Tricolori si scontrano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incidente di Ramstein",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Johann Wolfgang von Goethe",
+      "anno": 1749,
+      "chi": "poeta del Faust",
+      "wiki": "Johann Wolfgang von Goethe"
+    },
+    {
+      "nome": "Jack Kirby",
+      "anno": 1917,
+      "chi": "disegnatore di fumetti",
+      "wiki": "Jack Kirby"
+    },
+    {
+      "nome": "Shania Twain",
+      "anno": 1965,
+      "chi": "cantante",
+      "wiki": "Shania Twain"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il sogno improvvisato",
+      "testo": "La frase sul sogno non era nel testo scritto del discorso. Mentre King parlava, la cantante Mahalia Jackson gli gridò dalla folla: raccontagli del sogno, Martin! Lui mise da parte i fogli e improvvisò la parte più famosa."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Agostino a Pavia",
+      "testo": "Le reliquie di sant'Agostino, portate dall'Africa in Sardegna per salvarle dai Vandali, furono poi comprate dal re longobardo Liutprando e portate a Pavia, nella basilica di San Pietro in Ciel d'Oro, dove sono ancora oggi."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Goethe in Italia",
+      "testo": "Goethe, nato oggi a Francoforte, nel 1786 partì in segreto per l'Italia e ci restò quasi due anni, tra Venezia, Roma, Napoli e la Sicilia. Il suo Viaggio in Italia è uno dei libri più belli mai scritti sul nostro paese."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ci hai fatti per te, e il nostro cuore è inquieto finché non riposa in te.",
+      "autore": "Sant'Agostino",
+      "fonte": "Confessioni"
+    },
+    {
+      "testo": "Più luce!",
+      "autore": "Johann Wolfgang von Goethe",
+      "fonte": "ultime parole, secondo la tradizione"
+    },
+    {
+      "testo": "Lasciate risuonare la libertà.",
+      "autore": "Martin Luther King",
+      "fonte": "Washington, 1963"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Acquə d'austə, manəchə e bustə.",
+      "regione": "Puglia",
+      "traduzione": "Pioggia d'agosto, maniche e busto.",
+      "spiegazione": "Alle prime piogge di fine agosto bisogna allungare le maniche: le sere si rinfrescano.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Al è lari tant cui che al robe, che cui che al ten il sac.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "È ladro tanto chi ruba quanto chi tiene il sacco.",
+      "spiegazione": "Chi aiuta a fare il male è colpevole quanto chi lo fa.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

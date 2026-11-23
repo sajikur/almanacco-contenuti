@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "08-15",
+  "santo": {
+    "nome": "Assunzione della Beata Vergine Maria",
+    "nota": "Secondo la fede cattolica, alla fine della sua vita terrena la Madonna fu portata in cielo in anima e corpo. Pio XII ne fece un dogma nel 1950. La festa si celebra a metà agosto da più di mille anni ed è il cuore del Ferragosto.",
+    "altri": [
+      "San Tarcisio",
+      "San Stanislao Kostka",
+      "Sant'Arduino di Rimini"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Ferragosto",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Festa dell'indipendenza dell'India",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-15-1483",
+      "anno": 1483,
+      "titolo": "La Cappella Sistina",
+      "testo": "Papa Sisto IV consacra la cappella che ha fatto costruire in Vaticano e la dedica alla Madonna Assunta: si chiamerà Sistina, dal suo nome. Una ventina d'anni dopo Michelangelo ne dipingerà la volta.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Cappella Sistina",
+      "tono": "leggero",
+      "indizio": "Domani: in Vaticano si consacra una cappella che Michelangelo renderà famosa."
+    },
+    {
+      "id": "08-15-1969",
+      "anno": 1969,
+      "titolo": "Woodstock",
+      "testo": "In una fattoria di Bethel, nello stato di New York, comincia il festival di Woodstock: tre giorni di musica, pace e fango davanti a quattrocentomila ragazzi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Festival di Woodstock",
+      "tono": "leggero",
+      "indizio": "Domani: in una fattoria americana comincia un festival di tre giorni di musica."
+    },
+    {
+      "id": "08-15-1977",
+      "anno": 1977,
+      "titolo": "Il segnale Wow!",
+      "testo": "Il radiotelescopio Big Ear dell'Ohio capta un forte segnale radio dallo spazio, durato settantadue secondi. L'astronomo Jerry Ehman, leggendo i tabulati, cerchia i numeri e scrive accanto: Wow! Non si è mai più ripetuto.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Segnale Wow!",
+      "tono": "leggero",
+      "indizio": "Domani: un radiotelescopio capta dallo spazio un segnale misterioso."
+    },
+    {
+      "id": "08-15-1914",
+      "anno": 1914,
+      "titolo": "Il canale di Panama",
+      "testo": "La nave americana Ancon è la prima ad attraversare ufficialmente il canale di Panama: per andare da un oceano all'altro non serve più girare intorno al Sudamerica.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Canale di Panama",
+      "tono": "storico",
+      "indizio": "Domani: una nave attraversa per prima il canale tra i due oceani."
+    },
+    {
+      "id": "08-15-778",
+      "anno": 778,
+      "titolo": "Roncisvalle",
+      "testo": "Sui Pirenei, a Roncisvalle, i baschi assalgono e distruggono la retroguardia dell'esercito di Carlo Magno: tra i caduti c'è il paladino Rolando, che diventerà l'Orlando dei poemi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Roncisvalle",
+      "tono": "storico",
+      "indizio": "Domani: sui Pirenei cade il paladino Orlando."
+    },
+    {
+      "id": "08-15-1248",
+      "anno": 1248,
+      "titolo": "Il Duomo di Colonia",
+      "testo": "Si posa la prima pietra del Duomo di Colonia: sarà finito solo nel 1880, più di seicento anni dopo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Duomo di Colonia",
+      "tono": "leggero",
+      "indizio": "Domani: in Germania si posa la prima pietra di una cattedrale che sarà finita sei secoli dopo."
+    },
+    {
+      "id": "08-15-1805",
+      "anno": 1805,
+      "titolo": "Il giuramento del Monte Sacro",
+      "testo": "A Roma, sul Monte Sacro, il giovane venezuelano Simón Bolívar giura di non darsi pace finché il Sudamerica non sarà libero dalla Spagna.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Simón Bolívar",
+      "tono": "storico",
+      "indizio": "Domani: a Roma un giovane venezuelano giura di liberare il Sudamerica."
+    },
+    {
+      "id": "08-15-2013",
+      "anno": 2013,
+      "titolo": "L'olinguito",
+      "testo": "Lo Smithsonian annuncia la scoperta dell'olinguito, un piccolo carnivoro delle foreste andine simile a un orsacchiotto: è il primo nuovo carnivoro scoperto in America da trentacinque anni.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Olinguito",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-15-1534",
+      "anno": 1534,
+      "titolo": "Nascono i gesuiti",
+      "testo": "A Montmartre Ignazio di Loyola e sei compagni pronunciano i voti che daranno vita alla Compagnia di Gesù.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Compagnia di Gesù",
+      "tono": "storico",
+      "indizio": "Domani: a Montmartre sette amici fanno un voto."
+    },
+    {
+      "id": "08-15-1945",
+      "anno": 1945,
+      "titolo": "La voce dell'imperatore",
+      "testo": "I giapponesi sentono per la prima volta alla radio la voce dell'imperatore Hirohito, che annuncia la resa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Resa del Giappone",
+      "tono": "storico",
+      "indizio": "Domani: i giapponesi sentono per la prima volta la voce del loro imperatore."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Napoleone Bonaparte",
+      "anno": 1769,
+      "chi": "imperatore dei francesi",
+      "wiki": "Napoleone Bonaparte"
+    },
+    {
+      "nome": "Walter Scott",
+      "anno": 1771,
+      "chi": "scrittore di Ivanhoe",
+      "wiki": "Walter Scott"
+    },
+    {
+      "nome": "Julia Child",
+      "anno": 1912,
+      "chi": "cuoca e scrittrice",
+      "wiki": "Julia Child"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Le ferie di Augusto",
+      "testo": "Ferragosto viene dalle Feriae Augusti, le feste di riposo istituite dall'imperatore Augusto nel 18 avanti Cristo, quando si facevano corse di cavalli e si davano mance ai padroni. Negli anni Trenta il regime organizzò i treni popolari di Ferragosto, con biglietti scontati per andare al mare o in montagna."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Il segnale di sei caratteri",
+      "testo": "Il segnale Wow! è ricordato con sei caratteri, 6EQUJ5, che indicavano quanto era forte nei vari secondi. Arrivava dalla costellazione del Sagittario. Nessuno ha mai capito che cosa fosse."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Woodstock senza Woodstock",
+      "testo": "Il festival non si tenne a Woodstock, ma a Bethel, a settanta chilometri di distanza, nella fattoria di un allevatore di mucche, Max Yasgur: i biglietti venduti erano centottantamila, ma alla fine entrarono quasi tutti gratis."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Impossibile è una parola che si trova solo nel dizionario degli sciocchi.",
+      "autore": "attribuita a Napoleone Bonaparte",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Per San Lorenzo dalla gran calura, per Sant'Antonio dalla gran freddura: l'una e l'altra poco dura.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    },
+    {
+      "testo": "Wow!",
+      "autore": "Jerry Ehman",
+      "fonte": "1977"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ustu a ferraustu, capu d'mbernu.",
+      "regione": "Calabria",
+      "traduzione": "Agosto, arrivato Ferragosto, è il capo dell'inverno.",
+      "spiegazione": "Passato Ferragosto le giornate si accorciano e l'inverno comincia ad avvicinarsi.",
+      "fonte": "Wikiquote, Proverbi reggini"
+    },
+    {
+      "testo": "Chi d'aùsto nun è vestuto, nu malanno ll'è venuto!",
+      "regione": "Campania",
+      "traduzione": "Chi ad agosto non si è vestito, si prende un malanno.",
+      "spiegazione": "Chi non si prepara per tempo agli abiti dell'inverno, ne pagherà le conseguenze.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

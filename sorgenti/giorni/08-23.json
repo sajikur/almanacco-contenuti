@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "giorno": "08-23",
+  "santo": {
+    "nome": "Santa Rosa da Lima",
+    "nota": "Nata a Lima nel 1586 da una famiglia spagnola, Isabel Flores fu chiamata Rosa per la sua bellezza. Visse come terziaria domenicana in una piccola casetta nell'orto di famiglia, curando i poveri e i malati. È la prima santa nata nelle Americhe e la patrona del continente.",
+    "altri": [
+      "Sant'Antonio di Gerace",
+      "Santi Abbondio e Ireneo",
+      "San Zaccheo"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-23-1913",
+      "anno": 1913,
+      "titolo": "La Sirenetta di Copenaghen",
+      "testo": "Sul porto di Copenaghen si inaugura la statua della Sirenetta, ispirata alla fiaba di Andersen: è un regalo del birraio Carl Jacobsen alla città.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "La Sirenetta (statua)",
+      "tono": "leggero",
+      "indizio": "Domani: sul porto di Copenaghen compare una sirenetta di bronzo."
+    },
+    {
+      "id": "08-23-1797",
+      "anno": 1797,
+      "titolo": "L'ultima bandiera di San Marco",
+      "testo": "A Perasto, nelle Bocche di Cattaro, l'ultima città fedele a Venezia ammaina il gonfalone di San Marco. Il capitano lo seppellisce sotto l'altare con un discorso in veneto: ti con nu, nu con ti.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Perasto",
+      "tono": "storico",
+      "indizio": "Domani: in Dalmazia si ammaina l'ultima bandiera della Repubblica di Venezia."
+    },
+    {
+      "id": "08-23-1924",
+      "anno": 1924,
+      "titolo": "Silenzio, parla Marte",
+      "testo": "Marte passa vicinissimo alla Terra: negli Stati Uniti per qualche minuto ogni ora si chiede alle radio di spegnersi, per ascoltare eventuali messaggi dei marziani. Non arriva niente.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Marte (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: le radio americane tacciono per ascoltare i marziani."
+    },
+    {
+      "id": "08-23-1966",
+      "anno": 1966,
+      "titolo": "La Terra vista dalla Luna",
+      "testo": "La sonda Lunar Orbiter 1 scatta la prima fotografia della Terra vista dall'orbita della Luna: una falce chiara sopra l'orizzonte lunare.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Lunar Orbiter 1",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda fotografa la Terra dall'orbita della Luna."
+    },
+    {
+      "id": "08-23-1989",
+      "anno": 1989,
+      "titolo": "La Via Baltica",
+      "testo": "Due milioni di persone si tengono per mano per seicento chilometri, da Tallinn a Vilnius passando per Riga, per chiedere l'indipendenza dei paesi baltici.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Via Baltica",
+      "tono": "leggero",
+      "indizio": "Domani: due milioni di persone si tengono per mano per seicento chilometri."
+    },
+    {
+      "id": "08-23-2023",
+      "anno": 2023,
+      "titolo": "L'India sulla Luna",
+      "testo": "La sonda indiana Chandrayaan-3 atterra vicino al polo sud della Luna: l'India è il quarto paese a riuscirci.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Chandrayaan-3",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda indiana atterra vicino al polo sud della Luna."
+    },
+    {
+      "id": "08-23-1268",
+      "anno": 1268,
+      "titolo": "Tagliacozzo",
+      "testo": "Nella piana di Tagliacozzo, in Abruzzo, Carlo d'Angiò sconfigge il giovane Corradino di Svevia, l'ultimo degli Hohenstaufen.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Tagliacozzo",
+      "tono": "storico"
+    },
+    {
+      "id": "08-23-1927",
+      "anno": 1927,
+      "titolo": "Sacco e Vanzetti",
+      "testo": "A Boston vengono giustiziati gli anarchici italiani Nicola Sacco e Bartolomeo Vanzetti, al termine di un processo contestato in tutto il mondo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Sacco e Vanzetti",
+      "tono": "tragico"
+    },
+    {
+      "id": "08-23-1939",
+      "anno": 1939,
+      "titolo": "Il patto Molotov-Ribbentrop",
+      "testo": "Germania e Unione Sovietica firmano un patto di non aggressione.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Patto Molotov-Ribbentrop",
+      "tono": "storico",
+      "indizio": "Domani: Germania e Unione Sovietica firmano un patto."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Luigi XVI",
+      "anno": 1754,
+      "chi": "re di Francia",
+      "wiki": "Luigi XVI"
+    },
+    {
+      "nome": "Georges Cuvier",
+      "anno": 1769,
+      "chi": "naturalista",
+      "wiki": "Georges Cuvier"
+    },
+    {
+      "nome": "Gene Kelly",
+      "anno": 1912,
+      "chi": "ballerino e attore",
+      "wiki": "Gene Kelly"
+    },
+    {
+      "nome": "Kobe Bryant",
+      "anno": 1978,
+      "chi": "cestista",
+      "wiki": "Kobe Bryant"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Due modelle per una sirena",
+      "testo": "Lo scultore Edvard Eriksen prese il volto della Sirenetta da una ballerina del balletto reale, Ellen Price, ma il corpo lo modellò sulla moglie Eline. La statua è alta poco più di un metro e venticinque: molti turisti si stupiscono di quanto sia piccola."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Ti con nu, nu con ti",
+      "testo": "Il capitano di Perasto, Giuseppe Viscovich, salutò la bandiera di Venezia ricordando trecentosettantasette anni di fedeltà: per tutto quel tempo, disse, tu con noi e noi con te. Il discorso è considerato uno dei più bei testi in lingua veneta."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il numero di Kobe",
+      "testo": "Kobe Bryant, nato oggi a Filadelfia, crebbe in Italia, dove il padre giocava a basket: a Rieti, Reggio Calabria, Pistoia e Reggio Emilia. Parlava un ottimo italiano e tifava Milan."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ti con nu, nu con ti.",
+      "autore": "Giuseppe Viscovich",
+      "fonte": "Perasto, 1797"
+    },
+    {
+      "testo": "Chi trova un amico trova un tesoro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il buon giorno si vede dal mattino.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "En po' pe' ün i ne fa mao a nissün.",
+      "regione": "Liguria",
+      "traduzione": "Un po' per uno non fa male a nessuno.",
+      "spiegazione": "Dividere le cose in parti uguali accontenta tutti.",
+      "fonte": "Wikiquote, Proverbi spezzini"
+    },
+    {
+      "testo": "Quandu u jattu non c'èsti, i sùrici ballunu.",
+      "regione": "Calabria",
+      "traduzione": "Quando il gatto non c'è, i topi ballano.",
+      "spiegazione": "Quando manca chi comanda, tutti fanno quello che vogliono.",
+      "fonte": "Wikiquote, Proverbi reggini"
+    }
+  ],
+  "prima_pagina": null
+}

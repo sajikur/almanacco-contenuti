@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "giorno": "08-07",
+  "santo": {
+    "nome": "San Gaetano Thiene",
+    "nota": "Nobile vicentino nato nel 1480, studiò legge a Padova e lavorò alla corte del papa prima di farsi prete. Fondò i Teatini e aiutò a creare i Monti di pietà, che prestavano denaro ai poveri senza usura. A Napoli, dove morì, è venerato come il santo della Provvidenza.",
+    "altri": [
+      "San Donato d'Arezzo",
+      "Sant'Afra di Augusta",
+      "Sant'Alberto degli Abati"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di San Donato ad Arezzo",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-07-1420",
+      "anno": 1420,
+      "titolo": "Comincia la cupola di Brunelleschi",
+      "testo": "A Firenze cominciano i lavori della cupola di Santa Maria del Fiore secondo il progetto di Filippo Brunelleschi: la costruirà senza impalcature appoggiate a terra, con due gusci uno dentro l'altro.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Cupola del Brunelleschi",
+      "tono": "leggero",
+      "indizio": "Domani: a Firenze comincia la costruzione di una cupola che nessuno sapeva fare."
+    },
+    {
+      "id": "08-07-1974",
+      "anno": 1974,
+      "titolo": "Il funambolo delle Torri gemelle",
+      "testo": "All'alba il francese Philippe Petit cammina su un cavo d'acciaio teso tra le due Torri gemelle di New York, a quattrocento metri da terra: va avanti e indietro otto volte, per quarantacinque minuti, finché arriva la polizia.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Philippe Petit",
+      "tono": "leggero",
+      "indizio": "Domani: un funambolo cammina su un filo tra due grattacieli."
+    },
+    {
+      "id": "08-07-1947",
+      "anno": 1947,
+      "titolo": "La Kon-Tiki arriva",
+      "testo": "Dopo centouno giorni e quasi settemila chilometri sul Pacifico, la zattera di tronchi di balsa del norvegese Thor Heyerdahl si incaglia sulla barriera corallina di Raroia, in Polinesia: tutti e sei sono salvi.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Kon-Tiki",
+      "tono": "leggero",
+      "indizio": "Domani: una zattera di tronchi arriva in Polinesia dopo cento giorni di mare."
+    },
+    {
+      "id": "08-07-1944",
+      "anno": 1944,
+      "titolo": "Harvard Mark I",
+      "testo": "All'Università di Harvard l'IBM consegna il Mark I, un calcolatore lungo sedici metri che esegue da solo i calcoli scritti su un nastro di carta perforata. Fa tre addizioni al secondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Harvard Mark I",
+      "tono": "leggero",
+      "indizio": "Domani: a Harvard entra in funzione un calcolatore lungo sedici metri."
+    },
+    {
+      "id": "08-07-1931",
+      "anno": 1931,
+      "titolo": "La Giostra del Saracino",
+      "testo": "Ad Arezzo si corre la prima Giostra del Saracino dei tempi moderni: i cavalieri dei quartieri colpiscono con la lancia lo scudo di un fantoccio, il Buratto, che gira e li può colpire con un flagello.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Giostra del Saracino",
+      "tono": "leggero",
+      "indizio": "Domani: ad Arezzo si corre la prima Giostra del Saracino moderna."
+    },
+    {
+      "id": "08-07-1782",
+      "anno": 1782,
+      "titolo": "Il cuore viola",
+      "testo": "George Washington istituisce un distintivo a forma di cuore viola per i soldati feriti: è l'antenato della Purple Heart.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Purple Heart",
+      "tono": "storico",
+      "indizio": "Domani: nasce il distintivo per i soldati feriti."
+    },
+    {
+      "id": "08-07-1814",
+      "anno": 1814,
+      "titolo": "Tornano i gesuiti",
+      "testo": "Papa Pio VII ricostituisce la Compagnia di Gesù, sciolta quarantun anni prima.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Compagnia di Gesù",
+      "tono": "storico"
+    },
+    {
+      "id": "08-07-1976",
+      "anno": 1976,
+      "titolo": "Viking 2",
+      "testo": "La sonda Viking 2 entra in orbita attorno a Marte.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 2,
+      "wiki": "Viking 2",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Mata Hari",
+      "anno": 1876,
+      "chi": "ballerina e spia",
+      "wiki": "Mata Hari"
+    },
+    {
+      "nome": "Ralph Bunche",
+      "anno": 1904,
+      "chi": "diplomatico, premio Nobel per la pace",
+      "wiki": "Ralph Bunche"
+    },
+    {
+      "nome": "Charlize Theron",
+      "anno": 1975,
+      "chi": "attrice",
+      "wiki": "Charlize Theron"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "L'uovo di Brunelleschi",
+      "testo": "Si racconta che, quando i giudici gli chiesero di spiegare il suo progetto, Brunelleschi sfidò gli altri architetti a far stare in piedi un uovo su un tavolo. Nessuno ci riuscì; lui lo schiacciò leggermente su un'estremità. Per la cupola servirono più di quattro milioni di mattoni."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La freccia e il cavo",
+      "testo": "Per far passare il cavo da una torre all'altra, Petit e i suoi amici usarono un arco e una freccia con un filo da pesca legato. Arrestato, fu condannato a dare uno spettacolo gratis per i bambini a Central Park."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il santo dei disoccupati",
+      "testo": "San Gaetano è invocato in molti paesi come il protettore di chi cerca lavoro: in Argentina, il 7 agosto, migliaia di persone fanno la fila davanti al suo santuario di Buenos Aires per chiedere un impiego."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Firenze non si muove se tutta non si duole.",
+      "autore": "Detto fiorentino",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Quando vedo tre arance faccio il giocoliere, quando vedo due torri ci cammino sopra.",
+      "autore": "attribuita a Philippe Petit",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi si contenta gode.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Per arricchire bisogna invitire.",
+      "regione": "Toscana",
+      "traduzione": "Per arricchirsi bisogna piantare viti.",
+      "spiegazione": "Nella campagna toscana la vigna era il raccolto più prezioso: chi la piantava faceva fortuna.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Amur e nas russ se pôd no tegn a l'iscus.",
+      "regione": "Lombardia",
+      "traduzione": "L'amore e il naso rosso non si possono tenere nascosti.",
+      "spiegazione": "Chi è innamorato, come chi beve, prima o poi si tradisce.",
+      "fonte": "Wikiquote, Proverbi lodigiani"
+    }
+  ],
+  "prima_pagina": null
+}

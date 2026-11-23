@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "giorno": "08-14",
+  "santo": {
+    "nome": "San Massimiliano Maria Kolbe",
+    "nota": "Frate francescano polacco, aveva studiato a Roma e fondato una grande casa editrice e una radio cattolica. Deportato ad Auschwitz, nel 1941 si offrì di morire al posto di un padre di famiglia condannato a morire di fame. Fu ucciso il 14 agosto. L'uomo che salvò era presente alla sua canonizzazione.",
+    "altri": [
+      "Sant'Eusebio di Roma",
+      "Martiri di Otranto",
+      "Beata Maria Elisabetta Renzi"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-14-1962",
+      "anno": 1962,
+      "titolo": "L'incontro sotto il Monte Bianco",
+      "testo": "Nel cuore della montagna, a metà del traforo del Monte Bianco, le squadre di minatori italiane e francesi abbattono l'ultimo diaframma di roccia e si stringono la mano: l'errore tra le due gallerie è di pochi centimetri.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Traforo del Monte Bianco",
+      "tono": "leggero",
+      "indizio": "Domani: sotto il Monte Bianco i minatori italiani e francesi si incontrano."
+    },
+    {
+      "id": "08-14-1892",
+      "anno": 1892,
+      "titolo": "Nasce il Partito socialista",
+      "testo": "A Genova Filippo Turati e altri delegati fondano il Partito dei lavoratori italiani, che diventerà il Partito socialista italiano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Partito Socialista Italiano",
+      "tono": "storico",
+      "indizio": "Domani: a Genova nasce il partito dei lavoratori italiani."
+    },
+    {
+      "id": "08-14-1920",
+      "anno": 1920,
+      "titolo": "Le Olimpiadi di Anversa",
+      "testo": "Si aprono le Olimpiadi di Anversa: per la prima volta sventola la bandiera con i cinque cerchi e un atleta pronuncia il giuramento olimpico.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Giochi della VII Olimpiade",
+      "tono": "leggero",
+      "indizio": "Domani: sventola per la prima volta la bandiera olimpica con i cinque cerchi."
+    },
+    {
+      "id": "08-14-1959",
+      "anno": 1959,
+      "titolo": "La prima foto della Terra",
+      "testo": "Il satellite americano Explorer 6 scatta la prima fotografia della Terra vista dallo spazio: un'immagine sfocata dell'oceano Pacifico coperto di nuvole.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Explorer 6",
+      "tono": "leggero",
+      "indizio": "Domani: un satellite scatta la prima foto della Terra dallo spazio."
+    },
+    {
+      "id": "08-14-1980",
+      "anno": 1980,
+      "titolo": "Lo sciopero di Danzica",
+      "testo": "Nei cantieri navali Lenin di Danzica comincia uno sciopero guidato dall'elettricista Lech Wałęsa: nascerà il sindacato libero Solidarność.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Solidarność",
+      "tono": "storico",
+      "indizio": "Domani: nei cantieri di Danzica comincia lo sciopero di un elettricista."
+    },
+    {
+      "id": "08-14-1941",
+      "anno": 1941,
+      "titolo": "La Carta Atlantica",
+      "testo": "Su una nave al largo di Terranova, Churchill e Roosevelt firmano la Carta Atlantica, con i principi per il mondo dopo la guerra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Carta Atlantica",
+      "tono": "storico",
+      "indizio": "Domani: su una nave si firmano i principi per il dopoguerra."
+    },
+    {
+      "id": "08-14-1967",
+      "anno": 1967,
+      "titolo": "Le radio pirata",
+      "testo": "Nel Regno Unito entra in vigore la legge che vieta le radio pirata, che trasmettevano musica pop da navi ancorate al largo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Radio Caroline",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-14-2003",
+      "anno": 2003,
+      "titolo": "Il grande blackout",
+      "testo": "Un guasto lascia al buio cinquanta milioni di persone tra Stati Uniti e Canada, compresa New York.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Blackout del Nordamerica del 2003",
+      "tono": "storico"
+    },
+    {
+      "id": "08-14-1947",
+      "anno": 1947,
+      "titolo": "L'indipendenza del Pakistan",
+      "testo": "Il Pakistan diventa indipendente.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Pakistan",
+      "tono": "storico"
+    },
+    {
+      "id": "08-14-1480",
+      "anno": 1480,
+      "titolo": "I martiri di Otranto",
+      "testo": "I turchi conquistano Otranto e uccidono centinaia di abitanti.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Martiri di Otranto",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "John Galsworthy",
+      "anno": 1867,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "John Galsworthy"
+    },
+    {
+      "nome": "Steve Martin",
+      "anno": 1945,
+      "chi": "attore comico",
+      "wiki": "Steve Martin"
+    },
+    {
+      "nome": "Magic Johnson",
+      "anno": 1959,
+      "chi": "cestista",
+      "wiki": "Magic Johnson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "L'uomo salvato da Kolbe",
+      "testo": "Franciszek Gajowniczek, il sergente polacco al cui posto Kolbe si offrì di morire, sopravvisse ad Auschwitz e visse fino a novantatré anni. Era in piazza San Pietro nel 1982, quando Giovanni Paolo II proclamò santo il frate."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "I colori dei cerchi",
+      "testo": "La bandiera olimpica fu disegnata da Pierre de Coubertin nel 1913: cinque cerchi intrecciati, azzurro, giallo, nero, verde e rosso, su fondo bianco. Insieme a quei sei colori si potevano disegnare le bandiere di tutti i paesi del mondo."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Undici chilometri e mezzo",
+      "testo": "Il traforo del Monte Bianco fu scavato contemporaneamente dalle due parti, da Courmayeur e da Chamonix, per più di tre anni. Quando le squadre si incontrarono, l'errore di allineamento tra le due gallerie era di circa tredici centimetri."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Solo l'amore crea.",
+      "autore": "San Massimiliano Kolbe",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "L'unione fa la forza.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il mattino ha l'oro in bocca.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cu manìa 'un pinìa.",
+      "regione": "Sicilia",
+      "traduzione": "Chi si dà da fare non patisce.",
+      "spiegazione": "Chi lavora e si ingegna non resta mai nel bisogno.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Morusa del cümü, spusa de nigü.",
+      "regione": "Lombardia",
+      "traduzione": "Fidanzata di tutti, sposa di nessuno.",
+      "spiegazione": "Chi vuole piacere a tutti finisce per restare solo.",
+      "fonte": "Wikiquote, Proverbi bergamaschi"
+    }
+  ],
+  "prima_pagina": null
+}

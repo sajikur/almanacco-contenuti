@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "08-10",
+  "santo": {
+    "nome": "San Lorenzo",
+    "nota": "Diacono di papa Sisto II, era il custode dei beni della Chiesa di Roma. Quando l'imperatore Valeriano gli ordinò di consegnargli i tesori, Lorenzo radunò i poveri e disse: ecco i tesori della Chiesa. Fu martirizzato nel 258, secondo la tradizione su una graticola rovente.",
+    "altri": [
+      "San Lorenzo da Frazzanò",
+      "Sant'Eric IV di Danimarca",
+      "San Besso"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Notte di San Lorenzo, delle stelle cadenti",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-10-1519",
+      "anno": 1519,
+      "titolo": "Magellano salpa",
+      "testo": "Da Siviglia partono cinque navi e circa duecentosettanta uomini guidati da Ferdinando Magellano: vogliono raggiungere le isole delle spezie navigando verso ovest. Solo una nave e diciotto uomini torneranno, dopo aver fatto il giro del mondo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Circumnavigazione del globo di Magellano",
+      "tono": "storico",
+      "indizio": "Domani: da Siviglia partono cinque navi per un viaggio intorno al mondo."
+    },
+    {
+      "id": "08-10-1793",
+      "anno": 1793,
+      "titolo": "Apre il Louvre",
+      "testo": "In piena Rivoluzione, l'antico palazzo dei re di Francia apre al pubblico come museo: chiunque può vedere i quadri che erano stati del re e della Chiesa.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Museo del Louvre",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi il palazzo dei re diventa un museo aperto a tutti."
+    },
+    {
+      "id": "08-10-1893",
+      "anno": 1893,
+      "titolo": "Il motore Diesel",
+      "testo": "Ad Augusta, in Baviera, il motore di Rudolf Diesel funziona per la prima volta da solo, anche se solo per pochi istanti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Motore Diesel",
+      "tono": "leggero",
+      "indizio": "Domani: in Baviera un ingegnere accende per la prima volta il suo motore."
+    },
+    {
+      "id": "08-10-1893b",
+      "anno": 1893,
+      "titolo": "Nasce la Banca d'Italia",
+      "testo": "Dopo lo scandalo della Banca Romana, una legge fonde tre grandi banche e fa nascere la Banca d'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Banca d'Italia",
+      "tono": "storico",
+      "indizio": "Domani: nasce la banca centrale italiana."
+    },
+    {
+      "id": "08-10-1893c",
+      "anno": 1893,
+      "titolo": "L'ora dell'Etna",
+      "testo": "Un decreto stabilisce che dal novembre successivo tutta l'Italia avrà la stessa ora, quella del meridiano che passa vicino all'Etna e a Termoli: finisce il caos delle ore diverse in ogni città.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Ora dell'Europa centrale",
+      "tono": "leggero",
+      "indizio": "Domani: l'Italia decide di avere la stessa ora in tutte le città."
+    },
+    {
+      "id": "08-10-1907",
+      "anno": 1907,
+      "titolo": "Il principe arriva a Parigi",
+      "testo": "Dopo sessantun giorni e quasi quindicimila chilometri dalla partenza da Pechino, il principe Scipione Borghese arriva a Parigi con la sua Itala, vincendo il raid.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Pechino-Parigi",
+      "tono": "leggero",
+      "indizio": "Domani: un'automobile italiana arriva a Parigi da Pechino."
+    },
+    {
+      "id": "08-10-1846",
+      "anno": 1846,
+      "titolo": "Lo Smithsonian",
+      "testo": "A Washington nasce lo Smithsonian, l'istituzione scientifica finanziata con l'eredità di un chimico inglese che non era mai stato in America.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Smithsonian Institution",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un'istituzione scientifica grazie all'eredità di uno sconosciuto."
+    },
+    {
+      "id": "08-10-1990",
+      "anno": 1990,
+      "titolo": "Magellano su Venere",
+      "testo": "La sonda Magellano entra in orbita attorno a Venere: ne disegnerà la mappa attraverso le nuvole.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Magellano (sonda)",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda comincia a disegnare la mappa di Venere."
+    },
+    {
+      "id": "08-10-1916",
+      "anno": 1916,
+      "titolo": "Nazario Sauro",
+      "testo": "A Pola gli austriaci giustiziano l'irredentista istriano Nazario Sauro.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Nazario Sauro",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Herbert Hoover",
+      "anno": 1874,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "Herbert Hoover"
+    },
+    {
+      "nome": "Leo Fender",
+      "anno": 1909,
+      "chi": "inventore della chitarra elettrica",
+      "wiki": "Leo Fender"
+    },
+    {
+      "nome": "Jorge Amado",
+      "anno": 1912,
+      "chi": "scrittore brasiliano",
+      "wiki": "Jorge Amado"
+    },
+    {
+      "nome": "Antonio Banderas",
+      "anno": 1960,
+      "chi": "attore",
+      "wiki": "Antonio Banderas"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "spazio",
+      "titolo": "Le lacrime di San Lorenzo",
+      "testo": "Le stelle cadenti di agosto sono le Perseidi, granelli lasciati nello spazio dalla cometa Swift-Tuttle che bruciano entrando nell'atmosfera. La tradizione le chiama lacrime di san Lorenzo; il momento migliore per vederle è in realtà intorno al 12 agosto, dopo mezzanotte."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "X Agosto",
+      "testo": "Il 10 agosto 1867 Ruggero Pascoli fu ucciso tornando a casa dalla fiera, e l'assassino non fu mai trovato. Il figlio Giovanni, che aveva undici anni, ricordò quel giorno nella poesia X Agosto, in cui il cielo piange stelle sulla Terra."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Voltatemi",
+      "testo": "Secondo la tradizione san Lorenzo, sulla graticola, disse ai carnefici: giratemi, da questa parte sono cotto. Per questo è il patrono dei cuochi e dei rosticcieri, oltre che dei vigili del fuoco."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "San Lorenzo, io lo so perché tanto di stelle per l'aria tranquilla arde e cade.",
+      "autore": "Giovanni Pascoli",
+      "fonte": "X Agosto"
+    },
+    {
+      "testo": "Ecco i tesori della Chiesa.",
+      "autore": "San Lorenzo",
+      "fonte": "secondo la tradizione"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Də Sandə Loriənzə ve' a' vignə e ficchətə 'mmiənzə.",
+      "regione": "Puglia",
+      "traduzione": "A San Lorenzo vai alla vigna e mettiti in mezzo.",
+      "spiegazione": "A metà agosto l'uva comincia a essere matura: si può entrare nella vigna e mangiarla.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Munti cu munti 'un si juncinu mai, ma l'omini cu l'omini si 'nfrontanu.",
+      "regione": "Sicilia",
+      "traduzione": "I monti non si incontrano mai, ma gli uomini prima o poi sì.",
+      "spiegazione": "Nella vita ci si ritrova sempre: meglio non lasciarsi male.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    }
+  ],
+  "prima_pagina": null
+}

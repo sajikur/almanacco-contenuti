@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "giorno": "08-02",
+  "santo": {
+    "nome": "Sant'Eusebio di Vercelli",
+    "nota": "Nato in Sardegna all'inizio del IV secolo, fu il primo vescovo di Vercelli e il primo in Occidente a far vivere insieme in comunità i suoi preti. Difese il concilio di Nicea e per questo fu esiliato in Oriente. La tradizione gli attribuisce le Madonne nere di Oropa e di Crea.",
+    "altri": [
+      "Santo Stefano I papa",
+      "San Pietro Giuliano Eymard",
+      "San Massimo di Padova"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Perdono di Assisi alla Porziuncola",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-02-1998",
+      "anno": 1998,
+      "titolo": "Pantani vince il Tour",
+      "testo": "Marco Pantani, il Pirata, arriva a Parigi in maglia gialla: è il primo italiano a vincere il Tour de France dopo Felice Gimondi, trentatré anni prima, e nello stesso anno ha vinto anche il Giro.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Marco Pantani",
+      "tono": "leggero",
+      "indizio": "Domani: un ciclista romagnolo con la bandana arriva a Parigi in maglia gialla."
+    },
+    {
+      "id": "08-02--216",
+      "anno": -216,
+      "titolo": "La battaglia di Canne",
+      "testo": "In Puglia, sul fiume Ofanto, Annibale circonda e distrugge un esercito romano molto più numeroso: è la più grave sconfitta della storia di Roma, studiata ancora nelle scuole militari.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Canne",
+      "tono": "storico",
+      "indizio": "Domani: in Puglia Annibale accerchia un esercito romano molto più grande."
+    },
+    {
+      "id": "08-02-1932",
+      "anno": 1932,
+      "titolo": "Il positrone",
+      "testo": "Studiando i raggi cosmici in una camera a nebbia, il fisico americano Carl Anderson vede la traccia di una particella uguale all'elettrone ma con carica positiva: è la prima antimateria mai osservata.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Positrone",
+      "tono": "leggero",
+      "indizio": "Domani: un fisico vede per la prima volta una particella di antimateria."
+    },
+    {
+      "id": "08-02-1986",
+      "anno": 1986,
+      "titolo": "Laputa",
+      "testo": "Esce in Giappone Laputa, il castello nel cielo, il primo film dello Studio Ghibli di Hayao Miyazaki: una città volante, un ragazzo minatore e una ragazza caduta dal cielo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Laputa - Castello nel cielo",
+      "tono": "leggero",
+      "indizio": "Domani: esce il primo film dello Studio Ghibli, su un castello che vola."
+    },
+    {
+      "id": "08-02-1870",
+      "anno": 1870,
+      "titolo": "Il tunnel sotto il Tamigi",
+      "testo": "A Londra apre la Tower Subway, una galleria sotto il Tamigi percorsa da un vagoncino trainato da un cavo: è la prima metropolitana sotto un fiume.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Tower Subway",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-02-2005",
+      "anno": 2005,
+      "titolo": "Il miracolo di Toronto",
+      "testo": "Un aereo dell'Air France esce di pista atterrando a Toronto durante un temporale e prende fuoco: tutte le 309 persone a bordo riescono a scendere vive.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Volo Air France 358",
+      "tono": "storico"
+    },
+    {
+      "id": "08-02-1776",
+      "anno": 1776,
+      "titolo": "Le firme della Dichiarazione",
+      "testo": "A Filadelfia i delegati firmano la copia in bella della Dichiarazione d'indipendenza.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dichiarazione di indipendenza degli Stati Uniti d'America",
+      "tono": "storico"
+    },
+    {
+      "id": "08-02-1216",
+      "anno": 1216,
+      "titolo": "Il Perdono di Assisi",
+      "testo": "Secondo la tradizione san Francesco ottiene dal papa l'indulgenza per chi visita la Porziuncola.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Perdono di Assisi",
+      "tono": "storico"
+    },
+    {
+      "id": "08-02-1990",
+      "anno": 1990,
+      "titolo": "L'invasione del Kuwait",
+      "testo": "L'esercito iracheno invade il Kuwait.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Invasione irachena del Kuwait",
+      "tono": "storico"
+    },
+    {
+      "id": "08-02-1980",
+      "anno": 1980,
+      "titolo": "La stazione di Bologna",
+      "testo": "Una bomba esplode nella sala d'aspetto della stazione di Bologna.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di Bologna",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "James Baldwin",
+      "anno": 1924,
+      "chi": "scrittore",
+      "wiki": "James Baldwin"
+    },
+    {
+      "nome": "Peter O'Toole",
+      "anno": 1932,
+      "chi": "attore di Lawrence d'Arabia",
+      "wiki": "Peter O'Toole"
+    },
+    {
+      "nome": "Isabel Allende",
+      "anno": 1942,
+      "chi": "scrittrice",
+      "wiki": "Isabel Allende"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Il Pirata",
+      "testo": "Pantani si era dato da solo il soprannome di Pirata, per la bandana, l'orecchino e il pizzetto. Vinse il Tour del 1998 con un attacco sul Galibier sotto la pioggia, recuperando nove minuti al tedesco Ullrich."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "L'accerchiamento perfetto",
+      "testo": "A Canne Annibale schierò al centro la fanteria più debole, che arretrò apposta, e sui lati i soldati migliori e la cavalleria, che chiusero i Romani come in una tenaglia. I generali la studiano ancora come la manovra perfetta."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il nome dal Gulliver",
+      "testo": "Il nome Laputa viene dai Viaggi di Gulliver di Jonathan Swift, dove Laputa è un'isola che vola abitata da scienziati distratti. Miyazaki lo scelse ricordandosi del libro letto da ragazzo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Chi non risica non rosica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Annibale alle porte!",
+      "autore": "Grido dei Romani",
+      "fonte": "Cicerone, Filippiche"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "La prima piova d'agosto rinfresca 'l bosco.",
+      "regione": "Veneto",
+      "traduzione": "La prima pioggia d'agosto rinfresca il bosco.",
+      "spiegazione": "Il primo temporale d'agosto spezza il gran caldo e dà sollievo alla natura.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Quie timet s'abba non andet a mare.",
+      "regione": "Sardegna",
+      "traduzione": "Chi teme l'acqua non vada in mare.",
+      "spiegazione": "Chi ha paura dei rischi non deve mettersi in imprese pericolose.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

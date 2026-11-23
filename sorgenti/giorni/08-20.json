@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "giorno": "08-20",
+  "santo": {
+    "nome": "San Bernardo di Chiaravalle",
+    "nota": "Nobile borgognone nato nel 1090, entrò nei cistercensi portando con sé trenta compagni e fondò l'abbazia di Chiaravalle, Clairvaux. Fu consigliere di papi e re. Per la dolcezza delle sue parole lo chiamarono dottore mellifluo, ed è il patrono degli apicoltori. Dante lo sceglie come ultima guida nel Paradiso.",
+    "altri": [
+      "San Bernardo Tolomei",
+      "Santa Maria De Mattias",
+      "San Samuele profeta"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di Santo Stefano in Ungheria",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-20-1977",
+      "anno": 1977,
+      "titolo": "Parte Voyager 2",
+      "testo": "Da Cape Canaveral parte la sonda Voyager 2: sarà l'unica a visitare tutti e quattro i pianeti giganti, Giove, Saturno, Urano e Nettuno. Porta con sé un disco d'oro con suoni e saluti della Terra.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Voyager 2",
+      "tono": "leggero",
+      "indizio": "Domani: parte una sonda con un disco d'oro di saluti per gli extraterrestri."
+    },
+    {
+      "id": "08-20-1882",
+      "anno": 1882,
+      "titolo": "L'Ouverture 1812",
+      "testo": "A Mosca si esegue per la prima volta l'Ouverture 1812 di Čajkovskij, che racconta la ritirata di Napoleone dalla Russia, con le campane e i colpi di cannone veri nella partitura.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Ouverture 1812",
+      "tono": "leggero",
+      "indizio": "Domani: debutta un brano musicale che prevede i colpi di cannone."
+    },
+    {
+      "id": "08-20-1920",
+      "anno": 1920,
+      "titolo": "Il primo notiziario alla radio",
+      "testo": "A Detroit la stazione 8MK, poi WWJ, comincia a trasmettere tutti i giorni: una delle prime radio commerciali, con i primi notiziari della storia.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "WWJ (AM)",
+      "tono": "leggero",
+      "indizio": "Domani: a Detroit una radio comincia a trasmettere tutti i giorni."
+    },
+    {
+      "id": "08-20-2009",
+      "anno": 2009,
+      "titolo": "Bolt nei 200 metri",
+      "testo": "Ai mondiali di Berlino Usain Bolt corre i 200 metri in 19 secondi e 19: è ancora il record del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Usain Bolt",
+      "tono": "leggero",
+      "indizio": "Domani: a Berlino si corrono i duecento metri più veloci della storia."
+    },
+    {
+      "id": "08-20-2018",
+      "anno": 2018,
+      "titolo": "Lo sciopero di Greta",
+      "testo": "A Stoccolma la quindicenne Greta Thunberg si siede da sola davanti al Parlamento con un cartello di sciopero scolastico per il clima: nasceranno i Fridays for Future.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Greta Thunberg",
+      "tono": "storico",
+      "indizio": "Domani: una ragazza svedese si siede da sola con un cartello davanti al Parlamento."
+    },
+    {
+      "id": "08-20-1828",
+      "anno": 1828,
+      "titolo": "Il conte Ory",
+      "testo": "All'Opéra di Parigi debutta Il conte Ory di Gioachino Rossini, una commedia su un cavaliere che si traveste da suora per entrare in un castello.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Le comte Ory",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi debutta un'opera di Rossini su un cavaliere travestito."
+    },
+    {
+      "id": "08-20-1975",
+      "anno": 1975,
+      "titolo": "Viking 1",
+      "testo": "Parte la sonda Viking 1, che porterà il primo lander americano su Marte.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Viking 1",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-20-1968",
+      "anno": 1968,
+      "titolo": "La fine della Primavera di Praga",
+      "testo": "Nella notte i carri armati del Patto di Varsavia entrano in Cecoslovacchia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Primavera di Praga",
+      "tono": "storico"
+    },
+    {
+      "id": "08-20-1991",
+      "anno": 1991,
+      "titolo": "L'Estonia libera",
+      "testo": "L'Estonia dichiara di aver ripristinato la sua indipendenza.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Estonia",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "H. P. Lovecraft",
+      "anno": 1890,
+      "chi": "scrittore dell'orrore",
+      "wiki": "H. P. Lovecraft"
+    },
+    {
+      "nome": "Salvatore Quasimodo",
+      "anno": 1901,
+      "chi": "poeta, premio Nobel",
+      "wiki": "Salvatore Quasimodo"
+    },
+    {
+      "nome": "Robert Plant",
+      "anno": 1948,
+      "chi": "cantante dei Led Zeppelin",
+      "wiki": "Robert Plant"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "spazio",
+      "titolo": "Saluti in cinquantacinque lingue",
+      "testo": "Il disco d'oro delle Voyager contiene suoni della natura, musiche di tutto il mondo e saluti in cinquantacinque lingue, compreso l'italiano. Sulla copertina ci sono le istruzioni per suonarlo e la posizione della Terra nella galassia."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La preghiera di Bernardo",
+      "testo": "Nell'ultimo canto del Paradiso è san Bernardo a pregare la Madonna perché Dante possa vedere Dio. La preghiera comincia con Vergine madre, figlia del tuo figlio, ed è tra i versi più famosi della Divina Commedia."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "I cannoni veri",
+      "testo": "Nell'Ouverture 1812 Čajkovskij scrisse sedici colpi di cannone. Nei concerti all'aperto, come a Boston per il 4 luglio, li sparano davvero, mentre in sala si usano i timpani o i colpi registrati."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Vergine madre, figlia del tuo figlio.",
+      "autore": "Dante Alighieri",
+      "fonte": "Paradiso, XXXIII"
+    },
+    {
+      "testo": "Ed è subito sera.",
+      "autore": "Salvatore Quasimodo",
+      "fonte": "Ed è subito sera"
+    },
+    {
+      "testo": "Chi trova un amico trova un tesoro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Comu la 'mpastasti, scanatilla.",
+      "regione": "Sicilia",
+      "traduzione": "Come l'hai impastata, così stendila.",
+      "spiegazione": "Ognuno deve fare i conti con le conseguenze di quello che ha fatto.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Mal si balla bene se dal cor non viene.",
+      "regione": "Toscana",
+      "traduzione": "Difficilmente si balla bene se non viene dal cuore.",
+      "spiegazione": "Le cose fatte controvoglia non riescono mai bene.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

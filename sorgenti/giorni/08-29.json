@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "giorno": "08-29",
+  "santo": {
+    "nome": "Martirio di San Giovanni Battista",
+    "nota": "Secondo i Vangeli Giovanni Battista rimproverò il re Erode Antipa per aver sposato Erodiade, la moglie del fratello, e fu imprigionato. Durante una festa la figlia di Erodiade, Salome, ballò per il re e chiese in premio la testa di Giovanni su un vassoio.",
+    "altri": [
+      "Santa Sabina",
+      "Santa Giovanna Jugan",
+      "Santa Candida"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Perdonanza celestiniana all'Aquila",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Madonna delle Lacrime a Siracusa",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-29-1831",
+      "anno": 1831,
+      "titolo": "L'induzione elettromagnetica",
+      "testo": "Nel suo laboratorio di Londra Michael Faraday avvolge due fili attorno a un anello di ferro: quando fa passare la corrente in uno, nell'altro l'ago di uno strumento si muove. Ha scoperto come si produce l'elettricità con il magnetismo, il principio di tutte le centrali elettriche.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Induzione elettromagnetica",
+      "tono": "leggero",
+      "indizio": "Domani: un fisico inglese scopre come produrre elettricità con una calamita."
+    },
+    {
+      "id": "08-29-1966",
+      "anno": 1966,
+      "titolo": "L'ultimo concerto dei Beatles",
+      "testo": "Al Candlestick Park di San Francisco i Beatles suonano undici canzoni in mezz'ora: è il loro ultimo concerto a pagamento. Da quel momento lavoreranno solo in studio.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Concerto dei Beatles al Candlestick Park",
+      "tono": "leggero",
+      "indizio": "Domani: i Beatles suonano il loro ultimo concerto davanti a un pubblico pagante."
+    },
+    {
+      "id": "08-29-1294",
+      "anno": 1294,
+      "titolo": "La Perdonanza",
+      "testo": "Nella basilica di Collemaggio, all'Aquila, l'eremita Pietro da Morrone viene incoronato papa con il nome di Celestino V. Concede un'indulgenza a chi visiterà la basilica in quei giorni: nasce la Perdonanza, il primo giubileo della storia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Perdonanza Celestiniana",
+      "tono": "storico",
+      "indizio": "Domani: all'Aquila un eremita viene incoronato papa e concede un grande perdono."
+    },
+    {
+      "id": "08-29-1862",
+      "anno": 1862,
+      "titolo": "Garibaldi ferito all'Aspromonte",
+      "testo": "Sull'Aspromonte i soldati del Regio esercito fermano Garibaldi e i suoi volontari, che marciavano verso Roma: Garibaldi viene ferito a una gamba e arrestato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Giornata dell'Aspromonte",
+      "tono": "storico",
+      "indizio": "Domani: sull'Aspromonte l'esercito ferma Garibaldi in marcia verso Roma."
+    },
+    {
+      "id": "08-29-1885",
+      "anno": 1885,
+      "titolo": "La prima motocicletta",
+      "testo": "Gottlieb Daimler brevetta un veicolo a due ruote di legno con un motore a benzina: è la prima motocicletta. Il primo a guidarla sarà suo figlio Paul.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Daimler Reitwagen",
+      "tono": "leggero",
+      "indizio": "Domani: un inventore tedesco brevetta la prima motocicletta."
+    },
+    {
+      "id": "08-29-1911",
+      "anno": 1911,
+      "titolo": "Ishi, l'ultimo yahi",
+      "testo": "In California, vicino a un mattatoio di Oroville, viene trovato un uomo stremato dalla fame: è Ishi, l'ultimo superstite del popolo yahi, vissuto per anni nascosto nei boschi. Passerà il resto della vita in un museo di San Francisco, insegnando la sua cultura.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Ishi",
+      "tono": "storico",
+      "indizio": "Domani: in California si presenta l'ultimo superstite di un popolo nativo."
+    },
+    {
+      "id": "08-29-1315",
+      "anno": 1315,
+      "titolo": "La battaglia di Montecatini",
+      "testo": "A Montecatini i pisani di Uguccione della Faggiola sconfiggono i fiorentini e gli angioini.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Montecatini",
+      "tono": "storico"
+    },
+    {
+      "id": "08-29-1897",
+      "anno": 1897,
+      "titolo": "Il congresso di Basilea",
+      "testo": "A Basilea Theodor Herzl apre il primo congresso sionista.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Primo congresso sionista",
+      "tono": "storico"
+    },
+    {
+      "id": "08-29-1982",
+      "anno": 1982,
+      "titolo": "Il meitnerio",
+      "testo": "In un laboratorio tedesco si ottiene per la prima volta il meitnerio, un elemento chimico che dura pochi millesimi di secondo, intitolato alla fisica Lise Meitner.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Meitnerio",
+      "tono": "leggero",
+      "indizio": "Domani: si ottiene per la prima volta un elemento chimico nuovo."
+    },
+    {
+      "id": "08-29-1991",
+      "anno": 1991,
+      "titolo": "Libero Grassi",
+      "testo": "A Palermo la mafia uccide l'imprenditore Libero Grassi, che aveva rifiutato di pagare il pizzo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Libero Grassi",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "John Locke",
+      "anno": 1632,
+      "chi": "filosofo",
+      "wiki": "John Locke"
+    },
+    {
+      "nome": "Ingrid Bergman",
+      "anno": 1915,
+      "chi": "attrice",
+      "wiki": "Ingrid Bergman"
+    },
+    {
+      "nome": "Charlie Parker",
+      "anno": 1920,
+      "chi": "sassofonista jazz",
+      "wiki": "Charlie Parker"
+    },
+    {
+      "nome": "Michael Jackson",
+      "anno": 1958,
+      "chi": "cantante",
+      "wiki": "Michael Jackson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La Porta Santa dell'Aquila",
+      "testo": "Ogni anno, il 28 agosto, si apre la Porta Santa della basilica di Collemaggio e resta aperta fino al tramonto del 29. La Perdonanza dell'Aquila è patrimonio immateriale dell'UNESCO dal 2019."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La cassetta di Paul",
+      "testo": "Paul McCartney chiese a un addetto stampa di registrare il concerto di San Francisco con un piccolo registratore a cassette, puntato verso il palco: sapeva che sarebbe stato l'ultimo. La cassetta si interrompe a metà dell'ultima canzone, quando finisce il nastro."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La canzone di Garibaldi",
+      "testo": "Il ferimento di Garibaldi sull'Aspromonte diventò subito una canzone popolare, cantata in tutta Italia, che diceva che Garibaldi era stato ferito a una gamba. Lo scarpone con il buco della pallottola è conservato al Museo del Risorgimento di Roma."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Nulla è troppo meraviglioso per essere vero.",
+      "autore": "Michael Faraday",
+      "fonte": "diario"
+    },
+    {
+      "testo": "La pazienza è la virtù dei forti.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi ha tempo non aspetti tempo.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Na nuci nta nu saccu no fa scrosciu.",
+      "regione": "Calabria",
+      "traduzione": "Una noce sola in un sacco non fa rumore.",
+      "spiegazione": "Una persona da sola non riesce a farsi sentire: ci vuole l'unione.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "La fam'è parent'a la rabbia.",
+      "regione": "Basilicata",
+      "traduzione": "La fame è parente della rabbia.",
+      "spiegazione": "Chi ha fame perde la pazienza facilmente.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    }
+  ],
+  "prima_pagina": null
+}

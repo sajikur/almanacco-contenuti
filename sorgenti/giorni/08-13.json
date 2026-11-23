@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "giorno": "08-13",
+  "santo": {
+    "nome": "Santi Ponziano e Ippolito",
+    "nota": "Ponziano era papa, Ippolito un sacerdote dotto che si era messo contro di lui facendosi eleggere antipapa. Nel 235 l'imperatore Massimino li condannò entrambi ai lavori forzati nelle miniere della Sardegna: lì si riconciliarono prima di morire, e oggi sono festeggiati insieme.",
+    "altri": [
+      "San Giovanni Berchmans",
+      "Santa Radegonda",
+      "Beato Marco d'Aviano"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-13-1942",
+      "anno": 1942,
+      "titolo": "Bambi",
+      "testo": "Esce negli Stati Uniti Bambi di Walt Disney, la storia di un cerbiatto nel bosco: per disegnare gli animali Disney fece portare dei cervi vivi negli studi di Hollywood.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Bambi (film)",
+      "tono": "leggero",
+      "indizio": "Domani: arriva al cinema la storia di un cerbiatto."
+    },
+    {
+      "id": "08-13-1913",
+      "anno": 1913,
+      "titolo": "L'acciaio inossidabile",
+      "testo": "A Sheffield, in Inghilterra, il metallurgista Harry Brearley ottiene una lega di ferro e cromo che non arrugginisce: è l'acciaio inossidabile, che finirà nelle posate di tutto il mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Acciaio inossidabile",
+      "tono": "leggero",
+      "indizio": "Domani: un metallurgista inglese ottiene un acciaio che non arrugginisce."
+    },
+    {
+      "id": "08-13-1889",
+      "anno": 1889,
+      "titolo": "Il telefono a moneta",
+      "testo": "L'americano William Gray brevetta il telefono pubblico che funziona inserendo una moneta. Gli era venuta l'idea quando, con la moglie malata, nessuno gli aveva prestato il telefono per chiamare il medico.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Telefono pubblico",
+      "tono": "leggero",
+      "indizio": "Domani: viene brevettato il telefono che funziona con le monete."
+    },
+    {
+      "id": "08-13-1961",
+      "anno": 1961,
+      "titolo": "Il muro di Berlino",
+      "testo": "Nella notte i soldati della Germania Est stendono il filo spinato lungo il confine che divide Berlino: nei giorni successivi diventerà un muro di cemento lungo più di centocinquanta chilometri.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Muro di Berlino",
+      "tono": "storico",
+      "indizio": "Domani: nella notte Berlino viene divisa con il filo spinato."
+    },
+    {
+      "id": "08-13-1521",
+      "anno": 1521,
+      "titolo": "Cade Tenochtitlán",
+      "testo": "Dopo tre mesi di assedio gli spagnoli di Hernán Cortés conquistano Tenochtitlán, la capitale degli aztechi, che diventerà Città del Messico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Caduta di Tenochtitlán",
+      "tono": "storico"
+    },
+    {
+      "id": "08-13-1704",
+      "anno": 1704,
+      "titolo": "La battaglia di Blenheim",
+      "testo": "In Baviera il duca di Marlborough e il principe Eugenio di Savoia sconfiggono francesi e bavaresi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Blenheim",
+      "tono": "storico"
+    },
+    {
+      "id": "08-13-2004",
+      "anno": 2004,
+      "titolo": "Le Olimpiadi tornano ad Atene",
+      "testo": "Si aprono le Olimpiadi di Atene: i Giochi tornano nella città dove erano rinati nel 1896.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XXVIII Olimpiade",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-13-1905",
+      "anno": 1905,
+      "titolo": "La Norvegia si separa",
+      "testo": "Con un referendum i norvegesi votano quasi all'unanimità per sciogliere l'unione con la Svezia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Dissoluzione dell'unione tra Svezia e Norvegia",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Annie Oakley",
+      "anno": 1860,
+      "chi": "tiratrice del selvaggio West",
+      "wiki": "Annie Oakley"
+    },
+    {
+      "nome": "Alfred Hitchcock",
+      "anno": 1899,
+      "chi": "regista",
+      "wiki": "Alfred Hitchcock"
+    },
+    {
+      "nome": "Fidel Castro",
+      "anno": 1926,
+      "chi": "rivoluzionario cubano",
+      "wiki": "Fidel Castro"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il frate del cappuccino",
+      "testo": "Il beato Marco d'Aviano, festeggiato oggi, era un frate cappuccino friulano che nel 1683 incoraggiò i soldati cristiani che liberarono Vienna dall'assedio dei turchi. Una leggenda viennese dice che dal caffè lasciato dai turchi nacque una bevanda chiamata, dal colore del suo saio, cappuccino."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Le apparizioni di Hitchcock",
+      "testo": "Alfred Hitchcock, nato oggi a Londra, compariva per pochi secondi in quasi tutti i suoi film: mentre sale su un autobus, porta un violoncello, passeggia con due cani. In Prigionieri dell'oceano, girato tutto su una barca, appare in una foto su un giornale."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il libro di Bambi",
+      "testo": "Bambi viene da un romanzo dello scrittore austriaco Felix Salten, pubblicato nel 1923 e molto più triste del film. Nel libro il cerbiatto vive in un bosco europeo; Disney lo portò in un bosco americano."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il dramma è la vita con le parti noiose tagliate.",
+      "autore": "Alfred Hitchcock",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi trova un amico trova un tesoro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Si la 'mbidia fussi guaiara, ognunu l'avarria.",
+      "regione": "Calabria",
+      "traduzione": "Se l'invidia fosse un'ernia, ognuno l'avrebbe.",
+      "spiegazione": "L'invidia è un male diffusissimo: se si vedesse, ce l'avrebbero tutti.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "Læte e vin fan sunnâ u campanin.",
+      "regione": "Liguria",
+      "traduzione": "Latte e vino fanno suonare il campanello.",
+      "spiegazione": "Detto scherzoso: latte e vino insieme fanno così male che fanno suonare la campana a morto.",
+      "fonte": "Wikiquote, Proverbi genovesi"
+    }
+  ],
+  "prima_pagina": null
+}

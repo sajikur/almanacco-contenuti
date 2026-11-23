@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "giorno": "08-01",
+  "santo": {
+    "nome": "Sant'Alfonso Maria de' Liguori",
+    "nota": "Nato a Marianella, vicino a Napoli, nel 1696, fu un avvocato brillantissimo finché perse una causa importante e lasciò la toga. Fondò i Redentoristi per predicare nelle campagne del Regno di Napoli e fu vescovo di Sant'Agata dei Goti. È dottore della Chiesa e patrono dei confessori.",
+    "altri": [
+      "San Pietro Favre",
+      "Santi Maccabei",
+      "San Leo di Montefeltro"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa nazionale svizzera",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Perdono di Assisi",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-01-1981",
+      "anno": 1981,
+      "titolo": "Nasce MTV",
+      "testo": "Negli Stati Uniti comincia a trasmettere MTV, il primo canale televisivo di soli video musicali. Il primo video trasmesso è Video Killed the Radio Star, il video ha ucciso la star della radio.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "MTV",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un canale televisivo che trasmette solo videoclip."
+    },
+    {
+      "id": "08-01-1907",
+      "anno": 1907,
+      "titolo": "Il primo campo scout",
+      "testo": "Sull'isola di Brownsea, nel sud dell'Inghilterra, il generale Robert Baden-Powell porta in campeggio una ventina di ragazzi di ogni ceto sociale: è il primo campo scout.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Campo di Brownsea",
+      "tono": "leggero",
+      "indizio": "Domani: su un'isola inglese venti ragazzi fanno il primo campo scout."
+    },
+    {
+      "id": "08-01-2021",
+      "anno": 2021,
+      "titolo": "La sera dei due ori",
+      "testo": "Alle Olimpiadi di Tokyo, nella stessa sera, Gianmarco Tamberi vince il salto in alto e Marcell Jacobs i cento metri. I due azzurri si abbracciano avvolti nella bandiera.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Atletica leggera ai Giochi della XXXII Olimpiade",
+      "tono": "leggero",
+      "indizio": "Domani: in pochi minuti l'Italia vince due ori olimpici nell'atletica."
+    },
+    {
+      "id": "08-01-1774",
+      "anno": 1774,
+      "titolo": "La scoperta dell'ossigeno",
+      "testo": "Il chimico inglese Joseph Priestley scalda un ossido di mercurio e ottiene un gas in cui una candela brucia più viva e un topo resiste più a lungo: ha scoperto l'ossigeno.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Joseph Priestley",
+      "tono": "leggero",
+      "indizio": "Domani: un chimico inglese ottiene un gas in cui le candele bruciano più vive."
+    },
+    {
+      "id": "08-01-1917",
+      "anno": 1917,
+      "titolo": "L'inutile strage",
+      "testo": "Papa Benedetto XV scrive ai capi dei paesi in guerra chiedendo la pace e definisce la Grande guerra un'inutile strage.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Benedetto XV",
+      "tono": "storico",
+      "indizio": "Domani: un papa scrive ai capi dei paesi in guerra per chiedere la pace."
+    },
+    {
+      "id": "08-01-1926",
+      "anno": 1926,
+      "titolo": "Nasce il Napoli",
+      "testo": "Dalla fusione di due squadre della città nasce l'Associazione Calcio Napoli. Il suo primo simbolo è un cavallo rampante, ma i tifosi lo chiameranno presto ciuccio, asinello.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Società Sportiva Calcio Napoli",
+      "tono": "leggero",
+      "indizio": "Domani: nasce la squadra di calcio di Napoli."
+    },
+    {
+      "id": "08-01-1931",
+      "anno": 1931,
+      "titolo": "Il varo del Rex",
+      "testo": "Nei cantieri di Genova Sestri, alla presenza del re, si vara il transatlantico Rex: due anni dopo vincerà il Nastro azzurro per la traversata più veloce dell'Atlantico.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Rex (transatlantico)",
+      "tono": "leggero",
+      "indizio": "Domani: a Genova si vara il transatlantico più famoso d'Italia."
+    },
+    {
+      "id": "08-01-1971",
+      "anno": 1971,
+      "titolo": "Il concerto per il Bangladesh",
+      "testo": "Al Madison Square Garden di New York George Harrison e Ravi Shankar organizzano il primo grande concerto di beneficenza, per i profughi del Bangladesh.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "The Concert for Bangladesh",
+      "tono": "leggero",
+      "indizio": "Domani: a New York si tiene il primo grande concerto di beneficenza."
+    },
+    {
+      "id": "08-01-1291",
+      "anno": 1291,
+      "titolo": "Il patto del Grütli",
+      "testo": "Secondo la tradizione, i rappresentanti di Uri, Svitto e Untervaldo giurano alleanza su un prato sopra il lago dei Quattro Cantoni: nasce la Svizzera.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Patto eterno confederale",
+      "tono": "storico",
+      "indizio": "Domani: su un prato svizzero tre cantoni giurano alleanza."
+    },
+    {
+      "id": "08-01-1944",
+      "anno": 1944,
+      "titolo": "L'ultima pagina di Anna",
+      "testo": "Ad Amsterdam Anna Frank scrive l'ultima pagina del suo diario: tre giorni dopo il nascondiglio verrà scoperto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Diario di Anna Frank",
+      "tono": "storico",
+      "indizio": "Domani: una ragazza di Amsterdam scrive l'ultima pagina del suo diario."
+    },
+    {
+      "id": "08-01-1936",
+      "anno": 1936,
+      "titolo": "Le Olimpiadi di Berlino",
+      "testo": "Si aprono le Olimpiadi di Berlino, le prime con la fiaccola portata di corsa da Olimpia.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XI Olimpiade",
+      "tono": "storico",
+      "indizio": "Domani: la fiaccola olimpica arriva di corsa da Olimpia."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jean-Baptiste de Lamarck",
+      "anno": 1744,
+      "chi": "naturalista",
+      "wiki": "Jean-Baptiste de Lamarck"
+    },
+    {
+      "nome": "Herman Melville",
+      "anno": 1819,
+      "chi": "scrittore di Moby Dick",
+      "wiki": "Herman Melville"
+    },
+    {
+      "nome": "Yves Saint Laurent",
+      "anno": 1936,
+      "chi": "stilista",
+      "wiki": "Yves Saint Laurent"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Tu scendi dalle stelle",
+      "testo": "Sant'Alfonso Maria de' Liguori, festeggiato oggi, è l'autore delle parole e della musica di Tu scendi dalle stelle, il canto di Natale più famoso d'Italia. Lo scrisse a Nola nel 1754, partendo da una sua canzone in napoletano, Quanno nascette Ninno."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il nodo del campo",
+      "testo": "Al primo campo di Brownsea i ragazzi erano divisi in quattro pattuglie, i chiurli, i corvi, i lupi e i tori. Baden-Powell li svegliava suonando un corno di kudu, che aveva portato dall'Africa."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Un abbraccio olimpico",
+      "testo": "La sera del primo agosto 2021, a Tokyo, Tamberi vinse l'oro dell'alto in parità con l'amico qatariota Barshim, decidendo insieme di non fare lo spareggio. Pochi minuti dopo Jacobs vinse i cento metri, e Tamberi gli saltò addosso in pista."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "È meglio fallire nell'originalità che riuscire nell'imitazione.",
+      "autore": "attribuita a Herman Melville",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Inutile strage.",
+      "autore": "Benedetto XV",
+      "fonte": "nota ai capi dei popoli belligeranti, 1917"
+    },
+    {
+      "testo": "Agosto, moglie mia non ti conosco.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Agustu ogghiu e mustu.",
+      "regione": "Calabria",
+      "traduzione": "Agosto, olio e mosto.",
+      "spiegazione": "Agosto prepara le due ricchezze della campagna: le olive che ingrossano e l'uva per il vino.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "Agost' è cap' d'mmern'.",
+      "regione": "Lazio",
+      "traduzione": "Agosto è l'inizio dell'inverno.",
+      "spiegazione": "Con le prime piogge d'agosto le notti si rinfrescano e si comincia a pensare alla stagione fredda.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "giorno": "08-22",
+  "santo": {
+    "nome": "San Filippo Benizi",
+    "nota": "Medico fiorentino del Duecento, entrò nell'ordine dei Servi di Maria come semplice fratello laico e ne divenne poi il priore generale. Si racconta che, saputo di essere tra i candidati al papato, fuggì a nascondersi sul monte Amiata, dove oggi c'è il paese di Bagni San Filippo.",
+    "altri": [
+      "Beata Vergine Maria Regina",
+      "Sant'Andrea di Fiesole",
+      "San Sinforiano di Autun"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-22-1851",
+      "anno": 1851,
+      "titolo": "La prima Coppa America",
+      "testo": "Intorno all'isola di Wight lo schooner americano America batte quindici yacht inglesi e vince la Coppa delle cento ghinee. Prenderà il nome della barca: è il più antico trofeo sportivo ancora in palio.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "America's Cup",
+      "tono": "leggero",
+      "indizio": "Domani: una barca americana batte quindici yacht inglesi e vince una coppa."
+    },
+    {
+      "id": "08-22-2006",
+      "anno": 2006,
+      "titolo": "Il matematico che disse di no",
+      "testo": "Il matematico russo Grigorij Perelman, che ha dimostrato la congettura di Poincaré, rifiuta la medaglia Fields, il Nobel della matematica: dice di non essere interessato ai soldi né alla fama.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Grigorij Perel'man",
+      "tono": "leggero",
+      "indizio": "Domani: un matematico rifiuta il premio più importante della matematica."
+    },
+    {
+      "id": "08-22-1864",
+      "anno": 1864,
+      "titolo": "La Convenzione di Ginevra",
+      "testo": "Dodici paesi firmano la prima Convenzione di Ginevra: i feriti e chi li cura vanno protetti in guerra. Il simbolo scelto è una croce rossa su fondo bianco.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Convenzione di Ginevra (1864)",
+      "tono": "storico",
+      "indizio": "Domani: dodici paesi firmano una convenzione per proteggere i feriti in guerra."
+    },
+    {
+      "id": "08-22-1984",
+      "anno": 1984,
+      "titolo": "Il ragazzo del Turkana",
+      "testo": "In Kenya, vicino al lago Turkana, il cercatore di fossili Kamoya Kimeu trova un pezzo di cranio: è l'inizio dello scheletro quasi completo di un ragazzo di Homo erectus vissuto un milione e mezzo di anni fa.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Ragazzo del Turkana",
+      "tono": "leggero",
+      "indizio": "Domani: in Kenya si trova lo scheletro di un ragazzo di un milione e mezzo di anni fa."
+    },
+    {
+      "id": "08-22-2004",
+      "anno": 2004,
+      "titolo": "Rubato l'Urlo",
+      "testo": "Due uomini armati entrano nel museo Munch di Oslo in pieno giorno e portano via L'urlo e la Madonna di Edvard Munch: i quadri saranno ritrovati due anni dopo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "L'urlo",
+      "tono": "storico",
+      "indizio": "Domani: a Oslo due ladri portano via l'Urlo di Munch."
+    },
+    {
+      "id": "08-22-1902",
+      "anno": 1902,
+      "titolo": "Il presidente in automobile",
+      "testo": "Theodore Roosevelt è il primo presidente americano a fare un giro in automobile, a Hartford.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Theodore Roosevelt",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-22-1901",
+      "anno": 1901,
+      "titolo": "La Cadillac",
+      "testo": "A Detroit nasce la Cadillac, che prende il nome dal fondatore della città.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Cadillac",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-22-1770",
+      "anno": 1770,
+      "titolo": "Cook in Australia",
+      "testo": "James Cook prende possesso per l'Inghilterra della costa orientale dell'Australia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "James Cook",
+      "tono": "storico"
+    },
+    {
+      "id": "08-22-1989",
+      "anno": 1989,
+      "titolo": "Gli anelli di Nettuno",
+      "testo": "La sonda Voyager 2 conferma che anche Nettuno ha degli anelli.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Anelli di Nettuno",
+      "tono": "leggero",
+      "indizio": "Domani: si scopre che anche Nettuno ha degli anelli."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Claude Debussy",
+      "anno": 1862,
+      "chi": "compositore",
+      "wiki": "Claude Debussy"
+    },
+    {
+      "nome": "Henri Cartier-Bresson",
+      "anno": 1908,
+      "chi": "fotografo",
+      "wiki": "Henri Cartier-Bresson"
+    },
+    {
+      "nome": "Ray Bradbury",
+      "anno": 1920,
+      "chi": "scrittore di fantascienza",
+      "wiki": "Ray Bradbury"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Non c'è un secondo",
+      "testo": "Si racconta che la regina Vittoria, guardando la regata, chiese chi fosse arrivato secondo, e un ufficiale le rispose: Maestà, non c'è un secondo. La Coppa America restò agli Stati Uniti per centotrentadue anni, fino al 1983."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il milione rifiutato",
+      "testo": "Quattro anni dopo la medaglia Fields, Perelman rifiutò anche un premio di un milione di dollari per lo stesso lavoro. Vive a San Pietroburgo e ha lasciato la matematica."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il santo irlandese di Fiesole",
+      "testo": "Sant'Andrea di Fiesole, ricordato oggi, era un monaco irlandese del IX secolo arrivato in Italia con il maestro san Donato, che divenne vescovo di Fiesole. Andrea restaurò la chiesa di San Martino a Mensola."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Maestà, non c'è un secondo.",
+      "autore": "Risposta alla regina Vittoria",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "La musica è lo spazio tra le note.",
+      "autore": "attribuita a Claude Debussy",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Binu bonu finza a feghe.",
+      "regione": "Sardegna",
+      "traduzione": "Il vino buono è buono fino alla feccia.",
+      "spiegazione": "Ciò che è di qualità resta buono fino all'ultimo.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "Panze sclopā ma rōbe no vanzā.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Scoppi la pancia ma non avanzi niente.",
+      "spiegazione": "Detto della tavola contadina: il cibo non si spreca mai.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "giorno": "08-25",
+  "santo": {
+    "nome": "San Giuseppe Calasanzio",
+    "nota": "Sacerdote aragonese nato nel 1557, arrivato a Roma vide i bambini poveri di Trastevere crescere per strada senza saper leggere. Nel 1597 aprì nella sacrestia di Santa Dorotea la prima scuola popolare gratuita d'Europa e fondò gli Scolopi. È il patrono delle scuole cristiane.",
+    "altri": [
+      "San Luigi IX re di Francia",
+      "San Genesio",
+      "Beata Maria Troncatti"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-25-1609",
+      "anno": 1609,
+      "titolo": "Il cannocchiale di Galileo",
+      "testo": "Galileo Galilei regala al doge e al Senato di Venezia il suo cannocchiale, che ingrandisce nove volte: dal campanile di San Marco si vedono le navi due ore prima del loro arrivo in porto. In cambio ottiene la cattedra a vita a Padova.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Galileo Galilei",
+      "tono": "leggero",
+      "indizio": "Domani: Galileo mostra ai senatori di Venezia il suo cannocchiale."
+    },
+    {
+      "id": "08-25-1835",
+      "anno": 1835,
+      "titolo": "Gli uomini pipistrello della Luna",
+      "testo": "Il giornale New York Sun comincia a pubblicare una serie di articoli secondo cui l'astronomo John Herschel avrebbe visto sulla Luna, con un enorme telescopio, foreste, bisonti e uomini con le ali di pipistrello. È tutto inventato, ma per settimane molti ci credono.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Grande burla della Luna",
+      "tono": "leggero",
+      "indizio": "Domani: un giornale racconta che sulla Luna vivono uomini con le ali."
+    },
+    {
+      "id": "08-25-1960",
+      "anno": 1960,
+      "titolo": "Le Olimpiadi di Roma",
+      "testo": "Allo stadio Olimpico si aprono le Olimpiadi di Roma, le prime trasmesse in televisione in tutta Europa: le gare si svolgono anche tra i monumenti antichi, la lotta nella basilica di Massenzio e la ginnastica alle Terme di Caracalla.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Giochi della XVII Olimpiade",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma si aprono le Olimpiadi tra i monumenti antichi."
+    },
+    {
+      "id": "08-25-1875",
+      "anno": 1875,
+      "titolo": "A nuoto sulla Manica",
+      "testo": "Spalmato di grasso di focena, il capitano inglese Matthew Webb arriva a Calais dopo ventun ore e quarantacinque minuti in acqua da Dover: è il primo uomo ad attraversare la Manica a nuoto.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Matthew Webb",
+      "tono": "leggero",
+      "indizio": "Domani: un capitano inglese attraversa per primo la Manica a nuoto."
+    },
+    {
+      "id": "08-25-1989",
+      "anno": 1989,
+      "titolo": "Voyager 2 su Nettuno",
+      "testo": "Dodici anni dopo la partenza, la sonda Voyager 2 passa vicino a Nettuno e ne fotografa le nuvole azzurre e la luna Tritone, con i suoi geyser di ghiaccio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Voyager 2",
+      "tono": "leggero",
+      "indizio": "Domani: dopo dodici anni di viaggio una sonda arriva a Nettuno."
+    },
+    {
+      "id": "08-25-2012",
+      "anno": 2012,
+      "titolo": "Voyager 1 lascia il sistema solare",
+      "testo": "La sonda Voyager 1 attraversa l'eliopausa, il confine dove finisce il vento del Sole: è il primo oggetto costruito dall'uomo nello spazio tra le stelle.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Voyager 1",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda esce per prima dal sistema solare."
+    },
+    {
+      "id": "08-25-1864",
+      "anno": 1864,
+      "titolo": "La Presanella",
+      "testo": "Una cordata di alpinisti inglesi arriva per prima in cima alla Presanella, la montagna più alta tutta in Trentino.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Presanella",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-25-1916",
+      "anno": 1916,
+      "titolo": "I parchi nazionali americani",
+      "testo": "Negli Stati Uniti nasce il servizio dei parchi nazionali.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "National Park Service",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-25-1917",
+      "anno": 1917,
+      "titolo": "La rivolta del pane",
+      "testo": "A Torino scoppia una rivolta contro la guerra e la mancanza di pane.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Moti di Torino del 1917",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Leonard Bernstein",
+      "anno": 1918,
+      "chi": "compositore di West Side Story",
+      "wiki": "Leonard Bernstein"
+    },
+    {
+      "nome": "Sean Connery",
+      "anno": 1930,
+      "chi": "attore, il primo James Bond",
+      "wiki": "Sean Connery"
+    },
+    {
+      "nome": "Tim Burton",
+      "anno": 1958,
+      "chi": "regista",
+      "wiki": "Tim Burton"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La burla della Luna",
+      "testo": "Gli articoli del 1835 dicevano che il telescopio di Herschel, al Capo di Buona Speranza, era così potente da vedere i fiori sulla Luna. Herschel non ne sapeva niente. Il New York Sun vendette tante copie da diventare per un po' il giornale più letto del mondo."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il cannocchiale olandese",
+      "testo": "Galileo non inventò il cannocchiale: ne aveva sentito parlare dall'Olanda. Ma lo migliorò, passando in pochi mesi da tre a venti ingrandimenti, e soprattutto fu il primo a puntarlo verso il cielo, scoprendo le lune di Giove."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Abebe Bikila scalzo",
+      "testo": "Alle Olimpiadi di Roma l'etiope Abebe Bikila vinse la maratona correndo a piedi nudi, di notte, sotto l'arco di Costantino. Fu il primo africano nero a vincere un oro olimpico."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi agli occhi, io dico l'universo.",
+      "autore": "Galileo Galilei",
+      "fonte": "Il Saggiatore"
+    },
+    {
+      "testo": "La musica sa nominare l'innominabile.",
+      "autore": "attribuita a Leonard Bernstein",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi va al mulino s'infarina.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'amicizia si dee sdrucire, non istracciare.",
+      "regione": "Toscana",
+      "traduzione": "L'amicizia si può scucire, ma non strappare.",
+      "spiegazione": "Un'amicizia si può allentare con il tempo, ma non va mai rotta di colpo.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Ai porc singèr ac pias mia la nos moscada.",
+      "regione": "Lombardia",
+      "traduzione": "Ai cinghiali non piace la noce moscata.",
+      "spiegazione": "Le raffinatezze sono sprecate con chi non sa apprezzarle.",
+      "fonte": "Wikiquote, Proverbi mantovani"
+    }
+  ],
+  "prima_pagina": null
+}

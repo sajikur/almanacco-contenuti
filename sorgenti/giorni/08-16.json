@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "giorno": "08-16",
+  "santo": {
+    "nome": "San Rocco",
+    "nota": "Nato a Montpellier nel Trecento, diede tutto ai poveri e partì pellegrino per Roma. In Italia curò gli ammalati di peste finché si ammalò anche lui e si nascose in un bosco: un cane gli portava ogni giorno un pezzo di pane rubato alla tavola del padrone. È il protettore contro le epidemie.",
+    "altri": [
+      "Santo Stefano d'Ungheria",
+      "San Diomede",
+      "Santa Serena"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Palio dell'Assunta a Siena",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-16-1960",
+      "anno": 1960,
+      "titolo": "Il salto dalla stratosfera",
+      "testo": "Il capitano americano Joseph Kittinger si lancia da un pallone a trentuno chilometri di quota: cade per più di quattro minuti, raggiunge quasi mille chilometri all'ora e apre il paracadute a cinque chilometri da terra.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Joseph Kittinger",
+      "tono": "leggero",
+      "indizio": "Domani: un uomo si lancia con il paracadute da un pallone a trentuno chilometri d'altezza."
+    },
+    {
+      "id": "08-16-1328",
+      "anno": 1328,
+      "titolo": "I Gonzaga a Mantova",
+      "testo": "Con una rivolta in città Luigi Gonzaga caccia i Bonacolsi e prende il potere a Mantova: la sua famiglia governerà la città per quasi quattrocento anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Gonzaga",
+      "tono": "storico",
+      "indizio": "Domani: a Mantova comincia il governo dei Gonzaga."
+    },
+    {
+      "id": "08-16-1896",
+      "anno": 1896,
+      "titolo": "L'oro del Klondike",
+      "testo": "In un ruscello dello Yukon, che chiameranno Bonanza Creek, George Carmack e i suoi compagni trovano l'oro: comincerà la più grande corsa all'oro della storia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Corsa all'oro del Klondike",
+      "tono": "storico",
+      "indizio": "Domani: in un ruscello del Canada si trova l'oro."
+    },
+    {
+      "id": "08-16-1974",
+      "anno": 1974,
+      "titolo": "I Ramones al CBGB",
+      "testo": "In un piccolo locale di New York, il CBGB, suonano per la prima volta i Ramones: canzoni di due minuti, velocissime, con quattro accordi. È la nascita del punk.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Ramones",
+      "tono": "leggero",
+      "indizio": "Domani: in un piccolo locale di New York suona un gruppo che inventerà il punk."
+    },
+    {
+      "id": "08-16-1855",
+      "anno": 1855,
+      "titolo": "La Cernaia",
+      "testo": "In Crimea i soldati piemontesi di Alfonso La Marmora, alleati di francesi e inglesi, respingono i russi sul fiume Cernaia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia della Cernaia",
+      "tono": "storico"
+    },
+    {
+      "id": "08-16-1858",
+      "anno": 1858,
+      "titolo": "Gli auguri sul cavo",
+      "testo": "La regina Vittoria e il presidente americano Buchanan si scambiano il primo messaggio sul cavo telegrafico sotto l'Atlantico: novantotto parole che impiegano più di sedici ore ad arrivare.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Cavo telegrafico transatlantico",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-16-1993",
+      "anno": 1993,
+      "titolo": "Debian",
+      "testo": "Lo studente americano Ian Murdock annuncia Debian, uno dei sistemi Linux più usati, che prende il nome da lui e dalla sua ragazza Debra.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Debian",
+      "tono": "leggero",
+      "indizio": "Domani: uno studente annuncia un sistema operativo libero."
+    },
+    {
+      "id": "08-16-1977",
+      "anno": 1977,
+      "titolo": "La morte di Elvis",
+      "testo": "A Memphis muore Elvis Presley, a quarantadue anni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 2,
+      "wiki": "Elvis Presley",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Charles Bukowski",
+      "anno": 1920,
+      "chi": "scrittore",
+      "wiki": "Charles Bukowski"
+    },
+    {
+      "nome": "James Cameron",
+      "anno": 1954,
+      "chi": "regista di Titanic",
+      "wiki": "James Cameron"
+    },
+    {
+      "nome": "Madonna",
+      "anno": 1958,
+      "chi": "cantante",
+      "wiki": "Madonna"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il cane di San Rocco",
+      "testo": "Nelle statue san Rocco è sempre con un cane che tiene in bocca una pagnotta, e mostra la piaga della peste sulla gamba. Per questo in molti paesi è anche il protettore dei cani: il 16 agosto si benedicono gli animali."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il Palio dell'Assunta",
+      "testo": "Il secondo Palio di Siena dell'anno si corre il 16 agosto, in onore dell'Assunta. Il premio è un drappo dipinto, il cencio, che la contrada vincitrice porta in trionfo nella sua chiesa."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il record di cinquantadue anni",
+      "testo": "Il salto di Kittinger, fatto per studiare come gli aviatori potessero sopravvivere a un lancio da altissima quota, restò il record per cinquantadue anni. Nel 2012 lo superò l'austriaco Felix Baumgartner, e a guidarlo via radio dalla base c'era proprio Kittinger."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Can che abbaia non morde.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi va con lo zoppo impara a zoppicare.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "S'abbilastru non si trattenet a cazziare musca.",
+      "regione": "Sardegna",
+      "traduzione": "L'aquila non si ferma a cacciare mosche.",
+      "spiegazione": "Chi è grande non perde tempo con le piccolezze.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "Dôi dij ed vin sôn an càoss al dôtôr.",
+      "regione": "Piemonte",
+      "traduzione": "Due dita di vino sono un calcio al dottore.",
+      "spiegazione": "Un bicchiere di vino a pasto fa bene e tiene lontano il medico.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

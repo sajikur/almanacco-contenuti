@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "giorno": "08-08",
+  "santo": {
+    "nome": "San Domenico di Guzmán",
+    "nota": "Nato a Caleruega, in Castiglia, nel 1170, studiò a Palencia e vendette perfino i suoi libri per sfamare i poveri durante una carestia. Fondò l'Ordine dei frati predicatori, i domenicani. Morì a Bologna nel 1221, dove è sepolto nella basilica che porta il suo nome.",
+    "altri": [
+      "Santa Mary MacKillop",
+      "San Ciriaco",
+      "Sant'Eusebio di Milano"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata del sacrificio del lavoro italiano nel mondo",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-08-1969",
+      "anno": 1969,
+      "titolo": "Le strisce di Abbey Road",
+      "testo": "Alle undici e mezza del mattino, davanti agli studi di Londra, il fotografo Iain Macmillan sale su una scala e fotografa i Beatles mentre attraversano le strisce pedonali: è la copertina di Abbey Road.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Abbey Road",
+      "tono": "leggero",
+      "indizio": "Domani: quattro musicisti attraversano le strisce pedonali per una foto."
+    },
+    {
+      "id": "08-08-1786",
+      "anno": 1786,
+      "titolo": "Il Monte Bianco",
+      "testo": "Il medico Michel Paccard e il cercatore di cristalli Jacques Balmat, partiti da Chamonix, arrivano per primi in cima al Monte Bianco, la montagna più alta delle Alpi.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Monte Bianco",
+      "tono": "leggero",
+      "indizio": "Domani: due uomini arrivano per primi in cima al Monte Bianco."
+    },
+    {
+      "id": "08-08-1848",
+      "anno": 1848,
+      "titolo": "La cacciata degli austriaci da Bologna",
+      "testo": "I bolognesi insorgono e, dopo una giornata di combattimenti alla Montagnola, costringono le truppe austriache ad abbandonare la città.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Bologna (1848)",
+      "tono": "storico",
+      "indizio": "Domani: i bolognesi cacciano gli austriaci dalla città."
+    },
+    {
+      "id": "08-08-1991",
+      "anno": 1991,
+      "titolo": "La nave Vlora",
+      "testo": "Nel porto di Bari arriva la nave Vlora, carica all'inverosimile di circa ventimila albanesi in fuga dal loro paese: è il più grande sbarco di profughi mai visto in Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Vlora (nave)",
+      "tono": "storico",
+      "indizio": "Domani: a Bari arriva una nave con ventimila albanesi."
+    },
+    {
+      "id": "08-08-1900",
+      "anno": 1900,
+      "titolo": "I problemi di Hilbert",
+      "testo": "Al congresso dei matematici di Parigi David Hilbert presenta un elenco di problemi da risolvere nel nuovo secolo: alcuni sono ancora aperti.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Problemi di Hilbert",
+      "tono": "leggero",
+      "indizio": "Domani: un matematico presenta i problemi del nuovo secolo."
+    },
+    {
+      "id": "08-08-1963",
+      "anno": 1963,
+      "titolo": "La grande rapina al treno",
+      "testo": "In Inghilterra una banda ferma di notte il treno postale Glasgow-Londra con un falso semaforo rosso e ruba due milioni e seicentomila sterline.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Grande rapina al treno",
+      "tono": "storico",
+      "indizio": "Domani: una banda ferma un treno postale con un falso semaforo."
+    },
+    {
+      "id": "08-08-1876",
+      "anno": 1876,
+      "titolo": "Il ciclostile di Edison",
+      "testo": "Thomas Edison brevetta un sistema per copiare i documenti con una penna elettrica che fora la carta: è l'antenato del ciclostile.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Ciclostile",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-08-1588",
+      "anno": 1588,
+      "titolo": "L'Invincibile Armata",
+      "testo": "A Gravelines la flotta inglese mette in fuga l'Invincibile Armata spagnola.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Invincibile Armata",
+      "tono": "storico",
+      "indizio": "Domani: la flotta inglese mette in fuga l'Invincibile Armata."
+    },
+    {
+      "id": "08-08-1991b",
+      "anno": 1991,
+      "titolo": "L'antenna più alta",
+      "testo": "In Polonia crolla l'antenna radio di Konstantynów, alta seicentoquarantasei metri: era la costruzione più alta mai realizzata.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Antenna radio di Varsavia",
+      "tono": "leggero",
+      "indizio": "Domani: crolla la costruzione più alta del mondo."
+    },
+    {
+      "id": "08-08-1974",
+      "anno": 1974,
+      "titolo": "Nixon annuncia le dimissioni",
+      "testo": "In un discorso televisivo il presidente Nixon annuncia che si dimetterà il giorno dopo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Richard Nixon",
+      "tono": "storico"
+    },
+    {
+      "id": "08-08-1956",
+      "anno": 1956,
+      "titolo": "Marcinelle",
+      "testo": "Un incendio nella miniera di Marcinelle, in Belgio, uccide 262 minatori, 136 dei quali italiani.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Disastro di Marcinelle",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Paul Dirac",
+      "anno": 1902,
+      "chi": "fisico, premio Nobel",
+      "wiki": "Paul Dirac"
+    },
+    {
+      "nome": "Esther Williams",
+      "anno": 1921,
+      "chi": "nuotatrice e attrice",
+      "wiki": "Esther Williams"
+    },
+    {
+      "nome": "Dustin Hoffman",
+      "anno": 1937,
+      "chi": "attore",
+      "wiki": "Dustin Hoffman"
+    },
+    {
+      "nome": "Roger Federer",
+      "anno": 1981,
+      "chi": "tennista",
+      "wiki": "Roger Federer"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Paul a piedi nudi",
+      "testo": "Per la foto di Abbey Road Macmillan scattò sei fotografie in dieci minuti, mentre un poliziotto fermava il traffico. Paul McCartney attraversa scalzo, e qualcuno ne dedusse che fosse morto. Sullo sfondo c'è un Maggiolino bianco parcheggiato, che oggi è in un museo."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il premio di Saussure",
+      "testo": "La salita del Monte Bianco era stata sollecitata dallo scienziato ginevrino Horace-Bénédict de Saussure, che aveva promesso un premio al primo che ci fosse riuscito. Lui stesso salì l'anno dopo, portando con sé un barometro e diciotto guide."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "L'arca di san Domenico",
+      "testo": "A Bologna la tomba di san Domenico è decorata da statue di Niccolò dell'Arca e di un giovanissimo Michelangelo, che a diciannove anni scolpì un angelo reggicandelabro e due santi."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Dobbiamo sapere, e sapremo.",
+      "autore": "David Hilbert",
+      "fonte": "1930"
+    },
+    {
+      "testo": "Il lavoro nobilita l'uomo.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ognunu tira re vrasce a ri piadi sue.",
+      "regione": "Calabria",
+      "traduzione": "Ognuno tira la brace verso i propri piedi.",
+      "spiegazione": "Ognuno cerca il proprio vantaggio prima di quello degli altri.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "A-i è nen carn sensa òss.",
+      "regione": "Piemonte",
+      "traduzione": "Non c'è carne senza ossa.",
+      "spiegazione": "Ogni cosa buona porta con sé anche qualche difetto o fatica.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

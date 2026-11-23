@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "08-06",
+  "santo": {
+    "nome": "Trasfigurazione del Signore",
+    "nota": "Secondo i Vangeli Gesù salì su un alto monte con Pietro, Giacomo e Giovanni e lì il suo volto brillò come il sole e le sue vesti divennero bianche come la luce. La tradizione indica il monte Tabor, in Galilea. Il giorno è anche dedicato al Santissimo Salvatore.",
+    "altri": [
+      "San Sisto II papa",
+      "Santi Giusto e Pastore",
+      "San Glisente"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Cerimonia per la pace a Hiroshima",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-06-1926",
+      "anno": 1926,
+      "titolo": "Gertrude Ederle attraversa la Manica",
+      "testo": "La diciannovenne americana Gertrude Ederle è la prima donna ad attraversare a nuoto la Manica: ci mette quattordici ore e trentanove minuti, due ore meno del record degli uomini. A New York la accolgono due milioni di persone.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Gertrude Ederle",
+      "tono": "leggero",
+      "indizio": "Domani: una ragazza attraversa a nuoto la Manica più veloce degli uomini."
+    },
+    {
+      "id": "08-06-1991",
+      "anno": 1991,
+      "titolo": "Il primo sito web",
+      "testo": "Tim Berners-Lee, un fisico inglese del CERN di Ginevra, annuncia su Internet il suo progetto World Wide Web: il primo sito spiega che cos'è il web e come farsene uno.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "World Wide Web",
+      "tono": "leggero",
+      "indizio": "Domani: un fisico del CERN annuncia a tutti il suo progetto chiamato web."
+    },
+    {
+      "id": "08-06-1284",
+      "anno": 1284,
+      "titolo": "La battaglia della Meloria",
+      "testo": "Davanti allo scoglio della Meloria, al largo di Livorno, la flotta di Genova distrugge quella di Pisa. Migliaia di pisani vengono portati prigionieri a Genova: Pisa non sarà più una grande potenza del mare.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia della Meloria",
+      "tono": "storico",
+      "indizio": "Domani: davanti a Livorno si scontrano le flotte di Genova e di Pisa."
+    },
+    {
+      "id": "08-06-1806",
+      "anno": 1806,
+      "titolo": "Finisce il Sacro Romano Impero",
+      "testo": "Sotto la pressione di Napoleone, l'imperatore Francesco II rinuncia alla corona: finisce dopo mille anni il Sacro Romano Impero.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sacro Romano Impero",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore depone la corona e finisce un impero di mille anni."
+    },
+    {
+      "id": "08-06-2012",
+      "anno": 2012,
+      "titolo": "Curiosity su Marte",
+      "testo": "Il rover Curiosity, grande come un'automobile, atterra su Marte calato con dei cavi da una specie di gru a razzo: è la manovra dei sette minuti di terrore.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Curiosity (rover)",
+      "tono": "leggero",
+      "indizio": "Domani: un robot grande come un'auto atterra su Marte appeso a dei cavi."
+    },
+    {
+      "id": "08-06-2014",
+      "anno": 2014,
+      "titolo": "Rosetta raggiunge la cometa",
+      "testo": "Dopo dieci anni di viaggio, la sonda europea Rosetta arriva vicino alla cometa 67P, che ha la forma di una papera di gomma.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Rosetta (sonda spaziale)",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda europea arriva a una cometa a forma di papera."
+    },
+    {
+      "id": "08-06-1926b",
+      "anno": 1926,
+      "titolo": "Il cinema parla",
+      "testo": "A New York la Warner presenta il film Don Giovanni con la musica e gli effetti sonori registrati su disco: è il sistema Vitaphone, che porterà al cinema sonoro.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Vitaphone",
+      "tono": "leggero",
+      "indizio": "Domani: al cinema arriva per la prima volta la musica registrata insieme al film."
+    },
+    {
+      "id": "08-06-2002",
+      "anno": 2002,
+      "titolo": "Il test dei numeri primi",
+      "testo": "Tre informatici indiani dimostrano che si può sapere in modo rapido e sicuro se un numero è primo: il loro algoritmo AKS risolve un problema antichissimo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Test di primalità AKS",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-06-1825",
+      "anno": 1825,
+      "titolo": "La Bolivia",
+      "testo": "La Bolivia dichiara l'indipendenza e prende il nome da Simón Bolívar.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Bolivia",
+      "tono": "storico"
+    },
+    {
+      "id": "08-06-1945",
+      "anno": 1945,
+      "titolo": "Hiroshima",
+      "testo": "Un bombardiere americano sgancia su Hiroshima la prima bomba atomica usata in guerra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Bombardamenti atomici di Hiroshima e Nagasaki",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Alfred Tennyson",
+      "anno": 1809,
+      "chi": "poeta",
+      "wiki": "Alfred Tennyson"
+    },
+    {
+      "nome": "Alexander Fleming",
+      "anno": 1881,
+      "chi": "scopritore della penicillina",
+      "wiki": "Alexander Fleming"
+    },
+    {
+      "nome": "Lucille Ball",
+      "anno": 1911,
+      "chi": "attrice comica",
+      "wiki": "Lucille Ball"
+    },
+    {
+      "nome": "Andy Warhol",
+      "anno": 1928,
+      "chi": "artista della pop art",
+      "wiki": "Andy Warhol"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il prigioniero della Meloria",
+      "testo": "Tra i pisani fatti prigionieri alla Meloria c'era lo scrittore Rustichello da Pisa. Anni dopo, nella stessa prigione di Genova, conobbe un mercante veneziano, Marco Polo, e scrisse sotto la sua dettatura il Milione."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il primo sito esiste ancora",
+      "testo": "Il primo sito web, all'indirizzo info.cern.ch, è stato rimesso online dal CERN nel 2013 com'era nel 1991: solo testo e collegamenti blu. Il primo server era un computer NeXT con un'etichetta: non spegnere."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Grasso e occhialini",
+      "testo": "Per difendersi dal freddo dell'acqua della Manica, Gertrude Ederle si era spalmata di grasso e di vaselina e indossava occhialini da motociclista. Da piccola aveva perso parte dell'udito per il morbillo, e il nuoto le peggiorò ancora le orecchie."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Lottare, cercare, trovare, e non cedere.",
+      "autore": "Alfred Tennyson",
+      "fonte": "Ulisse"
+    },
+    {
+      "testo": "In futuro tutti saranno famosi per quindici minuti.",
+      "autore": "Andy Warhol",
+      "fonte": "1968"
+    },
+    {
+      "testo": "Chi vuol veder Pisa vada a Genova.",
+      "autore": "Detto genovese",
+      "fonte": "dopo la Meloria"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Calamità scuopre amistà.",
+      "regione": "Toscana",
+      "traduzione": "Le disgrazie rivelano gli amici.",
+      "spiegazione": "Nei momenti difficili si capisce chi è amico davvero.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Priéut' e ppulle, n'n ze véde ma' satulle.",
+      "regione": "Abruzzo",
+      "traduzione": "Preti e polli non si vedono mai sazi.",
+      "spiegazione": "Battuta popolare sui preti e sui polli, che hanno sempre fame.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "giorno": "08-11",
+  "santo": {
+    "nome": "Santa Chiara d'Assisi",
+    "nota": "Figlia di una nobile famiglia di Assisi, a diciotto anni, nella notte della domenica delle Palme del 1212, fuggì di casa per seguire san Francesco. Fondò le Clarisse, le sorelle povere di San Damiano, e vi visse più di quarant'anni. È la patrona della televisione.",
+    "altri": [
+      "San Rufino di Assisi",
+      "Santa Filomena",
+      "Sant'Equizio"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-11-1999",
+      "anno": 1999,
+      "titolo": "L'ultima eclissi del millennio",
+      "testo": "Un'eclissi totale di Sole attraversa l'Europa dall'Inghilterra alla Romania: milioni di persone la guardano con gli occhiali speciali. In Italia, nel nord-est, il Sole è coperto per più del novanta per cento.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Eclissi solare dell'11 agosto 1999",
+      "tono": "leggero",
+      "indizio": "Domani: un'eclissi totale di Sole attraversa l'Europa."
+    },
+    {
+      "id": "08-11-2021",
+      "anno": 2021,
+      "titolo": "Il record di Floridia",
+      "testo": "A Floridia, vicino a Siracusa, una stazione meteorologica registra quarantotto gradi e otto: è la temperatura più alta mai misurata in Europa.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Floridia",
+      "tono": "leggero",
+      "indizio": "Domani: in Sicilia si misura la temperatura più alta d'Europa."
+    },
+    {
+      "id": "08-11-1944",
+      "anno": 1944,
+      "titolo": "Firenze si libera",
+      "testo": "All'alba la Martinella, la campana di Palazzo Vecchio, suona per chiamare i fiorentini all'insurrezione: i partigiani e la popolazione cacciano i tedeschi dal centro della città.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Liberazione di Firenze",
+      "tono": "storico",
+      "indizio": "Domani: la campana di Palazzo Vecchio chiama i fiorentini all'insurrezione."
+    },
+    {
+      "id": "08-11-1858",
+      "anno": 1858,
+      "titolo": "La prima salita dell'Eiger",
+      "testo": "L'irlandese Charles Barrington, con le guide Christian Almer e Peter Bohren, arriva per primo in cima all'Eiger, in Svizzera. Era venuto in vacanza e non aveva mai scalato una montagna importante.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Eiger",
+      "tono": "leggero",
+      "indizio": "Domani: un turista irlandese arriva per primo in cima all'Eiger."
+    },
+    {
+      "id": "08-11-1492",
+      "anno": 1492,
+      "titolo": "Il papa Borgia",
+      "testo": "Il conclave elegge papa il cardinale spagnolo Rodrigo Borgia, che prende il nome di Alessandro VI.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Alessandro VI",
+      "tono": "storico",
+      "indizio": "Domani: viene eletto il papa Borgia."
+    },
+    {
+      "id": "08-11-1934",
+      "anno": 1934,
+      "titolo": "Alcatraz",
+      "testo": "Arrivano i primi detenuti nel carcere federale di massima sicurezza di Alcatraz, sull'isola nella baia di San Francisco.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Alcatraz",
+      "tono": "storico",
+      "indizio": "Domani: arrivano i primi detenuti sull'isola di Alcatraz."
+    },
+    {
+      "id": "08-11-2003",
+      "anno": 2003,
+      "titolo": "Il virus Blaster",
+      "testo": "Si diffonde su Internet il virus Blaster, che fa riavviare da soli milioni di computer con Windows.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Blaster (worm)",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-11-2024",
+      "anno": 2024,
+      "titolo": "Si chiudono le Olimpiadi di Parigi",
+      "testo": "Allo Stade de France si chiudono le Olimpiadi di Parigi.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Giochi della XXXIII Olimpiade",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Enid Blyton",
+      "anno": 1897,
+      "chi": "scrittrice dei Cinque",
+      "wiki": "Enid Blyton"
+    },
+    {
+      "nome": "Alex Haley",
+      "anno": 1921,
+      "chi": "scrittore di Radici",
+      "wiki": "Alex Haley"
+    },
+    {
+      "nome": "Steve Wozniak",
+      "anno": 1950,
+      "chi": "cofondatore della Apple",
+      "wiki": "Steve Wozniak"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La patrona della televisione",
+      "testo": "Nel Natale del 1252 Chiara, malata a letto a San Damiano, vide sulla parete della sua cella la messa celebrata nella basilica di San Francesco, lontano da lei. Per questo nel 1958 Pio XII la proclamò patrona della televisione."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "L'eclissi in Italia",
+      "testo": "Per vedere l'eclissi totale del 1999 molti italiani andarono in Austria o in Ungheria, dove la Luna copriva tutto il Sole. In Italia l'eclissi era solo parziale, ma il cielo si scurì e la temperatura scese di qualche grado."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il computer fatto a mano",
+      "testo": "Steve Wozniak, nato oggi, progettò e costruì da solo, nel 1976, il primo computer Apple. Lo presentò al circolo di appassionati di elettronica della Silicon Valley, l'Homebrew Computer Club."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Va' sicura, anima mia, perché hai buona scorta per il viaggio.",
+      "autore": "Santa Chiara",
+      "fonte": "parole prima di morire"
+    },
+    {
+      "testo": "Non fidarti mai di un computer che non puoi buttare dalla finestra.",
+      "autore": "attribuita a Steve Wozniak",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Agosto, capo d'inverno.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Sanda Chiarə, dopə ca fu arrubbatə, fačì lə portə də fiərrə.",
+      "regione": "Puglia",
+      "traduzione": "Santa Chiara, dopo che fu derubata, fece le porte di ferro.",
+      "spiegazione": "Spesso si corre ai ripari quando ormai il danno è fatto: il detto viene da un monastero di Santa Chiara.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Pan brontolāt no fore i bugei.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Il pane dato brontolando non sfama.",
+      "spiegazione": "Un aiuto dato di malavoglia non fa bene a nessuno.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

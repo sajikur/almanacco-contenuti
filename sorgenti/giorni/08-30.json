@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "giorno": "08-30",
+  "santo": {
+    "nome": "Beato Alfredo Ildefonso Schuster",
+    "nota": "Nato a Roma nel 1880 da padre bavarese, fu monaco benedettino e abate di San Paolo fuori le mura. Arcivescovo di Milano dal 1929 al 1954, visitò più volte tutte le parrocchie della diocesi. Nell'aprile 1945 cercò di mediare la resa dei tedeschi a Milano.",
+    "altri": [
+      "Santi Felice e Adautto",
+      "San Fantino il Giovane",
+      "San Pammachio"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-30-1991",
+      "anno": 1991,
+      "titolo": "Il salto di Mike Powell",
+      "testo": "Ai mondiali di Tokyo l'americano Mike Powell salta otto metri e novantacinque nel lungo, battendo il record di Bob Beamon che resisteva da ventitré anni. È ancora il record del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Mike Powell",
+      "tono": "leggero",
+      "indizio": "Domani: a Tokyo si salta in lungo più di chiunque altro nella storia."
+    },
+    {
+      "id": "08-30-1706",
+      "anno": 1706,
+      "titolo": "Pietro Micca",
+      "testo": "Durante l'assedio di Torino, nella notte, i francesi entrano in una galleria sotto la Cittadella. Il minatore biellese Pietro Micca, per fermarli, dà fuoco alla mina con una miccia corta, sapendo di non potersi salvare: la galleria crolla e Torino è salva.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Pietro Micca",
+      "tono": "storico",
+      "indizio": "Domani: sotto la Cittadella di Torino un minatore ferma i francesi."
+    },
+    {
+      "id": "08-30-1873",
+      "anno": 1873,
+      "titolo": "La Terra di Francesco Giuseppe",
+      "testo": "La nave austro-ungarica Tegetthoff, intrappolata nel ghiaccio da un anno, va alla deriva fino a una terra sconosciuta: gli esploratori Payer e Weyprecht la chiamano Terra di Francesco Giuseppe. Molti marinai sono istriani e dalmati.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Terra di Francesco Giuseppe",
+      "tono": "leggero",
+      "indizio": "Domani: una nave prigioniera del ghiaccio arriva a una terra sconosciuta."
+    },
+    {
+      "id": "08-30-1965",
+      "anno": 1965,
+      "titolo": "Highway 61 Revisited",
+      "testo": "Bob Dylan pubblica Highway 61 Revisited, con Like a Rolling Stone: è il disco con cui il cantante folk passa alla chitarra elettrica.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Highway 61 Revisited",
+      "tono": "leggero",
+      "indizio": "Domani: un cantante folk americano pubblica un disco con la chitarra elettrica."
+    },
+    {
+      "id": "08-30-1967",
+      "anno": 1967,
+      "titolo": "Il primo giudice nero della Corte suprema",
+      "testo": "Il Senato americano approva la nomina di Thurgood Marshall: è il primo afroamericano a sedere nella Corte suprema degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Thurgood Marshall",
+      "tono": "storico",
+      "indizio": "Domani: per la prima volta un afroamericano diventa giudice della Corte suprema."
+    },
+    {
+      "id": "08-30-1963",
+      "anno": 1963,
+      "titolo": "La linea diretta funziona",
+      "testo": "Entra in funzione la linea diretta tra la Casa Bianca e il Cremlino.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Linea rossa Washington-Mosca",
+      "tono": "storico"
+    },
+    {
+      "id": "08-30-1984",
+      "anno": 1984,
+      "titolo": "Il Discovery",
+      "testo": "La navetta spaziale Discovery fa il suo primo volo.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Space Shuttle Discovery",
+      "tono": "leggero",
+      "indizio": "Domani: vola per la prima volta lo shuttle Discovery."
+    },
+    {
+      "id": "08-30-1999",
+      "anno": 1999,
+      "titolo": "Timor Est vota",
+      "testo": "Gli abitanti di Timor Est votano in massa per l'indipendenza dall'Indonesia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Timor Est",
+      "tono": "storico"
+    },
+    {
+      "id": "08-30-1860",
+      "anno": 1860,
+      "titolo": "Soveria Mannelli",
+      "testo": "In Calabria diecimila soldati borbonici si arrendono a Garibaldi senza combattere.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Spedizione dei Mille",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Mary Shelley",
+      "anno": 1797,
+      "chi": "scrittrice di Frankenstein",
+      "wiki": "Mary Shelley"
+    },
+    {
+      "nome": "Ernest Rutherford",
+      "anno": 1871,
+      "chi": "fisico, premio Nobel",
+      "wiki": "Ernest Rutherford"
+    },
+    {
+      "nome": "Warren Buffett",
+      "anno": 1930,
+      "chi": "investitore",
+      "wiki": "Warren Buffett"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Passepartout",
+      "testo": "Pietro Micca era un minatore di Sagliano, vicino a Biella, soprannominato Passepartout. Secondo la tradizione disse al compagno di scappare con una frase in piemontese: alzati, che sei più lungo di una giornata senza pane. A Torino, sotto la Cittadella, si possono ancora visitare le gallerie."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La scommessa di Ginevra",
+      "testo": "Mary Shelley, nata oggi a Londra, scrisse Frankenstein a diciannove anni, per una gara di racconti di fantasmi organizzata con Lord Byron in una villa sul lago di Ginevra, durante un'estate piovosissima."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Due record a Tokyo",
+      "testo": "Nella gara di Tokyo anche lo sconfitto, Carl Lewis, saltò più del vecchio record di Beamon, ma con il vento a favore troppo forte perché fosse valido. Il salto di Powell, invece, era regolare."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Stai attento, perché io sono senza paura e quindi potente.",
+      "autore": "Mary Shelley",
+      "fonte": "Frankenstein"
+    },
+    {
+      "testo": "Tutta la scienza è o fisica o collezione di francobolli.",
+      "autore": "attribuita a Ernest Rutherford",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Pane friscu, mieru vecchiu e mujere giovane.",
+      "regione": "Puglia",
+      "traduzione": "Pane fresco, vino vecchio e moglie giovane.",
+      "spiegazione": "Scherzosa ricetta salentina per vivere bene.",
+      "fonte": "Wikiquote, Proverbi salentini"
+    },
+    {
+      "testo": "Chi vuol vin dolce non imbotti agresto.",
+      "regione": "Toscana",
+      "traduzione": "Chi vuole vino dolce non metta nella botte uva acerba.",
+      "spiegazione": "Chi vuole una vita serena non semini cattiverie.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

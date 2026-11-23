@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "giorno": "08-26",
+  "santo": {
+    "nome": "Sant'Alessandro di Bergamo",
+    "nota": "Secondo la tradizione era un soldato della legione Tebea, formata da cristiani, che si rifiutò di sacrificare agli dei pagani. Fuggito dalla prigione di Milano, si rifugiò a Bergamo, dove predicò e fu martirizzato verso il 303. È il patrono di Bergamo.",
+    "altri": [
+      "Beato Giovanni Paolo I",
+      "Santa Teresa Jornet",
+      "Santa Maria di Gesù Crocifisso"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di Sant'Alessandro a Bergamo",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Giornata internazionale del cane",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-26-1978",
+      "anno": 1978,
+      "titolo": "Il papa del sorriso",
+      "testo": "Il conclave elegge papa il patriarca di Venezia Albino Luciani, nato a Canale d'Agordo, nel Bellunese, figlio di un operaio emigrato. Sceglie un nome doppio, Giovanni Paolo I, e conquista tutti con il suo sorriso. Morirà dopo trentatré giorni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Papa Giovanni Paolo I",
+      "tono": "storico",
+      "indizio": "Domani: un patriarca nato in un paese del Bellunese viene eletto papa."
+    },
+    {
+      "id": "08-26-1789",
+      "anno": 1789,
+      "titolo": "I diritti dell'uomo",
+      "testo": "L'Assemblea nazionale francese approva la Dichiarazione dei diritti dell'uomo e del cittadino: gli uomini nascono e rimangono liberi e uguali nei diritti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Dichiarazione dei diritti dell'uomo e del cittadino",
+      "tono": "storico",
+      "indizio": "Domani: a Parigi si approva la dichiarazione dei diritti dell'uomo."
+    },
+    {
+      "id": "08-26-1988",
+      "anno": 1988,
+      "titolo": "L'uomo che visse in aeroporto",
+      "testo": "All'aeroporto Charles de Gaulle di Parigi arriva Mehran Karimi Nasseri, un rifugiato iraniano senza documenti: non potendo né entrare in Francia né partire, vivrà sulle panchine del terminal per diciotto anni.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Mehran Karimi Nasseri",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi arriva un uomo che vivrà in aeroporto per diciotto anni."
+    },
+    {
+      "id": "08-26-1542",
+      "anno": 1542,
+      "titolo": "Il Rio delle Amazzoni",
+      "testo": "L'esploratore spagnolo Francisco de Orellana arriva alla foce del Rio delle Amazzoni dopo averlo disceso tutto, il primo europeo a farlo. Dirà di aver combattuto con donne guerriere, e il fiume prenderà il nome dalle Amazzoni del mito.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Francisco de Orellana",
+      "tono": "storico",
+      "indizio": "Domani: un esploratore spagnolo arriva in fondo al fiume più grande del mondo."
+    },
+    {
+      "id": "08-26--55",
+      "anno": -55,
+      "titolo": "Cesare in Britannia",
+      "testo": "Giulio Cesare sbarca con le sue legioni sulla costa della Britannia: è la prima spedizione romana nell'isola.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Invasioni della Britannia di Cesare",
+      "tono": "storico",
+      "indizio": "Domani: Giulio Cesare sbarca in Britannia."
+    },
+    {
+      "id": "08-26-1972",
+      "anno": 1972,
+      "titolo": "Le Olimpiadi di Monaco",
+      "testo": "Si aprono le Olimpiadi di Monaco di Baviera.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XX Olimpiade",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-26-1978b",
+      "anno": 1978,
+      "titolo": "Il primo tedesco nello spazio",
+      "testo": "Il tedesco orientale Sigmund Jähn parte con la Sojuz 31 verso la stazione Saljut 6.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Sigmund Jähn",
+      "tono": "leggero",
+      "indizio": "Domani: parte il primo astronauta tedesco."
+    },
+    {
+      "id": "08-26-1346",
+      "anno": 1346,
+      "titolo": "Crécy",
+      "testo": "A Crécy, nella guerra dei Cent'anni, gli arcieri inglesi sconfiggono i cavalieri francesi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia di Crécy",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Antoine Lavoisier",
+      "anno": 1743,
+      "chi": "padre della chimica moderna",
+      "wiki": "Antoine Lavoisier"
+    },
+    {
+      "nome": "Guillaume Apollinaire",
+      "anno": 1880,
+      "chi": "poeta",
+      "wiki": "Guillaume Apollinaire"
+    },
+    {
+      "nome": "Madre Teresa di Calcutta",
+      "anno": 1910,
+      "chi": "religiosa, premio Nobel per la pace",
+      "wiki": "Madre Teresa di Calcutta"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il papa di Canale d'Agordo",
+      "testo": "A Canale d'Agordo, il paese natale di Albino Luciani, c'è un museo dedicato al papa, e nella piazza la sua casa natale. Il suo motto da vescovo era una sola parola: Humilitas, umiltà. È stato proclamato beato nel 2022."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il film sull'aeroporto",
+      "testo": "La storia di Mehran Karimi Nasseri ispirò il film The Terminal di Steven Spielberg, con Tom Hanks. Lui lasciò l'aeroporto solo nel 2006, per andare in ospedale, e ci tornò a vivere poco prima di morire, nel 2022."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Niente si crea",
+      "testo": "Lavoisier, nato oggi a Parigi, capì che nelle reazioni chimiche la massa totale non cambia mai: nulla si crea, nulla si distrugge, tutto si trasforma. Diede il nome all'ossigeno e all'idrogeno."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Nulla si crea, nulla si distrugge, tutto si trasforma.",
+      "autore": "Antoine Lavoisier",
+      "fonte": "Trattato elementare di chimica"
+    },
+    {
+      "testo": "Gli uomini nascono e rimangono liberi e uguali nei diritti.",
+      "autore": "Dichiarazione dei diritti dell'uomo",
+      "fonte": "1789"
+    },
+    {
+      "testo": "Il cane è il miglior amico dell'uomo.",
+      "autore": "Detto popolare",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'ommo p' 'a parola, e 'o voje p' 'e corne.",
+      "regione": "Campania",
+      "traduzione": "L'uomo si prende per la parola, il bue per le corna.",
+      "spiegazione": "Un uomo vale quanto la parola che mantiene.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "La gatta fr'ttulosa fa i gattucci céchi.",
+      "regione": "Lazio",
+      "traduzione": "La gatta frettolosa fa i gattini ciechi.",
+      "spiegazione": "Le cose fatte di fretta vengono male.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

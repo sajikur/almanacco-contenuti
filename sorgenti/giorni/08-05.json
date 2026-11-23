@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "giorno": "08-05",
+  "santo": {
+    "nome": "Sant'Emidio",
+    "nota": "Vescovo e martire del IV secolo, secondo la tradizione arrivò da Treviri e predicò il Vangelo ad Ascoli Piceno, dove fu ucciso. È il patrono della città e il protettore contro i terremoti: quando nel 1703 un forte sisma colpì le Marche, Ascoli fu quasi risparmiata.",
+    "altri": [
+      "Sant'Osvaldo di Northumbria",
+      "San Paride di Teano",
+      "Santa Nonna"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Madonna della Neve",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-05-352",
+      "anno": 352,
+      "titolo": "La neve d'agosto",
+      "testo": "Secondo la leggenda, nella notte d'estate cade la neve sul colle Esquilino, a Roma: papa Liberio vi traccia la pianta della basilica di Santa Maria Maggiore. Ogni anno, il 5 agosto, dal soffitto della basilica scendono petali bianchi.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Basilica di Santa Maria Maggiore",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma, secondo la leggenda, nevica in piena estate."
+    },
+    {
+      "id": "08-05-1914",
+      "anno": 1914,
+      "titolo": "Il primo semaforo",
+      "testo": "A Cleveland, nell'Ohio, si accende a un incrocio il primo semaforo elettrico: ha solo le luci rossa e verde e un cicalino che avvisa quando cambiano.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Semaforo",
+      "tono": "leggero",
+      "indizio": "Domani: a un incrocio americano si accende il primo semaforo elettrico."
+    },
+    {
+      "id": "08-05-1966",
+      "anno": 1966,
+      "titolo": "Revolver",
+      "testo": "I Beatles pubblicano Revolver, con Yellow Submarine e Eleanor Rigby: l'album in cui lo studio di registrazione diventa uno strumento musicale.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Revolver (album)",
+      "tono": "leggero",
+      "indizio": "Domani: i Beatles pubblicano un album pieno di suoni mai sentiti."
+    },
+    {
+      "id": "08-05-2012",
+      "anno": 2012,
+      "titolo": "Bolt a Londra",
+      "testo": "Alle Olimpiadi di Londra Usain Bolt vince i cento metri in nove secondi e sessantatré, il record olimpico.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Usain Bolt",
+      "tono": "leggero",
+      "indizio": "Domani: l'uomo più veloce del mondo vince i cento metri a Londra."
+    },
+    {
+      "id": "08-05-1884",
+      "anno": 1884,
+      "titolo": "Il piedistallo della Libertà",
+      "testo": "Sull'isola di Bedloe, a New York, si posa la prima pietra del piedistallo della Statua della Libertà.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Statua della Libertà",
+      "tono": "leggero",
+      "indizio": "Domani: si posa la prima pietra del piedistallo della Statua della Libertà."
+    },
+    {
+      "id": "08-05-1858",
+      "anno": 1858,
+      "titolo": "Il primo cavo transatlantico",
+      "testo": "Si completa il primo cavo telegrafico sotto l'Atlantico: funzionerà meno di un mese.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Cavo telegrafico transatlantico",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-05-1905",
+      "anno": 1905,
+      "titolo": "Il primo congresso di esperanto",
+      "testo": "A Boulogne-sur-Mer si apre il primo congresso mondiale di esperanto, con quasi settecento partecipanti di venti paesi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Congresso universale di esperanto",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-05-1796",
+      "anno": 1796,
+      "titolo": "Castiglione delle Stiviere",
+      "testo": "Napoleone sconfigge gli austriaci a Castiglione delle Stiviere, vicino a Mantova.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Castiglione",
+      "tono": "storico",
+      "indizio": "Domani: Napoleone combatte vicino a Mantova."
+    },
+    {
+      "id": "08-05-1963",
+      "anno": 1963,
+      "titolo": "Basta esplosioni nell'aria",
+      "testo": "Stati Uniti, Unione Sovietica e Regno Unito firmano a Mosca il trattato che vieta gli esperimenti nucleari nell'atmosfera.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Trattato sulla messa al bando parziale degli esperimenti nucleari",
+      "tono": "storico"
+    },
+    {
+      "id": "08-05-1969",
+      "anno": 1969,
+      "titolo": "Mariner 7",
+      "testo": "La sonda Mariner 7 passa vicino a Marte e ne scatta un centinaio di fotografie.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mariner 7",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-05-1962",
+      "anno": 1962,
+      "titolo": "Marilyn Monroe",
+      "testo": "A Los Angeles viene trovata morta Marilyn Monroe.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 2,
+      "wiki": "Marilyn Monroe",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Guy de Maupassant",
+      "anno": 1850,
+      "chi": "scrittore",
+      "wiki": "Guy de Maupassant"
+    },
+    {
+      "nome": "Neil Armstrong",
+      "anno": 1930,
+      "chi": "primo uomo sulla Luna",
+      "wiki": "Neil Armstrong"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La nevicata di petali",
+      "testo": "Il 5 agosto a Santa Maria Maggiore, durante la messa, si fa scendere dalla cupola della cappella Paolina una pioggia di petali di rose bianche, per ricordare la nevicata della leggenda. In molti paesi d'Italia la Madonna della Neve è festeggiata proprio in piena estate."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Lo scampato terremoto",
+      "testo": "Per ringraziare sant'Emidio di aver risparmiato Ascoli dal terremoto del 1703, la città gli costruì il tempietto di Sant'Emidio alle Grotte. Da allora molte città italiane, anche fuori dalle Marche, lo hanno scelto come protettore dai terremoti."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Rosso e verde",
+      "testo": "Il semaforo di Cleveland lo azionava a mano un poliziotto da una cabina sull'angolo. La luce gialla arrivò qualche anno dopo, a Detroit, nel 1920."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ogni cosa a suo tempo.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Agosto matura, settembre vendemmia.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Latt'e vaine 'ntostan le raine.",
+      "regione": "Basilicata",
+      "traduzione": "Latte e vino irrobustiscono le reni.",
+      "spiegazione": "Detto contadino: chi si nutre bene ha la schiena forte per il lavoro dei campi.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Sossedâ nol vûl ingian: o sium o fan.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Lo sbadiglio non inganna: o sonno o fame.",
+      "spiegazione": "Quando si sbadiglia, il corpo dice la verità.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

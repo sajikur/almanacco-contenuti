@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "giorno": "08-31",
+  "santo": {
+    "nome": "San Raimondo Nonnato",
+    "nota": "Catalano del Duecento, fu chiamato non nato perché venne alla luce con un taglio dopo la morte della madre. Frate mercedario, andò in Algeria a riscattare gli schiavi cristiani e, rimasto senza soldi, si offrì lui stesso in ostaggio. È il patrono delle partorienti e delle ostetriche.",
+    "altri": [
+      "San Giuseppe d'Arimatea e San Nicodemo",
+      "Sant'Aidano di Lindisfarne",
+      "San Paolino di Treviri"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-31-2007",
+      "anno": 2007,
+      "titolo": "Hatsune Miku",
+      "testo": "In Giappone esce Hatsune Miku, un programma che fa cantare il computer con la voce di una ragazza dai lunghi codini azzurri. Diventerà una cantante virtuale famosa in tutto il mondo, con concerti dal vivo in cui sul palco c'è un ologramma.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Hatsune Miku",
+      "tono": "leggero",
+      "indizio": "Domani: in Giappone nasce una cantante che non esiste."
+    },
+    {
+      "id": "08-31-1935",
+      "anno": 1935,
+      "titolo": "Il record di Stachanov",
+      "testo": "In una miniera del Donbass il minatore Aleksej Stachanov estrae in meno di sei ore centodue tonnellate di carbone, quattordici volte la quantità normale: il suo nome diventerà sinonimo di lavoratore instancabile.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Aleksej Stachanov",
+      "tono": "leggero",
+      "indizio": "Domani: un minatore estrae in una notte quattordici volte il carbone normale."
+    },
+    {
+      "id": "08-31-1897",
+      "anno": 1897,
+      "titolo": "La cinepresa di Edison",
+      "testo": "Thomas Edison ottiene il brevetto del kinetografo, la macchina per girare i film con la pellicola che scorre.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Kinetografo",
+      "tono": "leggero",
+      "indizio": "Domani: Edison ottiene il brevetto della macchina per girare i film."
+    },
+    {
+      "id": "08-31-1920",
+      "anno": 1920,
+      "titolo": "Il primo notiziario radio",
+      "testo": "A Detroit la stazione 8MK trasmette i risultati delle elezioni locali: è il primo notiziario radiofonico della storia.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "WWJ (AM)",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-31-1958",
+      "anno": 1958,
+      "titolo": "Baldini campione del mondo",
+      "testo": "A Reims Ercole Baldini, il treno di Forlì, vince il campionato del mondo di ciclismo su strada.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Ercole Baldini",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-31-1302",
+      "anno": 1302,
+      "titolo": "La pace di Caltabellotta",
+      "testo": "La pace di Caltabellotta chiude la guerra del Vespro: la Sicilia resta agli aragonesi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Pace di Caltabellotta",
+      "tono": "storico"
+    },
+    {
+      "id": "08-31-2006",
+      "anno": 2006,
+      "titolo": "Ritrovato l'Urlo",
+      "testo": "La polizia norvegese ritrova L'urlo e la Madonna di Munch, rubati due anni prima.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "L'urlo",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-31-1997",
+      "anno": 1997,
+      "titolo": "La morte di Diana",
+      "testo": "A Parigi muore in un incidente stradale Diana, principessa del Galles.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Diana Spencer",
+      "tono": "storico"
+    },
+    {
+      "id": "08-31-1939",
+      "anno": 1939,
+      "titolo": "Gleiwitz",
+      "testo": "Un finto attacco alla radio tedesca di Gleiwitz dà a Hitler il pretesto per invadere la Polonia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incidente di Gleiwitz",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Caligola",
+      "anno": 12,
+      "chi": "imperatore romano",
+      "wiki": "Caligola"
+    },
+    {
+      "nome": "Maria Montessori",
+      "anno": 1870,
+      "chi": "pedagogista",
+      "wiki": "Maria Montessori"
+    },
+    {
+      "nome": "Richard Gere",
+      "anno": 1949,
+      "chi": "attore",
+      "wiki": "Richard Gere"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "La Casa dei bambini",
+      "testo": "Maria Montessori, nata oggi a Chiaravalle, nelle Marche, fu tra le prime donne laureate in medicina in Italia. Nel 1907 aprì nel quartiere romano di San Lorenzo la prima Casa dei bambini. Il suo volto era sulle mille lire degli ultimi anni."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Lo stacanovista",
+      "testo": "Il record di Stachanov fu organizzato dal partito: altri minatori puntellavano la galleria e portavano via il carbone mentre lui scavava soltanto. Da lui viene la parola stacanovista, chi lavora senza sosta."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il lucchetto sulla bocca",
+      "testo": "Secondo la leggenda, in Algeria i carcerieri chiusero la bocca di san Raimondo con un lucchetto per impedirgli di predicare. Per questo è invocato anche da chi vuole che si mantengano i segreti."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Mai aiutare un bambino in un compito che sente di poter fare da solo.",
+      "autore": "attribuita a Maria Montessori",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Settembre, l'uva è fatta e il fico pende.",
+      "autore": "Proverbio",
+      "fonte": "proverbio di stagione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A la fin de Agost, giò 'l soo l'è fosch.",
+      "regione": "Lombardia",
+      "traduzione": "Alla fine di agosto, tramontato il sole, è già buio.",
+      "spiegazione": "A fine agosto le giornate si accorciano: si sente arrivare l'autunno.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Addò c'è gusto, nun c'è perdenza.",
+      "regione": "Campania",
+      "traduzione": "Dove c'è gusto non c'è perdita.",
+      "spiegazione": "Quando una cosa si fa con piacere, la fatica e la spesa non pesano.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

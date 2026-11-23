@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "giorno": "08-04",
+  "santo": {
+    "nome": "San Giovanni Maria Vianney",
+    "nota": "Figlio di contadini francesi, faticò molto negli studi e fu ordinato prete quasi per compassione. Mandato nel 1818 nel piccolo villaggio di Ars, vicino a Lione, vi restò per più di quarant'anni, confessando anche sedici ore al giorno: veniva gente da tutta la Francia. È il patrono dei parroci.",
+    "altri": [
+      "San Rainerio di Cagli",
+      "Beata Berta di Cavriglia",
+      "Sant'Aristarco"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-04-1978",
+      "anno": 1978,
+      "titolo": "Sara Simeoni record del mondo",
+      "testo": "A Brescia la veronese Sara Simeoni salta due metri e un centimetro: è la prima italiana a stabilire il record del mondo del salto in alto. Due anni dopo vincerà l'oro olimpico a Mosca.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Sara Simeoni",
+      "tono": "leggero",
+      "indizio": "Domani: a Brescia una saltatrice veronese supera i due metri."
+    },
+    {
+      "id": "08-04-1903",
+      "anno": 1903,
+      "titolo": "Pio X",
+      "testo": "Il patriarca di Venezia Giuseppe Sarto, figlio del postino di Riese, nel Trevigiano, viene eletto papa con il nome di Pio X. Prima di partire per il conclave aveva comprato il biglietto di ritorno.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Papa Pio X",
+      "tono": "storico",
+      "indizio": "Domani: il figlio di un postino veneto diventa papa."
+    },
+    {
+      "id": "08-04-1789",
+      "anno": 1789,
+      "titolo": "La notte del 4 agosto",
+      "testo": "A Versailles, in una sola notte, l'Assemblea nazionale abolisce i privilegi dei nobili e del clero: la fine del feudalesimo in Francia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Notte del 4 agosto",
+      "tono": "storico",
+      "indizio": "Domani: in una notte la Francia abolisce i privilegi dei nobili."
+    },
+    {
+      "id": "08-04-1957",
+      "anno": 1957,
+      "titolo": "La gara di Fangio",
+      "testo": "Al Nürburgring Juan Manuel Fangio, partito male, rimonta quasi un minuto alle Ferrari di Hawthorn e Collins battendo più volte il record del giro: vince il suo quinto mondiale. Dirà che non aveva mai guidato così.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Gran Premio di Germania 1957",
+      "tono": "leggero",
+      "indizio": "Domani: al Nürburgring un pilota argentino corre la gara della sua vita."
+    },
+    {
+      "id": "08-04-1997",
+      "anno": 1997,
+      "titolo": "La donna più longeva",
+      "testo": "Ad Arles muore Jeanne Calment, a 122 anni e 164 giorni: è la persona più longeva di cui si abbiano documenti sicuri. Da ragazza aveva venduto le matite a Vincent van Gogh.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Jeanne Calment",
+      "tono": "storico",
+      "indizio": "Domani: muore la persona più longeva della storia."
+    },
+    {
+      "id": "08-04-1916",
+      "anno": 1916,
+      "titolo": "Le isole comprate",
+      "testo": "Gli Stati Uniti firmano l'accordo per comprare dalla Danimarca le Isole Vergini per venticinque milioni di dollari in oro.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Isole Vergini americane",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-04-1983",
+      "anno": 1983,
+      "titolo": "Craxi presidente del Consiglio",
+      "testo": "Bettino Craxi è il primo socialista a guidare un governo italiano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Governo Craxi I",
+      "tono": "storico",
+      "indizio": "Domani: per la prima volta un socialista guida il governo."
+    },
+    {
+      "id": "08-04-1902",
+      "anno": 1902,
+      "titolo": "Il tunnel di Greenwich",
+      "testo": "A Londra apre il tunnel pedonale sotto il Tamigi tra Greenwich e l'Isola dei cani, ancora oggi percorribile a piedi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Greenwich Foot Tunnel",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-04-1914",
+      "anno": 1914,
+      "titolo": "L'Inghilterra in guerra",
+      "testo": "Il Regno Unito dichiara guerra alla Germania.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Prima guerra mondiale",
+      "tono": "storico"
+    },
+    {
+      "id": "08-04-1944",
+      "anno": 1944,
+      "titolo": "Anna Frank scoperta",
+      "testo": "Ad Amsterdam la polizia tedesca scopre il nascondiglio della famiglia Frank.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Anna Frank",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Percy Bysshe Shelley",
+      "anno": 1792,
+      "chi": "poeta",
+      "wiki": "Percy Bysshe Shelley"
+    },
+    {
+      "nome": "Louis Armstrong",
+      "anno": 1901,
+      "chi": "trombettista e cantante jazz",
+      "wiki": "Louis Armstrong"
+    },
+    {
+      "nome": "Barack Obama",
+      "anno": 1961,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "Barack Obama"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Van Gogh nel negozio",
+      "testo": "Jeanne Calment raccontava di aver conosciuto a tredici anni Vincent van Gogh, che entrava nel negozio di stoffe dello zio ad Arles a comprare le tele: lo ricordava sporco, sgarbato e con un cattivo odore di alcol."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il biglietto di ritorno",
+      "testo": "Giuseppe Sarto partì da Venezia per il conclave del 1903 con un biglietto di andata e ritorno, convinto di tornare. Non tornò mai più: da papa non uscì mai dal Vaticano, come i suoi predecessori dopo il 1870."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "La sforbiciata di Verona",
+      "testo": "Sara Simeoni saltava con la tecnica del Fosbury, all'indietro, che in Italia era ancora quasi sconosciuta. Il suo record di 2,01 metri è rimasto il primato italiano per quasi trent'anni."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Che mondo meraviglioso.",
+      "autore": "Louis Armstrong",
+      "fonte": "1967"
+    },
+    {
+      "testo": "Se l'inverno arriva, può la primavera essere lontana?",
+      "autore": "Percy Bysshe Shelley",
+      "fonte": "Ode al vento occidentale"
+    },
+    {
+      "testo": "Nessuno nasce maestro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Guarda lu mari e teniti a la terra.",
+      "regione": "Sicilia",
+      "traduzione": "Guarda il mare e tieniti alla terra.",
+      "spiegazione": "Ammira pure le avventure, ma resta con i piedi per terra.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "La ròba bo-na a l'è ami cara.",
+      "regione": "Piemonte",
+      "traduzione": "La roba buona non è mai cara.",
+      "spiegazione": "Chi compra la qualità spende bene, anche se paga di più.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "giorno": "08-27",
+  "santo": {
+    "nome": "Santa Monica",
+    "nota": "Nata a Tagaste, in Africa, nel IV secolo, sposò un uomo pagano e collerico, che riuscì a convertire. Pregò per anni per il figlio Agostino, che conduceva una vita lontana dalla fede, e lo seguì fino a Milano. Morì a Ostia nel 387, poco dopo la sua conversione. È la patrona delle madri.",
+    "altri": [
+      "San Bacolo di Sorrento",
+      "San Cesario d'Arles",
+      "Sant'Amedeo di Losanna"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-27-1498",
+      "anno": 1498,
+      "titolo": "Il contratto della Pietà",
+      "testo": "A Roma il ventitreenne Michelangelo firma il contratto con il cardinale francese Jean de Bilhères per una Pietà di marmo, da finire entro un anno: diventerà la Pietà di San Pietro.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Pietà vaticana",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane scultore firma il contratto per una Pietà di marmo."
+    },
+    {
+      "id": "08-27-1896",
+      "anno": 1896,
+      "titolo": "La guerra più breve della storia",
+      "testo": "Il nuovo sultano di Zanzibar si rifiuta di andarsene come vogliono gli inglesi. Alle nove del mattino le navi britanniche cominciano a sparare sul palazzo: alle nove e trentotto la guerra è già finita.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Guerra anglo-zanzibariana",
+      "tono": "storico",
+      "indizio": "Domani: scoppia una guerra che dura meno di un'ora."
+    },
+    {
+      "id": "08-27-1859",
+      "anno": 1859,
+      "titolo": "Il primo pozzo di petrolio",
+      "testo": "A Titusville, in Pennsylvania, il colonnello Edwin Drake trova il petrolio a ventun metri di profondità: è il primo pozzo petrolifero moderno. Fino ad allora il petrolio serviva quasi solo per le lampade.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Edwin Drake",
+      "tono": "leggero",
+      "indizio": "Domani: in Pennsylvania si scava il primo pozzo di petrolio."
+    },
+    {
+      "id": "08-27-1939",
+      "anno": 1939,
+      "titolo": "Il primo aereo a reazione",
+      "testo": "In Germania vola per la prima volta lo Heinkel He 178, il primo aereo spinto da un motore a reazione.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Heinkel He 178",
+      "tono": "leggero",
+      "indizio": "Domani: vola il primo aereo con il motore a reazione."
+    },
+    {
+      "id": "08-27-2003",
+      "anno": 2003,
+      "titolo": "Marte vicinissimo",
+      "testo": "Marte arriva a cinquantasei milioni di chilometri dalla Terra: non era così vicino da sessantamila anni. Nel cielo di agosto è una stella rossa luminosissima.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Marte (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: Marte arriva più vicino che mai negli ultimi sessantamila anni."
+    },
+    {
+      "id": "08-27-1569",
+      "anno": 1569,
+      "titolo": "Il granduca di Toscana",
+      "testo": "Con una bolla di papa Pio V Cosimo I de' Medici diventa granduca di Toscana.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Granducato di Toscana",
+      "tono": "storico"
+    },
+    {
+      "id": "08-27-1928",
+      "anno": 1928,
+      "titolo": "Il patto Kellogg-Briand",
+      "testo": "A Parigi quindici paesi firmano un patto con cui rinunciano alla guerra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Patto Kellogg-Briand",
+      "tono": "storico",
+      "indizio": "Domani: quindici paesi firmano la rinuncia alla guerra."
+    },
+    {
+      "id": "08-27-1962",
+      "anno": 1962,
+      "titolo": "Mariner 2",
+      "testo": "Parte la sonda americana Mariner 2, la prima che arriverà vicino a un altro pianeta, Venere.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mariner 2",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-27-1979",
+      "anno": 1979,
+      "titolo": "Il rapimento di De André",
+      "testo": "In Sardegna, nella sua tenuta dell'Agnata, vengono rapiti il cantautore Fabrizio De André e la compagna Dori Ghezzi: saranno liberati dopo quattro mesi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Fabrizio De André",
+      "tono": "storico",
+      "indizio": "Domani: in Sardegna viene rapito un grande cantautore."
+    },
+    {
+      "id": "08-27-1883",
+      "anno": 1883,
+      "titolo": "Krakatoa",
+      "testo": "L'isola vulcanica di Krakatoa, in Indonesia, esplode.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 2,
+      "wiki": "Eruzione del Krakatoa del 1883",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Georg Wilhelm Friedrich Hegel",
+      "anno": 1770,
+      "chi": "filosofo",
+      "wiki": "Georg Wilhelm Friedrich Hegel"
+    },
+    {
+      "nome": "Lyndon B. Johnson",
+      "anno": 1908,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "Lyndon B. Johnson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "L'unica firma",
+      "testo": "La Pietà di San Pietro è l'unica opera che Michelangelo abbia firmato: sulla fascia che attraversa il petto della Madonna. Si racconta che lo fece dopo aver sentito dei visitatori attribuirla a un altro scultore."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Trentotto minuti",
+      "testo": "La guerra di Zanzibar del 1896 durò tra i trentotto e i quarantacinque minuti. Dopo la sconfitta, gli inglesi chiesero al governo di Zanzibar di pagare le spese delle munizioni usate per bombardarlo."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La pietra di Monica",
+      "testo": "A Ostia, nel 1945, alcuni ragazzi che giocavano trovarono un pezzo dell'iscrizione funebre di santa Monica, scritta mille e cinquecento anni prima. Le sue reliquie sono a Roma, nella basilica di Sant'Agostino."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il figlio di tante lacrime non può perdersi.",
+      "autore": "Un vescovo a santa Monica",
+      "fonte": "Agostino, Confessioni"
+    },
+    {
+      "testo": "Ciò che è reale è razionale.",
+      "autore": "Georg Wilhelm Friedrich Hegel",
+      "fonte": "Lineamenti di filosofia del diritto"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "La vulpi vecchia 'ncappa a lu lazzu.",
+      "regione": "Sicilia",
+      "traduzione": "Anche la volpe vecchia cade nel laccio.",
+      "spiegazione": "Anche i più furbi e i più esperti, prima o poi, sbagliano.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "A-i va régola e mësura fin-a a bèive l'eva pura.",
+      "regione": "Piemonte",
+      "traduzione": "Ci vuole regola e misura perfino per bere l'acqua pura.",
+      "spiegazione": "In ogni cosa, anche la più innocente, bisogna avere misura.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

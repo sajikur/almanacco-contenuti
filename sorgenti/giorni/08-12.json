@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "giorno": "08-12",
+  "santo": {
+    "nome": "Santa Giovanna Francesca de Chantal",
+    "nota": "Nobile di Digione, rimase vedova a ventotto anni con quattro figli. Diventata amica di san Francesco di Sales, fondò con lui ad Annecy l'Ordine della Visitazione, per donne che volevano fare vita religiosa anche se non erano più giovani o in buona salute.",
+    "altri": [
+      "Sant'Euplio",
+      "Sant'Ercolano di Brescia",
+      "Beato Innocenzo XI papa"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale della gioventù",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-12-1981",
+      "anno": 1981,
+      "titolo": "Il personal computer IBM",
+      "testo": "A New York l'IBM presenta il suo Personal Computer: costa 1565 dollari, ha sedici kilobyte di memoria e il sistema MS-DOS di una piccola ditta, la Microsoft. Diventerà il modello di quasi tutti i PC.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "IBM Personal Computer",
+      "tono": "leggero",
+      "indizio": "Domani: l'IBM presenta il suo personal computer."
+    },
+    {
+      "id": "08-12-1990",
+      "anno": 1990,
+      "titolo": "Sue, il tirannosauro",
+      "testo": "Nel South Dakota la paleontologa dilettante Sue Hendrickson, aspettando che le riparassero una gomma della macchina, scopre lo scheletro di tirannosauro più completo mai trovato. Gli daranno il suo nome.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Sue (dinosauro)",
+      "tono": "leggero",
+      "indizio": "Domani: con la macchina in panne una paleontologa scopre un tirannosauro."
+    },
+    {
+      "id": "08-12-1946",
+      "anno": 1946,
+      "titolo": "Nasce la Sampdoria",
+      "testo": "A Genova due squadre, l'Andrea Doria e la Sampierdarenese, si fondono: nasce la Sampdoria, con la maglia blu cerchiata di bianco, rosso e nero.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Unione Calcio Sampdoria",
+      "tono": "leggero",
+      "indizio": "Domani: a Genova due squadre si fondono e nasce la Sampdoria."
+    },
+    {
+      "id": "08-12-1851",
+      "anno": 1851,
+      "titolo": "La macchina per cucire Singer",
+      "testo": "L'americano Isaac Singer ottiene il brevetto della sua macchina per cucire: entrerà in milioni di case.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Singer Corporation",
+      "tono": "leggero",
+      "indizio": "Domani: viene brevettata la macchina per cucire che entrerà in tutte le case."
+    },
+    {
+      "id": "08-12-1865",
+      "anno": 1865,
+      "titolo": "La chirurgia antisettica",
+      "testo": "A Glasgow il chirurgo Joseph Lister medica per la prima volta una ferita con l'acido fenico per uccidere i germi: il bambino ferito guarisce senza infezione.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Joseph Lister",
+      "tono": "leggero",
+      "indizio": "Domani: un chirurgo scozzese disinfetta per la prima volta una ferita."
+    },
+    {
+      "id": "08-12-1877",
+      "anno": 1877,
+      "titolo": "Le lune di Marte",
+      "testo": "Dall'osservatorio di Washington l'astronomo Asaph Hall scopre Deimos, la più piccola delle due lune di Marte. Sei giorni dopo troverà anche Fobos.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Deimos (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: un astronomo scopre una piccola luna di Marte."
+    },
+    {
+      "id": "08-12-2018",
+      "anno": 2018,
+      "titolo": "Una sonda verso il Sole",
+      "testo": "Parte la sonda Parker Solar Probe, che si avvicinerà al Sole più di qualunque altro oggetto costruito dall'uomo.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Parker Solar Probe",
+      "tono": "leggero",
+      "indizio": "Domani: parte una sonda che toccherà quasi il Sole."
+    },
+    {
+      "id": "08-12-1866",
+      "anno": 1866,
+      "titolo": "L'armistizio di Cormons",
+      "testo": "A Cormons, in Friuli, Italia e Austria firmano l'armistizio che chiude la terza guerra d'indipendenza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Armistizio di Cormons",
+      "tono": "storico"
+    },
+    {
+      "id": "08-12-1845",
+      "anno": 1845,
+      "titolo": "Alzira",
+      "testo": "Al Teatro San Carlo di Napoli va in scena per la prima volta l'Alzira di Giuseppe Verdi.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Alzira (opera)",
+      "tono": "leggero",
+      "indizio": "Domani: a Napoli debutta un'opera di Verdi."
+    },
+    {
+      "id": "08-12-1883",
+      "anno": 1883,
+      "titolo": "L'ultimo quagga",
+      "testo": "Nello zoo di Amsterdam muore l'ultimo quagga, una specie di zebra con le strisce solo sulla testa.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Quagga",
+      "tono": "storico",
+      "indizio": "Domani: muore l'ultimo esemplare di una zebra a metà."
+    },
+    {
+      "id": "08-12-1960",
+      "anno": 1960,
+      "titolo": "Il satellite pallone",
+      "testo": "Parte Echo 1, un enorme pallone argentato che riflette i segnali radio: è il primo satellite per telecomunicazioni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Echo 1",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-12-1944",
+      "anno": 1944,
+      "titolo": "Sant'Anna di Stazzema",
+      "testo": "Le truppe tedesche uccidono centinaia di civili a Sant'Anna di Stazzema.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di Sant'Anna di Stazzema",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Cecil B. DeMille",
+      "anno": 1881,
+      "chi": "regista dei Dieci comandamenti",
+      "wiki": "Cecil B. DeMille"
+    },
+    {
+      "nome": "Erwin Schrödinger",
+      "anno": 1887,
+      "chi": "fisico, premio Nobel",
+      "wiki": "Erwin Schrödinger"
+    },
+    {
+      "nome": "Mark Knopfler",
+      "anno": 1949,
+      "chi": "chitarrista dei Dire Straits",
+      "wiki": "Mark Knopfler"
+    },
+    {
+      "nome": "Pete Sampras",
+      "anno": 1971,
+      "chi": "tennista",
+      "wiki": "Pete Sampras"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "Il gatto di Schrödinger",
+      "testo": "Erwin Schrödinger, nato oggi a Vienna, immaginò un esperimento con un gatto chiuso in una scatola, che secondo le leggi della fisica dei quanti sarebbe insieme vivo e morto finché qualcuno non apre la scatola. Era un modo per mostrare quanto fosse strana quella teoria."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Sue a Chicago",
+      "testo": "Lo scheletro del tirannosauro Sue fu venduto all'asta nel 1997 per più di otto milioni di dollari, la cifra più alta mai pagata per un fossile fino ad allora. Oggi è nel museo Field di Chicago. Nessuno sa se fosse maschio o femmina."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il pallone nel cielo",
+      "testo": "Echo 1 era un pallone di plastica alluminizzata di trenta metri di diametro, gonfiato una volta in orbita: si vedeva a occhio nudo passare nel cielo di notte, come una stella in movimento."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Dio non gioca a dadi.",
+      "autore": "Albert Einstein",
+      "fonte": "lettera a Born, 1926"
+    },
+    {
+      "testo": "Chi ben comincia è a metà dell'opera.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il buon sangue non mente.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Vigna al nugolo fa debol vino.",
+      "regione": "Toscana",
+      "traduzione": "La vigna all'ombra delle nuvole fa vino debole.",
+      "spiegazione": "L'uva ha bisogno di sole: senza il caldo dell'estate il vino viene scarso.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Lu vòie se vole mette' paura re la furmicula!",
+      "regione": "Basilicata",
+      "traduzione": "Il bue vuole avere paura della formica!",
+      "spiegazione": "Detto di chi, grande e forte, finge di temere chi è piccolo e innocuo.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    }
+  ],
+  "prima_pagina": null
+}

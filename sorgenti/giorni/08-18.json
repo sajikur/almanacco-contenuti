@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "08-18",
+  "santo": {
+    "nome": "Sant'Elena",
+    "nota": "Madre dell'imperatore Costantino, di umili origini, si convertì al cristianesimo e già anziana fece un lungo pellegrinaggio in Terra Santa. Secondo la tradizione ritrovò a Gerusalemme la croce di Gesù e fece costruire le prime grandi chiese nei luoghi della sua vita.",
+    "altri": [
+      "Sant'Agapito di Palestrina",
+      "San Franco eremita",
+      "Sant'Alberto Hurtado"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-18-1868",
+      "anno": 1868,
+      "titolo": "L'elio nel Sole",
+      "testo": "Osservando un'eclissi di Sole in India, l'astronomo francese Jules Janssen vede nella luce della corona una riga gialla mai vista: è un elemento nuovo, che verrà chiamato elio, da Helios, il Sole.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Elio",
+      "tono": "leggero",
+      "indizio": "Domani: durante un'eclissi un astronomo scopre nel Sole un elemento nuovo."
+    },
+    {
+      "id": "08-18-1958",
+      "anno": 1958,
+      "titolo": "Volare in America",
+      "testo": "Nel blu dipinto di blu di Domenico Modugno arriva al primo posto della classifica americana e ci resta per diverse settimane: è la prima canzone in italiano a riuscirci.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Nel blu dipinto di blu",
+      "tono": "leggero",
+      "indizio": "Domani: una canzone italiana arriva prima nella classifica americana."
+    },
+    {
+      "id": "08-18-1590",
+      "anno": 1590,
+      "titolo": "La colonia scomparsa",
+      "testo": "John White torna nella colonia inglese di Roanoke, in America, dopo tre anni: non trova più nessuno, solo la parola Croatoan incisa su un palo. Il mistero non è mai stato risolto.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Colonia di Roanoke",
+      "tono": "storico",
+      "indizio": "Domani: un capitano torna in una colonia americana e la trova vuota."
+    },
+    {
+      "id": "08-18-1920",
+      "anno": 1920,
+      "titolo": "Il voto alle donne in America",
+      "testo": "Il Tennessee approva per un solo voto il diciannovesimo emendamento: le donne americane possono votare. Il voto decisivo è di un deputato di ventiquattro anni che aveva ricevuto una lettera dalla madre.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "XIX emendamento della Costituzione degli Stati Uniti d'America",
+      "tono": "storico",
+      "indizio": "Domani: per un solo voto le donne americane ottengono il diritto di voto."
+    },
+    {
+      "id": "08-18-1949",
+      "anno": 1949,
+      "titolo": "Nasce Adidas",
+      "testo": "A Herzogenaurach, in Baviera, il calzolaio Adolf Dassler registra la sua ditta di scarpe sportive con il nome Adidas. Il fratello Rudolf, con cui ha litigato, ha appena fondato dall'altra parte del fiume la Puma.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Adidas",
+      "tono": "leggero",
+      "indizio": "Domani: un calzolaio bavarese registra la sua ditta di scarpe sportive."
+    },
+    {
+      "id": "08-18-1860",
+      "anno": 1860,
+      "titolo": "Potenza insorge",
+      "testo": "Potenza si solleva contro i Borbone e proclama l'unione all'Italia di Vittorio Emanuele, prima ancora dell'arrivo di Garibaldi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Insurrezione lucana",
+      "tono": "storico"
+    },
+    {
+      "id": "08-18-1587",
+      "anno": 1587,
+      "titolo": "Virginia Dare",
+      "testo": "Nella colonia di Roanoke nasce Virginia Dare, la prima bambina di genitori inglesi nata in America.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Virginia Dare",
+      "tono": "storico",
+      "indizio": "Domani: nasce la prima bambina inglese d'America."
+    },
+    {
+      "id": "08-18-1877",
+      "anno": 1877,
+      "titolo": "Fobos",
+      "testo": "Asaph Hall scopre Fobos, la luna più grande di Marte.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Fobos (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: si scopre la luna più grande di Marte."
+    },
+    {
+      "id": "08-18-1993",
+      "anno": 1993,
+      "titolo": "Brucia il ponte di Lucerna",
+      "testo": "A Lucerna un incendio distrugge gran parte del Kapellbrücke, il ponte coperto di legno più antico d'Europa, con i suoi dipinti del Seicento.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Kapellbrücke",
+      "tono": "storico",
+      "indizio": "Domani: brucia un antico ponte di legno in Svizzera."
+    },
+    {
+      "id": "08-18-1690",
+      "anno": 1690,
+      "titolo": "Staffarda",
+      "testo": "Vicino a Saluzzo i francesi di Catinat sconfiggono l'esercito del duca di Savoia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia di Staffarda",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Antonio Salieri",
+      "anno": 1750,
+      "chi": "compositore nato a Legnago",
+      "wiki": "Antonio Salieri"
+    },
+    {
+      "nome": "Robert Redford",
+      "anno": 1936,
+      "chi": "attore",
+      "wiki": "Robert Redford"
+    },
+    {
+      "nome": "Patrick Swayze",
+      "anno": 1952,
+      "chi": "attore",
+      "wiki": "Patrick Swayze"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "Prima nel Sole, poi sulla Terra",
+      "testo": "L'elio fu scoperto nella luce del Sole quasi trent'anni prima di essere trovato sulla Terra, nel 1895. È il secondo elemento più abbondante dell'universo, ma sulla Terra è raro: è quello che fa volare i palloncini e rende acuta la voce."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La lettera della mamma",
+      "testo": "Harry Burn, il deputato più giovane del Tennessee, voleva votare contro, ma in tasca aveva una lettera della madre che gli chiedeva di essere un bravo ragazzo e votare sì. Cambiò idea all'ultimo momento, e il voto delle donne passò per uno."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Salieri e Mozart",
+      "testo": "Antonio Salieri, nato oggi a Legnago, vicino a Verona, fu per decenni il musicista più importante di Vienna e il maestro di Beethoven, Schubert e Liszt. La leggenda che avvelenò Mozart per invidia è falsa, ma il film Amadeus l'ha resa famosa."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non è bello ciò che è bello, ma è bello ciò che piace.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Croatoan.",
+      "autore": "Parola incisa a Roanoke",
+      "fonte": "1590"
+    },
+    {
+      "testo": "Chi ben comincia è a metà dell'opera.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Contra la forza, raggione nu bbale.",
+      "regione": "Basilicata",
+      "traduzione": "Contro la forza la ragione non vale.",
+      "spiegazione": "Davanti alla prepotenza, avere ragione spesso non basta.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Quand la bèrba fà al stupén lâsa äl dòn e tént al vén.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Quando la barba diventa bianca, lascia le donne e tieniti al vino.",
+      "spiegazione": "Detto scherzoso sulla vecchiaia: con gli anni bisogna cambiare passioni.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    }
+  ],
+  "prima_pagina": null
+}

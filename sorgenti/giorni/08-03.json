@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "giorno": "08-03",
+  "santo": {
+    "nome": "Sant'Aspreno",
+    "nota": "Secondo la tradizione fu il primo vescovo di Napoli, battezzato da san Pietro stesso. I napoletani lo invocano da secoli contro il mal di testa: nella sua cappella sotterranea c'è un buco nel muro dove i fedeli appoggiano la testa per chiedere sollievo.",
+    "altri": [
+      "Santa Lidia",
+      "San Pietro di Anagni",
+      "Sante Licinia e compagne di Vercelli"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-03-1778",
+      "anno": 1778,
+      "titolo": "Nasce la Scala",
+      "testo": "A Milano si inaugura il nuovo teatro voluto da Maria Teresa d'Austria al posto della chiesa di Santa Maria alla Scala, da cui prende il nome. La prima opera è L'Europa riconosciuta di Antonio Salieri.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Teatro alla Scala",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano si inaugura un teatro che prende il nome da una chiesa."
+    },
+    {
+      "id": "08-03-1492",
+      "anno": 1492,
+      "titolo": "Colombo salpa da Palos",
+      "testo": "All'alba tre navi, la Santa Maria, la Pinta e la Niña, lasciano il porto spagnolo di Palos: Cristoforo Colombo vuole arrivare in Asia navigando verso ovest.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Primo viaggio di Cristoforo Colombo",
+      "tono": "storico",
+      "indizio": "Domani: tre caravelle partono dalla Spagna verso ovest."
+    },
+    {
+      "id": "08-03-1158",
+      "anno": 1158,
+      "titolo": "La nuova Lodi",
+      "testo": "Distrutta dai milanesi, Lodi viene rifondata da Federico Barbarossa sul colle Eghezzone, sull'Adda, qualche chilometro più in là della città antica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Lodi",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore fa nascere una città nuova sulle rive dell'Adda."
+    },
+    {
+      "id": "08-03-1829",
+      "anno": 1829,
+      "titolo": "Il Guglielmo Tell",
+      "testo": "All'Opéra di Parigi debutta il Guglielmo Tell di Rossini, l'ultima opera del compositore pesarese: la sua ouverture diventerà una delle musiche più famose del mondo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Guglielmo Tell (Rossini)",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi debutta l'ultima opera di Rossini."
+    },
+    {
+      "id": "08-03-1958",
+      "anno": 1958,
+      "titolo": "Sotto il Polo Nord",
+      "testo": "Il sottomarino nucleare americano Nautilus passa sotto la calotta di ghiaccio e arriva al Polo Nord, navigando sott'acqua. Il comandante manda un messaggio di tre parole: Nautilus novanta nord.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "USS Nautilus (SSN-571)",
+      "tono": "leggero",
+      "indizio": "Domani: un sottomarino arriva al Polo Nord passando sotto il ghiaccio."
+    },
+    {
+      "id": "08-03-1900",
+      "anno": 1900,
+      "titolo": "La Firestone",
+      "testo": "Ad Akron, nell'Ohio, Harvey Firestone fonda la sua fabbrica di pneumatici.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Firestone",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-03-2004",
+      "anno": 2004,
+      "titolo": "Messenger verso Mercurio",
+      "testo": "Parte la sonda Messenger, la prima che entrerà in orbita attorno a Mercurio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "MESSENGER",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-03-1914",
+      "anno": 1914,
+      "titolo": "La Germania contro la Francia",
+      "testo": "La Germania dichiara guerra alla Francia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Prima guerra mondiale",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Joseph Paxton",
+      "anno": 1803,
+      "chi": "architetto del Crystal Palace",
+      "wiki": "Joseph Paxton"
+    },
+    {
+      "nome": "Tony Bennett",
+      "anno": 1926,
+      "chi": "cantante",
+      "wiki": "Tony Bennett"
+    },
+    {
+      "nome": "Martin Sheen",
+      "anno": 1940,
+      "chi": "attore",
+      "wiki": "Martin Sheen"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il teatro che prese il nome da una chiesa",
+      "testo": "La chiesa di Santa Maria alla Scala, demolita per fare spazio al teatro, si chiamava così perché l'aveva fatta costruire nel Trecento Regina della Scala, moglie di Bernabò Visconti. Il teatro ha tenuto il nome della chiesa scomparsa."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La cavalcata",
+      "testo": "Il finale dell'ouverture del Guglielmo Tell, una cavalcata velocissima di trombe, è stato usato come sigla del telefilm americano Il cavaliere solitario e in moltissimi cartoni animati. Dopo il Tell Rossini, a trentasette anni, non scrisse più opere."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il santo dell'aspirina",
+      "testo": "Per secoli a Napoli si è pregato sant'Aspreno contro l'emicrania. I napoletani scherzano dicendo che il suo nome somiglia apposta a quello dell'aspirina."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Nautilus, novanta nord.",
+      "autore": "William Anderson",
+      "fonte": "comandante del Nautilus, 1958"
+    },
+    {
+      "testo": "Dammi un libretto e ti metterò in musica anche la lista della lavandaia.",
+      "autore": "attribuita a Gioachino Rossini",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Acqua d'austo, dénchie 'e fuste.",
+      "regione": "Campania",
+      "traduzione": "Pioggia d'agosto riempie le botti.",
+      "spiegazione": "La pioggia d'agosto fa ingrossare l'uva: la vendemmia sarà abbondante.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Chi no cianze no tetta.",
+      "regione": "Liguria",
+      "traduzione": "Chi non piange non poppa.",
+      "spiegazione": "Chi non chiede, o non si lamenta, non ottiene niente.",
+      "fonte": "Wikiquote, Proverbi genovesi"
+    }
+  ],
+  "prima_pagina": null
+}

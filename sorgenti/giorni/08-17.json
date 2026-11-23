@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "giorno": "08-17",
+  "santo": {
+    "nome": "Santa Chiara da Montefalco",
+    "nota": "Nata a Montefalco, in Umbria, verso il 1268, fu badessa del monastero agostiniano della Santa Croce. Diceva di portare la croce di Cristo nel cuore. Dopo la sua morte, nel 1308, le consorelle trovarono nel suo cuore piccole forme che sembravano la croce e gli strumenti della Passione.",
+    "altri": [
+      "Sant'Anastasio di Terni",
+      "Sant'Elia di Enna",
+      "Santa Beatrice de Silva"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-17-1982",
+      "anno": 1982,
+      "titolo": "Il primo compact disc",
+      "testo": "Nella fabbrica Philips di Langenhagen, vicino ad Hannover, si stampa il primo compact disc destinato alla vendita: è The Visitors degli ABBA. Il disco argentato dura settantaquattro minuti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Compact disc",
+      "tono": "leggero",
+      "indizio": "Domani: in Germania si stampa il primo compact disc da vendere nei negozi."
+    },
+    {
+      "id": "08-17-1807",
+      "anno": 1807,
+      "titolo": "Il battello a vapore di Fulton",
+      "testo": "Il battello a vapore di Robert Fulton parte da New York e risale il fiume Hudson fino ad Albany in trentadue ore: è il primo servizio regolare di navigazione a vapore. Lo chiamavano la follia di Fulton.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Clermont (nave)",
+      "tono": "leggero",
+      "indizio": "Domani: sul fiume Hudson parte il primo battello a vapore di linea."
+    },
+    {
+      "id": "08-17-1840",
+      "anno": 1840,
+      "titolo": "La Milano-Monza",
+      "testo": "Si inaugura la ferrovia tra Milano e Monza, la seconda d'Italia dopo la Napoli-Portici: i treni percorrono tredici chilometri in diciotto minuti.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ferrovia Milano-Monza",
+      "tono": "leggero",
+      "indizio": "Domani: si inaugura la ferrovia tra Milano e Monza."
+    },
+    {
+      "id": "08-17-1831",
+      "anno": 1831,
+      "titolo": "L'isola che c'era",
+      "testo": "Il re delle Due Sicilie dichiara sua l'isola Ferdinandea, comparsa all'improvviso per un'eruzione sottomarina nel canale di Sicilia: la vogliono anche inglesi e francesi. Pochi mesi dopo l'isola sparirà di nuovo sotto il mare.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Isola Ferdinandea",
+      "tono": "leggero",
+      "indizio": "Domani: un re rivendica un'isola appena nata dal mare."
+    },
+    {
+      "id": "08-17-1977",
+      "anno": 1977,
+      "titolo": "Una nave al Polo Nord",
+      "testo": "Il rompighiaccio nucleare sovietico Arktika è la prima nave ad arrivare al Polo Nord navigando in superficie.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Arktika (rompighiaccio)",
+      "tono": "leggero",
+      "indizio": "Domani: un rompighiaccio arriva per primo al Polo Nord navigando sul mare."
+    },
+    {
+      "id": "08-17-1978",
+      "anno": 1978,
+      "titolo": "In pallone sull'Atlantico",
+      "testo": "Tre americani atterrano in un campo vicino a Parigi con il pallone a elio Double Eagle II: sono i primi ad attraversare l'Atlantico in pallone, dopo sei giorni di volo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Double Eagle II",
+      "tono": "leggero",
+      "indizio": "Domani: tre uomini attraversano l'Atlantico in pallone."
+    },
+    {
+      "id": "08-17-1126",
+      "anno": 1126,
+      "titolo": "Sant'Agata torna a Catania",
+      "testo": "Due soldati riportano a Catania da Costantinopoli le reliquie di sant'Agata, rubate dai bizantini un secolo prima.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Sant'Agata",
+      "tono": "storico"
+    },
+    {
+      "id": "08-17-1876",
+      "anno": 1876,
+      "titolo": "Il crepuscolo degli dei",
+      "testo": "A Bayreuth debutta Il crepuscolo degli dei, l'ultima parte del ciclo dell'Anello del Nibelungo di Wagner.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Il crepuscolo degli dei",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-17-1943",
+      "anno": 1943,
+      "titolo": "Gli alleati a Messina",
+      "testo": "Le truppe alleate entrano a Messina: la conquista della Sicilia è completa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Sbarco in Sicilia",
+      "tono": "storico",
+      "indizio": "Domani: gli alleati arrivano a Messina."
+    },
+    {
+      "id": "08-17-1970",
+      "anno": 1970,
+      "titolo": "Venera 7",
+      "testo": "Parte la sonda sovietica Venera 7, la prima che manderà dati dalla superficie di un altro pianeta.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Venera 7",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-17-1991",
+      "anno": 1991,
+      "titolo": "Smells Like Teen Spirit",
+      "testo": "I Nirvana girano a Los Angeles il video di Smells Like Teen Spirit.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Smells Like Teen Spirit",
+      "tono": "leggero",
+      "indizio": "Domani: si gira il video di una canzone che segnerà una generazione."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Pierre de Fermat",
+      "anno": 1601,
+      "chi": "matematico",
+      "wiki": "Pierre de Fermat"
+    },
+    {
+      "nome": "Davy Crockett",
+      "anno": 1786,
+      "chi": "pioniere americano",
+      "wiki": "Davy Crockett"
+    },
+    {
+      "nome": "Mae West",
+      "anno": 1893,
+      "chi": "attrice",
+      "wiki": "Mae West"
+    },
+    {
+      "nome": "Robert De Niro",
+      "anno": 1943,
+      "chi": "attore",
+      "wiki": "Robert De Niro"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "La Nona di Beethoven",
+      "testo": "Si racconta che il compact disc dura settantaquattro minuti perché un dirigente della Sony voleva che contenesse tutta intera la Nona sinfonia di Beethoven. I primi CD costavano molto più dei dischi in vinile."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Un'isola per quattro nomi",
+      "testo": "L'isola comparsa nel 1831 tra la Sicilia e Pantelleria ebbe nomi diversi: i Borboni la chiamarono Ferdinandea, gli inglesi Graham, i francesi Giulia. A dicembre era già sparita. Il vulcano è ancora lì, pochi metri sotto il mare."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "L'ultimo teorema",
+      "testo": "Pierre de Fermat, nato oggi, era un magistrato di Tolosa che faceva matematica per passione. Scrisse sul margine di un libro di avere una dimostrazione meravigliosa che non ci stava: ci vollero più di trecentocinquant'anni per trovarla."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tra due mali scelgo sempre quello che non ho mai provato.",
+      "autore": "Mae West",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Il mondo è di chi si alza presto.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi non risica non rosica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Il buon lavoratore rompe il cattivo annuale.",
+      "regione": "Toscana",
+      "traduzione": "Il buon lavoratore supera anche le annate cattive.",
+      "spiegazione": "Chi lavora bene resiste anche agli anni di raccolto scarso.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Duva trasa 'u sula 'on trasa 'u medicu.",
+      "regione": "Calabria",
+      "traduzione": "Dove entra il sole non entra il medico.",
+      "spiegazione": "Una casa luminosa e soleggiata è una casa sana.",
+      "fonte": "Wikiquote, Proverbi catanzaresi"
+    }
+  ],
+  "prima_pagina": null
+}

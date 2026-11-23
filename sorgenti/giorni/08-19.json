@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "giorno": "08-19",
+  "santo": {
+    "nome": "San Ludovico di Tolosa",
+    "nota": "Figlio del re di Napoli Carlo II d'Angiò, da ragazzo fu tenuto per anni in ostaggio in Catalogna al posto del padre. Rinunciò al trono a favore del fratello Roberto per farsi francescano e a ventidue anni fu nominato vescovo di Tolosa. Morì pochi mesi dopo, nel 1297.",
+    "altri": [
+      "San Giovanni Eudes",
+      "San Sisto III papa",
+      "San Magno di Anagni"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale della fotografia",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata mondiale dell'aiuto umanitario",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "08-19-1839",
+      "anno": 1839,
+      "titolo": "Nasce la fotografia",
+      "testo": "A Parigi, davanti all'Accademia delle scienze e delle belle arti, si spiega in pubblico il dagherrotipo di Louis Daguerre: per la prima volta si possono fissare le immagini su una lastra. Lo Stato francese compra l'invenzione e la regala al mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Dagherrotipia",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi si svela al mondo il modo di fissare le immagini su una lastra."
+    },
+    {
+      "id": "08-19-1960",
+      "anno": 1960,
+      "titolo": "Belka e Strelka",
+      "testo": "Parte la navicella sovietica Sputnik 5 con due cagnoline, Belka e Strelka, oltre a topi, insetti e piante. Il giorno dopo tornano a terra sane e salve: sono i primi animali a tornare vivi da un volo in orbita.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Belka e Strelka",
+      "tono": "leggero",
+      "indizio": "Domani: due cagnoline partono per un volo in orbita intorno alla Terra."
+    },
+    {
+      "id": "08-19-14",
+      "anno": 14,
+      "titolo": "Muore Augusto",
+      "testo": "A Nola muore l'imperatore Augusto, il primo imperatore di Roma, che aveva governato per più di quarant'anni. Il mese in cui muore portava già il suo nome: agosto.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Augusto",
+      "tono": "storico",
+      "indizio": "Domani: muore l'imperatore che ha dato il nome al mese di agosto."
+    },
+    {
+      "id": "08-19-1860",
+      "anno": 1860,
+      "titolo": "Garibaldi in Calabria",
+      "testo": "Dopo aver conquistato la Sicilia, Garibaldi attraversa lo stretto e sbarca con i suoi volontari a Melito di Porto Salvo, sulla punta della Calabria.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Spedizione dei Mille",
+      "tono": "storico",
+      "indizio": "Domani: Garibaldi attraversa lo stretto e sbarca in Calabria."
+    },
+    {
+      "id": "08-19-1419",
+      "anno": 1419,
+      "titolo": "Lo Spedale degli Innocenti",
+      "testo": "A Firenze cominciano i lavori dell'Ospedale degli Innocenti, per i bambini abbandonati, progettato da Brunelleschi: il suo portico è considerato il primo edificio del Rinascimento.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Spedale degli Innocenti",
+      "tono": "leggero",
+      "indizio": "Domani: a Firenze comincia la costruzione di un ospedale per i bambini abbandonati."
+    },
+    {
+      "id": "08-19-1458",
+      "anno": 1458,
+      "titolo": "Pio II",
+      "testo": "Il senese Enea Silvio Piccolomini, umanista e scrittore, viene eletto papa con il nome di Pio II: trasformerà il suo paese natale nella città ideale di Pienza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Pio II",
+      "tono": "storico"
+    },
+    {
+      "id": "08-19-1812",
+      "anno": 1812,
+      "titolo": "Old Ironsides",
+      "testo": "La fregata americana Constitution sconfigge una nave inglese: le palle di cannone rimbalzano sulle sue fiancate di quercia, e la chiamano fianchi di ferro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "USS Constitution",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-19-1848",
+      "anno": 1848,
+      "titolo": "La febbre dell'oro",
+      "testo": "Il New York Herald annuncia la scoperta dell'oro in California: comincia la grande corsa verso l'Ovest.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Corsa all'oro californiana",
+      "tono": "storico"
+    },
+    {
+      "id": "08-19-1964",
+      "anno": 1964,
+      "titolo": "Syncom 3",
+      "testo": "Parte il satellite Syncom 3, che trasmetterà in diretta in America le Olimpiadi di Tokyo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Syncom 3",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-19-1954",
+      "anno": 1954,
+      "titolo": "La morte di De Gasperi",
+      "testo": "A Sella di Valsugana, in Trentino, muore Alcide De Gasperi, uno dei padri della Repubblica e dell'Europa unita.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Alcide De Gasperi",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Orville Wright",
+      "anno": 1871,
+      "chi": "pioniere del volo",
+      "wiki": "Orville Wright"
+    },
+    {
+      "nome": "Coco Chanel",
+      "anno": 1883,
+      "chi": "stilista",
+      "wiki": "Coco Chanel"
+    },
+    {
+      "nome": "Gene Roddenberry",
+      "anno": 1921,
+      "chi": "creatore di Star Trek",
+      "wiki": "Gene Roddenberry"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "spazio",
+      "titolo": "La cucciola di Strelka",
+      "testo": "Qualche tempo dopo il volo, Strelka ebbe dei cuccioli. Il capo sovietico Chruščëv ne regalò una, Pušinka, alla piccola Caroline Kennedy, figlia del presidente americano: un regalo spaziale in piena guerra fredda."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Sestile diventa agosto",
+      "testo": "Il mese di agosto si chiamava sextilis, il sesto, perché l'anno romano cominciava a marzo. Nell'8 avanti Cristo il senato gli diede il nome di Augusto, che in quel mese aveva vinto le sue battaglie più importanti."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il primo uomo fotografato",
+      "testo": "Con i primi dagherrotipi bisognava restare immobili per diversi minuti: per questo nelle prime foto di strade di Parigi non si vede quasi nessuno, tranne un uomo fermo a farsi lucidare le scarpe."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Festina lente.",
+      "autore": "Augusto",
+      "fonte": "motto, secondo Svetonio"
+    },
+    {
+      "testo": "La moda passa, lo stile resta.",
+      "autore": "attribuita a Coco Chanel",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Un'immagine vale più di mille parole.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ogne bella scarpa addeventa scarpone.",
+      "regione": "Campania",
+      "traduzione": "Ogni bella scarpa diventa uno scarpone.",
+      "spiegazione": "Anche le cose più belle col tempo si consumano e si sciupano.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Amor no fa bogher la pignata.",
+      "regione": "Veneto",
+      "traduzione": "L'amore non fa bollire la pentola.",
+      "spiegazione": "L'amore è bello, ma per mangiare bisogna anche lavorare.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

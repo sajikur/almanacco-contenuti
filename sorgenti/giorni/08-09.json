@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "giorno": "08-09",
+  "santo": {
+    "nome": "Santa Teresa Benedetta della Croce",
+    "nota": "Edith Stein, nata a Breslavia in una famiglia ebrea nel 1891, fu una delle prime donne laureate in filosofia in Germania e assistente del filosofo Husserl. Convertita, si fece monaca carmelitana. Fu uccisa ad Auschwitz nel 1942. È patrona d'Europa.",
+    "altri": [
+      "Santi Fermo e Rustico",
+      "San Falco di Palena",
+      "Santa Marianna Cope"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-09-1173",
+      "anno": 1173,
+      "titolo": "Comincia la Torre di Pisa",
+      "testo": "A Pisa si posa la prima pietra del campanile del Duomo. Pochi anni dopo, arrivati al terzo piano, i costruttori si accorgono che la torre comincia a pendere: il terreno è troppo morbido.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Torre di Pisa",
+      "tono": "leggero",
+      "indizio": "Domani: a Pisa comincia la costruzione di un campanile destinato a pendere."
+    },
+    {
+      "id": "08-09-1918",
+      "anno": 1918,
+      "titolo": "Il volo su Vienna",
+      "testo": "Undici aerei italiani partono da San Pelagio, vicino a Padova, e volano fino a Vienna. Gabriele D'Annunzio è a bordo di uno di essi: lanciano sulla città centinaia di migliaia di volantini tricolori invece delle bombe.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Volo su Vienna",
+      "tono": "leggero",
+      "indizio": "Domani: aerei italiani volano su Vienna e lanciano volantini invece di bombe."
+    },
+    {
+      "id": "08-09-1564",
+      "anno": 1564,
+      "titolo": "Il capodanno al primo gennaio",
+      "testo": "Con l'editto di Roussillon il re di Francia Carlo IX stabilisce che l'anno cominci il primo gennaio, e non più a Pasqua o a marzo come in molte regioni.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Editto di Roussillon",
+      "tono": "leggero",
+      "indizio": "Domani: un re francese decide che l'anno cominci il primo gennaio."
+    },
+    {
+      "id": "08-09-1930",
+      "anno": 1930,
+      "titolo": "Nasce Betty Boop",
+      "testo": "Nel cartone animato Dizzy Dishes compare per la prima volta Betty Boop, la ragazza con i grandi occhi e i riccioli neri. All'inizio, però, aveva le orecchie da cagnolina.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Betty Boop",
+      "tono": "leggero",
+      "indizio": "Domani: in un cartone animato debutta una ragazza con le orecchie da cagnolina."
+    },
+    {
+      "id": "08-09-1974",
+      "anno": 1974,
+      "titolo": "Nixon si dimette",
+      "testo": "Per lo scandalo Watergate Richard Nixon lascia la Casa Bianca: è l'unico presidente americano a dimettersi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Dimissioni di Richard Nixon",
+      "tono": "storico",
+      "indizio": "Domani: per la prima volta un presidente americano si dimette."
+    },
+    {
+      "id": "08-09--48",
+      "anno": -48,
+      "titolo": "Farsalo",
+      "testo": "In Tessaglia Giulio Cesare sconfigge Pompeo, che fugge in Egitto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Farsalo",
+      "tono": "storico"
+    },
+    {
+      "id": "08-09-1916",
+      "anno": 1916,
+      "titolo": "Gorizia",
+      "testo": "Durante la sesta battaglia dell'Isonzo le truppe italiane entrano a Gorizia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Sesta battaglia dell'Isonzo",
+      "tono": "storico"
+    },
+    {
+      "id": "08-09-1848",
+      "anno": 1848,
+      "titolo": "L'armistizio di Salasco",
+      "testo": "A Vigevano il generale Salasco firma l'armistizio con gli austriaci: finisce la prima fase della prima guerra d'indipendenza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Armistizio di Salasco",
+      "tono": "storico"
+    },
+    {
+      "id": "08-09-1986",
+      "anno": 1986,
+      "titolo": "L'ultimo concerto dei Queen",
+      "testo": "A Knebworth i Queen tengono davanti a centoventimila persone il loro ultimo concerto con Freddie Mercury.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Queen",
+      "tono": "leggero",
+      "indizio": "Domani: Freddie Mercury canta il suo ultimo concerto."
+    },
+    {
+      "id": "08-09-1945",
+      "anno": 1945,
+      "titolo": "Nagasaki",
+      "testo": "Un bombardiere americano sgancia una bomba atomica su Nagasaki.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Bombardamenti atomici di Hiroshima e Nagasaki",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Izaak Walton",
+      "anno": 1593,
+      "chi": "scrittore della pesca",
+      "wiki": "Izaak Walton"
+    },
+    {
+      "nome": "Jean Piaget",
+      "anno": 1896,
+      "chi": "psicologo dell'infanzia",
+      "wiki": "Jean Piaget"
+    },
+    {
+      "nome": "Tove Jansson",
+      "anno": 1914,
+      "chi": "scrittrice dei Mumin",
+      "wiki": "Tove Jansson"
+    },
+    {
+      "nome": "Whitney Houston",
+      "anno": 1963,
+      "chi": "cantante",
+      "wiki": "Whitney Houston"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Una torre storta in tutte e due le direzioni",
+      "testo": "Durante i lavori, durati quasi due secoli, i costruttori cercarono di correggere la pendenza facendo i piani superiori un po' storti nel senso opposto: per questo la Torre di Pisa è leggermente a banana. Nel 2001, dopo undici anni di lavori, è stata raddrizzata di circa quaranta centimetri."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il volantino tradotto",
+      "testo": "D'Annunzio scrisse un volantino in italiano, lungo e solenne, ma per i viennesi fu usato anche un testo più semplice dello scrittore Ugo Ojetti, tradotto in tedesco: diceva che gli italiani avrebbero potuto lanciare bombe e invece lanciavano un saluto."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "I Mumin",
+      "testo": "Tove Jansson, nata oggi a Helsinki, disegnò i Mumin, creature bianche e rotonde simili a ippopotami che vivono in una valle della Finlandia. Diceva di averli inventati da ragazza, disegnando sul muro del gabinetto della casa di campagna il mostro più brutto che riuscisse a immaginare."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Io ho quel che ho donato.",
+      "autore": "Gabriele D'Annunzio",
+      "fonte": "motto"
+    },
+    {
+      "testo": "L'intelligenza è ciò che usi quando non sai che cosa fare.",
+      "autore": "attribuita a Jean Piaget",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Roma non fu fatta in un giorno.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Pecato confessà, l'è mezzo perdonà.",
+      "regione": "Veneto",
+      "traduzione": "Peccato confessato è mezzo perdonato.",
+      "spiegazione": "Ammettere un errore è già un buon passo per rimediare.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Su binu ad su sabore, su pane ad su colore.",
+      "regione": "Sardegna",
+      "traduzione": "Il vino si giudica dal sapore, il pane dal colore.",
+      "spiegazione": "Ogni cosa ha il suo modo di essere valutata: bisogna saperlo.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

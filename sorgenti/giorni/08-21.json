@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "giorno": "08-21",
+  "santo": {
+    "nome": "San Pio X",
+    "nota": "Giuseppe Sarto, nato a Riese, nel Trevigiano, nel 1835, fu parroco di campagna, vescovo di Mantova e patriarca di Venezia prima di diventare papa nel 1903. Scrisse il catechismo che generazioni di bambini italiani hanno imparato a memoria e permise ai bambini di fare la prima comunione a sette anni.",
+    "altri": [
+      "San Lussorio",
+      "Sant'Euprepio di Verona",
+      "San Natale di Casale"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-21-1911",
+      "anno": 1911,
+      "titolo": "Rubata la Gioconda",
+      "testo": "Il lunedì, giorno di chiusura, un decoratore italiano che aveva lavorato al Louvre, Vincenzo Peruggia, stacca la Gioconda dal muro, la nasconde sotto il camice e se ne va. La polizia sospetterà perfino il giovane Picasso.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Furto della Gioconda",
+      "tono": "leggero",
+      "indizio": "Domani: dal Louvre sparisce il quadro più famoso del mondo."
+    },
+    {
+      "id": "08-21-1959",
+      "anno": 1959,
+      "titolo": "Le Hawaii",
+      "testo": "Le isole Hawaii diventano il cinquantesimo stato degli Stati Uniti: alla bandiera si aggiunge l'ultima stella.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Hawaii",
+      "tono": "leggero",
+      "indizio": "Domani: le isole Hawaii diventano il cinquantesimo stato americano."
+    },
+    {
+      "id": "08-21-2006",
+      "anno": 2006,
+      "titolo": "La prova della materia oscura",
+      "testo": "La NASA annuncia che, osservando lo scontro tra due ammassi di galassie con il telescopio a raggi X Chandra, si vede per la prima volta la materia oscura separata da quella normale.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Ammasso Proiettile",
+      "tono": "leggero",
+      "indizio": "Domani: la NASA annuncia di aver visto per la prima volta la materia oscura."
+    },
+    {
+      "id": "08-21-1860",
+      "anno": 1860,
+      "titolo": "Garibaldi a Reggio",
+      "testo": "Dopo una battaglia in piazza del Duomo, i garibaldini conquistano Reggio Calabria.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Reggio",
+      "tono": "storico"
+    },
+    {
+      "id": "08-21-1858",
+      "anno": 1858,
+      "titolo": "I dibattiti di Lincoln",
+      "testo": "In Illinois comincia la serie di sette dibattiti pubblici tra Abraham Lincoln e Stephen Douglas, che renderanno famoso Lincoln.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dibattiti Lincoln-Douglas",
+      "tono": "storico"
+    },
+    {
+      "id": "08-21-1888",
+      "anno": 1888,
+      "titolo": "La calcolatrice di Burroughs",
+      "testo": "L'americano William Burroughs brevetta una macchina calcolatrice con la stampante: diventerà la macchina da ufficio più diffusa per decenni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "William Seward Burroughs I",
+      "tono": "leggero",
+      "indizio": "Domani: viene brevettata una calcolatrice che stampa."
+    },
+    {
+      "id": "08-21-1897",
+      "anno": 1897,
+      "titolo": "La Oldsmobile",
+      "testo": "A Lansing, nel Michigan, Ransom Olds fonda la sua fabbrica di automobili.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Oldsmobile",
+      "tono": "leggero"
+    },
+    {
+      "id": "08-21-2016",
+      "anno": 2016,
+      "titolo": "Si chiudono le Olimpiadi di Rio",
+      "testo": "Si chiudono le Olimpiadi di Rio de Janeiro, le prime in Sudamerica.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Giochi della XXXI Olimpiade",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Aubrey Beardsley",
+      "anno": 1872,
+      "chi": "illustratore",
+      "wiki": "Aubrey Beardsley"
+    },
+    {
+      "nome": "Count Basie",
+      "anno": 1904,
+      "chi": "pianista jazz",
+      "wiki": "Count Basie"
+    },
+    {
+      "nome": "Usain Bolt",
+      "anno": 1986,
+      "chi": "velocista",
+      "wiki": "Usain Bolt"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Due anni sotto il letto",
+      "testo": "Peruggia tenne la Gioconda per più di due anni in una valigia sotto il letto della sua stanza di Parigi. Nel 1913 la portò a Firenze per venderla al direttore degli Uffizi, convinto di riportarla in Italia: fu arrestato in albergo e condannato a una pena lieve."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La più famosa grazie al furto",
+      "testo": "Prima del furto la Gioconda era un quadro importante, ma non il più famoso del mondo. I giornali di tutto il mondo pubblicarono la sua foto per mesi, e quando tornò al Louvre migliaia di persone fecero la fila per vederla."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il primo papa santo dopo Pio V",
+      "testo": "Pio X, proclamato santo nel 1954, fu il primo papa a diventare santo dopo Pio V, morto quasi quattro secoli prima. Il suo corpo è esposto in un'urna nella basilica di San Pietro."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Sono nato povero, ho vissuto povero e voglio morire povero.",
+      "autore": "San Pio X",
+      "fonte": "testamento"
+    },
+    {
+      "testo": "Ogni bel gioco dura poco.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "L'occasione fa l'uomo ladro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "De là del podè nò se poeu minga andà.",
+      "regione": "Lombardia",
+      "traduzione": "Al di là del possibile non si può andare.",
+      "spiegazione": "Bisogna fare tutto quello che si può, ma non si possono pretendere miracoli.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "'A cozzanutə vetə lə cornə də l'otrə e nnonə lə sovə.",
+      "regione": "Puglia",
+      "traduzione": "La lumaca vede le corna degli altri e non le sue.",
+      "spiegazione": "Si notano i difetti altrui e mai i propri.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    }
+  ],
+  "prima_pagina": null
+}

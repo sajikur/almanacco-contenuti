@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "08-24",
+  "santo": {
+    "nome": "San Bartolomeo apostolo",
+    "nota": "Uno dei dodici apostoli, identificato con il Natanaele del Vangelo di Giovanni, che Gesù chiamò un israelita senza falsità. Secondo la tradizione fu scorticato vivo in Armenia. Le sue reliquie sono venerate a Roma, sull'isola Tiberina, e a Benevento; è il patrono di Lipari.",
+    "altri": [
+      "Santa Giovanna Antida Thouret",
+      "Sant'Emilia de Vialar",
+      "Sant'Audoeno"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "08-24-79",
+      "anno": 79,
+      "titolo": "L'eruzione del Vesuvio",
+      "testo": "Secondo la data tramandata dalle lettere di Plinio il Giovane, il Vesuvio erutta e seppellisce sotto la cenere e il fango Pompei, Ercolano e Stabia. Oggi molti studiosi pensano che l'eruzione sia avvenuta in autunno.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Eruzione del Vesuvio del 79",
+      "tono": "storico",
+      "indizio": "Domani: il Vesuvio si risveglia sopra Pompei, secondo Plinio il Giovane."
+    },
+    {
+      "id": "08-24-1995",
+      "anno": 1995,
+      "titolo": "Windows 95",
+      "testo": "Microsoft mette in vendita Windows 95, con il pulsante Start e la barra delle applicazioni. A mezzanotte, davanti ai negozi, ci sono le file come per un concerto.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Windows 95",
+      "tono": "leggero",
+      "indizio": "Domani: nei negozi arriva un sistema operativo con il pulsante Start."
+    },
+    {
+      "id": "08-24-2006",
+      "anno": 2006,
+      "titolo": "Plutone non è più un pianeta",
+      "testo": "A Praga l'Unione astronomica internazionale decide che Plutone è troppo piccolo per essere un pianeta: diventa un pianeta nano. Il sistema solare passa da nove a otto pianeti.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Plutone (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: Plutone smette di essere un pianeta."
+    },
+    {
+      "id": "08-24-1831",
+      "anno": 1831,
+      "titolo": "L'invito sul Beagle",
+      "testo": "Il professore John Henslow scrive al suo allievo ventiduenne Charles Darwin per proporgli di partire come naturalista sulla nave Beagle, in un viaggio intorno al mondo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Secondo viaggio dell'HMS Beagle",
+      "tono": "leggero",
+      "indizio": "Domani: un professore propone a un giovane studente un viaggio intorno al mondo."
+    },
+    {
+      "id": "08-24-1862",
+      "anno": 1862,
+      "titolo": "La lira per tutta l'Italia",
+      "testo": "La legge Pepoli stabilisce che la lira è la moneta di tutto il Regno d'Italia, al posto dei ducati, degli scudi e dei fiorini dei vecchi Stati.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Lira italiana",
+      "tono": "leggero",
+      "indizio": "Domani: la lira diventa la moneta di tutta l'Italia."
+    },
+    {
+      "id": "08-24-1853",
+      "anno": 1853,
+      "titolo": "Le patatine fritte",
+      "testo": "Secondo la leggenda, a Saratoga Springs, il cuoco George Crum, irritato da un cliente che rimandava indietro le patate perché troppo spesse, le taglia sottilissime e le frigge finché diventano croccanti: nascono le patatine.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Patatine fritte",
+      "tono": "leggero",
+      "indizio": "Domani: un cuoco arrabbiato inventa le patatine, dice la leggenda."
+    },
+    {
+      "id": "08-24-1942",
+      "anno": 1942,
+      "titolo": "La carica di Isbuscenskij",
+      "testo": "Sul Don, in Russia, gli squadroni del reggimento Savoia Cavalleria caricano a sciabole sguainate i soldati sovietici: è una delle ultime cariche di cavalleria della storia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Carica di Isbuscenskij",
+      "tono": "storico",
+      "indizio": "Domani: in Russia carica uno degli ultimi reggimenti a cavallo."
+    },
+    {
+      "id": "08-24-1932",
+      "anno": 1932,
+      "titolo": "Earhart attraverso l'America",
+      "testo": "Amelia Earhart è la prima donna a volare senza scalo da costa a costa degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Amelia Earhart",
+      "tono": "leggero",
+      "indizio": "Domani: una donna attraversa in volo l'America senza fermarsi."
+    },
+    {
+      "id": "08-24-1814",
+      "anno": 1814,
+      "titolo": "La Casa Bianca in fiamme",
+      "testo": "Le truppe inglesi entrano a Washington e danno fuoco alla Casa Bianca.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Incendio di Washington",
+      "tono": "storico"
+    },
+    {
+      "id": "08-24-410",
+      "anno": 410,
+      "titolo": "Il sacco di Alarico",
+      "testo": "I Visigoti di Alarico entrano a Roma dalla porta Salaria.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Sacco di Roma (410)",
+      "tono": "storico"
+    },
+    {
+      "id": "08-24-2016",
+      "anno": 2016,
+      "titolo": "Il terremoto di Amatrice",
+      "testo": "Un terremoto colpisce Amatrice e il centro Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto del Centro Italia del 2016",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jorge Luis Borges",
+      "anno": 1899,
+      "chi": "scrittore",
+      "wiki": "Jorge Luis Borges"
+    },
+    {
+      "nome": "Paulo Coelho",
+      "anno": 1947,
+      "chi": "scrittore dell'Alchimista",
+      "wiki": "Paulo Coelho"
+    },
+    {
+      "nome": "Stephen Fry",
+      "anno": 1957,
+      "chi": "attore e scrittore",
+      "wiki": "Stephen Fry"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La pelle di Michelangelo",
+      "testo": "Nel Giudizio universale della Cappella Sistina san Bartolomeo tiene in mano la propria pelle: secondo molti studiosi, il volto sulla pelle afflosciata è un autoritratto di Michelangelo."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La data dell'eruzione",
+      "testo": "Negli scavi di Pompei si sono trovati frutti autunnali, bracieri accesi e, nel 2018, una scritta a carboncino con la data del 17 ottobre: per molti studiosi l'eruzione non avvenne il 24 agosto ma il 24 ottobre del 79."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "La canzone dei Rolling Stones",
+      "testo": "Per la pubblicità di Windows 95, Microsoft pagò milioni di dollari per usare una canzone dei Rolling Stones che parla proprio di avviare qualcosa. L'Empire State Building fu illuminato con i colori del logo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ho sempre immaginato il paradiso come una specie di biblioteca.",
+      "autore": "Jorge Luis Borges",
+      "fonte": "Poema dei doni"
+    },
+    {
+      "testo": "La fortuna aiuta gli audaci.",
+      "autore": "Plinio il Vecchio",
+      "fonte": "secondo Plinio il Giovane, Lettere"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Guai a trùas a Linsì o a l'Adamé, dopo san Bartolomé.",
+      "regione": "Lombardia",
+      "traduzione": "Guai a trovarsi alla malga Lincino o in val Adamè dopo san Bartolomeo.",
+      "spiegazione": "Sulle alte malghe della Valcamonica, dopo il 24 agosto, il tempo può cambiare all'improvviso e fare freddo.",
+      "fonte": "Wikiquote, Proverbi camuni"
+    },
+    {
+      "testo": "Lu suli chi ti viri ti quaria.",
+      "regione": "Sicilia",
+      "traduzione": "Il sole che ti vede ti riscalda.",
+      "spiegazione": "Chi ti sta vicino e ti vuole bene ti aiuta più di chi è lontano.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    }
+  ],
+  "prima_pagina": null
+}
