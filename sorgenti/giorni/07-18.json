@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "giorno": "07-18",
+  "santo": {
+    "nome": "San Bruno di Segni",
+    "nota": "Nato a Solero, vicino ad Asti, nell'XI secolo, fu un grande studioso della Bibbia e collaboratore di papa Gregorio VII. Vescovo di Segni, nel Lazio, si ritirò poi a Montecassino, dove fu eletto abate. È il patrono di Segni.",
+    "altri": [
+      "Santa Sinforosa e i sette figli",
+      "San Materno di Milano",
+      "San Rufillo di Forlimpopoli"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale di Nelson Mandela",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-18-1976",
+      "anno": 1976,
+      "titolo": "Il primo dieci di Nadia",
+      "testo": "Alle Olimpiadi di Montréal la ginnasta rumena Nadia Comăneci, quattordici anni, ottiene alle parallele il primo dieci della storia della ginnastica. Il tabellone, che non prevedeva il dieci, mostra 1,00.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Nadia Comăneci",
+      "tono": "leggero",
+      "indizio": "Domani: una ginnasta di quattordici anni ottiene un voto che il tabellone non sa scrivere."
+    },
+    {
+      "id": "07-18-1898",
+      "anno": 1898,
+      "titolo": "Il polonio",
+      "testo": "Marie e Pierre Curie annunciano all'Accademia delle scienze di Parigi la scoperta di un nuovo elemento radioattivo: lo chiamano polonio, in onore della Polonia, la patria di Marie.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Polonio",
+      "tono": "leggero",
+      "indizio": "Domani: due scienziati scoprono un elemento e gli danno il nome di un paese."
+    },
+    {
+      "id": "07-18-64",
+      "anno": 64,
+      "titolo": "L'incendio di Roma",
+      "testo": "Nella notte scoppia un incendio vicino al Circo Massimo: brucerà per sei giorni e distruggerà gran parte di Roma. Si dirà che Nerone suonava la lira guardando le fiamme.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Grande incendio di Roma",
+      "tono": "storico",
+      "indizio": "Domani: a Roma scoppia un incendio che brucerà per sei giorni."
+    },
+    {
+      "id": "07-18-1992",
+      "anno": 1992,
+      "titolo": "Porco Rosso",
+      "testo": "Esce in Giappone Porco Rosso di Hayao Miyazaki: la storia di un aviatore italiano trasformato in maiale, che combatte i pirati dell'aria sull'Adriatico.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Porco Rosso",
+      "tono": "leggero",
+      "indizio": "Domani: esce il cartone animato di un aviatore trasformato in maiale."
+    },
+    {
+      "id": "07-18--390",
+      "anno": -390,
+      "titolo": "L'Allia",
+      "testo": "Sul fiume Allia, a nord di Roma, i Galli di Brenno sconfiggono i Romani e marciano sulla città. Per i Romani il 18 luglio resterà per sempre un giorno nefasto.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia del fiume Allia",
+      "tono": "storico"
+    },
+    {
+      "id": "07-18-1870",
+      "anno": 1870,
+      "titolo": "L'infallibilità del papa",
+      "testo": "Il Concilio Vaticano I proclama il dogma dell'infallibilità del papa quando parla di fede e di morale.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Concilio Vaticano I",
+      "tono": "storico"
+    },
+    {
+      "id": "07-18-1942",
+      "anno": 1942,
+      "titolo": "Il primo jet",
+      "testo": "Vola per la prima volta con i soli motori a reazione il Messerschmitt Me 262.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Messerschmitt Me 262",
+      "tono": "leggero",
+      "indizio": "Domani: vola il primo aereo a reazione."
+    },
+    {
+      "id": "07-18-1989",
+      "anno": 1989,
+      "titolo": "Il falò dell'avorio",
+      "testo": "In Kenya il presidente Moi dà fuoco a dodici tonnellate di zanne d'elefante sequestrate ai bracconieri.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Commercio dell'avorio",
+      "tono": "leggero",
+      "indizio": "Domani: in Kenya si bruciano dodici tonnellate d'avorio."
+    },
+    {
+      "id": "07-18-1866",
+      "anno": 1866,
+      "titolo": "Pieve di Ledro",
+      "testo": "Nella valle di Ledro i garibaldini combattono gli austriaci.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terza guerra d'indipendenza italiana",
+      "tono": "storico"
+    },
+    {
+      "id": "07-18-1995",
+      "anno": 1995,
+      "titolo": "Fabio Casartelli",
+      "testo": "Al Tour de France il ciclista Fabio Casartelli muore cadendo in discesa sul colle di Portet d'Aspet.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Fabio Casartelli",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "William Makepeace Thackeray",
+      "anno": 1811,
+      "chi": "scrittore",
+      "wiki": "William Makepeace Thackeray"
+    },
+    {
+      "nome": "Nelson Mandela",
+      "anno": 1918,
+      "chi": "presidente del Sudafrica, premio Nobel",
+      "wiki": "Nelson Mandela"
+    },
+    {
+      "nome": "John Glenn",
+      "anno": 1921,
+      "chi": "astronauta",
+      "wiki": "John Glenn"
+    },
+    {
+      "nome": "Richard Branson",
+      "anno": 1950,
+      "chi": "imprenditore",
+      "wiki": "Richard Branson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Marco Pagot",
+      "testo": "Il protagonista di Porco Rosso si chiama Marco Pagot, in omaggio ai Pagot, la famiglia di disegnatori italiani di Calimero, con cui Miyazaki aveva lavorato al cartone Il fiuto di Sherlock Holmes. All'inizio il film doveva essere un cortometraggio per i voli della Japan Airlines."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il tabellone sbagliato",
+      "testo": "Il tabellone dei punteggi di Montréal aveva solo tre cifre, perché i costruttori erano sicuri che nessuno avrebbe mai preso dieci. In quelle Olimpiadi Nadia Comăneci ne prese sette."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Due Nobel",
+      "testo": "Marie Curie è l'unica persona ad aver vinto due premi Nobel in due scienze diverse: la fisica nel 1903 e la chimica nel 1911. I suoi quaderni sono ancora radioattivi e si consultano con le protezioni."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Sembra sempre impossibile, finché non viene fatto.",
+      "autore": "attribuita a Nelson Mandela",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Nella vita non c'è nulla da temere, solo da capire.",
+      "autore": "attribuita a Marie Curie",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Roma non fu fatta in un giorno.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'amor no pol star sconto.",
+      "regione": "Veneto",
+      "traduzione": "L'amore non può restare nascosto.",
+      "spiegazione": "Quando si è innamorati, prima o poi si vede.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Sas cabras andant da in puncta in puncta, sos cascos dai bucca in bucca.",
+      "regione": "Sardegna",
+      "traduzione": "Le capre vanno di cima in cima, gli sbadigli di bocca in bocca.",
+      "spiegazione": "Certe cose si attaccano: lo sbadiglio passa da una persona all'altra.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

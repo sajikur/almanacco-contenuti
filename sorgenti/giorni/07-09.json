@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "giorno": "07-09",
+  "santo": {
+    "nome": "Santa Veronica Giuliani",
+    "nota": "Nata nel 1660 a Mercatello sul Metauro, nelle Marche, fu clarissa cappuccina a Città di Castello per cinquant'anni. Per obbedienza al confessore scrisse un diario di più di ventimila pagine sulle sue esperienze mistiche.",
+    "altri": [
+      "Santa Paolina Visintainer",
+      "Sant'Agostino Zhao Rong e compagni",
+      "San Brizio di Spoleto"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'indipendenza in Argentina",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-09-2006",
+      "anno": 2006,
+      "titolo": "Campioni del mondo a Berlino",
+      "testo": "All'Olympiastadion di Berlino l'Italia di Marcello Lippi batte la Francia ai rigori e vince il suo quarto campionato del mondo. Il rigore decisivo lo segna Fabio Grosso.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Campionato mondiale di calcio 2006",
+      "tono": "leggero",
+      "indizio": "Domani: a Berlino l'Italia gioca la finale del mondiale contro la Francia."
+    },
+    {
+      "id": "07-09-1357",
+      "anno": 1357,
+      "titolo": "Il ponte dei numeri dispari",
+      "testo": "A Praga l'imperatore Carlo IV posa la prima pietra del ponte Carlo. Gli astrologi avevano scelto il momento: anno 1357, giorno 9, mese 7, ore 5 e 31, cioè 135797531, che si legge uguale nei due sensi.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Ponte Carlo",
+      "tono": "leggero",
+      "indizio": "Domani: a Praga si posa la prima pietra di un ponte in un momento scelto dagli astrologi."
+    },
+    {
+      "id": "07-09-1877",
+      "anno": 1877,
+      "titolo": "Il primo Wimbledon",
+      "testo": "A Wimbledon, vicino a Londra, comincia il primo torneo di tennis su prato: ventidue giocatori, tutti uomini, e duecento spettatori alla finale.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Torneo di Wimbledon 1877",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra comincia il primo torneo di tennis su prato."
+    },
+    {
+      "id": "07-09-1922",
+      "anno": 1922,
+      "titolo": "Meno di un minuto",
+      "testo": "Johnny Weissmuller è il primo uomo a nuotare i cento metri stile libero in meno di un minuto: 58 secondi e 6. Diventerà poi Tarzan al cinema.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Johnny Weissmuller",
+      "tono": "leggero",
+      "indizio": "Domani: un nuotatore scende per primo sotto il minuto nei cento metri."
+    },
+    {
+      "id": "07-09-1958",
+      "anno": 1958,
+      "titolo": "L'onda di Lituya",
+      "testo": "In Alaska un terremoto fa crollare una montagna nella baia di Lituya: l'onda sale sul versante opposto fino a 524 metri d'altezza, la più alta mai misurata.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Baia di Lituya",
+      "tono": "storico",
+      "indizio": "Domani: in Alaska un'onda sale su una montagna per più di cinquecento metri."
+    },
+    {
+      "id": "07-09-1955",
+      "anno": 1955,
+      "titolo": "Il manifesto Russell-Einstein",
+      "testo": "A Londra Bertrand Russell presenta un appello contro le armi nucleari firmato da undici scienziati, tra cui Einstein pochi giorni prima di morire.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Manifesto Russell-Einstein",
+      "tono": "storico"
+    },
+    {
+      "id": "07-09-1816",
+      "anno": 1816,
+      "titolo": "L'indipendenza argentina",
+      "testo": "A Tucumán le Province Unite del Río de la Plata dichiarano l'indipendenza dalla Spagna.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dichiarazione d'indipendenza dell'Argentina",
+      "tono": "storico"
+    },
+    {
+      "id": "07-09-1762",
+      "anno": 1762,
+      "titolo": "Caterina la Grande",
+      "testo": "Con un colpo di Stato Caterina diventa imperatrice di tutte le Russie al posto del marito.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Caterina II di Russia",
+      "tono": "storico"
+    },
+    {
+      "id": "07-09-2011",
+      "anno": 2011,
+      "titolo": "Il Sudan del Sud",
+      "testo": "Il Sudan del Sud diventa indipendente: è lo Stato più giovane del mondo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Sudan del Sud",
+      "tono": "storico"
+    },
+    {
+      "id": "07-09-1978",
+      "anno": 1978,
+      "titolo": "Il giuramento di Pertini",
+      "testo": "Sandro Pertini giura come presidente della Repubblica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Sandro Pertini",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Elias Howe",
+      "anno": 1819,
+      "chi": "inventore della macchina per cucire",
+      "wiki": "Elias Howe"
+    },
+    {
+      "nome": "Ottorino Respighi",
+      "anno": 1879,
+      "chi": "compositore dei Pini di Roma",
+      "wiki": "Ottorino Respighi"
+    },
+    {
+      "nome": "Barbara Cartland",
+      "anno": 1901,
+      "chi": "scrittrice di romanzi rosa",
+      "wiki": "Barbara Cartland"
+    },
+    {
+      "nome": "Oliver Sacks",
+      "anno": 1933,
+      "chi": "neurologo e scrittore",
+      "wiki": "Oliver Sacks"
+    },
+    {
+      "nome": "Tom Hanks",
+      "anno": 1956,
+      "chi": "attore",
+      "wiki": "Tom Hanks"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Le uova nella malta",
+      "testo": "Una leggenda di Praga racconta che per rendere più solido il ponte Carlo si mescolarono uova alla malta, e che da tutta la Boemia arrivarono carri di uova. Un villaggio, per paura che si rompessero, le mandò sode."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La santa trentina del Brasile",
+      "testo": "Santa Paolina Visintainer, festeggiata oggi, era nata a Vigolo Vattaro, in Trentino, e da bambina emigrò con la famiglia in Brasile. Lì fondò una congregazione di suore ed è diventata la prima santa del Brasile."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "I rigori di Berlino",
+      "testo": "Nella finale del 2006 l'Italia segnò tutti e cinque i rigori: Pirlo, Materazzi, De Rossi, Del Piero e Grosso. In quel mondiale gli azzurri presero solo due gol, un autogol e un rigore."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Se saprai incontrare il Trionfo e la Rovina e trattarli allo stesso modo, quei due impostori.",
+      "autore": "Rudyard Kipling",
+      "fonte": "Se, scritto sopra l'ingresso del campo centrale di Wimbledon"
+    },
+    {
+      "testo": "Chi non risica non rosica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Il cielo è azzurro sopra Berlino.",
+      "autore": "Marco Civoli",
+      "fonte": "telecronaca Rai, 2006"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A bon vasceddu nun manca timuni.",
+      "regione": "Sicilia",
+      "traduzione": "A una buona nave non manca il timone.",
+      "spiegazione": "Chi è ben organizzato ha sempre gli strumenti per cavarsela.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Buona amistà è un altro parentà.",
+      "regione": "Toscana",
+      "traduzione": "Una buona amicizia è come un'altra parentela.",
+      "spiegazione": "Gli amici veri sono come una seconda famiglia.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

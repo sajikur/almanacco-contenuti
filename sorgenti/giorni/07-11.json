@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "giorno": "07-11",
+  "santo": {
+    "nome": "San Benedetto da Norcia",
+    "nota": "Nato a Norcia verso il 480, studiò a Roma ma fuggì dalla città per vivere da eremita in una grotta a Subiaco. Fondò poi l'abbazia di Montecassino e scrisse la Regola, che riassunse la vita del monaco nella preghiera e nel lavoro. È il patrono d'Europa.",
+    "altri": [
+      "Sant'Olga di Kiev",
+      "San Pio I papa",
+      "Sant'Abbondio di Cordova"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di San Benedetto, patrono d'Europa",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-11-1899",
+      "anno": 1899,
+      "titolo": "Nasce la FIAT",
+      "testo": "A Torino, a Palazzo Bricherasio, un gruppo di nobili e imprenditori, tra cui Giovanni Agnelli, firma l'atto che fa nascere la Fabbrica italiana automobili Torino: la FIAT.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "FIAT",
+      "tono": "leggero",
+      "indizio": "Domani: a Torino si firma l'atto di nascita di una fabbrica di automobili."
+    },
+    {
+      "id": "07-11-1982",
+      "anno": 1982,
+      "titolo": "Campioni del mondo a Madrid",
+      "testo": "Allo stadio Bernabéu di Madrid l'Italia di Enzo Bearzot batte la Germania Ovest tre a uno e vince il suo terzo mondiale. In tribuna esulta il presidente Pertini.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Campionato mondiale di calcio 1982",
+      "tono": "leggero",
+      "indizio": "Domani: a Madrid l'Italia gioca la finale dei mondiali contro la Germania."
+    },
+    {
+      "id": "07-11-1893",
+      "anno": 1893,
+      "titolo": "La prima perla coltivata",
+      "testo": "In Giappone Kōkichi Mikimoto, figlio di un venditore di tagliatelle, ottiene la prima perla coltivata inserendo un granello dentro un'ostrica.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Mikimoto Kōkichi",
+      "tono": "leggero",
+      "indizio": "Domani: in Giappone un'ostrica produce la prima perla coltivata."
+    },
+    {
+      "id": "07-11-1960",
+      "anno": 1960,
+      "titolo": "Il buio oltre la siepe",
+      "testo": "Negli Stati Uniti esce Il buio oltre la siepe di Harper Lee: la storia dell'avvocato Atticus Finch raccontata dalla figlia Scout. Vincerà il Pulitzer.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Il buio oltre la siepe",
+      "tono": "leggero",
+      "indizio": "Domani: esce un romanzo raccontato da una bambina di nome Scout."
+    },
+    {
+      "id": "07-11-1979",
+      "anno": 1979,
+      "titolo": "Lo Skylab cade",
+      "testo": "La stazione spaziale americana Skylab rientra nell'atmosfera e i suoi pezzi cadono nell'Australia occidentale. Il comune di Esperance multa la NASA per aver gettato rifiuti.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Skylab",
+      "tono": "leggero",
+      "indizio": "Domani: una stazione spaziale cade in Australia e si prende una multa."
+    },
+    {
+      "id": "07-11-2021",
+      "anno": 2021,
+      "titolo": "Campioni d'Europa a Wembley",
+      "testo": "A Wembley l'Italia di Roberto Mancini batte l'Inghilterra ai rigori e vince il suo secondo campionato europeo.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Finale del campionato europeo di calcio 2020",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra l'Italia batte l'Inghilterra ai rigori."
+    },
+    {
+      "id": "07-11-1859",
+      "anno": 1859,
+      "titolo": "L'armistizio di Villafranca",
+      "testo": "A Villafranca di Verona Napoleone III e Francesco Giuseppe firmano l'armistizio: la Lombardia passa al Piemonte, ma il Veneto resta austriaco. Cavour si dimette per protesta.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Armistizio di Villafranca",
+      "tono": "storico"
+    },
+    {
+      "id": "07-11-1914",
+      "anno": 1914,
+      "titolo": "Il debutto di Babe Ruth",
+      "testo": "Babe Ruth gioca la sua prima partita in serie A, come lanciatore dei Boston Red Sox.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Babe Ruth",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-11-1804",
+      "anno": 1804,
+      "titolo": "Il duello di Hamilton",
+      "testo": "Nel New Jersey il vicepresidente Aaron Burr ferisce a morte in duello Alexander Hamilton.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Duello Burr-Hamilton",
+      "tono": "storico"
+    },
+    {
+      "id": "07-11-1897",
+      "anno": 1897,
+      "titolo": "Il pallone verso il Polo",
+      "testo": "Lo svedese Salomon Andrée parte dalle Svalbard in pallone per raggiungere il Polo Nord.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Spedizione polare di Andrée",
+      "tono": "storico"
+    },
+    {
+      "id": "07-11-1979b",
+      "anno": 1979,
+      "titolo": "Giorgio Ambrosoli",
+      "testo": "A Milano viene ucciso l'avvocato Giorgio Ambrosoli.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Giorgio Ambrosoli",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "John Quincy Adams",
+      "anno": 1767,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "John Quincy Adams"
+    },
+    {
+      "nome": "Yul Brynner",
+      "anno": 1920,
+      "chi": "attore",
+      "wiki": "Yul Brynner"
+    },
+    {
+      "nome": "Giorgio Armani",
+      "anno": 1934,
+      "chi": "stilista",
+      "wiki": "Giorgio Armani"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Non ci prendono più",
+      "testo": "Nella finale di Madrid, dopo il terzo gol, il presidente Pertini si alzò in tribuna agitando le braccia. Sul volo di ritorno giocò a scopone con Bearzot, Zoff e Causio, con la Coppa sul tavolo."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "La multa pagata dopo trent'anni",
+      "testo": "La multa di quattrocento dollari data alla NASA da Esperance per i rottami dello Skylab rimase non pagata per trent'anni. Nel 2009 la saldò un conduttore radiofonico californiano raccogliendo i soldi tra gli ascoltatori."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Ora et labora",
+      "testo": "La Regola di san Benedetto ha settantatré capitoli e fissa ogni ora della giornata del monaco, tra preghiera, lavoro, studio e riposo. È ancora seguita in tutto il mondo dai monasteri benedettini."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ora et labora.",
+      "autore": "Motto benedettino",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Non ci prendono più!",
+      "autore": "Sandro Pertini",
+      "fonte": "Madrid, 1982"
+    },
+    {
+      "testo": "Ascolta, figlio, gli insegnamenti del maestro.",
+      "autore": "San Benedetto",
+      "fonte": "Regola, prologo"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Për fesse n'amis a basta 'n bicer ëd vin, për goernelo a basta nen un botal.",
+      "regione": "Piemonte",
+      "traduzione": "Per farsi un amico basta un bicchiere di vino, per mantenerlo non basta una botte.",
+      "spiegazione": "Fare amicizia è facile, conservarla richiede molto di più.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    },
+    {
+      "testo": "Ccu 'u gaddru e senza gaddru Diu fa jornu.",
+      "regione": "Calabria",
+      "traduzione": "Con il gallo o senza il gallo, Dio fa giorno.",
+      "spiegazione": "Il mondo va avanti anche senza di noi: nessuno è indispensabile.",
+      "fonte": "Wikiquote, Proverbi catanzaresi"
+    }
+  ],
+  "prima_pagina": null
+}

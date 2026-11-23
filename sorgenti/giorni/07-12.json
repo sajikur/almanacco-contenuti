@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "giorno": "07-12",
+  "santo": {
+    "nome": "San Giovanni Gualberto",
+    "nota": "Nobile fiorentino dell'XI secolo, un Venerdì santo risparmiò l'uomo che gli aveva ucciso il fratello. Entrato subito dopo nella chiesa di San Miniato, vide il crocifisso chinare il capo verso di lui. Fondò l'abbazia di Vallombrosa ed è il patrono dei forestali.",
+    "altri": [
+      "Santi Ermagora e Fortunato",
+      "San Paolino di Lucca",
+      "Santi Nabore e Felice"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dei santi Ermagora e Fortunato in Friuli",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-12-1962",
+      "anno": 1962,
+      "titolo": "Il primo concerto dei Rolling Stones",
+      "testo": "Al Marquee Club di Londra un gruppo di ragazzi suona per la prima volta con il nome di Rolling Stones, preso da una canzone di Muddy Waters.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "The Rolling Stones",
+      "tono": "leggero",
+      "indizio": "Domani: in un club di Londra suona per la prima volta un gruppo di nome Rolling Stones."
+    },
+    {
+      "id": "07-12-1493",
+      "anno": 1493,
+      "titolo": "Le Cronache di Norimberga",
+      "testo": "A Norimberga esce il Liber Chronicarum di Hartmann Schedel, una storia del mondo illustrata con più di millecinquecento xilografie di città, re e santi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Cronache di Norimberga",
+      "tono": "leggero",
+      "indizio": "Domani: esce a Norimberga una storia del mondo piena di figure."
+    },
+    {
+      "id": "07-12-1979",
+      "anno": 1979,
+      "titolo": "La notte contro la disco",
+      "testo": "Allo stadio di baseball di Chicago una radio organizza la distruzione pubblica di dischi di musica disco: decine di migliaia di vinili esplodono in campo e la partita viene sospesa.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Disco Demolition Night",
+      "tono": "leggero",
+      "indizio": "Domani: in uno stadio di Chicago si fanno esplodere migliaia di dischi."
+    },
+    {
+      "id": "07-12-1997",
+      "anno": 1997,
+      "titolo": "Principessa Mononoke",
+      "testo": "Esce in Giappone Principessa Mononoke di Hayao Miyazaki, la storia di una ragazza cresciuta dai lupi nella foresta.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Principessa Mononoke",
+      "tono": "leggero",
+      "indizio": "Domani: esce in Giappone un cartone animato sulla ragazza dei lupi."
+    },
+    {
+      "id": "07-12-1916",
+      "anno": 1916,
+      "titolo": "Battisti e Filzi",
+      "testo": "Nel castello del Buonconsiglio a Trento gli austriaci giustiziano Cesare Battisti e Fabio Filzi, irredentisti trentini catturati sul fronte.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Cesare Battisti (patriota)",
+      "tono": "storico"
+    },
+    {
+      "id": "07-12-1937",
+      "anno": 1937,
+      "titolo": "La foto del miliziano",
+      "testo": "Life pubblica la foto di Robert Capa del miliziano spagnolo colpito mentre corre: una delle immagini più famose e discusse della guerra.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Morte di un miliziano",
+      "tono": "storico",
+      "indizio": "Domani: esce una delle foto di guerra più discusse."
+    },
+    {
+      "id": "07-12-2010",
+      "anno": 2010,
+      "titolo": "La centrale a idrogeno",
+      "testo": "A Fusina, vicino a Venezia, entra in funzione la prima centrale elettrica a idrogeno di dimensioni industriali.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Centrale termoelettrica di Fusina",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-12-1998",
+      "anno": 1998,
+      "titolo": "La Francia campione",
+      "testo": "A Saint-Denis la Francia di Zidane batte il Brasile e vince il suo primo mondiale.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Campionato mondiale di calcio 1998",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-12-1543",
+      "anno": 1543,
+      "titolo": "La sesta moglie",
+      "testo": "Enrico VIII sposa Caterina Parr, la sua sesta moglie, che gli sopravviverà.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Caterina Parr",
+      "tono": "storico"
+    },
+    {
+      "id": "07-12-2016",
+      "anno": 2016,
+      "titolo": "Andria",
+      "testo": "Due treni si scontrano tra Andria e Corato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incidente ferroviario di Andria",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Henry David Thoreau",
+      "anno": 1817,
+      "chi": "scrittore di Walden",
+      "wiki": "Henry David Thoreau"
+    },
+    {
+      "nome": "George Eastman",
+      "anno": 1854,
+      "chi": "fondatore della Kodak",
+      "wiki": "George Eastman"
+    },
+    {
+      "nome": "Amedeo Modigliani",
+      "anno": 1884,
+      "chi": "pittore livornese",
+      "wiki": "Amedeo Modigliani"
+    },
+    {
+      "nome": "Pablo Neruda",
+      "anno": 1904,
+      "chi": "poeta, premio Nobel",
+      "wiki": "Pablo Neruda"
+    },
+    {
+      "nome": "Malala Yousafzai",
+      "anno": 1997,
+      "chi": "premio Nobel per la pace",
+      "wiki": "Malala Yousafzai"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Le città tutte uguali",
+      "testo": "Le Cronache di Norimberga erano piene di vedute di città, ma molte erano inventate: la stessa xilografia veniva usata per città diverse. Le 1809 figure del libro sono ottenute da poco più di seicento matrici di legno."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il crocifisso di Gualberto",
+      "testo": "Il crocifisso che secondo la tradizione si chinò davanti a Giovanni Gualberto è conservato nella basilica di Santa Trinita, a Firenze. Vallombrosa, l'abbazia che fondò, è circondata da una delle foreste più belle della Toscana."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il nome inventato di Kodak",
+      "testo": "George Eastman, nato oggi, scelse il nome Kodak perché gli piaceva la lettera K, che gli sembrava forte e decisa: voleva una parola breve, facile da pronunciare in tutte le lingue e che non significasse niente."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Andai nei boschi perché volevo vivere in modo consapevole.",
+      "autore": "Henry David Thoreau",
+      "fonte": "Walden"
+    },
+    {
+      "testo": "Voi premete il bottone, noi facciamo il resto.",
+      "autore": "Kodak",
+      "fonte": "pubblicità, 1888"
+    },
+    {
+      "testo": "Chi ben comincia è a metà dell'opera.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Da n'pin ne ghe nassa en castagno.",
+      "regione": "Liguria",
+      "traduzione": "Da un pino non nasce un castagno.",
+      "spiegazione": "Ognuno somiglia alle proprie origini: i figli assomigliano ai genitori.",
+      "fonte": "Wikiquote, Proverbi spezzini"
+    },
+    {
+      "testo": "S'homine maccu istat in s'abba et sididu.",
+      "regione": "Sardegna",
+      "traduzione": "L'uomo sciocco sta nell'acqua e ha sete.",
+      "spiegazione": "Chi non sa usare quello che ha resta nel bisogno anche nell'abbondanza.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

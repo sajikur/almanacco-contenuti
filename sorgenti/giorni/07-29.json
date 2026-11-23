@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "giorno": "07-29",
+  "santo": {
+    "nome": "Santa Marta",
+    "nota": "Sorella di Maria e di Lazzaro, ospitava Gesù nella sua casa di Betania. Il Vangelo la mostra indaffarata in cucina mentre la sorella ascolta. Dal 2021 si festeggiano insieme Marta, Maria e Lazzaro. È la patrona dei cuochi, delle casalinghe e degli albergatori.",
+    "altri": [
+      "Sant'Olaf di Norvegia",
+      "San Lupo di Troyes",
+      "Beato Urbano II papa"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale della tigre",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-29-1954",
+      "anno": 1954,
+      "titolo": "La Compagnia dell'Anello",
+      "testo": "A Londra esce La Compagnia dell'Anello, il primo volume del Signore degli Anelli di J. R. R. Tolkien, un professore di Oxford che aveva inventato anche le lingue degli elfi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "La Compagnia dell'Anello",
+      "tono": "leggero",
+      "indizio": "Domani: esce il primo volume della storia di un anello da distruggere."
+    },
+    {
+      "id": "07-29-1958",
+      "anno": 1958,
+      "titolo": "Nasce la NASA",
+      "testo": "Il presidente Eisenhower firma la legge che crea la NASA, l'agenzia spaziale civile degli Stati Uniti: in undici anni porterà gli uomini sulla Luna.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "NASA",
+      "tono": "leggero",
+      "indizio": "Domani: nasce l'agenzia spaziale americana."
+    },
+    {
+      "id": "07-29-1976",
+      "anno": 1976,
+      "titolo": "La prima donna ministro",
+      "testo": "Tina Anselmi, ex staffetta partigiana di Castelfranco Veneto, diventa ministra del lavoro: è la prima donna ministro della Repubblica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Tina Anselmi",
+      "tono": "storico",
+      "indizio": "Domani: una ex partigiana veneta diventa la prima donna ministro."
+    },
+    {
+      "id": "07-29-1981",
+      "anno": 1981,
+      "titolo": "Il matrimonio di Carlo e Diana",
+      "testo": "Nella cattedrale di San Paolo a Londra il principe Carlo sposa Diana Spencer: lo guardano in televisione settecentocinquanta milioni di persone.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Matrimonio di Carlo e Diana",
+      "tono": "leggero",
+      "indizio": "Domani: un principe si sposa davanti a settecento milioni di telespettatori."
+    },
+    {
+      "id": "07-29-1836",
+      "anno": 1836,
+      "titolo": "L'Arco di Trionfo",
+      "testo": "A Parigi si inaugura l'Arco di Trionfo voluto da Napoleone, finito quindici anni dopo la sua morte.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Arco di Trionfo (Parigi)",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi si inaugura l'Arco di Trionfo."
+    },
+    {
+      "id": "07-29-1851",
+      "anno": 1851,
+      "titolo": "Eunomia",
+      "testo": "Dall'osservatorio di Capodimonte, a Napoli, Annibale de Gasparis scopre l'asteroide Eunomia.",
+      "ambito": "italia",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "15 Eunomia",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-29-1917",
+      "anno": 1917,
+      "titolo": "Nascono gli Arditi",
+      "testo": "A Sdricca di Manzano, in Friuli, nasce il primo reparto d'assalto degli Arditi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Arditi",
+      "tono": "storico"
+    },
+    {
+      "id": "07-29-1948",
+      "anno": 1948,
+      "titolo": "Le Olimpiadi di Londra",
+      "testo": "Si aprono a Londra le prime Olimpiadi dopo la guerra: gli atleti dormono nelle caserme e nei collegi.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XIV Olimpiade",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-29-1947",
+      "anno": 1947,
+      "titolo": "L'ENIAC riacceso",
+      "testo": "Dopo il trasloco, si riaccende l'ENIAC, il primo grande calcolatore elettronico: resterà in funzione fino al 1955.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "ENIAC",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-29-2015",
+      "anno": 2015,
+      "titolo": "Windows 10",
+      "testo": "Microsoft distribuisce Windows 10.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Windows 10",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-29-1900",
+      "anno": 1900,
+      "titolo": "Umberto I",
+      "testo": "A Monza l'anarchico Gaetano Bresci uccide il re Umberto I.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assassinio di Umberto I",
+      "tono": "storico"
+    },
+    {
+      "id": "07-29-1983",
+      "anno": 1983,
+      "titolo": "Rocco Chinnici",
+      "testo": "A Palermo la mafia uccide il giudice Rocco Chinnici.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Rocco Chinnici",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Alexis de Tocqueville",
+      "anno": 1805,
+      "chi": "pensatore politico",
+      "wiki": "Alexis de Tocqueville"
+    },
+    {
+      "nome": "Dag Hammarskjöld",
+      "anno": 1905,
+      "chi": "segretario generale dell'ONU",
+      "wiki": "Dag Hammarskjöld"
+    },
+    {
+      "nome": "Fernando Alonso",
+      "anno": 1981,
+      "chi": "pilota",
+      "wiki": "Fernando Alonso"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il foglio bianco",
+      "testo": "Tolkien raccontava che un giorno, correggendo i compiti degli studenti, trovò un foglio lasciato bianco e ci scrisse sopra: in un buco nella terra viveva uno hobbit. Non sapeva che cosa fosse un hobbit, e decise di scoprirlo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Marta e il drago",
+      "testo": "Secondo una leggenda provenzale santa Marta arrivò in Francia e domò un drago, la Tarasca, legandolo con la sua cintura: a Tarascon lo si porta ancora in processione."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La staffetta Gabriella",
+      "testo": "Durante la Resistenza Tina Anselmi, diciassettenne, faceva la staffetta in bicicletta con il nome di battaglia Gabriella. Da ministra della sanità firmò la legge che creò il servizio sanitario nazionale."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non tutti quelli che vagano sono perduti.",
+      "autore": "J. R. R. Tolkien",
+      "fonte": "La Compagnia dell'Anello"
+    },
+    {
+      "testo": "Marta, Marta, tu ti affanni per molte cose.",
+      "autore": "Vangelo di Luca",
+      "fonte": "10,41"
+    },
+    {
+      "testo": "Chi fa da sé fa per tre.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quando 'l sol insaca Dioba, no gh'è Domenega che piove.",
+      "regione": "Veneto",
+      "traduzione": "Quando il sole tramonta tra le nuvole il giovedì, entro domenica piove.",
+      "spiegazione": "Proverbio sul tempo: un tramonto coperto di giovedì annuncia pioggia per il fine settimana.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Cu campa 'e speranza disperatu mora.",
+      "regione": "Calabria",
+      "traduzione": "Chi vive di speranza muore disperato.",
+      "spiegazione": "Non basta sperare: bisogna darsi da fare.",
+      "fonte": "Wikiquote, Proverbi catanzaresi"
+    }
+  ],
+  "prima_pagina": null
+}

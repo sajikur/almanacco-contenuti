@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "giorno": "07-06",
+  "santo": {
+    "nome": "Santa Maria Goretti",
+    "nota": "Figlia di contadini marchigiani di Corinaldo, emigrati nelle paludi pontine, morì a undici anni nel 1902 a Le Ferriere, vicino a Nettuno, per mano di un vicino di casa. Prima di morire lo perdonò; lui, pentito, assistette alla sua canonizzazione nel 1950.",
+    "altri": [
+      "San Romolo di Fiesole",
+      "Santa Domenica di Tropea",
+      "San Goar"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di San Firmino a Pamplona",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-06-1885",
+      "anno": 1885,
+      "titolo": "Il vaccino contro la rabbia",
+      "testo": "A Parigi Louis Pasteur prova per la prima volta su un essere umano il suo vaccino contro la rabbia: è Joseph Meister, un bambino alsaziano di nove anni morso da un cane. Il bambino guarisce.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Louis Pasteur",
+      "tono": "storico",
+      "indizio": "Domani: Pasteur prova il suo vaccino su un bambino morso da un cane."
+    },
+    {
+      "id": "07-06-1957",
+      "anno": 1957,
+      "titolo": "Lennon incontra McCartney",
+      "testo": "A una festa parrocchiale a Woolton, vicino a Liverpool, il sedicenne John Lennon suona con il suo gruppo, i Quarrymen. Nel pomeriggio un amico gli presenta un ragazzo di quindici anni che sa accordare la chitarra: Paul McCartney.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "The Quarrymen",
+      "tono": "leggero",
+      "indizio": "Domani: a una festa di paese due ragazzi di Liverpool si conoscono."
+    },
+    {
+      "id": "07-06-1919",
+      "anno": 1919,
+      "titolo": "Il dirigibile sull'Atlantico",
+      "testo": "Il dirigibile inglese R34 atterra a New York dopo quattro giorni di volo dalla Scozia: è la prima traversata dell'Atlantico da est a ovest. Un ufficiale si lancia con il paracadute per insegnare a terra come ormeggiarlo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "R34 (dirigibile)",
+      "tono": "leggero",
+      "indizio": "Domani: un dirigibile arriva a New York dalla Scozia."
+    },
+    {
+      "id": "07-06-1964",
+      "anno": 1964,
+      "titolo": "Tutti per uno",
+      "testo": "A Londra debutta A Hard Day's Night, il primo film dei Beatles, che racconta in bianco e nero due giornate pazze del gruppo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "A Hard Day's Night (film)",
+      "tono": "leggero",
+      "indizio": "Domani: debutta al cinema il primo film dei Beatles."
+    },
+    {
+      "id": "07-06-2016",
+      "anno": 2016,
+      "titolo": "Pokémon Go",
+      "testo": "Esce in alcuni paesi il gioco per telefono Pokémon Go: milioni di persone escono per strada a caccia di creature invisibili.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Pokémon GO",
+      "tono": "leggero",
+      "indizio": "Domani: milioni di persone vanno a caccia di mostriciattoli con il telefono."
+    },
+    {
+      "id": "07-06-1495",
+      "anno": 1495,
+      "titolo": "La battaglia di Fornovo",
+      "testo": "Sul Taro, vicino a Parma, gli eserciti della Lega italiana affrontano i francesi di Carlo VIII, che si aprono la strada verso casa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Fornovo",
+      "tono": "storico",
+      "indizio": "Domani: sul Taro si combatte contro un re francese."
+    },
+    {
+      "id": "07-06-1785",
+      "anno": 1785,
+      "titolo": "Il dollaro",
+      "testo": "Il Congresso americano sceglie il dollaro, diviso in cento parti, come moneta degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dollaro statunitense",
+      "tono": "storico",
+      "indizio": "Domani: l'America sceglie il dollaro."
+    },
+    {
+      "id": "07-06-1912",
+      "anno": 1912,
+      "titolo": "Il primo record dei cento metri",
+      "testo": "Alle Olimpiadi di Stoccolma l'americano Donald Lippincott corre i cento metri in 10 secondi e 6: è il primo record del mondo ufficiale.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "100 metri piani",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-06-1942",
+      "anno": 1942,
+      "titolo": "Il nascondiglio di Anna Frank",
+      "testo": "Ad Amsterdam Anna Frank e la sua famiglia si nascondono nell'alloggio segreto dietro la ditta del padre.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Anna Frank",
+      "tono": "storico",
+      "indizio": "Domani: una famiglia di Amsterdam entra in un nascondiglio segreto."
+    },
+    {
+      "id": "07-06-1957b",
+      "anno": 1957,
+      "titolo": "Althea Gibson a Wimbledon",
+      "testo": "Althea Gibson è la prima atleta nera a vincere Wimbledon.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Althea Gibson",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-06-1415",
+      "anno": 1415,
+      "titolo": "Jan Hus",
+      "testo": "Al concilio di Costanza il riformatore boemo Jan Hus viene condannato al rogo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Jan Hus",
+      "tono": "storico"
+    },
+    {
+      "id": "07-06-1988",
+      "anno": 1988,
+      "titolo": "Piper Alpha",
+      "testo": "Nel mare del Nord esplode la piattaforma petrolifera Piper Alpha.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Piper Alpha",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Frida Kahlo",
+      "anno": 1907,
+      "chi": "pittrice messicana",
+      "wiki": "Frida Kahlo"
+    },
+    {
+      "nome": "Bill Haley",
+      "anno": 1925,
+      "chi": "pioniere del rock and roll",
+      "wiki": "Bill Haley"
+    },
+    {
+      "nome": "Tenzin Gyatso",
+      "anno": 1935,
+      "chi": "XIV Dalai Lama",
+      "wiki": "Tenzin Gyatso"
+    },
+    {
+      "nome": "Sylvester Stallone",
+      "anno": 1946,
+      "chi": "attore",
+      "wiki": "Sylvester Stallone"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La corsa dei tori",
+      "testo": "La festa di San Firmino a Pamplona dura dal 6 al 14 luglio. Ogni mattina alle otto i tori corrono per le vie del centro inseguendo centinaia di persone vestite di bianco con un fazzoletto rosso: un percorso di ottocento metri in pochi minuti."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il custode dell'istituto",
+      "testo": "Joseph Meister, il primo bambino vaccinato contro la rabbia, da grande andò a lavorare all'Istituto Pasteur di Parigi come custode, e lo rimase per tutta la vita."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il ragazzo che sapeva gli accordi",
+      "testo": "Quel giorno a Woolton Paul suonò per John Twenty Flight Rock e mostrò di conoscere a memoria tutte le parole e gli accordi. Pochi giorni dopo John gli chiese di entrare nei Quarrymen. Il campo della festa esiste ancora, dietro la chiesa di San Pietro."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il caso favorisce le menti preparate.",
+      "autore": "Louis Pasteur",
+      "fonte": "Lilla, 1854"
+    },
+    {
+      "testo": "Dipingo me stessa perché sono il soggetto che conosco meglio.",
+      "autore": "attribuita a Frida Kahlo",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cum sos mannos ista coment et in su fogu: non tantu accurzu, non tantu alluntanu.",
+      "regione": "Sardegna",
+      "traduzione": "Con i potenti comportati come con il fuoco: non troppo vicino, non troppo lontano.",
+      "spiegazione": "Con chi comanda bisogna tenere la giusta distanza: avvicinarsi troppo è pericoloso, allontanarsi troppo non conviene.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "L'acque a ddò vive non l'haja 'ndruvula'.",
+      "regione": "Basilicata",
+      "traduzione": "L'acqua che bevi non devi intorbidirla.",
+      "spiegazione": "Non bisogna rovinare le cose e le persone da cui si dipende.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    }
+  ],
+  "prima_pagina": null
+}

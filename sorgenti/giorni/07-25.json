@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "giorno": "07-25",
+  "santo": {
+    "nome": "San Giacomo apostolo",
+    "nota": "Figlio di Zebedeo e fratello di Giovanni, era un pescatore del lago di Tiberiade. Gesù chiamò i due fratelli figli del tuono per il loro carattere. Fu il primo apostolo a morire martire, a Gerusalemme. Secondo la tradizione il suo corpo arrivò in Galizia, dove sorge Santiago de Compostela.",
+    "altri": [
+      "San Cristoforo",
+      "Santa Valentina",
+      "Santa Olimpiade"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giostra dell'Orso a Pistoia",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-25-1909",
+      "anno": 1909,
+      "titolo": "Blériot attraversa la Manica",
+      "testo": "All'alba Louis Blériot decolla da Calais con il suo monoplano e trentasette minuti dopo atterra vicino al castello di Dover, senza bussola: è il primo a sorvolare la Manica in aereo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Louis Blériot",
+      "tono": "leggero",
+      "indizio": "Domani: un aviatore francese attraversa la Manica in aereo."
+    },
+    {
+      "id": "07-25-1943",
+      "anno": 1943,
+      "titolo": "Cade Mussolini",
+      "testo": "Nella notte il Gran consiglio del fascismo vota contro Mussolini. Il pomeriggio il re lo riceve a Villa Savoia, lo sostituisce con il maresciallo Badoglio e lo fa arrestare all'uscita. La sera gli italiani scendono in piazza a festeggiare.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Caduta del fascismo",
+      "tono": "storico",
+      "indizio": "Domani: il re riceve Mussolini a Villa Savoia."
+    },
+    {
+      "id": "07-25-1978",
+      "anno": 1978,
+      "titolo": "La prima bambina in provetta",
+      "testo": "A Oldham, in Inghilterra, nasce Louise Brown, la prima bambina concepita con la fecondazione in vitro: pesa due chili e seicento grammi.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Louise Brown",
+      "tono": "leggero",
+      "indizio": "Domani: in Inghilterra nasce la prima bambina concepita in provetta."
+    },
+    {
+      "id": "07-25-1984",
+      "anno": 1984,
+      "titolo": "La prima donna fuori dalla navicella",
+      "testo": "La cosmonauta sovietica Svetlana Savickaja esce dalla stazione Saljut 7 per tre ore e mezza: è la prima donna a camminare nello spazio. Prova anche a saldare.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Svetlana Savickaja",
+      "tono": "leggero",
+      "indizio": "Domani: una cosmonauta esce per prima a lavorare nello spazio."
+    },
+    {
+      "id": "07-25-1593",
+      "anno": 1593,
+      "titolo": "Parigi val bene una messa",
+      "testo": "A Saint-Denis il re protestante Enrico IV si converte al cattolicesimo per poter entrare a Parigi. Gli attribuiranno una frase famosa, che forse non disse mai.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Enrico IV di Francia",
+      "tono": "storico",
+      "indizio": "Domani: un re protestante si converte per conquistare Parigi."
+    },
+    {
+      "id": "07-25-1897",
+      "anno": 1897,
+      "titolo": "Jack London nel Klondike",
+      "testo": "Il ventunenne Jack London parte da San Francisco per la corsa all'oro: d'oro ne troverà poco, ma tornerà con le storie di Zanna Bianca e del Richiamo della foresta.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Jack London",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-25-1946",
+      "anno": 1946,
+      "titolo": "Martin e Lewis",
+      "testo": "Ad Atlantic City Dean Martin e Jerry Lewis si esibiscono per la prima volta insieme.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Martin e Lewis",
+      "tono": "leggero",
+      "indizio": "Domani: una coppia comica sale per la prima volta sul palco."
+    },
+    {
+      "id": "07-25-1526",
+      "anno": 1526,
+      "titolo": "La battaglia di Camollia",
+      "testo": "Alle porte di Siena i senesi mettono in fuga gli eserciti di Firenze e del papa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Camollia",
+      "tono": "storico"
+    },
+    {
+      "id": "07-25-1992",
+      "anno": 1992,
+      "titolo": "Le Olimpiadi di Barcellona",
+      "testo": "Si aprono le Olimpiadi di Barcellona: un arciere accende il braciere con una freccia infuocata.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XXV Olimpiade",
+      "tono": "leggero",
+      "indizio": "Domani: un arciere accende il braciere olimpico con una freccia."
+    },
+    {
+      "id": "07-25-1956",
+      "anno": 1956,
+      "titolo": "L'Andrea Doria",
+      "testo": "Nella nebbia al largo di Nantucket il transatlantico italiano Andrea Doria viene speronato dalla nave svedese Stockholm.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Andrea Doria (transatlantico)",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Thomas Eakins",
+      "anno": 1844,
+      "chi": "pittore americano",
+      "wiki": "Thomas Eakins"
+    },
+    {
+      "nome": "Rosalind Franklin",
+      "anno": 1920,
+      "chi": "scienziata del DNA",
+      "wiki": "Rosalind Franklin"
+    },
+    {
+      "nome": "Matt LeBlanc",
+      "anno": 1967,
+      "chi": "attore",
+      "wiki": "Matt LeBlanc"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il piede fasciato",
+      "testo": "Blériot volò sulla Manica con un piede ancora fasciato per un'ustione di un incidente precedente, e dovette farsi aiutare a salire sull'aereo. A Dover un giornalista francese gli fece segno sventolando una bandiera tricolore. Vinse le mille sterline del Daily Mail."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il campo della stella",
+      "testo": "Secondo una tradizione il nome Compostela viene da campus stellae, il campo della stella: una luce in cielo avrebbe guidato un eremita alla tomba dell'apostolo. Il simbolo dei pellegrini è la conchiglia di san Giacomo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "L'orso di Pistoia",
+      "testo": "Il 25 luglio Pistoia festeggia il suo patrono san Giacomo con la Giostra dell'Orso: in piazza del Duomo i cavalieri dei quattro rioni corrono lanciando la lancia contro due sagome di orso."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Parigi val bene una messa.",
+      "autore": "attribuita a Enrico IV",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Ultreia!",
+      "autore": "Saluto dei pellegrini di Santiago",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi non risica non rosica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi gh'ha danee fa danee, e chi gh'ha pioeucc fa lenden.",
+      "regione": "Lombardia",
+      "traduzione": "Chi ha soldi fa soldi, e chi ha pidocchi fa lendini.",
+      "spiegazione": "La ricchezza chiama ricchezza e la miseria chiama miseria.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Du gal in t'un pullar i stan mal.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Due galli nello stesso pollaio stanno male.",
+      "spiegazione": "Dove ci sono due capi nascono sempre litigi.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    }
+  ],
+  "prima_pagina": null
+}

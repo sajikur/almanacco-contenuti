@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "giorno": "07-01",
+  "santo": {
+    "nome": "Sant'Aronne",
+    "nota": "Fratello maggiore di Mosè, parlava al faraone al posto suo, perché Mosè diceva di non saper parlare bene. Fu il primo sommo sacerdote di Israele. Secondo la Bibbia il suo bastone, posato nella tenda, fiorì in una notte e fece mandorle.",
+    "altri": [
+      "Santi Casto e Secondino",
+      "Sant'Oliver Plunkett",
+      "Beato Antonio Rosmini"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa nazionale del Canada",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-01-1979",
+      "anno": 1979,
+      "titolo": "Il Walkman",
+      "testo": "In Giappone la Sony mette in vendita il Walkman, un registratore a cassette tascabile con le cuffie: per la prima volta la musica si porta a spasso.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Walkman",
+      "tono": "leggero",
+      "indizio": "Domani: esce un apparecchio che fa ascoltare la musica camminando."
+    },
+    {
+      "id": "07-01-1903",
+      "anno": 1903,
+      "titolo": "Parte il primo Tour de France",
+      "testo": "Da Montgeron, vicino a Parigi, partono sessanta ciclisti per il primo Tour de France. La prima tappa, fino a Lione, è lunga 467 chilometri e la vince Maurice Garin, uno spazzacamino nato in Valle d'Aosta.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Tour de France 1903",
+      "tono": "leggero",
+      "indizio": "Domani: sessanta ciclisti partono per il primo Tour de France."
+    },
+    {
+      "id": "07-01-1908",
+      "anno": 1908,
+      "titolo": "Nasce l'SOS",
+      "testo": "Entra in vigore il segnale SOS come richiesta di soccorso internazionale: tre punti, tre linee, tre punti nell'alfabeto Morse.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "SOS",
+      "tono": "leggero",
+      "indizio": "Domani: entra in vigore il segnale di soccorso più famoso del mondo."
+    },
+    {
+      "id": "07-01-1905",
+      "anno": 1905,
+      "titolo": "Nascono le Ferrovie dello Stato",
+      "testo": "Lo Stato prende in mano le reti ferroviarie Mediterranea, Adriatica e Sicula, gestite fino ad allora da società private: nascono le Ferrovie dello Stato.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ferrovie dello Stato",
+      "tono": "storico",
+      "indizio": "Domani: in Italia nascono le Ferrovie dello Stato."
+    },
+    {
+      "id": "07-01-1931",
+      "anno": 1931,
+      "titolo": "La stazione Centrale di Milano",
+      "testo": "Si inaugura la stazione Centrale di Milano, con la sua enorme galleria di testa coperta da tettoie di ferro e vetro.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Stazione di Milano Centrale",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano si inaugura una stazione gigantesca."
+    },
+    {
+      "id": "07-01-1967",
+      "anno": 1967,
+      "titolo": "Arriva il CAP",
+      "testo": "Le Poste italiane introducono il codice di avviamento postale: cinque cifre sulle buste per smistare più in fretta le lettere.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Codice di avviamento postale",
+      "tono": "leggero",
+      "indizio": "Domani: sulle lettere italiane compaiono cinque numeri nuovi."
+    },
+    {
+      "id": "07-01-2017",
+      "anno": 2017,
+      "titolo": "Vasco al Modena Park",
+      "testo": "Al parco Ferrari di Modena Vasco Rossi suona davanti a più di duecentoventimila persone paganti: è un record mondiale per il concerto di un solo artista.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Modena Park 2017",
+      "tono": "leggero",
+      "indizio": "Domani: un rocker emiliano suona davanti a più di duecentomila persone."
+    },
+    {
+      "id": "07-01-1861",
+      "anno": 1861,
+      "titolo": "L'Osservatore Romano",
+      "testo": "Esce a Roma il primo numero dell'Osservatore Romano, il giornale della Santa Sede.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "L'Osservatore Romano",
+      "tono": "storico"
+    },
+    {
+      "id": "07-01-1881",
+      "anno": 1881,
+      "titolo": "La prima telefonata internazionale",
+      "testo": "Tra St. Stephen, in Canada, e Calais, negli Stati Uniti, si fa la prima telefonata tra due paesi diversi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Telefono",
+      "tono": "leggero",
+      "indizio": "Domani: si fa la prima telefonata tra due paesi."
+    },
+    {
+      "id": "07-01-1858",
+      "anno": 1858,
+      "titolo": "Darwin e Wallace",
+      "testo": "Alla Linnean Society di Londra si leggono insieme gli scritti di Darwin e di Wallace sull'evoluzione per selezione naturale.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Linnean Society of London",
+      "tono": "storico"
+    },
+    {
+      "id": "07-01-1933",
+      "anno": 1933,
+      "titolo": "La crociera di Balbo",
+      "testo": "Da Orbetello decollano gli idrovolanti di Italo Balbo per la crociera aerea verso Chicago e New York.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Crociera aerea del Decennale",
+      "tono": "storico",
+      "indizio": "Domani: decollano gli idrovolanti di Balbo per l'America."
+    },
+    {
+      "id": "07-01-2012",
+      "anno": 2012,
+      "titolo": "Spagna-Italia 4-0",
+      "testo": "A Kiev la Spagna batte l'Italia nella finale degli Europei di calcio.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Campionato europeo di calcio 2012",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Gottfried Wilhelm Leibniz",
+      "anno": 1646,
+      "chi": "filosofo e matematico",
+      "wiki": "Gottfried Wilhelm Leibniz"
+    },
+    {
+      "nome": "George Sand",
+      "anno": 1804,
+      "chi": "scrittrice",
+      "wiki": "George Sand"
+    },
+    {
+      "nome": "Louis Blériot",
+      "anno": 1872,
+      "chi": "aviatore",
+      "wiki": "Louis Blériot"
+    },
+    {
+      "nome": "Diana Spencer",
+      "anno": 1961,
+      "chi": "principessa del Galles",
+      "wiki": "Diana Spencer"
+    },
+    {
+      "nome": "Carl Lewis",
+      "anno": 1961,
+      "chi": "velocista",
+      "wiki": "Carl Lewis"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "SOS non vuol dire niente",
+      "testo": "Si dice che SOS significhi salvate le nostre anime, ma non è vero: fu scelto perché in Morse è facilissimo da battere e da riconoscere, anche in mezzo ai disturbi. Lo lanciò anche il Titanic, nel 1912, insieme al vecchio segnale CQD."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Lo spazzacamino",
+      "testo": "Maurice Garin, vincitore del primo Tour, era nato ad Arvier, in Valle d'Aosta, ed era emigrato in Francia da bambino come spazzacamino. Le tappe erano così lunghe che si correva anche di notte."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Due cuffie",
+      "testo": "Il primo Walkman aveva due prese per le cuffie, perché alla Sony pensavano che ascoltare da soli fosse maleducato. Aveva anche un tasto per parlare con l'amico senza togliersi le cuffie."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Viviamo nel migliore dei mondi possibili.",
+      "autore": "Gottfried Wilhelm Leibniz",
+      "fonte": "Saggi di teodicea"
+    },
+    {
+      "testo": "C'è una sola felicità nella vita: amare ed essere amati.",
+      "autore": "attribuita a George Sand",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Giugno, la falce in pugno; se non è in pugno bene, luglio ne viene.",
+      "regione": "Toscana",
+      "traduzione": "A giugno la falce in mano; se non l'hai presa bene, arriva luglio.",
+      "spiegazione": "Chi non ha finito di mietere a giugno deve sbrigarsi: luglio è alle porte.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Fœm de rost no l'empienés la panza.",
+      "regione": "Lombardia",
+      "traduzione": "Il fumo dell'arrosto non riempie la pancia.",
+      "spiegazione": "Le apparenze e le promesse non bastano: servono le cose concrete.",
+      "fonte": "Wikiquote, Proverbi bresciani"
+    }
+  ],
+  "prima_pagina": null
+}

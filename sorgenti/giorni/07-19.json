@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "giorno": "07-19",
+  "santo": {
+    "nome": "Santa Macrina",
+    "nota": "Sorella maggiore di san Basilio e di san Gregorio di Nissa, nel IV secolo trasformò la grande casa di famiglia in Cappadocia in una comunità dove vivevano insieme, come uguali, le donne della famiglia e le loro antiche serve. Il fratello Gregorio la chiamava la maestra.",
+    "altri": [
+      "Sant'Arsenio il Grande",
+      "San Simmaco papa",
+      "San Felice di Verona"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-19-1975",
+      "anno": 1975,
+      "titolo": "Apre Gardaland",
+      "testo": "A Castelnuovo del Garda apre Gardaland, il primo grande parco divertimenti italiano, con un laghetto, una pagoda e un trenino.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Gardaland",
+      "tono": "leggero",
+      "indizio": "Domani: sulle rive del Garda apre un parco divertimenti."
+    },
+    {
+      "id": "07-19-1900",
+      "anno": 1900,
+      "titolo": "La prima metropolitana di Parigi",
+      "testo": "Durante l'Esposizione universale apre la prima linea del métro di Parigi, da Porte de Vincennes a Porte Maillot. Le entrate, in ferro verde a forma di piante, le disegna Hector Guimard.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Metropolitana di Parigi",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi apre la prima linea della metropolitana."
+    },
+    {
+      "id": "07-19-1966",
+      "anno": 1966,
+      "titolo": "La Corea",
+      "testo": "Ai mondiali d'Inghilterra, a Middlesbrough, la Corea del Nord batte l'Italia uno a zero con un gol di Pak Doo-ik ed elimina gli azzurri. Al ritorno a Genova la squadra viene accolta con i pomodori.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Italia-Corea del Nord 0-1",
+      "tono": "leggero",
+      "indizio": "Domani: una squadra sconosciuta elimina l'Italia dai mondiali."
+    },
+    {
+      "id": "07-19-1954",
+      "anno": 1954,
+      "titolo": "Il primo disco di Elvis",
+      "testo": "A Memphis esce il primo disco di Elvis Presley, That's All Right, inciso per la Sun Records. Le radio non sanno se presentarlo come un cantante bianco o nero.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "That's All Right",
+      "tono": "leggero",
+      "indizio": "Domani: a Memphis esce il primo disco di un camionista di diciannove anni."
+    },
+    {
+      "id": "07-19-1848",
+      "anno": 1848,
+      "titolo": "La convenzione di Seneca Falls",
+      "testo": "A Seneca Falls, nello stato di New York, si apre il primo congresso per i diritti delle donne: chiede anche il diritto di voto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Convenzione di Seneca Falls",
+      "tono": "storico",
+      "indizio": "Domani: in un paesino americano si apre il primo congresso per i diritti delle donne."
+    },
+    {
+      "id": "07-19-1903",
+      "anno": 1903,
+      "titolo": "Il primo vincitore del Tour",
+      "testo": "Maurice Garin arriva a Parigi e vince il primo Tour de France, con quasi tre ore di vantaggio sul secondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Maurice Garin",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-19-1747",
+      "anno": 1747,
+      "titolo": "L'Assietta",
+      "testo": "Sul colle dell'Assietta, tra la val Chisone e la val di Susa, i soldati piemontesi respingono un esercito francese molto più numeroso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia dell'Assietta",
+      "tono": "storico"
+    },
+    {
+      "id": "07-19-1952",
+      "anno": 1952,
+      "titolo": "Le Olimpiadi di Helsinki",
+      "testo": "Si aprono le Olimpiadi di Helsinki, le prime con gli atleti dell'Unione Sovietica.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XV Olimpiade",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-19-2008",
+      "anno": 2008,
+      "titolo": "Ponyo",
+      "testo": "Esce in Giappone Ponyo sulla scogliera di Hayao Miyazaki, la storia di un pesciolino che vuole diventare bambina.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Ponyo sulla scogliera",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-19-1985",
+      "anno": 1985,
+      "titolo": "Stava",
+      "testo": "In val di Fiemme crollano i bacini di una miniera sopra Stava.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Disastro della Val di Stava",
+      "tono": "tragico"
+    },
+    {
+      "id": "07-19-1992",
+      "anno": 1992,
+      "titolo": "Paolo Borsellino",
+      "testo": "A Palermo, in via D'Amelio, la mafia uccide il giudice Paolo Borsellino e cinque agenti della scorta.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di via D'Amelio",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Samuel Colt",
+      "anno": 1814,
+      "chi": "inventore della pistola a tamburo",
+      "wiki": "Samuel Colt"
+    },
+    {
+      "nome": "Edgar Degas",
+      "anno": 1834,
+      "chi": "pittore delle ballerine",
+      "wiki": "Edgar Degas"
+    },
+    {
+      "nome": "Vladimir Majakovskij",
+      "anno": 1893,
+      "chi": "poeta",
+      "wiki": "Vladimir Majakovskij"
+    },
+    {
+      "nome": "Brian May",
+      "anno": 1947,
+      "chi": "chitarrista dei Queen e astrofisico",
+      "wiki": "Brian May"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Corea come parola",
+      "testo": "Dopo il 1966 in Italia la parola Corea è diventata sinonimo di sconfitta umiliante. Si raccontò che Pak Doo-ik fosse un dentista: in realtà era un caporale dell'esercito, e anni dopo venne in Italia a far visita ai calciatori che aveva battuto."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il chitarrista delle stelle",
+      "testo": "Brian May, nato oggi, aveva lasciato a metà il dottorato in astrofisica per suonare con i Queen. Lo finì trent'anni dopo, nel 2007, con una tesi sulla polvere del sistema solare. Suona con una chitarra costruita da ragazzo con il padre, con il legno di un vecchio caminetto."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Le bocche verdi",
+      "testo": "Le entrate del métro di Hector Guimard, con i lampioni a forma di gambi e la scritta Métropolitain, all'inizio non piacevano: sembravano troppo strane. Oggi ne restano un'ottantina e una è stata regalata alla stazione di Montréal."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Se le stelle si accendono, vuol dire che qualcuno ne ha bisogno.",
+      "autore": "Vladimir Majakovskij",
+      "fonte": "Ascoltate!"
+    },
+    {
+      "testo": "L'arte non è ciò che vedi, ma ciò che fai vedere agli altri.",
+      "autore": "attribuita a Edgar Degas",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi ride il venerdì piange la domenica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A ddonna prena, niente si nèha.",
+      "regione": "Abruzzo",
+      "traduzione": "A una donna incinta non si nega niente.",
+      "spiegazione": "Alle future mamme si accontentano tutte le voglie, anche le più strane.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    },
+    {
+      "testo": "Tancc i sa tancc, nigù i sa tucc.",
+      "regione": "Lombardia",
+      "traduzione": "Tanti sanno tanto, nessuno sa tutto.",
+      "spiegazione": "Ognuno ha qualcosa da insegnare, ma nessuno conosce tutto.",
+      "fonte": "Wikiquote, Proverbi camuni"
+    }
+  ],
+  "prima_pagina": null
+}

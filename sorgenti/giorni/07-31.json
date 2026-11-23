@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "07-31",
+  "santo": {
+    "nome": "Sant'Ignazio di Loyola",
+    "nota": "Nobile basco, ufficiale dell'esercito spagnolo, nel 1521 fu ferito a una gamba da una palla di cannone durante l'assedio di Pamplona. Nella lunga convalescenza lesse le vite dei santi e cambiò vita. A Roma fondò la Compagnia di Gesù, i gesuiti, e scrisse gli Esercizi spirituali.",
+    "altri": [
+      "San Calimero di Milano",
+      "San Giustino de Jacobis",
+      "San Germano d'Auxerre"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-31-1954",
+      "anno": 1954,
+      "titolo": "Il K2",
+      "testo": "Alle sei del pomeriggio Achille Compagnoni e Lino Lacedelli arrivano in cima al K2, la seconda montagna più alta del mondo, con la spedizione italiana di Ardito Desio. Senza ossigeno negli ultimi metri, piantano la bandiera italiana e quella del Pakistan.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Prima salita del K2",
+      "tono": "leggero",
+      "indizio": "Domani: due alpinisti italiani arrivano in cima al K2."
+    },
+    {
+      "id": "07-31-1703",
+      "anno": 1703,
+      "titolo": "Defoe alla gogna",
+      "testo": "A Londra Daniel Defoe, il futuro autore di Robinson Crusoe, viene messo alla gogna per un libretto satirico. Invece di lanciargli ortaggi marci, la folla gli getta fiori e beve alla sua salute.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Daniel Defoe",
+      "tono": "leggero",
+      "indizio": "Domani: uno scrittore viene messo alla gogna, ma la folla gli lancia fiori."
+    },
+    {
+      "id": "07-31-1790",
+      "anno": 1790,
+      "titolo": "Il primo brevetto americano",
+      "testo": "George Washington firma il primo brevetto degli Stati Uniti: a Samuel Hopkins, per un metodo per fare la potassa con la cenere, usata come concime.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Brevetto",
+      "tono": "leggero",
+      "indizio": "Domani: Washington firma il primo brevetto americano, per fare un concime."
+    },
+    {
+      "id": "07-31-1964",
+      "anno": 1964,
+      "titolo": "Ranger 7 sulla Luna",
+      "testo": "Prima di schiantarsi sulla Luna, la sonda americana Ranger 7 manda a Terra più di quattromila fotografie, le prime prese da vicino.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Ranger 7",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda fotografa la Luna da vicino prima di schiantarsi."
+    },
+    {
+      "id": "07-31-1971",
+      "anno": 1971,
+      "titolo": "La macchina sulla Luna",
+      "testo": "Gli astronauti David Scott e James Irwin guidano per la prima volta sulla Luna il rover lunare, un'automobile elettrica pieghevole.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Lunar Roving Vehicle",
+      "tono": "leggero",
+      "indizio": "Domani: per la prima volta si guida un'automobile sulla Luna."
+    },
+    {
+      "id": "07-31-1976",
+      "anno": 1976,
+      "titolo": "La faccia su Marte",
+      "testo": "La NASA diffonde una foto scattata dalla sonda Viking: su una collina di Marte si vede una specie di volto umano. Foto più recenti mostreranno che è solo un gioco di luci e ombre.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Volto su Marte",
+      "tono": "leggero",
+      "indizio": "Domani: una foto di Marte sembra mostrare un volto umano."
+    },
+    {
+      "id": "07-31-1999",
+      "anno": 1999,
+      "titolo": "Un astronomo sulla Luna",
+      "testo": "La sonda Lunar Prospector viene fatta schiantare su un cratere del polo sud lunare. A bordo ci sono le ceneri del geologo Eugene Shoemaker: è l'unico uomo sepolto sulla Luna.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Lunar Prospector",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda porta sulla Luna le ceneri di un astronomo."
+    },
+    {
+      "id": "07-31-1498",
+      "anno": 1498,
+      "titolo": "Colombo a Trinidad",
+      "testo": "Durante il terzo viaggio Cristoforo Colombo avvista un'isola con tre colline e la chiama Trinidad.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Trinidad",
+      "tono": "storico"
+    },
+    {
+      "id": "07-31-1928",
+      "anno": 1928,
+      "titolo": "La prima gara olimpica femminile di atletica",
+      "testo": "Ad Amsterdam l'americana Betty Robinson, sedicenne, vince i cento metri: è la prima gara di atletica femminile delle Olimpiadi.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Betty Robinson",
+      "tono": "leggero",
+      "indizio": "Domani: le donne corrono per la prima volta i cento metri alle Olimpiadi."
+    },
+    {
+      "id": "07-31-1969",
+      "anno": 1969,
+      "titolo": "Elvis a Las Vegas",
+      "testo": "Elvis Presley comincia a Las Vegas una serie di concerti tutti esauriti, tornando sul palco dopo otto anni di soli film.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Elvis Presley",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-31-2003",
+      "anno": 2003,
+      "titolo": "Nasce Sky Italia",
+      "testo": "Comincia a trasmettere Sky Italia, nata dall'unione delle due piattaforme satellitari italiane.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Sky Italia",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Milton Friedman",
+      "anno": 1912,
+      "chi": "economista, premio Nobel",
+      "wiki": "Milton Friedman"
+    },
+    {
+      "nome": "Primo Levi",
+      "anno": 1919,
+      "chi": "scrittore e chimico",
+      "wiki": "Primo Levi"
+    },
+    {
+      "nome": "J. K. Rowling",
+      "anno": 1965,
+      "chi": "autrice di Harry Potter",
+      "wiki": "J. K. Rowling"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Il K2 e Walter Bonatti",
+      "testo": "Della spedizione del K2 faceva parte anche il ventiquattrenne Walter Bonatti, che portò le bombole d'ossigeno fino a ottomila metri e fu costretto a passare la notte all'aperto senza tenda. Per cinquant'anni la sua versione fu contestata; solo nel 2008 il Club alpino italiano gli diede ragione."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il compleanno di Harry",
+      "testo": "J. K. Rowling, nata oggi, ha dato lo stesso compleanno anche a Harry Potter: il 31 luglio. Harry è nato nel 1980."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il sistema periodico",
+      "testo": "Primo Levi, nato oggi a Torino, era un chimico. Nel suo libro Il sistema periodico racconta la sua vita in ventun capitoli, ognuno con il nome di un elemento chimico: la Royal Institution di Londra lo ha scelto come il più bel libro di scienza mai scritto."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Considerate se questo è un uomo.",
+      "autore": "Primo Levi",
+      "fonte": "Se questo è un uomo"
+    },
+    {
+      "testo": "Ad maiorem Dei gloriam.",
+      "autore": "Motto dei gesuiti",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Non esistono pasti gratis.",
+      "autore": "Milton Friedman",
+      "fonte": "titolo di un libro"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Er bove adesso dice cornuto all'asino.",
+      "regione": "Lazio",
+      "traduzione": "Il bue adesso dà del cornuto all'asino.",
+      "spiegazione": "Chi ha un difetto lo rimprovera agli altri: è il bue che dice cornuto all'asino.",
+      "fonte": "Wikiquote, Proverbi romani"
+    },
+    {
+      "testo": "A cchèse de ladre nan scénne a rrubbé.",
+      "regione": "Puglia",
+      "traduzione": "A casa di ladri non andare a rubare.",
+      "spiegazione": "Non cercare di imbrogliare chi è più furbo di te.",
+      "fonte": "Wikiquote, Proverbi gravinesi"
+    }
+  ],
+  "prima_pagina": null
+}

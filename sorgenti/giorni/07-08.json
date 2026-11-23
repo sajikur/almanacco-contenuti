@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "giorno": "07-08",
+  "santo": {
+    "nome": "Santi Aquila e Priscilla",
+    "nota": "Una coppia di sposi ebrei convertiti, che fabbricavano tende come san Paolo. Lo ospitarono a Corinto e lo seguirono a Efeso, dove la loro casa diventò un luogo di preghiera. Paolo li saluta con affetto nelle sue lettere.",
+    "altri": [
+      "San Chiliano",
+      "San Pancrazio di Taormina",
+      "Sant'Alberto da Genova"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-08-1919",
+      "anno": 1919,
+      "titolo": "Nasce l'Associazione nazionale alpini",
+      "testo": "In una birreria di Milano un gruppo di reduci della Grande guerra fonda l'Associazione nazionale alpini, che oggi ha più di trecentomila iscritti.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Associazione Nazionale Alpini",
+      "tono": "leggero",
+      "indizio": "Domani: in una birreria di Milano nasce l'associazione degli alpini."
+    },
+    {
+      "id": "07-08-1978",
+      "anno": 1978,
+      "titolo": "Pertini presidente",
+      "testo": "Il socialista Sandro Pertini, ottantunenne partigiano ed ex presidente della Camera, viene eletto presidente della Repubblica al sedicesimo scrutinio con un record di voti.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sandro Pertini",
+      "tono": "storico",
+      "indizio": "Domani: viene eletto un presidente che diventerà il più amato dagli italiani."
+    },
+    {
+      "id": "07-08-1497",
+      "anno": 1497,
+      "titolo": "Vasco da Gama salpa",
+      "testo": "Da Lisbona parte la flotta di Vasco da Gama: girando l'Africa arriverà in India per mare.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Vasco da Gama",
+      "tono": "storico",
+      "indizio": "Domani: da Lisbona parte una flotta che arriverà in India girando l'Africa."
+    },
+    {
+      "id": "07-08-1853",
+      "anno": 1853,
+      "titolo": "Le navi nere",
+      "testo": "Le quattro navi nere del commodoro americano Matthew Perry entrano nella baia di Edo: il Giappone, chiuso al mondo da due secoli, sarà costretto ad aprirsi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Spedizione di Perry",
+      "tono": "storico",
+      "indizio": "Domani: quattro navi nere americane arrivano davanti a Edo."
+    },
+    {
+      "id": "07-08-1889",
+      "anno": 1889,
+      "titolo": "Il Wall Street Journal",
+      "testo": "A New York esce il primo numero del Wall Street Journal, quattro pagine a due centesimi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "The Wall Street Journal",
+      "tono": "leggero",
+      "indizio": "Domani: esce a New York un giornale di quattro pagine sulla borsa."
+    },
+    {
+      "id": "07-08-1947",
+      "anno": 1947,
+      "titolo": "Il disco volante di Roswell",
+      "testo": "La base aerea di Roswell, nel Nuovo Messico, annuncia di aver recuperato un disco volante. Il giorno dopo si corregge: era un pallone sonda.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Incidente di Roswell",
+      "tono": "leggero",
+      "indizio": "Domani: una base americana annuncia di aver trovato un disco volante."
+    },
+    {
+      "id": "07-08-1996",
+      "anno": 1996,
+      "titolo": "Wannabe",
+      "testo": "Le Spice Girls pubblicano il loro primo singolo, Wannabe: arriverà in testa alle classifiche di trentasette paesi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Wannabe (Spice Girls)",
+      "tono": "leggero",
+      "indizio": "Domani: cinque ragazze inglesi pubblicano il loro primo disco."
+    },
+    {
+      "id": "07-08-1797",
+      "anno": 1797,
+      "titolo": "La Costituzione cisalpina",
+      "testo": "Napoleone dà una costituzione alla Repubblica Cisalpina, con capitale Milano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Repubblica Cisalpina",
+      "tono": "storico"
+    },
+    {
+      "id": "07-08-1904",
+      "anno": 1904,
+      "titolo": "La scuola fino a dodici anni",
+      "testo": "La legge Orlando porta l'obbligo di andare a scuola fino a dodici anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Legge Orlando",
+      "tono": "storico"
+    },
+    {
+      "id": "07-08-1709",
+      "anno": 1709,
+      "titolo": "Poltava",
+      "testo": "A Poltava lo zar Pietro il Grande sconfigge il re di Svezia Carlo XII.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Poltava",
+      "tono": "storico"
+    },
+    {
+      "id": "07-08-1932",
+      "anno": 1932,
+      "titolo": "Il fondo della borsa",
+      "testo": "L'indice Dow Jones tocca il punto più basso della Grande depressione: 41 punti, quasi il novanta per cento in meno del 1929.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Dow Jones Industrial Average",
+      "tono": "storico",
+      "indizio": "Domani: la borsa americana tocca il fondo."
+    },
+    {
+      "id": "07-08-2009",
+      "anno": 2009,
+      "titolo": "Il G8 all'Aquila",
+      "testo": "Si apre all'Aquila, tre mesi dopo il terremoto, il vertice dei capi di Stato del G8.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "G8 dell'Aquila",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jean de La Fontaine",
+      "anno": 1621,
+      "chi": "autore delle Favole",
+      "wiki": "Jean de La Fontaine"
+    },
+    {
+      "nome": "Ferdinand von Zeppelin",
+      "anno": 1838,
+      "chi": "inventore del dirigibile",
+      "wiki": "Ferdinand von Zeppelin"
+    },
+    {
+      "nome": "John D. Rockefeller",
+      "anno": 1839,
+      "chi": "industriale del petrolio",
+      "wiki": "John D. Rockefeller"
+    },
+    {
+      "nome": "Anjelica Huston",
+      "anno": 1951,
+      "chi": "attrice",
+      "wiki": "Anjelica Huston"
+    },
+    {
+      "nome": "Kevin Bacon",
+      "anno": 1958,
+      "chi": "attore",
+      "wiki": "Kevin Bacon"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La penna nera",
+      "testo": "Il cappello degli alpini porta una penna di corvo, nera, per i soldati, e d'aquila, marrone, per gli ufficiali; quella bianca d'oca è per gli ufficiali superiori. Ogni anno l'adunata nazionale riempie una città diversa di centinaia di migliaia di penne nere."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La pipa del presidente",
+      "testo": "Sandro Pertini, sempre con la pipa in mano, aprì il Quirinale ai ragazzi delle scuole, che andavano a trovarlo a migliaia. Si diceva che avesse una collezione di centinaia di pipe."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il trenino del commodoro",
+      "testo": "Quando tornò in Giappone l'anno dopo, Perry portò in regalo un trenino a vapore in scala, con tanto di binari, e un telegrafo. I funzionari giapponesi fecero la fila per salire sul vagoncino, troppo piccolo per loro, sedendosi sul tetto."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Aiutati, che il ciel t'aiuta.",
+      "autore": "Jean de La Fontaine",
+      "fonte": "Favole"
+    },
+    {
+      "testo": "Il lupo perde il pelo ma non il vizio.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "L'unione fa la forza.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A chel mus ca nol puarte baste, no si dai vene.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "A quell'asino che non porta il basto non si dà l'avena.",
+      "spiegazione": "Chi non lavora non ha diritto alla ricompensa.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    },
+    {
+      "testo": "Acqu' e mmòrte sta 'rret a la pòrte.",
+      "regione": "Abruzzo",
+      "traduzione": "L'acqua e la morte stanno dietro la porta.",
+      "spiegazione": "Il temporale e le disgrazie arrivano all'improvviso, quando meno te li aspetti.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}

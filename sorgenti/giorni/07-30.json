@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "giorno": "07-30",
+  "santo": {
+    "nome": "San Pietro Crisologo",
+    "nota": "Nato a Imola verso il 380, fu vescovo di Ravenna quando la città era la capitale dell'Impero d'Occidente. Le sue prediche erano così belle e brevi che lo chiamarono Crisologo, cioè parola d'oro. È il patrono di Imola.",
+    "altri": [
+      "Santi Abdon e Sennen",
+      "San Leopoldo Mandić",
+      "Sant'Orso di Auxerre"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-30-2003",
+      "anno": 2003,
+      "titolo": "L'ultimo Maggiolino",
+      "testo": "Nella fabbrica di Puebla, in Messico, esce l'ultimo Maggiolino Volkswagen del vecchio modello, il numero 21.529.464, azzurro chiaro. Accompagnato da una banda di mariachi, va al museo della Volkswagen.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Volkswagen Maggiolino",
+      "tono": "leggero",
+      "indizio": "Domani: in Messico si costruisce l'ultimo Maggiolino."
+    },
+    {
+      "id": "07-30-1932",
+      "anno": 1932,
+      "titolo": "Fiori e alberi",
+      "testo": "Esce Fiori e alberi di Walt Disney, il primo cartone animato a tre colori Technicolor: vincerà il primo Oscar per il cortometraggio d'animazione.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Fiori e alberi",
+      "tono": "leggero",
+      "indizio": "Domani: esce il primo cartone animato a colori di Disney."
+    },
+    {
+      "id": "07-30-1966",
+      "anno": 1966,
+      "titolo": "L'Inghilterra campione del mondo",
+      "testo": "A Wembley l'Inghilterra batte la Germania Ovest quattro a due dopo i supplementari: uno dei gol di Geoff Hurst batte sulla traversa e forse non entra. È ancora discusso.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Finale del campionato mondiale di calcio 1966",
+      "tono": "leggero",
+      "indizio": "Domani: a Wembley si segna il gol più discusso della storia dei mondiali."
+    },
+    {
+      "id": "07-30-1792",
+      "anno": 1792,
+      "titolo": "La Marsigliese arriva a Parigi",
+      "testo": "I volontari venuti da Marsiglia entrano a Parigi cantando un inno di guerra scritto a Strasburgo: i parigini lo chiameranno la Marsigliese.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "La Marsigliese",
+      "tono": "storico",
+      "indizio": "Domani: i volontari di Marsiglia entrano a Parigi cantando."
+    },
+    {
+      "id": "07-30-1930",
+      "anno": 1930,
+      "titolo": "Il primo campione del mondo",
+      "testo": "A Montevideo l'Uruguay batte l'Argentina quattro a due e vince il primo campionato del mondo di calcio.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Finale del campionato mondiale di calcio 1930",
+      "tono": "leggero",
+      "indizio": "Domani: a Montevideo si gioca la prima finale dei mondiali."
+    },
+    {
+      "id": "07-30-2006",
+      "anno": 2006,
+      "titolo": "L'ultimo Top of the Pops",
+      "testo": "La BBC manda in onda l'ultima puntata settimanale di Top of the Pops, il programma delle classifiche, dopo quarantadue anni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Top of the Pops",
+      "tono": "leggero",
+      "indizio": "Domani: la BBC chiude il programma musicale delle classifiche."
+    },
+    {
+      "id": "07-30-1756",
+      "anno": 1756,
+      "titolo": "Il palazzo di Caterina",
+      "testo": "A Carskoe Selo l'architetto italiano Bartolomeo Rastrelli presenta alla zarina Elisabetta il grande palazzo azzurro e oro che si chiamerà di Caterina.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Palazzo di Caterina",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-30-1419",
+      "anno": 1419,
+      "titolo": "La defenestrazione di Praga",
+      "testo": "A Praga i seguaci di Jan Hus gettano dalle finestre del municipio sette consiglieri.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Defenestrazione di Praga",
+      "tono": "storico"
+    },
+    {
+      "id": "07-30-1619",
+      "anno": 1619,
+      "titolo": "La prima assemblea delle Americhe",
+      "testo": "A Jamestown, in Virginia, si riunisce la prima assemblea eletta dei coloni inglesi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Virginia House of Burgesses",
+      "tono": "storico"
+    },
+    {
+      "id": "07-30-1971",
+      "anno": 1971,
+      "titolo": "Apollo 15 sulla Luna",
+      "testo": "Il modulo lunare dell'Apollo 15 si posa ai piedi degli Appennini lunari.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Apollo 15",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-30-1945",
+      "anno": 1945,
+      "titolo": "L'Indianapolis",
+      "testo": "Un sottomarino giapponese affonda l'incrociatore americano Indianapolis.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "USS Indianapolis (CA-35)",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Emily Brontë",
+      "anno": 1818,
+      "chi": "scrittrice di Cime tempestose",
+      "wiki": "Emily Brontë"
+    },
+    {
+      "nome": "Henry Ford",
+      "anno": 1863,
+      "chi": "industriale dell'automobile",
+      "wiki": "Henry Ford"
+    },
+    {
+      "nome": "Arnold Schwarzenegger",
+      "anno": 1947,
+      "chi": "attore e culturista",
+      "wiki": "Arnold Schwarzenegger"
+    },
+    {
+      "nome": "Kate Bush",
+      "anno": 1958,
+      "chi": "cantautrice",
+      "wiki": "Kate Bush"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il vochito",
+      "testo": "Dal Maggiolino, prodotto dal 1938 al 2003, sono state costruite più di ventun milioni di automobili: è stato a lungo l'automobile più prodotta di un solo modello. In Messico era il taxi di Città del Messico, il vochito."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il guardalinee russo",
+      "testo": "Il gol di Hurst nella finale del 1966 fu convalidato dopo che l'arbitro svizzero consultò il guardalinee Tofiq Bahramov, dell'Azerbaigian sovietico. Oggi lo stadio nazionale di Baku porta il suo nome."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il canto del Reno",
+      "testo": "La Marsigliese fu scritta in una notte a Strasburgo da un ufficiale, Rouget de Lisle, con il titolo di canto di guerra per l'armata del Reno. Prese il nome attuale perché la cantavano i volontari di Marsiglia."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Qualunque sia la sostanza delle nostre anime, la sua e la mia sono la stessa.",
+      "autore": "Emily Brontë",
+      "fonte": "Cime tempestose"
+    },
+    {
+      "testo": "Ogni cliente può avere l'auto del colore che vuole, purché sia nero.",
+      "autore": "Henry Ford",
+      "fonte": "La mia vita e la mia opera"
+    },
+    {
+      "testo": "Tornerò.",
+      "autore": "Terminator",
+      "fonte": "1984"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Andar alla bassa, tòt i sant ajuten.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Ad andare in discesa, tutti i santi aiutano.",
+      "spiegazione": "Quando le cose sono facili tutti sono capaci, il difficile è salire.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    },
+    {
+      "testo": "Senza lilleri 'un si làllera.",
+      "regione": "Toscana",
+      "traduzione": "Senza soldi non si fa baldoria.",
+      "spiegazione": "Per divertirsi ci vogliono i quattrini.",
+      "fonte": "Wikiquote, Proverbi fiorentini"
+    }
+  ],
+  "prima_pagina": null
+}

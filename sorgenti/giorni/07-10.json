@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "giorno": "07-10",
+  "santo": {
+    "nome": "Santi Sette Fratelli",
+    "nota": "Secondo la tradizione erano i sette figli di santa Felicita, una nobile romana, martirizzati con lei nel II secolo per non aver rinnegato la fede. Furono sepolti in quattro diversi cimiteri lungo le vie che uscivano da Roma.",
+    "altri": [
+      "San Canuto IV di Danimarca",
+      "Sante Rufina e Seconda",
+      "Beato Bernardo da Quintavalle"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'indipendenza alle Bahamas",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-10-1962",
+      "anno": 1962,
+      "titolo": "Telstar",
+      "testo": "Da Cape Canaveral parte il satellite Telstar: il giorno dopo porterà per la prima volta in diretta le immagini della televisione da una parte all'altra dell'Atlantico.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Telstar",
+      "tono": "leggero",
+      "indizio": "Domani: parte il satellite che porterà la televisione oltre l'oceano."
+    },
+    {
+      "id": "07-10-1913",
+      "anno": 1913,
+      "titolo": "Il giorno più caldo",
+      "testo": "Nella Valle della Morte, in California, il termometro della stazione di Furnace Creek segna 56,7 gradi: è la temperatura più alta mai registrata sulla Terra.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Valle della Morte",
+      "tono": "leggero",
+      "indizio": "Domani: in California si registra la temperatura più alta mai misurata."
+    },
+    {
+      "id": "07-10-1943",
+      "anno": 1943,
+      "titolo": "Lo sbarco in Sicilia",
+      "testo": "Nella notte le truppe americane e inglesi sbarcano sulle coste della Sicilia, tra Licata e Siracusa: è l'inizio della campagna d'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sbarco in Sicilia",
+      "tono": "storico",
+      "indizio": "Domani: gli alleati sbarcano sulle spiagge della Sicilia."
+    },
+    {
+      "id": "07-10-1925",
+      "anno": 1925,
+      "titolo": "Il processo delle scimmie",
+      "testo": "A Dayton, nel Tennessee, comincia il processo al professore John Scopes, accusato di aver insegnato a scuola la teoria dell'evoluzione.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Processo Scopes",
+      "tono": "storico",
+      "indizio": "Domani: in America si processa un professore per aver insegnato Darwin."
+    },
+    {
+      "id": "07-10-1938",
+      "anno": 1938,
+      "titolo": "Il giro del mondo di Howard Hughes",
+      "testo": "Il milionario americano Howard Hughes parte da New York per il giro del mondo in aereo: lo completerà in meno di quattro giorni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Howard Hughes",
+      "tono": "leggero",
+      "indizio": "Domani: un milionario parte per il giro del mondo in aereo."
+    },
+    {
+      "id": "07-10-1890",
+      "anno": 1890,
+      "titolo": "Il Wyoming",
+      "testo": "Il Wyoming entra negli Stati Uniti: è il primo stato in cui votano anche le donne.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Wyoming",
+      "tono": "storico",
+      "indizio": "Domani: nasce il primo stato americano dove votano le donne."
+    },
+    {
+      "id": "07-10-1985",
+      "anno": 1985,
+      "titolo": "La Rainbow Warrior",
+      "testo": "Nel porto di Auckland agenti segreti francesi affondano la Rainbow Warrior, la nave di Greenpeace.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Affondamento della Rainbow Warrior",
+      "tono": "storico",
+      "indizio": "Domani: viene affondata la nave di Greenpeace."
+    },
+    {
+      "id": "07-10-1304",
+      "anno": 1304,
+      "titolo": "L'incendio di Orsanmichele",
+      "testo": "A Firenze un incendio distrugge la loggia del grano di Orsanmichele.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Orsanmichele",
+      "tono": "storico"
+    },
+    {
+      "id": "07-10-1821",
+      "anno": 1821,
+      "titolo": "La Florida americana",
+      "testo": "Gli Stati Uniti prendono possesso della Florida, comprata dalla Spagna.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Florida",
+      "tono": "storico"
+    },
+    {
+      "id": "07-10-2016",
+      "anno": 2016,
+      "titolo": "Il Portogallo campione d'Europa",
+      "testo": "Il Portogallo batte la Francia uno a zero ai supplementari e vince gli Europei.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Campionato europeo di calcio 2016",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giovanni Calvino",
+      "anno": 1509,
+      "chi": "riformatore",
+      "wiki": "Giovanni Calvino"
+    },
+    {
+      "nome": "Nikola Tesla",
+      "anno": 1856,
+      "chi": "inventore",
+      "wiki": "Nikola Tesla"
+    },
+    {
+      "nome": "Marcel Proust",
+      "anno": 1871,
+      "chi": "scrittore della Recherche",
+      "wiki": "Marcel Proust"
+    },
+    {
+      "nome": "Giorgio de Chirico",
+      "anno": 1888,
+      "chi": "pittore metafisico",
+      "wiki": "Giorgio de Chirico"
+    },
+    {
+      "nome": "Arthur Ashe",
+      "anno": 1943,
+      "chi": "tennista",
+      "wiki": "Arthur Ashe"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Un record discusso",
+      "testo": "Molti meteorologi dubitano del record del 1913: il termometro poteva essere difettoso. Nel 2012 l'organizzazione meteorologica mondiale ha invece cancellato il vecchio primato libico dei 58 gradi, e così la Valle della Morte è tornata in testa."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Telstar in classifica",
+      "testo": "Il satellite Telstar ispirò un pezzo strumentale con lo stesso nome, suonato dal gruppo inglese dei Tornados: nel 1962 fu il primo disco di un gruppo britannico ad arrivare primo nella classifica americana."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La madeleine",
+      "testo": "Nel romanzo di Proust, nato oggi, il sapore di una madeleine inzuppata nel tè fa riaffiorare al narratore tutta l'infanzia. Da allora una madeleine di Proust è qualunque cosa che riporti alla memoria il passato."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il vero viaggio di scoperta non consiste nel cercare nuove terre, ma nell'avere nuovi occhi.",
+      "autore": "attribuita a Marcel Proust",
+      "fonte": "La prigioniera"
+    },
+    {
+      "testo": "Il presente è vostro; il futuro, per cui ho lavorato, è mio.",
+      "autore": "attribuita a Nikola Tesla",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi ha fatto trenta può fare trentuno.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Al bón vein al n'ha bisógn dla frasca.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Il buon vino non ha bisogno della frasca.",
+      "spiegazione": "Ciò che vale non ha bisogno di pubblicità: la frasca appesa fuori era l'insegna delle osterie.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    },
+    {
+      "testo": "Jé megghiə a ci t'anorə e no a ci tə sazziə.",
+      "regione": "Puglia",
+      "traduzione": "È meglio chi ti onora che chi ti sazia.",
+      "spiegazione": "Vale di più chi ti stima davvero di chi ti riempie di doni per interesse.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    }
+  ],
+  "prima_pagina": null
+}

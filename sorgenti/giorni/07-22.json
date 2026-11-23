@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "giorno": "07-22",
+  "santo": {
+    "nome": "Santa Maria Maddalena",
+    "nota": "Discepola di Gesù, originaria di Magdala sul lago di Tiberiade, lo seguì fino alla croce e fu la prima a vederlo risorto, la mattina di Pasqua. Per questo è chiamata l'apostola degli apostoli. Nel 2016 la sua memoria è diventata una festa liturgica.",
+    "altri": [
+      "San Gualtiero di Lodi",
+      "San Girolamo di Pavia",
+      "San Platone di Ancira"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-22-1894",
+      "anno": 1894,
+      "titolo": "La prima corsa automobilistica",
+      "testo": "Da Parigi partono ventuno veicoli a vapore e a benzina per una gara di regolarità fino a Rouen, organizzata da un giornale: è la prima competizione automobilistica della storia. Arriva primo il conte de Dion, alla media di circa diciannove chilometri all'ora.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Parigi-Rouen",
+      "tono": "leggero",
+      "indizio": "Domani: da Parigi parte la prima corsa automobilistica della storia."
+    },
+    {
+      "id": "07-22-1962",
+      "anno": 1962,
+      "titolo": "Il trattino più caro della storia",
+      "testo": "Pochi minuti dopo il lancio, il razzo della sonda Mariner 1 verso Venere esce di rotta e viene fatto esplodere: nel programma di guida mancava un piccolo segno grafico.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Mariner 1",
+      "tono": "leggero",
+      "indizio": "Domani: un razzo esplode per un segno mancante nel programma."
+    },
+    {
+      "id": "07-22-1933",
+      "anno": 1933,
+      "titolo": "Da solo intorno al mondo",
+      "testo": "Wiley Post, un pilota con una benda sull'occhio, torna a New York dopo aver fatto il giro del mondo in aereo, da solo, in sette giorni e diciannove ore.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Wiley Post",
+      "tono": "leggero",
+      "indizio": "Domani: un pilota con una benda sull'occhio fa da solo il giro del mondo."
+    },
+    {
+      "id": "07-22-1997",
+      "anno": 1997,
+      "titolo": "One Piece",
+      "testo": "In Giappone esce il primo capitolo del fumetto One Piece di Eiichirō Oda, le avventure del pirata di gomma Rufy: diventerà il manga più venduto di sempre.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "One Piece",
+      "tono": "leggero",
+      "indizio": "Domani: esce il primo capitolo del fumetto di un pirata di gomma."
+    },
+    {
+      "id": "07-22-2005",
+      "anno": 2005,
+      "titolo": "Cinque metri",
+      "testo": "A Londra la russa Elena Isinbaeva è la prima donna a saltare cinque metri con l'asta.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Elena Isinbaeva",
+      "tono": "leggero",
+      "indizio": "Domani: una saltatrice supera per prima i cinque metri con l'asta."
+    },
+    {
+      "id": "07-22-1598",
+      "anno": 1598,
+      "titolo": "Il mercante di Venezia",
+      "testo": "A Londra Il mercante di Venezia di Shakespeare viene registrato per la stampa.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Il mercante di Venezia",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-22-1793",
+      "anno": 1793,
+      "titolo": "Mackenzie arriva al Pacifico",
+      "testo": "L'esploratore scozzese Alexander Mackenzie arriva sulla costa del Pacifico: è il primo europeo ad attraversare il Nord America da costa a costa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Alexander Mackenzie",
+      "tono": "storico",
+      "indizio": "Domani: un esploratore attraversa per primo il Nord America."
+    },
+    {
+      "id": "07-22-1947",
+      "anno": 1947,
+      "titolo": "La bandiera dell'India",
+      "testo": "L'assemblea costituente indiana adotta la bandiera arancione, bianca e verde con la ruota al centro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Bandiera dell'India",
+      "tono": "storico"
+    },
+    {
+      "id": "07-22-1342",
+      "anno": 1342,
+      "titolo": "L'alluvione della Maddalena",
+      "testo": "Piogge eccezionali fanno straripare i fiumi dell'Europa centrale.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Alluvione della Maddalena",
+      "tono": "tragico"
+    },
+    {
+      "id": "07-22-1970",
+      "anno": 1970,
+      "titolo": "Gioia Tauro",
+      "testo": "Vicino a Gioia Tauro deraglia il treno Freccia del Sud.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di Gioia Tauro",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Alexander Calder",
+      "anno": 1898,
+      "chi": "scultore dei mobiles",
+      "wiki": "Alexander Calder"
+    },
+    {
+      "nome": "Rose Kennedy",
+      "anno": 1890,
+      "chi": "madre di John Kennedy",
+      "wiki": "Rose Kennedy"
+    },
+    {
+      "nome": "Willem Dafoe",
+      "anno": 1955,
+      "chi": "attore",
+      "wiki": "Willem Dafoe"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Piangere come una Maddalena",
+      "testo": "Il modo di dire piangere come una Maddalena viene dalla tradizione che confondeva Maria Maddalena con la peccatrice che lavò i piedi di Gesù con le lacrime. In inglese dalla parola Maddalena viene maudlin, che vuol dire lacrimoso."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "La riga sopra la lettera",
+      "testo": "Lo scrittore Arthur C. Clarke chiamò quello del Mariner 1 il trattino più costoso della storia. In realtà nel programma mancava una piccola riga sopra un simbolo, che cambiava il modo di calcolare la velocità."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il premio a Peugeot",
+      "testo": "Il conte de Dion arrivò primo a Rouen con il suo trattore a vapore, ma la giuria diede il primo premio alle automobili a benzina Peugeot e Panhard, giudicate più sicure e facili da guidare."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ho visto il Signore.",
+      "autore": "Vangelo di Giovanni",
+      "fonte": "20,18"
+    },
+    {
+      "testo": "Il tempo e la paglia maturano le nespole.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Negotiu de binu, negotiu meschinu.",
+      "regione": "Sardegna",
+      "traduzione": "Affare di vino, affare meschino.",
+      "spiegazione": "Gli accordi fatti davanti a un bicchiere spesso non valgono niente.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    },
+    {
+      "testo": "L'acqua arovina li ponti e er vino la testa.",
+      "regione": "Lazio",
+      "traduzione": "L'acqua rovina i ponti e il vino la testa.",
+      "spiegazione": "Bere troppo fa danni, come la piena del fiume.",
+      "fonte": "Wikiquote, Proverbi romani"
+    }
+  ],
+  "prima_pagina": null
+}

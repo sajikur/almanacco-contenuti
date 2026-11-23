@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "giorno": "07-23",
+  "santo": {
+    "nome": "Santa Brigida di Svezia",
+    "nota": "Nobile svedese del Trecento, madre di otto figli, dopo la morte del marito fondò un ordine religioso e si trasferì a Roma, dove visse più di vent'anni. Scrisse le sue visioni e cercò di convincere i papi a tornare da Avignone. È patrona d'Europa.",
+    "altri": [
+      "San Giovanni Cassiano",
+      "Sant'Ezechiele profeta",
+      "San Valeriano di Cimiez"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-23-1995",
+      "anno": 1995,
+      "titolo": "La cometa Hale-Bopp",
+      "testo": "Nella stessa notte due astronomi dilettanti americani, Alan Hale nel Nuovo Messico e Thomas Bopp in Arizona, scoprono indipendentemente una cometa: nel 1997 sarà visibile a occhio nudo per diciotto mesi.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Cometa Hale-Bopp",
+      "tono": "leggero",
+      "indizio": "Domani: due astrofili scoprono la stessa cometa nella stessa notte."
+    },
+    {
+      "id": "07-23-1903",
+      "anno": 1903,
+      "titolo": "La prima Ford venduta",
+      "testo": "A Detroit il dentista Ernst Pfennig compra la prima automobile della Ford Motor Company, una Model A da 850 dollari.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Ford Model A (1903)",
+      "tono": "leggero",
+      "indizio": "Domani: un dentista compra la prima automobile di Henry Ford."
+    },
+    {
+      "id": "07-23-1829",
+      "anno": 1829,
+      "titolo": "La prima macchina per scrivere",
+      "testo": "L'americano William Burt brevetta il tipografo, l'antenata della macchina per scrivere: scrive più lentamente che a mano.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "William Austin Burt",
+      "tono": "leggero",
+      "indizio": "Domani: viene brevettata una macchina per scrivere più lenta della penna."
+    },
+    {
+      "id": "07-23-1985",
+      "anno": 1985,
+      "titolo": "Warhol e l'Amiga",
+      "testo": "Alla presentazione del computer Amiga, a New York, Andy Warhol disegna dal vivo con il mouse un ritratto della cantante Debbie Harry.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Amiga 1000",
+      "tono": "leggero",
+      "indizio": "Domani: Andy Warhol disegna un ritratto con un computer."
+    },
+    {
+      "id": "07-23-2003",
+      "anno": 2003,
+      "titolo": "Virgo",
+      "testo": "A Cascina, vicino a Pisa, si inaugura Virgo, l'antenna con due bracci di tre chilometri costruita da Italia e Francia per catturare le onde gravitazionali.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Virgo (interferometro)",
+      "tono": "leggero",
+      "indizio": "Domani: vicino a Pisa si inaugura un'antenna per le onde gravitazionali."
+    },
+    {
+      "id": "07-23-1982",
+      "anno": 1982,
+      "titolo": "Stop alla caccia alle balene",
+      "testo": "La Commissione baleniera internazionale vota la sospensione della caccia commerciale alle balene.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Commissione baleniera internazionale",
+      "tono": "leggero",
+      "indizio": "Domani: si vota per fermare la caccia alle balene."
+    },
+    {
+      "id": "07-23-1962",
+      "anno": 1962,
+      "titolo": "La prima diretta via satellite",
+      "testo": "Attraverso il satellite Telstar va in onda la prima trasmissione televisiva in diretta tra America ed Europa.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Telstar",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-23-1972",
+      "anno": 1972,
+      "titolo": "Landsat",
+      "testo": "Parte il satellite Landsat 1, il primo per fotografare la Terra dallo spazio a scopo civile.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Programma Landsat",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-23-2021",
+      "anno": 2021,
+      "titolo": "Le Olimpiadi di Tokyo",
+      "testo": "A Tokyo si aprono, senza pubblico, le Olimpiadi rinviate di un anno per la pandemia.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XXXII Olimpiade",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-23-1914",
+      "anno": 1914,
+      "titolo": "L'ultimatum alla Serbia",
+      "testo": "L'Austria-Ungheria manda un ultimatum alla Serbia: è il primo passo verso la Grande guerra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Ultimatum austriaco alla Serbia",
+      "tono": "storico"
+    },
+    {
+      "id": "07-23-1930",
+      "anno": 1930,
+      "titolo": "Il terremoto del Vulture",
+      "testo": "Un forte terremoto colpisce l'Irpinia e il Vulture.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto del Vulture del 1930",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Raymond Chandler",
+      "anno": 1888,
+      "chi": "scrittore di gialli",
+      "wiki": "Raymond Chandler"
+    },
+    {
+      "nome": "Amália Rodrigues",
+      "anno": 1920,
+      "chi": "regina del fado",
+      "wiki": "Amália Rodrigues"
+    },
+    {
+      "nome": "Daniel Radcliffe",
+      "anno": 1989,
+      "chi": "attore di Harry Potter",
+      "wiki": "Daniel Radcliffe"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "spazio",
+      "titolo": "Diciotto mesi a occhio nudo",
+      "testo": "La cometa Hale-Bopp passò vicino al Sole nell'aprile 1997 e si vide a occhio nudo per diciotto mesi, un record. Il suo nucleo è largo una cinquantina di chilometri, molto più di quello di Halley. Tornerà tra più di duemila anni."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il fischio dei buchi neri",
+      "testo": "Nel 2017 Virgo, insieme alle antenne americane LIGO, ha captato le onde gravitazionali prodotte dallo scontro di due stelle di neutroni a centotrenta milioni di anni luce: le stesse onde che Einstein aveva previsto un secolo prima."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La casa di Brigida a Roma",
+      "testo": "A Roma, in piazza Farnese, c'è ancora la casa dove santa Brigida visse e morì nel 1373. Le sue suore brigidine la abitano ancora e vi accolgono i pellegrini."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ogni lasciata è persa.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Per queste strade squallide deve andare un uomo che non è squallido.",
+      "autore": "Raymond Chandler",
+      "fonte": "La semplice arte del delitto"
+    },
+    {
+      "testo": "Non è tutto oro quello che luccica.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi a peul nen bate l'aso a bat ël bast.",
+      "regione": "Piemonte",
+      "traduzione": "Chi non può battere l'asino batte il basto.",
+      "spiegazione": "Chi non può prendersela con il responsabile se la prende con chi non c'entra.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    },
+    {
+      "testo": "I favori delle corti sono come sereni d'inverno e nuvoli di state.",
+      "regione": "Toscana",
+      "traduzione": "I favori dei potenti sono come il cielo sereno d'inverno e le nuvole d'estate.",
+      "spiegazione": "Il favore dei potenti dura poco e non ci si può contare.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

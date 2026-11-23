@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "giorno": "07-05",
+  "santo": {
+    "nome": "Sant'Antonio Maria Zaccaria",
+    "nota": "Nato a Cremona nel 1502, studiò medicina a Padova e curò i malati prima di farsi prete. A Milano fondò i Chierici regolari di San Paolo, detti Barnabiti dalla chiesa di San Barnaba, e le suore Angeliche. Morì a trentasei anni.",
+    "altri": [
+      "Santa Filomena",
+      "Santa Febronia di Patti",
+      "Sant'Atanasio l'Atonita"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-05-1687",
+      "anno": 1687,
+      "titolo": "I Principia di Newton",
+      "testo": "A Londra esce il libro Philosophiae Naturalis Principia Mathematica di Isaac Newton: spiega con la stessa legge di gravità la caduta di una mela e il moto dei pianeti.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Philosophiae Naturalis Principia Mathematica",
+      "tono": "storico",
+      "indizio": "Domani: esce un libro che spiega perché cadono le mele e girano i pianeti."
+    },
+    {
+      "id": "07-05-1841",
+      "anno": 1841,
+      "titolo": "La prima gita organizzata",
+      "testo": "Thomas Cook, un falegname inglese, organizza un treno speciale da Leicester a Loughborough per cinquecento persone, con il viaggio e il pranzo compresi in un solo biglietto: è il primo viaggio organizzato.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Thomas Cook",
+      "tono": "leggero",
+      "indizio": "Domani: un falegname inglese inventa il viaggio organizzato."
+    },
+    {
+      "id": "07-05-1946",
+      "anno": 1946,
+      "titolo": "Il bikini",
+      "testo": "Alla piscina Molitor di Parigi lo stilista Louis Réard presenta il bikini, il costume da bagno in due pezzi più piccolo mai visto. Nessuna modella vuole indossarlo: sfila una ballerina.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Bikini",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi si presenta un costume da bagno piccolissimo."
+    },
+    {
+      "id": "07-05-1294",
+      "anno": 1294,
+      "titolo": "Celestino V",
+      "testo": "Dopo più di due anni di conclave, i cardinali eleggono papa un eremita ottantenne che vive sul Morrone, vicino a Sulmona: Pietro da Morrone, Celestino V.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Papa Celestino V",
+      "tono": "storico",
+      "indizio": "Domani: dopo due anni di attesa un eremita abruzzese viene eletto papa."
+    },
+    {
+      "id": "07-05-1865",
+      "anno": 1865,
+      "titolo": "La bandiera rossa",
+      "testo": "In Inghilterra entra in vigore la prima legge sui limiti di velocità: i veicoli a vapore non possono superare le quattro miglia all'ora in campagna e devono essere preceduti da un uomo a piedi con una bandiera rossa.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Locomotive Acts",
+      "tono": "leggero",
+      "indizio": "Domani: in Inghilterra le auto a vapore devono seguire un uomo a piedi con una bandiera rossa."
+    },
+    {
+      "id": "07-05-1928",
+      "anno": 1928,
+      "titolo": "Da Roma al Brasile",
+      "testo": "Arturo Ferrarin e Carlo Del Prete, partiti da Montecelio, vicino a Roma, atterrano in Brasile: 7188 chilometri in linea retta senza scalo, il nuovo record del mondo.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Arturo Ferrarin",
+      "tono": "leggero",
+      "indizio": "Domani: due aviatori italiani volano senza scalo fino in Brasile."
+    },
+    {
+      "id": "07-05-1947",
+      "anno": 1947,
+      "titolo": "Il primo Premio Strega",
+      "testo": "A Roma, nella casa di Maria e Goffredo Bellonci, si assegna il primo Premio Strega: vince Ennio Flaiano con Tempo di uccidere.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Premio Strega",
+      "tono": "leggero",
+      "indizio": "Domani: si assegna il primo premio letterario con il nome di un liquore."
+    },
+    {
+      "id": "07-05-1994",
+      "anno": 1994,
+      "titolo": "Nasce Amazon",
+      "testo": "A Bellevue, vicino a Seattle, Jeff Bezos fonda nel suo garage una società per vendere libri su Internet: diventerà Amazon.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Amazon",
+      "tono": "leggero",
+      "indizio": "Domani: in un garage vicino a Seattle nasce un negozio di libri su Internet."
+    },
+    {
+      "id": "07-05-1996",
+      "anno": 1996,
+      "titolo": "La pecora Dolly",
+      "testo": "In Scozia nasce la pecora Dolly, il primo mammifero clonato da una cellula di un animale adulto.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Dolly (pecora)",
+      "tono": "leggero",
+      "indizio": "Domani: in Scozia nasce una pecora copia identica di un'altra."
+    },
+    {
+      "id": "07-05-1810",
+      "anno": 1810,
+      "titolo": "L'Arena del Sole",
+      "testo": "A Bologna si inaugura l'Arena del Sole, un teatro all'aperto dove si recitava di giorno.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Teatro Arena del Sole",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-05-1975",
+      "anno": 1975,
+      "titolo": "Arthur Ashe a Wimbledon",
+      "testo": "Arthur Ashe è il primo afroamericano a vincere il torneo maschile di Wimbledon.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Arthur Ashe",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-05-1962",
+      "anno": 1962,
+      "titolo": "L'indipendenza dell'Algeria",
+      "testo": "L'Algeria diventa indipendente dalla Francia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Guerra d'Algeria",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Phineas Taylor Barnum",
+      "anno": 1810,
+      "chi": "impresario del circo",
+      "wiki": "Phineas Taylor Barnum"
+    },
+    {
+      "nome": "Cecil Rhodes",
+      "anno": 1853,
+      "chi": "imprenditore",
+      "wiki": "Cecil Rhodes"
+    },
+    {
+      "nome": "Jean Cocteau",
+      "anno": 1889,
+      "chi": "poeta e regista",
+      "wiki": "Jean Cocteau"
+    },
+    {
+      "nome": "Georges Pompidou",
+      "anno": 1911,
+      "chi": "presidente francese",
+      "wiki": "Georges Pompidou"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il nome di un atollo",
+      "testo": "Réard chiamò il suo costume bikini dall'atollo del Pacifico dove gli americani avevano appena fatto un esperimento atomico: secondo lui avrebbe fatto lo stesso effetto esplosivo. Pochi giorni prima un altro stilista aveva presentato un due pezzi più grande, chiamato atomo."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il gran rifiuto",
+      "testo": "Celestino V rimase papa solo cinque mesi e poi si dimise, cosa quasi mai successa prima. Dante, secondo molti, lo mette nell'Antinferno come colui che fece per viltade il gran rifiuto. A L'Aquila, dove fu incoronato, istituì la Perdonanza."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il nome di una cantante",
+      "testo": "Dolly fu chiamata così in onore della cantante Dolly Parton, perché era nata da una cellula di ghiandola mammaria. Visse sei anni e mezzo ed è conservata imbalsamata al museo nazionale della Scozia."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Hypotheses non fingo.",
+      "autore": "Isaac Newton",
+      "fonte": "Principia, seconda edizione"
+    },
+    {
+      "testo": "Colui che fece per viltade il gran rifiuto.",
+      "autore": "Dante Alighieri",
+      "fonte": "Inferno, III"
+    },
+    {
+      "testo": "Il mondo è bello perché è vario.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "'A cicala canta, canta e po' schiàtta.",
+      "regione": "Campania",
+      "traduzione": "La cicala canta, canta e poi scoppia.",
+      "spiegazione": "Chi passa l'estate a divertirsi senza pensare al domani finisce male, come nella favola.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Prejere de mus no va in cil.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "La preghiera dell'asino non arriva in cielo.",
+      "spiegazione": "Le lamentele di chi non vale niente non vengono ascoltate.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

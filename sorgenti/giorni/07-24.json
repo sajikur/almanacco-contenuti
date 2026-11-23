@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "giorno": "07-24",
+  "santo": {
+    "nome": "Santa Cristina di Bolsena",
+    "nota": "Giovane martire vissuta, secondo la tradizione, sul lago di Bolsena all'inizio del IV secolo, figlia di un ufficiale romano. La leggenda dice che fu gettata nel lago con una pietra al collo, ma la pietra galleggiò. Nella sua basilica, nel 1263, avvenne il miracolo eucaristico che diede origine alla festa del Corpus Domini.",
+    "altri": [
+      "San Charbel Makhlouf",
+      "Santa Kinga di Polonia",
+      "San Vittorino di Amiterno"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Misteri di Santa Cristina a Bolsena",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-24-1908",
+      "anno": 1908,
+      "titolo": "La maratona di Dorando Pietri",
+      "testo": "Alle Olimpiadi di Londra il pasticcere di Carpi Dorando Pietri entra per primo nello stadio alla fine della maratona, ma è sfinito: cade cinque volte e i giudici lo sorreggono fino al traguardo. Viene squalificato, ma la regina Alessandra gli regala una coppa d'argento dorato.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Dorando Pietri",
+      "tono": "leggero",
+      "indizio": "Domani: un pasticcere emiliano arriva primo alla maratona di Londra, ma non vince."
+    },
+    {
+      "id": "07-24-1911",
+      "anno": 1911,
+      "titolo": "Machu Picchu",
+      "testo": "Guidato da un contadino del posto, l'esploratore americano Hiram Bingham sale tra le montagne del Perù e arriva alle rovine della città inca di Machu Picchu, che il mondo aveva dimenticato.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Machu Picchu",
+      "tono": "leggero",
+      "indizio": "Domani: un esploratore arriva tra le montagne a una città inca dimenticata."
+    },
+    {
+      "id": "07-24-1949",
+      "anno": 1949,
+      "titolo": "La doppietta di Coppi",
+      "testo": "Fausto Coppi vince il Tour de France: è il primo ciclista a vincere il Giro e il Tour nello stesso anno.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Fausto Coppi",
+      "tono": "leggero",
+      "indizio": "Domani: un campione italiano vince il Giro e il Tour nello stesso anno."
+    },
+    {
+      "id": "07-24-1943",
+      "anno": 1943,
+      "titolo": "La notte del Gran consiglio",
+      "testo": "A Palazzo Venezia si riunisce il Gran consiglio del fascismo: dopo una notte di discussione approva l'ordine del giorno di Dino Grandi contro Mussolini, che il giorno dopo verrà arrestato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Ordine del giorno Grandi",
+      "tono": "storico",
+      "indizio": "Domani: a Palazzo Venezia comincia la riunione che farà cadere Mussolini."
+    },
+    {
+      "id": "07-24-1959",
+      "anno": 1959,
+      "titolo": "Il dibattito in cucina",
+      "testo": "All'esposizione americana di Mosca il vicepresidente Nixon e il capo sovietico Chruščëv discutono di comunismo e capitalismo davanti alla cucina di una casa americana di modello.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Dibattito della cucina",
+      "tono": "leggero",
+      "indizio": "Domani: a Mosca un americano e un sovietico litigano davanti a una cucina."
+    },
+    {
+      "id": "07-24-1923",
+      "anno": 1923,
+      "titolo": "Gli Agnelli alla Juventus",
+      "testo": "Edoardo Agnelli, figlio del fondatore della FIAT, diventa presidente della Juventus: comincia il legame tra la famiglia e la squadra.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Juventus Football Club",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-24-1847",
+      "anno": 1847,
+      "titolo": "Salt Lake City",
+      "testo": "I pionieri mormoni guidati da Brigham Young arrivano nella valle del Grande Lago Salato.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Salt Lake City",
+      "tono": "storico"
+    },
+    {
+      "id": "07-24-1701",
+      "anno": 1701,
+      "titolo": "Nasce Detroit",
+      "testo": "Il francese Antoine de La Mothe Cadillac fonda un forte che diventerà Detroit.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Detroit",
+      "tono": "storico"
+    },
+    {
+      "id": "07-24-1967",
+      "anno": 1967,
+      "titolo": "Vive le Québec libre",
+      "testo": "Da un balcone di Montréal il presidente francese de Gaulle grida viva il Québec libero, facendo infuriare il governo canadese.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Vive le Québec libre",
+      "tono": "storico"
+    },
+    {
+      "id": "07-24-1969b",
+      "anno": 1969,
+      "titolo": "Il ritorno dalla Luna",
+      "testo": "La capsula dell'Apollo 11 ammara nell'oceano Pacifico.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Apollo 11",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Simón Bolívar",
+      "anno": 1783,
+      "chi": "liberatore del Sudamerica",
+      "wiki": "Simón Bolívar"
+    },
+    {
+      "nome": "Alexandre Dumas",
+      "anno": 1802,
+      "chi": "scrittore dei Tre moschettieri",
+      "wiki": "Alexandre Dumas"
+    },
+    {
+      "nome": "Amelia Earhart",
+      "anno": 1897,
+      "chi": "aviatrice",
+      "wiki": "Amelia Earhart"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Conan Doyle e Dorando",
+      "testo": "Tra gli spettatori della maratona di Londra c'era Arthur Conan Doyle, il creatore di Sherlock Holmes, che scrisse un articolo commosso sull'impresa di Dorando e propose una colletta per lui. In America Irving Berlin gli dedicò una canzone."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "I Misteri di Bolsena",
+      "testo": "La sera del 23 e la mattina del 24 luglio, a Bolsena, sui palchi allestiti nelle piazze, attori in costume mettono in scena immobili, come quadri viventi, i martìri di santa Cristina: sono i Misteri."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La città sulle nuvole",
+      "testo": "Machu Picchu era stata costruita verso il 1450 per l'imperatore inca Pachacútec e abbandonata meno di un secolo dopo. Gli spagnoli non la trovarono mai, e per questo è arrivata fino a noi quasi intatta."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tutti per uno, uno per tutti!",
+      "autore": "Alexandre Dumas",
+      "fonte": "I tre moschettieri"
+    },
+    {
+      "testo": "Il modo migliore per farlo è farlo.",
+      "autore": "Amelia Earhart",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi la dura la vince.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A Milan anca i morón fan l'uga.",
+      "regione": "Lombardia",
+      "traduzione": "A Milano anche i gelsi fanno l'uva.",
+      "spiegazione": "Milano è la città delle meraviglie, dove tutto è possibile.",
+      "fonte": "Wikiquote, Proverbi milanesi"
+    },
+    {
+      "testo": "Addhu vince lu vinu perde u segretu.",
+      "regione": "Puglia",
+      "traduzione": "Dove vince il vino si perde il segreto.",
+      "spiegazione": "Chi beve troppo finisce per raccontare quello che dovrebbe tacere.",
+      "fonte": "Wikiquote, Proverbi salentini"
+    }
+  ],
+  "prima_pagina": null
+}

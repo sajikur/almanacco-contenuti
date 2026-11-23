@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "giorno": "07-04",
+  "santo": {
+    "nome": "San Pier Giorgio Frassati",
+    "nota": "Giovane torinese nato nel 1901, figlio del fondatore della Stampa, era studente di ingegneria, alpinista e sempre pronto ad aiutare i poveri della città, spesso di nascosto. Morì di poliomielite a ventiquattro anni. È stato proclamato santo nel 2025.",
+    "altri": [
+      "Sant'Elisabetta di Portogallo",
+      "Sant'Ulrico di Augusta",
+      "Sant'Alberto Quadrelli"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giorno dell'indipendenza negli Stati Uniti",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-04-1957",
+      "anno": 1957,
+      "titolo": "La Nuova 500",
+      "testo": "A Torino la Fiat presenta la Nuova 500 di Dante Giacosa: piccola, con il motore dietro e il tetto di tela, costa 490 mila lire. Diventerà l'automobile degli italiani.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Fiat Nuova 500",
+      "tono": "leggero",
+      "indizio": "Domani: a Torino nasce l'automobile più amata dagli italiani."
+    },
+    {
+      "id": "07-04-1862",
+      "anno": 1862,
+      "titolo": "La gita di Alice",
+      "testo": "Durante una gita in barca sul Tamigi, il professore di matematica Charles Dodgson inventa una storia per le tre sorelline Liddell. Una di loro si chiama Alice, e gli chiede di scriverla.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Alice nel Paese delle Meraviglie",
+      "tono": "leggero",
+      "indizio": "Domani: in una gita in barca nasce la storia di una bambina che cade in una tana."
+    },
+    {
+      "id": "07-04-1054",
+      "anno": 1054,
+      "titolo": "La stella del giorno",
+      "testo": "Gli astronomi cinesi annotano una nuova stella così luminosa da vedersi di giorno per tre settimane: è la supernova da cui nascerà la nebulosa del Granchio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "SN 1054",
+      "tono": "leggero",
+      "indizio": "Domani: in Cina appare una stella che si vede anche di giorno."
+    },
+    {
+      "id": "07-04-1776",
+      "anno": 1776,
+      "titolo": "La Dichiarazione d'indipendenza",
+      "testo": "A Filadelfia il Congresso approva la Dichiarazione d'indipendenza scritta da Thomas Jefferson: nascono gli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Dichiarazione di indipendenza degli Stati Uniti d'America",
+      "tono": "storico",
+      "indizio": "Domani: a Filadelfia tredici colonie dichiarano l'indipendenza."
+    },
+    {
+      "id": "07-04-1971",
+      "anno": 1971,
+      "titolo": "Il primo libro elettronico",
+      "testo": "Lo studente americano Michael Hart ricopia al computer la Dichiarazione d'indipendenza e la mette a disposizione di tutti: nasce il Progetto Gutenberg, la prima biblioteca digitale.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Progetto Gutenberg",
+      "tono": "leggero",
+      "indizio": "Domani: uno studente ricopia al computer un documento e nasce il primo libro elettronico."
+    },
+    {
+      "id": "07-04-1997",
+      "anno": 1997,
+      "titolo": "Pathfinder su Marte",
+      "testo": "La sonda Mars Pathfinder atterra su Marte rimbalzando su enormi palloni gonfiabili, e libera il piccolo rover Sojourner.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Mars Pathfinder",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda atterra su Marte rimbalzando su palloni."
+    },
+    {
+      "id": "07-04-2006",
+      "anno": 2006,
+      "titolo": "Italia-Germania a Dortmund",
+      "testo": "Nella semifinale dei mondiali l'Italia batte la Germania due a zero, con i gol di Grosso e Del Piero negli ultimi minuti dei supplementari.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Germania-Italia 0-2 (2006)",
+      "tono": "leggero",
+      "indizio": "Domani: a Dortmund l'Italia segna due gol in due minuti alla Germania."
+    },
+    {
+      "id": "07-04-2012",
+      "anno": 2012,
+      "titolo": "Il bosone di Higgs",
+      "testo": "Al CERN di Ginevra si annuncia la scoperta del bosone di Higgs, la particella che dà la massa alle altre. A dirigere uno dei due esperimenti c'è l'italiana Fabiola Gianotti.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Bosone di Higgs",
+      "tono": "leggero",
+      "indizio": "Domani: a Ginevra si annuncia la scoperta di una particella cercata per cinquant'anni."
+    },
+    {
+      "id": "07-04-1954",
+      "anno": 1954,
+      "titolo": "Il miracolo di Berna",
+      "testo": "Nella finale dei mondiali la Germania Ovest batte tre a due la grande Ungheria di Puskás, che non perdeva da quattro anni.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Germania Ovest-Ungheria 3-2",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-04-1855",
+      "anno": 1855,
+      "titolo": "Foglie d'erba",
+      "testo": "A Brooklyn esce la prima edizione di Foglie d'erba di Walt Whitman, senza il nome dell'autore in copertina.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Foglie d'erba",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-04-2005",
+      "anno": 2005,
+      "titolo": "Deep Impact",
+      "testo": "Il proiettile della sonda Deep Impact colpisce la cometa Tempel 1 per studiare di che cosa è fatta.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Deep Impact (sonda)",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-04-1866",
+      "anno": 1866,
+      "titolo": "Vezza d'Oglio",
+      "testo": "In Valcamonica i garibaldini vengono respinti dagli austriaci a Vezza d'Oglio.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia di Vezza d'Oglio",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Nathaniel Hawthorne",
+      "anno": 1804,
+      "chi": "scrittore della Lettera scarlatta",
+      "wiki": "Nathaniel Hawthorne"
+    },
+    {
+      "nome": "Giuseppe Garibaldi",
+      "anno": 1807,
+      "chi": "eroe dei due mondi",
+      "wiki": "Giuseppe Garibaldi"
+    },
+    {
+      "nome": "Gina Lollobrigida",
+      "anno": 1927,
+      "chi": "attrice",
+      "wiki": "Gina Lollobrigida"
+    },
+    {
+      "nome": "Neil Simon",
+      "anno": 1927,
+      "chi": "commediografo",
+      "wiki": "Neil Simon"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il tettuccio di tela",
+      "testo": "La Nuova 500 aveva il tetto di tela apribile anche per risparmiare lamiera e peso. Nei suoi diciotto anni di produzione ne furono costruite quasi quattro milioni. Un esemplare è esposto al MoMA di New York."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Lontani dal Sole in estate",
+      "testo": "Proprio nei primi giorni di luglio la Terra passa all'afelio, il punto della sua orbita più lontano dal Sole. Fa caldo lo stesso perché le stagioni dipendono dall'inclinazione dell'asse terrestre, non dalla distanza."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Verso l'alto",
+      "testo": "Pier Giorgio Frassati scrisse sotto una sua foto in montagna le parole verso l'alto, diventate il suo motto. Fu proclamato santo il 7 settembre 2025, insieme a Carlo Acutis."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tutti gli uomini sono creati uguali.",
+      "autore": "Dichiarazione d'indipendenza",
+      "fonte": "1776"
+    },
+    {
+      "testo": "Verso l'alto.",
+      "autore": "Pier Giorgio Frassati",
+      "fonte": "motto"
+    },
+    {
+      "testo": "Comincia dal principio, va' avanti fino alla fine, e poi fermati.",
+      "autore": "Lewis Carroll",
+      "fonte": "Alice nel Paese delle Meraviglie"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Carta canta, vilan dormi.",
+      "regione": "Veneto",
+      "traduzione": "La carta canta, il contadino dorme.",
+      "spiegazione": "Quello che è scritto vale più delle parole: chi ha firmato un contratto può dormire tranquillo.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Megghiu 'n'amicu 'nchiazza ca centu ducati 'ntra la pezza.",
+      "regione": "Calabria",
+      "traduzione": "Meglio un amico in piazza che cento ducati nel fazzoletto.",
+      "spiegazione": "Un amico vero vale più di un gruzzolo di soldi nascosti.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

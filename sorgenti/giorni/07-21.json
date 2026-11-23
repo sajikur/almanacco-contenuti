@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "giorno": "07-21",
+  "santo": {
+    "nome": "San Lorenzo da Brindisi",
+    "nota": "Nato a Brindisi nel 1559, frate cappuccino, conosceva l'ebraico, il greco e molte lingue europee, e predicò in tutta Europa. Nel 1601 guidò con il crocifisso in mano le truppe cristiane nella battaglia di Székesfehérvár, in Ungheria. È dottore della Chiesa.",
+    "altri": [
+      "Santa Prassede",
+      "San Daniele profeta",
+      "Sant'Alberico Crescitelli"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa nazionale del Belgio",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-21-1983",
+      "anno": 1983,
+      "titolo": "Il giorno più freddo",
+      "testo": "Nella base russa di Vostok, al centro dell'Antartide, il termometro scende a 89,2 gradi sotto zero: è la temperatura più bassa mai misurata sulla Terra.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Base Vostok",
+      "tono": "leggero",
+      "indizio": "Domani: in Antartide si misura la temperatura più bassa della storia."
+    },
+    {
+      "id": "07-21-1969",
+      "anno": 1969,
+      "titolo": "Il primo passo",
+      "testo": "In Italia sono le cinque meno quattro del mattino quando Neil Armstrong mette il piede sinistro sulla polvere della Luna. Venti minuti dopo lo segue Buzz Aldrin.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Apollo 11",
+      "tono": "storico",
+      "indizio": "Domani: all'alba, in Italia, un uomo mette il piede sulla Luna."
+    },
+    {
+      "id": "07-21--356",
+      "anno": -356,
+      "titolo": "L'incendio del tempio di Artemide",
+      "testo": "A Efeso un uomo di nome Erostrato dà fuoco al tempio di Artemide, una delle sette meraviglie del mondo, solo per diventare famoso. Gli efesini vietano di pronunciare il suo nome.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Tempio di Artemide",
+      "tono": "storico",
+      "indizio": "Domani: a Efeso un uomo brucia una meraviglia del mondo per diventare famoso."
+    },
+    {
+      "id": "07-21-1858",
+      "anno": 1858,
+      "titolo": "L'incontro di Plombières",
+      "testo": "Nella cittadina termale di Plombières, nei Vosgi, Cavour e Napoleone III si incontrano in segreto e si accordano per una guerra contro l'Austria.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Accordi di Plombières",
+      "tono": "storico",
+      "indizio": "Domani: in una cittadina termale si incontrano in segreto Cavour e Napoleone III."
+    },
+    {
+      "id": "07-21-1927",
+      "anno": 1927,
+      "titolo": "Binda campione del mondo",
+      "testo": "Al Nürburgring si corre il primo campionato del mondo di ciclismo su strada per professionisti: i primi quattro sono italiani, e vince Alfredo Binda.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Campionato del mondo di ciclismo su strada 1927",
+      "tono": "leggero",
+      "indizio": "Domani: al primo mondiale di ciclismo i primi quattro sono italiani."
+    },
+    {
+      "id": "07-21-1773",
+      "anno": 1773,
+      "titolo": "I gesuiti sciolti",
+      "testo": "Papa Clemente XIV scioglie la Compagnia di Gesù: sarà ricostituita solo nel 1814.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Compagnia di Gesù",
+      "tono": "storico"
+    },
+    {
+      "id": "07-21-1798",
+      "anno": 1798,
+      "titolo": "La battaglia delle piramidi",
+      "testo": "Vicino al Cairo Napoleone sconfigge i mamelucchi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia delle Piramidi",
+      "tono": "storico"
+    },
+    {
+      "id": "07-21-1866",
+      "anno": 1866,
+      "titolo": "Bezzecca",
+      "testo": "Nella valle di Ledro Garibaldi ferma gli austriaci a Bezzecca, una delle poche vittorie italiane della guerra.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Bezzecca",
+      "tono": "storico"
+    },
+    {
+      "id": "07-21-1873",
+      "anno": 1873,
+      "titolo": "Il primo assalto al treno",
+      "testo": "Nell'Iowa la banda di Jesse James compie la sua prima rapina a un treno.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Jesse James",
+      "tono": "storico"
+    },
+    {
+      "id": "07-21-2011",
+      "anno": 2011,
+      "titolo": "L'ultimo shuttle",
+      "testo": "La navetta Atlantis atterra in Florida: è l'ultimo volo del programma Space Shuttle.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "STS-135",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-21-1970",
+      "anno": 1970,
+      "titolo": "La diga di Assuan",
+      "testo": "In Egitto si completa la grande diga di Assuan sul Nilo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 2,
+      "wiki": "Diga di Assuan",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Ernest Hemingway",
+      "anno": 1899,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "Ernest Hemingway"
+    },
+    {
+      "nome": "Marshall McLuhan",
+      "anno": 1911,
+      "chi": "studioso dei media",
+      "wiki": "Marshall McLuhan"
+    },
+    {
+      "nome": "Cat Stevens",
+      "anno": 1948,
+      "chi": "cantautore",
+      "wiki": "Cat Stevens"
+    },
+    {
+      "nome": "Robin Williams",
+      "anno": 1951,
+      "chi": "attore",
+      "wiki": "Robin Williams"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Hemingway sul Piave",
+      "testo": "Hemingway, nato oggi, venne in Italia a diciotto anni come autista di ambulanze della Croce Rossa. L'8 luglio 1918 fu ferito a Fossalta di Piave mentre portava cioccolata e sigarette ai soldati. Racconterà quei giorni in Addio alle armi."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il nome vietato",
+      "testo": "Gli efesini vollero condannare Erostrato all'oblio, vietando di nominarlo, ma lo storico Teopompo scrisse comunque il suo nome. Oggi si chiama complesso di Erostrato il desiderio di diventare famosi a ogni costo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il freddo di Vostok",
+      "testo": "A Vostok si vive a più di tremilacinquecento metri di quota, sopra un lago d'acqua dolce sepolto sotto quattro chilometri di ghiaccio. D'inverno il sole non sorge per mesi."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "È un piccolo passo per un uomo, un gigantesco balzo per l'umanità.",
+      "autore": "Neil Armstrong",
+      "fonte": "21 luglio 1969"
+    },
+    {
+      "testo": "Il mezzo è il messaggio.",
+      "autore": "Marshall McLuhan",
+      "fonte": "Gli strumenti del comunicare"
+    },
+    {
+      "testo": "Il mondo è un bel posto e vale la pena lottare per esso.",
+      "autore": "Ernest Hemingway",
+      "fonte": "Per chi suona la campana"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Marànge marànge, le ué sò de ci se le chiange.",
+      "regione": "Puglia",
+      "traduzione": "Arancia, arancia, i guai sono di chi se li piange.",
+      "spiegazione": "Ognuno si tiene i propri problemi: gli altri non se ne fanno carico.",
+      "fonte": "Wikiquote, Proverbi gravinesi"
+    },
+    {
+      "testo": "Il formadi a l'è il sigillum stomaci.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Il formaggio è il sigillo dello stomaco.",
+      "spiegazione": "Un pezzo di formaggio a fine pasto chiude bene il pranzo.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "07-13",
+  "santo": {
+    "nome": "Santa Clelia Barbieri",
+    "nota": "Figlia di contadini delle Budrie, vicino a San Giovanni in Persiceto, a ventun anni fondò con alcune amiche le Suore minime dell'Addolorata per insegnare il catechismo e aiutare le famiglie povere della campagna bolognese. Morì di tubercolosi nel 1870, a ventitré anni: è la più giovane fondatrice della storia della Chiesa.",
+    "altri": [
+      "Sant'Enrico II imperatore",
+      "Beato Jacopo da Varazze",
+      "San Gioele profeta"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-13-1923",
+      "anno": 1923,
+      "titolo": "La scritta Hollywood",
+      "testo": "Sulle colline di Los Angeles si inaugura una gigantesca scritta di lettere bianche alte quindici metri: Hollywoodland. Era la pubblicità di un nuovo quartiere residenziale.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Scritta Hollywood",
+      "tono": "leggero",
+      "indizio": "Domani: sulle colline di Los Angeles compare una scritta gigantesca."
+    },
+    {
+      "id": "07-13-1985",
+      "anno": 1985,
+      "titolo": "Il Live Aid",
+      "testo": "A Londra e a Filadelfia si tiene il Live Aid, il grande concerto per la fame in Etiopia: lo seguono in televisione quasi due miliardi di persone. Phil Collins suona in tutti e due gli stadi, volando con il Concorde.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Live Aid",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra e a Filadelfia si tiene un concerto visto da mezzo mondo."
+    },
+    {
+      "id": "07-13-1709",
+      "anno": 1709,
+      "titolo": "L'acqua di Colonia",
+      "testo": "A Colonia Giovanni Maria Farina, un profumiere arrivato dalla val Vigezzo, in Piemonte, apre la sua bottega: l'acqua profumata che inventa prenderà il nome della città.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Johann Maria Farina",
+      "tono": "leggero",
+      "indizio": "Domani: un profumiere piemontese apre una bottega a Colonia."
+    },
+    {
+      "id": "07-13-1814",
+      "anno": 1814,
+      "titolo": "Nascono i Carabinieri",
+      "testo": "A Torino il re Vittorio Emanuele I istituisce il corpo dei Carabinieri reali, soldati incaricati di mantenere l'ordine pubblico.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Arma dei Carabinieri",
+      "tono": "storico",
+      "indizio": "Domani: a Torino nasce il corpo dei Carabinieri."
+    },
+    {
+      "id": "07-13-1930",
+      "anno": 1930,
+      "titolo": "Il primo mondiale di calcio",
+      "testo": "In Uruguay comincia il primo campionato del mondo di calcio. Il francese Lucien Laurent segna il primo gol della storia dei mondiali, contro il Messico.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Campionato mondiale di calcio 1930",
+      "tono": "leggero",
+      "indizio": "Domani: in Uruguay comincia il primo campionato del mondo di calcio."
+    },
+    {
+      "id": "07-13-1985b",
+      "anno": 1985,
+      "titolo": "Bubka oltre i sei metri",
+      "testo": "A Parigi l'ucraino Sergej Bubka è il primo uomo a saltare sei metri con l'asta.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Serhij Bubka",
+      "tono": "leggero",
+      "indizio": "Domani: un astista ucraino salta per primo sei metri."
+    },
+    {
+      "id": "07-13-1862",
+      "anno": 1862,
+      "titolo": "Il monopolio dei tabacchi",
+      "testo": "Il Regno d'Italia riserva allo Stato la produzione e la vendita dei tabacchi: nascono le privative, le future tabaccherie.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Monopolio di Stato",
+      "tono": "storico"
+    },
+    {
+      "id": "07-13-1793",
+      "anno": 1793,
+      "titolo": "La morte di Marat",
+      "testo": "A Parigi Charlotte Corday uccide il rivoluzionario Marat nella vasca da bagno, dove passava le giornate per una malattia della pelle.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Jean-Paul Marat",
+      "tono": "storico",
+      "indizio": "Domani: un rivoluzionario viene ucciso nella vasca da bagno."
+    },
+    {
+      "id": "07-13-1977",
+      "anno": 1977,
+      "titolo": "Il blackout di New York",
+      "testo": "Un fulmine su una centrale lascia New York al buio per venticinque ore.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Blackout di New York del 1977",
+      "tono": "storico",
+      "indizio": "Domani: New York resta al buio per un giorno intero."
+    },
+    {
+      "id": "07-13-2001",
+      "anno": 2001,
+      "titolo": "Le Olimpiadi a Pechino",
+      "testo": "Il Comitato olimpico assegna a Pechino i Giochi del 2008.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Giochi della XXIX Olimpiade",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-13-2014",
+      "anno": 2014,
+      "titolo": "La Germania campione",
+      "testo": "Al Maracanã la Germania batte l'Argentina e vince il suo quarto mondiale.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Campionato mondiale di calcio 2014",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Patrick Stewart",
+      "anno": 1940,
+      "chi": "attore",
+      "wiki": "Patrick Stewart"
+    },
+    {
+      "nome": "Harrison Ford",
+      "anno": 1942,
+      "chi": "attore",
+      "wiki": "Harrison Ford"
+    },
+    {
+      "nome": "Ernő Rubik",
+      "anno": 1944,
+      "chi": "inventore del cubo",
+      "wiki": "Ernő Rubik"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Le quattro lettere tolte",
+      "testo": "Le lettere LAND della scritta di Hollywood furono tolte nel 1949, quando il comune la prese in carico. In origine di notte si accendevano migliaia di lampadine, che si spegnevano e riaccendevano a gruppi."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il profumo della val Vigezzo",
+      "testo": "A Santa Maria Maggiore, il paese della val Vigezzo da cui partivano i profumieri come Farina, c'è una casa museo del profumo. L'acqua di Colonia originale si produce ancora a Colonia, nello stesso palazzo, dall'ottava generazione della famiglia."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il cubo nato per la scuola",
+      "testo": "Ernő Rubik, nato oggi a Budapest, era un professore di architettura. Costruì il suo cubo nel 1974 per spiegare ai suoi studenti come si muovono gli oggetti nello spazio, e lui stesso ci mise un mese a risolverlo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il mondo è un bel libro, ma serve poco a chi non lo sa leggere.",
+      "autore": "attribuita a Carlo Goldoni",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi si loda s'imbroda.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi è contento è ricco.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "La blázza l'è pr'un ân, la buntê per sèimper.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "La bellezza dura un anno, la bontà per sempre.",
+      "spiegazione": "L'aspetto passa, il buon carattere resta.",
+      "fonte": "Wikiquote, Proverbi modenesi"
+    },
+    {
+      "testo": "Chi è bosiadar è ladar.",
+      "regione": "Lombardia",
+      "traduzione": "Chi è bugiardo è ladro.",
+      "spiegazione": "Chi è disposto a mentire è disposto anche a rubare.",
+      "fonte": "Wikiquote, Proverbi mantovani"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "giorno": "07-14",
+  "santo": {
+    "nome": "San Camillo de Lellis",
+    "nota": "Nato a Bucchianico, in Abruzzo, nel 1550, fu soldato di ventura e giocatore d'azzardo finché perse tutto. Ricoverato per una piaga alla gamba nell'ospedale di San Giacomo a Roma, vi restò come infermiere e fondò i Ministri degli infermi. È il patrono dei malati, degli infermieri e degli ospedali.",
+    "altri": [
+      "San Francesco Solano",
+      "Santa Toscana di Zevio",
+      "Beata Angelina di Marsciano"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa nazionale francese",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-14-1902",
+      "anno": 1902,
+      "titolo": "Crolla il campanile di San Marco",
+      "testo": "Alle dieci meno un quarto del mattino il campanile di San Marco, a Venezia, si affloscia su se stesso e crolla in un mucchio di mattoni. Non muore nessuno, tranne il gatto del custode. Il comune decide subito: si ricostruirà com'era e dov'era.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Campanile di San Marco",
+      "tono": "leggero",
+      "indizio": "Domani: a Venezia il campanile di San Marco si affloscia su se stesso."
+    },
+    {
+      "id": "07-14-1789",
+      "anno": 1789,
+      "titolo": "La presa della Bastiglia",
+      "testo": "A Parigi la folla assalta la Bastiglia, la vecchia fortezza prigione simbolo del potere del re: è l'inizio della Rivoluzione francese.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Presa della Bastiglia",
+      "tono": "storico",
+      "indizio": "Domani: a Parigi la folla assalta una fortezza."
+    },
+    {
+      "id": "07-14-1865",
+      "anno": 1865,
+      "titolo": "La conquista del Cervino",
+      "testo": "L'inglese Edward Whymper e la sua cordata arrivano per primi in cima al Cervino dal versante svizzero, battendo di poco la guida valdostana Jean-Antoine Carrel. Nella discesa una corda si spezza e quattro alpinisti precipitano.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Cervino",
+      "tono": "storico",
+      "indizio": "Domani: una cordata inglese arriva per prima in cima al Cervino."
+    },
+    {
+      "id": "07-14-1965",
+      "anno": 1965,
+      "titolo": "Le prime foto di Marte",
+      "testo": "La sonda americana Mariner 4 passa vicino a Marte e scatta le prime fotografie ravvicinate di un altro pianeta: mostra un deserto pieno di crateri.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Mariner 4",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda scatta le prime foto ravvicinate di Marte."
+    },
+    {
+      "id": "07-14-1995",
+      "anno": 1995,
+      "titolo": "Nasce il nome mp3",
+      "testo": "Gli ingegneri tedeschi dell'istituto Fraunhofer votano per email il nome da dare al loro sistema di compressione della musica: scelgono l'estensione mp3.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "MP3",
+      "tono": "leggero",
+      "indizio": "Domani: alcuni ingegneri tedeschi scelgono per email un nome di tre lettere."
+    },
+    {
+      "id": "07-14-2015",
+      "anno": 2015,
+      "titolo": "Plutone da vicino",
+      "testo": "Dopo nove anni e mezzo di viaggio, la sonda New Horizons passa vicino a Plutone e ne fotografa la superficie: c'è una grande pianura chiara a forma di cuore.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "New Horizons",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda passa vicino a Plutone e ci trova un cuore."
+    },
+    {
+      "id": "07-14-1916",
+      "anno": 1916,
+      "titolo": "Nasce il Dada",
+      "testo": "Al Cabaret Voltaire di Zurigo si tiene la prima serata pubblica del movimento Dada, con poesie fatte di suoni senza senso.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Dadaismo",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-14-1795",
+      "anno": 1795,
+      "titolo": "La Marsigliese",
+      "testo": "La Convenzione sceglie la Marsigliese come inno nazionale francese.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "La Marsigliese",
+      "tono": "storico",
+      "indizio": "Domani: la Francia sceglie il suo inno."
+    },
+    {
+      "id": "07-14-1948",
+      "anno": 1948,
+      "titolo": "L'attentato a Togliatti",
+      "testo": "Davanti a Montecitorio uno studente spara a Palmiro Togliatti, segretario del PCI: in tutta Italia scoppiano scioperi e scontri.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Attentato a Palmiro Togliatti",
+      "tono": "storico"
+    },
+    {
+      "id": "07-14-1881",
+      "anno": 1881,
+      "titolo": "Billy the Kid",
+      "testo": "Nel Nuovo Messico lo sceriffo Pat Garrett uccide il bandito Billy the Kid.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Billy the Kid",
+      "tono": "storico"
+    },
+    {
+      "id": "07-14-1970",
+      "anno": 1970,
+      "titolo": "I moti di Reggio",
+      "testo": "A Reggio Calabria cominciano le proteste per la scelta di Catanzaro come capoluogo di regione.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Moti di Reggio",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Gustav Klimt",
+      "anno": 1862,
+      "chi": "pittore",
+      "wiki": "Gustav Klimt"
+    },
+    {
+      "nome": "Woody Guthrie",
+      "anno": 1912,
+      "chi": "cantautore folk",
+      "wiki": "Woody Guthrie"
+    },
+    {
+      "nome": "Ingmar Bergman",
+      "anno": 1918,
+      "chi": "regista",
+      "wiki": "Ingmar Bergman"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Bartali e Togliatti",
+      "testo": "Si racconta che dopo l'attentato a Togliatti l'Italia si calmò anche grazie a Gino Bartali, che il giorno dopo vinse una tappa durissima al Tour de France e poi tutta la corsa. Lo stesso Togliatti, appena sveglio, chiese notizie del Tour."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Sette prigionieri",
+      "testo": "Quando fu presa, la Bastiglia ospitava solo sette prigionieri: quattro falsari, due malati di mente e un nobile chiuso lì dalla famiglia. Le sue pietre furono vendute come souvenir in tutta la Francia."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La croce rossa di Camillo",
+      "testo": "Tre secoli prima della Croce Rossa, san Camillo diede ai suoi religiosi una grande croce rossa da cucire sulla tonaca nera: li riconoscevano così sui campi di battaglia, dove andavano a curare i feriti."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Com'era, dov'era.",
+      "autore": "Consiglio comunale di Venezia",
+      "fonte": "1902"
+    },
+    {
+      "testo": "Più cuore in quelle mani!",
+      "autore": "San Camillo de Lellis",
+      "fonte": "ai suoi infermieri"
+    },
+    {
+      "testo": "Libertà, uguaglianza, fraternità.",
+      "autore": "Motto della Rivoluzione francese",
+      "fonte": "1790"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Non si fa mantello per un'acqua sola.",
+      "regione": "Toscana",
+      "traduzione": "Non si fa un mantello per una pioggia sola.",
+      "spiegazione": "Le cose si preparano perché servano più volte: vale anche per gli amici.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Chi amicizia tene, chino va e chino vene.",
+      "regione": "Campania",
+      "traduzione": "Chi ha un'amicizia va pieno e torna pieno.",
+      "spiegazione": "Tra amici veri ci si scambiano doni e favori: si va carichi e si torna carichi.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

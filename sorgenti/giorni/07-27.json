@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "giorno": "07-27",
+  "santo": {
+    "nome": "San Pantaleone",
+    "nota": "Medico di Nicomedia, in Asia Minore, curava gratis i poveri e fu martirizzato all'inizio del IV secolo. È il patrono dei medici e delle ostetriche. A Ravello, sulla costiera amalfitana, si conserva un'ampolla con il suo sangue, che secondo la tradizione si scioglie proprio nei giorni della sua festa.",
+    "altri": [
+      "Sette dormienti di Efeso",
+      "San Celestino I papa",
+      "San Simeone Stilita il Vecchio"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-27-1940",
+      "anno": 1940,
+      "titolo": "Arriva Bugs Bunny",
+      "testo": "Nel cartone animato A Wild Hare debutta Bugs Bunny, il coniglio che sgranocchia una carota e chiede al cacciatore Taddeo: che succede, amico?",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Bugs Bunny",
+      "tono": "leggero",
+      "indizio": "Domani: al cinema debutta un coniglio che sgranocchia carote."
+    },
+    {
+      "id": "07-27-1921",
+      "anno": 1921,
+      "titolo": "L'insulina",
+      "testo": "In un laboratorio dell'Università di Toronto il giovane medico Frederick Banting e lo studente Charles Best riescono a isolare l'insulina. Pochi mesi dopo salverà la vita di un ragazzo diabetico di quattordici anni.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Insulina",
+      "tono": "storico",
+      "indizio": "Domani: a Toronto un medico e uno studente isolano l'insulina."
+    },
+    {
+      "id": "07-27-1866",
+      "anno": 1866,
+      "titolo": "Il telegrafo sotto l'oceano",
+      "testo": "La gigantesca nave Great Eastern arriva a Heart's Content, in Terranova, stendendo l'ultimo tratto del cavo telegrafico partito dall'Irlanda: da quel momento un messaggio attraversa l'Atlantico in pochi minuti invece che in dieci giorni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Cavo telegrafico transatlantico",
+      "tono": "leggero",
+      "indizio": "Domani: una nave gigante stende un cavo che unisce l'Europa all'America."
+    },
+    {
+      "id": "07-27-1949",
+      "anno": 1949,
+      "titolo": "Il primo jet di linea",
+      "testo": "A Hatfield, in Inghilterra, vola per la prima volta il de Havilland Comet, il primo aereo di linea a reazione.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "De Havilland DH.106 Comet",
+      "tono": "leggero",
+      "indizio": "Domani: vola il primo aereo di linea a reazione."
+    },
+    {
+      "id": "07-27-1983",
+      "anno": 1983,
+      "titolo": "Il primo disco di Madonna",
+      "testo": "Esce negli Stati Uniti Madonna, il primo album di una ballerina di ventiquattro anni del Michigan.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Madonna (album)",
+      "tono": "leggero",
+      "indizio": "Domani: esce il primo disco di una giovane ballerina del Michigan."
+    },
+    {
+      "id": "07-27-1986",
+      "anno": 1986,
+      "titolo": "I Queen a Budapest",
+      "testo": "I Queen suonano allo stadio Népstadion di Budapest davanti a ottantamila persone: è il primo grande concerto rock di un gruppo occidentale oltre la cortina di ferro.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Queen",
+      "tono": "leggero",
+      "indizio": "Domani: un grande gruppo rock suona per la prima volta oltre la cortina di ferro."
+    },
+    {
+      "id": "07-27-2014",
+      "anno": 2014,
+      "titolo": "Nibali vince il Tour",
+      "testo": "Vincenzo Nibali, lo squalo dello Stretto, arriva in maglia gialla sugli Champs-Élysées: è il primo italiano a vincere il Tour de France dopo Marco Pantani nel 1998.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Vincenzo Nibali",
+      "tono": "leggero",
+      "indizio": "Domani: un siciliano arriva in maglia gialla a Parigi."
+    },
+    {
+      "id": "07-27-2018",
+      "anno": 2018,
+      "titolo": "L'eclissi più lunga del secolo",
+      "testo": "La Luna resta nell'ombra della Terra per un'ora e quarantatré minuti, colorandosi di rosso: è l'eclissi totale di Luna più lunga del secolo. In Italia la si vede al sorgere della Luna, con Marte vicinissimo.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Eclissi lunare del 27 luglio 2018",
+      "tono": "leggero",
+      "indizio": "Domani: la Luna diventa rossa per quasi due ore."
+    },
+    {
+      "id": "07-27-1955",
+      "anno": 1955,
+      "titolo": "L'Austria libera",
+      "testo": "Le truppe alleate cominciano a lasciare l'Austria, occupata dalla fine della guerra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Trattato di Stato austriaco",
+      "tono": "storico"
+    },
+    {
+      "id": "07-27-1993",
+      "anno": 1993,
+      "titolo": "Via Palestro",
+      "testo": "A Milano, in via Palestro, esplode un'autobomba della mafia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di via Palestro",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Alexandre Dumas figlio",
+      "anno": 1824,
+      "chi": "scrittore della Signora delle camelie",
+      "wiki": "Alexandre Dumas figlio"
+    },
+    {
+      "nome": "Giosuè Carducci",
+      "anno": 1835,
+      "chi": "poeta, premio Nobel",
+      "wiki": "Giosuè Carducci"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "Il ragazzo di Toronto",
+      "testo": "Il primo malato curato con l'insulina fu Leonard Thompson, un ragazzo di quattordici anni ormai in fin di vita, nel gennaio 1922. Banting vendette il brevetto all'università per un dollaro: voleva che il farmaco fosse di tutti."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Taddeo e la carota",
+      "testo": "Il doppiatore americano di Bugs Bunny, Mel Blanc, non amava le carote: dopo averle morsicate davanti al microfono, le sputava. Nel primo cartone il coniglio era ancora senza nome."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il sangue di Ravello",
+      "testo": "Nel duomo di Ravello si conserva dal Medioevo un'ampolla con il sangue di san Pantaleone, che secondo la tradizione si scioglie ogni anno intorno al 27 luglio. È uno dei sangui dei santi venerati in Campania, come quello di san Gennaro a Napoli."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "T'amo, pio bove.",
+      "autore": "Giosuè Carducci",
+      "fonte": "Il bove"
+    },
+    {
+      "testo": "Che succede, amico?",
+      "autore": "Bugs Bunny",
+      "fonte": "1940"
+    },
+    {
+      "testo": "Il medico pietoso fa la piaga purulenta.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'aso a l'é sempre aso fin-a con na bela valdrapa.",
+      "regione": "Piemonte",
+      "traduzione": "L'asino resta asino anche con una bella gualdrappa.",
+      "spiegazione": "Un bel vestito non cambia chi lo indossa.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    },
+    {
+      "testo": "La panza nun avi specchiu.",
+      "regione": "Sicilia",
+      "traduzione": "La pancia non ha specchio.",
+      "spiegazione": "Lo stomaco non guarda le apparenze: quando c'è fame si mangia di tutto.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    }
+  ],
+  "prima_pagina": null
+}

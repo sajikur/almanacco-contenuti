@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "giorno": "07-16",
+  "santo": {
+    "nome": "Beata Vergine del Monte Carmelo",
+    "nota": "Il monte Carmelo, in Terra Santa, è il luogo dove secondo la Bibbia visse il profeta Elia. Lì nel Medioevo si stabilirono degli eremiti che diedero vita all'ordine dei Carmelitani. Secondo la tradizione, il 16 luglio 1251 la Madonna apparve al carmelitano Simone Stock e gli diede lo scapolare.",
+    "altri": [
+      "Sant'Antioco",
+      "Santa Maria Maddalena Postel",
+      "San Vitaliano di Capua"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa della Madonna del Carmine",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-16-1969",
+      "anno": 1969,
+      "titolo": "Parte l'Apollo 11",
+      "testo": "Da Cape Kennedy parte il razzo Saturn V con Neil Armstrong, Buzz Aldrin e Michael Collins: tra quattro giorni due di loro cammineranno sulla Luna.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Apollo 11",
+      "tono": "storico",
+      "indizio": "Domani: parte il razzo che porterà due uomini sulla Luna."
+    },
+    {
+      "id": "07-16-1965",
+      "anno": 1965,
+      "titolo": "Il traforo del Monte Bianco",
+      "testo": "I presidenti Saragat e de Gaulle inaugurano il traforo del Monte Bianco: undici chilometri e mezzo sotto la montagna più alta d'Europa, tra Courmayeur e Chamonix.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Traforo del Monte Bianco",
+      "tono": "leggero",
+      "indizio": "Domani: si inaugura una galleria sotto la montagna più alta d'Europa."
+    },
+    {
+      "id": "07-16-1661",
+      "anno": 1661,
+      "titolo": "Le prime banconote",
+      "testo": "La banca di Stoccolma emette le prime banconote d'Europa: fogli di carta che sostituiscono le pesantissime monete svedesi di rame, grandi come piastrelle.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Banconota",
+      "tono": "leggero",
+      "indizio": "Domani: in Svezia si stampano le prime banconote d'Europa."
+    },
+    {
+      "id": "07-16-1228",
+      "anno": 1228,
+      "titolo": "San Francesco santo",
+      "testo": "Ad Assisi papa Gregorio IX proclama santo Francesco, morto meno di due anni prima, e il giorno dopo posa la prima pietra della basilica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Francesco d'Assisi",
+      "tono": "storico",
+      "indizio": "Domani: ad Assisi il papa proclama santo Francesco."
+    },
+    {
+      "id": "07-16-1922",
+      "anno": 1922,
+      "titolo": "La prima Coppa Italia",
+      "testo": "Il Vado, una squadra di un paese ligure vicino a Savona, vince la prima Coppa Italia di calcio battendo l'Udinese con un gol nei supplementari.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Coppa Italia 1922",
+      "tono": "leggero",
+      "indizio": "Domani: una squadra di un paese ligure vince la prima Coppa Italia."
+    },
+    {
+      "id": "07-16-1950",
+      "anno": 1950,
+      "titolo": "Il Maracanazo",
+      "testo": "Nello stadio Maracanã, davanti a duecentomila brasiliani, l'Uruguay batte il Brasile due a uno e vince il mondiale. In Brasile è ancora una ferita nazionale.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Maracanazo",
+      "tono": "leggero",
+      "indizio": "Domani: l'Uruguay ammutolisce duecentomila brasiliani al Maracanã."
+    },
+    {
+      "id": "07-16-1951",
+      "anno": 1951,
+      "titolo": "Il giovane Holden",
+      "testo": "Esce negli Stati Uniti Il giovane Holden di J. D. Salinger, la storia di un ragazzo che scappa dal collegio e vaga per New York.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Il giovane Holden",
+      "tono": "leggero",
+      "indizio": "Domani: esce il romanzo di un ragazzo che vaga per New York."
+    },
+    {
+      "id": "07-16-1994",
+      "anno": 1994,
+      "titolo": "Una cometa su Giove",
+      "testo": "I frammenti della cometa Shoemaker-Levy 9 cominciano a schiantarsi su Giove, lasciando macchie scure più grandi della Terra.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Cometa Shoemaker-Levy 9",
+      "tono": "leggero",
+      "indizio": "Domani: i pezzi di una cometa cominciano a cadere su Giove."
+    },
+    {
+      "id": "07-16-1846",
+      "anno": 1846,
+      "titolo": "L'amnistia di Pio IX",
+      "testo": "Un mese dopo l'elezione, Pio IX concede l'amnistia ai prigionieri politici: per qualche tempo sembra un papa liberale.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Pio IX",
+      "tono": "storico",
+      "indizio": "Domani: un papa appena eletto libera i prigionieri politici."
+    },
+    {
+      "id": "07-16-1944",
+      "anno": 1944,
+      "titolo": "Lo scudetto dei pompieri",
+      "testo": "I Vigili del fuoco della Spezia vincono il campionato di guerra dell'Alta Italia battendo il Torino.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Campionato Alta Italia 1944",
+      "tono": "leggero",
+      "indizio": "Domani: una squadra di pompieri vince il campionato."
+    },
+    {
+      "id": "07-16-1957",
+      "anno": 1957,
+      "titolo": "Glenn attraverso l'America",
+      "testo": "Il pilota John Glenn vola dalla California a New York in tre ore e ventitré minuti: è il primo volo supersonico da costa a costa.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "John Glenn",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-16-1945",
+      "anno": 1945,
+      "titolo": "Il test Trinity",
+      "testo": "Nel deserto del Nuovo Messico esplode la prima bomba atomica della storia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Trinity (test nucleare)",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Joshua Reynolds",
+      "anno": 1723,
+      "chi": "pittore",
+      "wiki": "Joshua Reynolds"
+    },
+    {
+      "nome": "Roald Amundsen",
+      "anno": 1872,
+      "chi": "esploratore del Polo Sud",
+      "wiki": "Roald Amundsen"
+    },
+    {
+      "nome": "Ginger Rogers",
+      "anno": 1911,
+      "chi": "ballerina e attrice",
+      "wiki": "Ginger Rogers"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "L'incendio del campanile",
+      "testo": "A Napoli, la sera della festa del Carmine, si fa l'incendio del campanile: il campanile della chiesa del Carmine, il più alto della città, sembra prendere fuoco tra i fuochi d'artificio, che poi finiscono in una pioggia di luci."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le monete da trasportare in carretto",
+      "testo": "Le monete svedesi di rame del Seicento erano così grandi che la più pesante superava i diciannove chili: per pagare qualcosa di importante ci voleva un carretto. Per questo le banconote ebbero subito successo."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il Vado campione",
+      "testo": "La prima Coppa Italia si giocò quasi solo tra squadre piccole, perché le grandi erano impegnate in un campionato diverso. Il Vado vinse la finale in casa, nel suo campo, e il gol decisivo lo segnò Virgilio Felice Levratto."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Decollo! Abbiamo il decollo.",
+      "autore": "Jack King, voce della NASA",
+      "fonte": "16 luglio 1969"
+    },
+    {
+      "testo": "Laudato si', mi' Signore, per sora nostra matre Terra.",
+      "autore": "San Francesco d'Assisi",
+      "fonte": "Cantico delle creature"
+    },
+    {
+      "testo": "Il denaro non ha odore.",
+      "autore": "Proverbio latino",
+      "fonte": "pecunia non olet"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Lu tropp'e troppe porta lu ciucce a li cravunare.",
+      "regione": "Basilicata",
+      "traduzione": "Il troppo porta l'asino dai carbonai.",
+      "spiegazione": "Esagerare fa male: l'asino caricato troppo finisce dai carbonai, cioè morto.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Chi vêu vedde un cattivo fasse arraggiâ un bon.",
+      "regione": "Liguria",
+      "traduzione": "Chi vuol vedere un cattivo faccia arrabbiare un buono.",
+      "spiegazione": "Anche la persona più mite, se provocata, può diventare terribile.",
+      "fonte": "Wikiquote, Proverbi genovesi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "giorno": "07-17",
+  "santo": {
+    "nome": "Sant'Alessio",
+    "nota": "Figlio di un ricco senatore romano, secondo la leggenda fuggì la notte delle nozze per vivere da povero pellegrino. Dopo diciassette anni tornò a casa irriconoscibile e visse come mendicante sotto la scala del palazzo del padre, sull'Aventino. Solo alla sua morte scoprirono chi era.",
+    "altri": [
+      "Santa Marcellina",
+      "Sant'Ennodio di Pavia",
+      "San Leone IV papa"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale delle emoji",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-17-1955",
+      "anno": 1955,
+      "titolo": "Apre Disneyland",
+      "testo": "Ad Anaheim, in California, Walt Disney inaugura Disneyland, il primo grande parco a tema. La giornata è un disastro: fa caldissimo, l'asfalto è ancora molle e arrivano il doppio degli invitati.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Disneyland",
+      "tono": "leggero",
+      "indizio": "Domani: in California apre il parco divertimenti di Topolino."
+    },
+    {
+      "id": "07-17-1902",
+      "anno": 1902,
+      "titolo": "L'aria condizionata",
+      "testo": "A New York il giovane ingegnere Willis Carrier finisce il progetto del primo impianto moderno di aria condizionata, per una tipografia di Brooklyn dove l'umidità rovinava la carta.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Willis Carrier",
+      "tono": "leggero",
+      "indizio": "Domani: un ingegnere progetta un impianto per rinfrescare una tipografia."
+    },
+    {
+      "id": "07-17-1975",
+      "anno": 1975,
+      "titolo": "La stretta di mano nello spazio",
+      "testo": "La navicella americana Apollo e la sovietica Sojuz si agganciano in orbita: gli astronauti Stafford e Leonov si stringono la mano attraverso il portello.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Programma test Apollo-Sojuz",
+      "tono": "leggero",
+      "indizio": "Domani: un americano e un sovietico si stringono la mano nello spazio."
+    },
+    {
+      "id": "07-17-1968",
+      "anno": 1968,
+      "titolo": "Yellow Submarine",
+      "testo": "A Londra debutta Yellow Submarine, il film a cartoni animati psichedelico dei Beatles.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Yellow Submarine (film)",
+      "tono": "leggero",
+      "indizio": "Domani: debutta un cartone animato con i Beatles su un sottomarino giallo."
+    },
+    {
+      "id": "07-17-1917",
+      "anno": 1917,
+      "titolo": "I Windsor",
+      "testo": "In piena guerra con la Germania, il re Giorgio V cambia il nome tedesco della famiglia reale, Sassonia-Coburgo-Gotha, in Windsor, come il castello.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Casa Windsor",
+      "tono": "leggero",
+      "indizio": "Domani: il re d'Inghilterra cambia il cognome della famiglia."
+    },
+    {
+      "id": "07-17-1897",
+      "anno": 1897,
+      "titolo": "Una tonnellata d'oro",
+      "testo": "Il piroscafo Portland arriva a Seattle dal Klondike con più di una tonnellata d'oro: comincia la grande corsa all'oro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Corsa all'oro del Klondike",
+      "tono": "storico",
+      "indizio": "Domani: una nave arriva a Seattle con una tonnellata d'oro."
+    },
+    {
+      "id": "07-17-1505",
+      "anno": 1505,
+      "titolo": "Lutero in convento",
+      "testo": "Spaventato da un fulmine caduto vicino a lui, il giovane Martin Lutero entra nel convento degli agostiniani di Erfurt.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Martin Lutero",
+      "tono": "storico"
+    },
+    {
+      "id": "07-17-1998",
+      "anno": 1998,
+      "titolo": "Il codice DES violato",
+      "testo": "Una fondazione americana dimostra che il sistema di cifratura DES si può forzare in pochi giorni con un computer da 250 mila dollari.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Data Encryption Standard",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-17-1936",
+      "anno": 1936,
+      "titolo": "La guerra civile spagnola",
+      "testo": "In Marocco una parte dell'esercito spagnolo si ribella alla Repubblica: è l'inizio della guerra civile.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Guerra civile spagnola",
+      "tono": "storico",
+      "indizio": "Domani: in Spagna comincia la guerra civile."
+    },
+    {
+      "id": "07-17-1361",
+      "anno": 1361,
+      "titolo": "Il terremoto della Daunia",
+      "testo": "Un terremoto colpisce la Puglia del nord.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto del 1361",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "James Cagney",
+      "anno": 1899,
+      "chi": "attore",
+      "wiki": "James Cagney"
+    },
+    {
+      "nome": "Donald Sutherland",
+      "anno": 1935,
+      "chi": "attore",
+      "wiki": "Donald Sutherland"
+    },
+    {
+      "nome": "Angela Merkel",
+      "anno": 1954,
+      "chi": "cancelliera tedesca",
+      "wiki": "Angela Merkel"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Perché il 17 luglio",
+      "testo": "La giornata delle emoji si festeggia il 17 luglio perché è la data che compare sull'emoji del calendario sui telefoni Apple. La data ricorda il giorno del 2002 in cui Apple presentò il suo programma di calendario."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La domenica nera",
+      "testo": "I dipendenti di Disneyland ricordano il giorno dell'apertura come la domenica nera: le fontanelle non funzionavano, le scarpe delle signore affondavano nell'asfalto fresco e qualcuno era entrato con biglietti falsi. Pochi mesi dopo era il parco più amato d'America."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La scala di Sant'Alessio",
+      "testo": "Nella chiesa dei Santi Bonifacio e Alessio, sull'Aventino, si conserva un pezzo di legno che secondo la tradizione è la scala sotto cui il santo visse da mendicante per diciassette anni."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tutti i nostri sogni possono avverarsi, se abbiamo il coraggio di inseguirli.",
+      "autore": "attribuita a Walt Disney",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi trova un amico trova un tesoro.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi ha il pane non ha i denti.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cui avi fami, nun cerca cumpagnia.",
+      "regione": "Sicilia",
+      "traduzione": "Chi ha fame non cerca compagnia.",
+      "spiegazione": "Chi ha un bisogno urgente pensa prima a se stesso.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Tutte u munne iè ccome caste.",
+      "regione": "Puglia",
+      "traduzione": "Tutto il mondo è come casa tua.",
+      "spiegazione": "Dappertutto ci sono le stesse virtù e gli stessi difetti: tutto il mondo è paese.",
+      "fonte": "Wikiquote, Proverbi pugliesi"
+    }
+  ],
+  "prima_pagina": null
+}

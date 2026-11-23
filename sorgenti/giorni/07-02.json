@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "giorno": "07-02",
+  "santo": {
+    "nome": "San Bernardino Realino",
+    "nota": "Avvocato di Carpi nato nel 1530, fu podestà e giudice prima di farsi gesuita. Mandato a Lecce, vi restò per quarantadue anni a confessare e aiutare i poveri. Quando stava per morire, i leccesi gli chiesero di diventare il loro protettore, e lui fece cenno di sì.",
+    "altri": [
+      "San Lidano d'Antena",
+      "San Swithun di Winchester",
+      "Santi Processo e Martiniano"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Palio di Provenzano a Siena",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Festa della Bruna a Matera",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-02-1897",
+      "anno": 1897,
+      "titolo": "Il brevetto di Marconi",
+      "testo": "A Londra il ventitreenne Guglielmo Marconi ottiene il brevetto per il suo sistema di telegrafia senza fili: è la nascita della radio.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Guglielmo Marconi",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane bolognese brevetta il telegrafo senza fili."
+    },
+    {
+      "id": "07-02-1900",
+      "anno": 1900,
+      "titolo": "Il primo Zeppelin",
+      "testo": "Sul lago di Costanza si alza per la prima volta il dirigibile LZ 1 del conte Ferdinand von Zeppelin: vola per diciotto minuti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Luftschiff Zeppelin LZ 1",
+      "tono": "leggero",
+      "indizio": "Domani: sul lago di Costanza vola il primo dirigibile del conte Zeppelin."
+    },
+    {
+      "id": "07-02-1922",
+      "anno": 1922,
+      "titolo": "Lo sci nautico",
+      "testo": "Sul lago Pepin, nel Minnesota, il diciottenne Ralph Samuelson si fa trainare da una barca su due assi di legno: inventa lo sci nautico.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Sci nautico",
+      "tono": "leggero",
+      "indizio": "Domani: un ragazzo si fa trainare su due assi di legno e inventa uno sport."
+    },
+    {
+      "id": "07-02-1871",
+      "anno": 1871,
+      "titolo": "Roma capitale",
+      "testo": "Vittorio Emanuele II entra solennemente a Roma, che diventa la capitale del Regno d'Italia al posto di Firenze.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Roma capitale",
+      "tono": "storico",
+      "indizio": "Domani: il re entra a Roma, nuova capitale d'Italia."
+    },
+    {
+      "id": "07-02-1985",
+      "anno": 1985,
+      "titolo": "Giotto verso la cometa",
+      "testo": "Dalla Guyana francese parte la sonda europea Giotto, diretta verso la cometa di Halley. Porta il nome del pittore che dipinse la cometa nella cappella degli Scrovegni.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Giotto (sonda spaziale)",
+      "tono": "leggero",
+      "indizio": "Domani: parte verso la cometa di Halley una sonda con il nome di un pittore."
+    },
+    {
+      "id": "07-02-1937",
+      "anno": 1937,
+      "titolo": "Amelia Earhart scompare",
+      "testo": "Durante il giro del mondo in aereo, Amelia Earhart e il suo navigatore spariscono sul Pacifico vicino all'isola di Howland: non saranno mai ritrovati.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Amelia Earhart",
+      "tono": "storico",
+      "indizio": "Domani: un'aviatrice famosa sparisce sul Pacifico."
+    },
+    {
+      "id": "07-02-1723",
+      "anno": 1723,
+      "titolo": "Il Magnificat di Bach",
+      "testo": "A Lipsia si esegue per la prima volta il Magnificat di Johann Sebastian Bach.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Magnificat (Bach)",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-02-1777",
+      "anno": 1777,
+      "titolo": "Il Vermont abolisce la schiavitù",
+      "testo": "Il Vermont è il primo territorio americano ad abolire la schiavitù.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Vermont",
+      "tono": "storico",
+      "indizio": "Domani: il Vermont abolisce la schiavitù."
+    },
+    {
+      "id": "07-02-1839",
+      "anno": 1839,
+      "titolo": "La rivolta dell'Amistad",
+      "testo": "Al largo di Cuba gli africani rapiti a bordo della goletta Amistad, guidati da Cinqué, prendono il controllo della nave.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Amistad (nave)",
+      "tono": "storico",
+      "indizio": "Domani: gli africani rapiti su una nave ne prendono il comando."
+    },
+    {
+      "id": "07-02-1964",
+      "anno": 1964,
+      "titolo": "La legge sui diritti civili",
+      "testo": "Il presidente Johnson firma il Civil Rights Act, che vieta la discriminazione razziale negli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Civil Rights Act del 1964",
+      "tono": "storico"
+    },
+    {
+      "id": "07-02-2001",
+      "anno": 2001,
+      "titolo": "Il cuore artificiale",
+      "testo": "Negli Stati Uniti si impianta il primo cuore artificiale completamente autonomo, senza fili che escono dal corpo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "AbioCor",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-02-2008",
+      "anno": 2008,
+      "titolo": "Ingrid Betancourt libera",
+      "testo": "In Colombia viene liberata Íngrid Betancourt, prigioniera della guerriglia da sei anni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Íngrid Betancourt",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Christoph Willibald Gluck",
+      "anno": 1714,
+      "chi": "compositore",
+      "wiki": "Christoph Willibald Gluck"
+    },
+    {
+      "nome": "Hermann Hesse",
+      "anno": 1877,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "Hermann Hesse"
+    },
+    {
+      "nome": "Wisława Szymborska",
+      "anno": 1923,
+      "chi": "poetessa, premio Nobel",
+      "wiki": "Wisława Szymborska"
+    },
+    {
+      "nome": "Patrice Lumumba",
+      "anno": 1925,
+      "chi": "leader dell'indipendenza congolese",
+      "wiki": "Patrice Lumumba"
+    },
+    {
+      "nome": "Pierre Cardin",
+      "anno": 1922,
+      "chi": "stilista, nato vicino a Treviso",
+      "wiki": "Pierre Cardin"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il Palio di luglio",
+      "testo": "Il Palio di Siena si corre due volte l'anno: il 2 luglio in onore della Madonna di Provenzano e il 16 agosto per l'Assunta. Dieci contrade, tre giri di piazza del Campo, poco più di un minuto: vince il cavallo, anche se arriva senza fantino."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "La cometa della cappella",
+      "testo": "Nella Adorazione dei Magi della cappella degli Scrovegni, a Padova, Giotto dipinse la stella come una cometa: aveva probabilmente visto la cometa di Halley del 1301. Per questo la sonda europea porta il suo nome."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il carro della Bruna",
+      "testo": "A Matera, la sera del 2 luglio, il carro di cartapesta della Madonna della Bruna fa tre giri della piazza e poi viene assaltato dalla folla e fatto a pezzi: ognuno porta a casa un frammento come ricordo e portafortuna."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Nulla due volte accade.",
+      "autore": "Wisława Szymborska",
+      "fonte": "titolo di una poesia"
+    },
+    {
+      "testo": "Chi semina raccoglie.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi va al mulino s'infarina.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A Roma, Dio nun è trino, ma è quattrino.",
+      "regione": "Lazio",
+      "traduzione": "A Roma Dio non è trino, ma quattrino.",
+      "spiegazione": "Battuta romana sul potere del denaro, che conta più di tutto anche nella città del papa.",
+      "fonte": "Wikiquote, Proverbi romani"
+    },
+    {
+      "testo": "Pur'u prevətə sbagliə sobb'artarə.",
+      "regione": "Puglia",
+      "traduzione": "Anche il prete sbaglia sull'altare.",
+      "spiegazione": "Tutti possono sbagliare, anche chi fa una cosa tutti i giorni.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    }
+  ],
+  "prima_pagina": null
+}

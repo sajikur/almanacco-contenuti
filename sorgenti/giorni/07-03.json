@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "giorno": "07-03",
+  "santo": {
+    "nome": "San Tommaso apostolo",
+    "nota": "Uno dei dodici apostoli, detto Didimo, cioè gemello. Non credette alla risurrezione finché non toccò le ferite di Gesù: per questo è diventato il simbolo di chi vuole vedere per credere. Secondo la tradizione arrivò fino in India. Le sue reliquie sono a Ortona, in Abruzzo.",
+    "altri": [
+      "Sant'Eliodoro di Altino",
+      "San Leone II papa",
+      "Sant'Anatolio di Laodicea"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "07-03-1938",
+      "anno": 1938,
+      "titolo": "Il record della Mallard",
+      "testo": "Su un rettilineo in discesa a sud di Grantham, in Inghilterra, la locomotiva a vapore Mallard raggiunge i 203 chilometri orari: è un record che nessuna locomotiva a vapore ha mai battuto.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "LNER Class A4 4468 Mallard",
+      "tono": "leggero",
+      "indizio": "Domani: una locomotiva a vapore corre più veloce di tutte le altre, per sempre."
+    },
+    {
+      "id": "07-03-1985",
+      "anno": 1985,
+      "titolo": "Ritorno al futuro",
+      "testo": "Esce negli Stati Uniti Ritorno al futuro: Marty McFly viaggia nel tempo su una DeLorean modificata dallo scienziato Doc Brown.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Ritorno al futuro",
+      "tono": "leggero",
+      "indizio": "Domani: al cinema un ragazzo viaggia nel tempo con un'automobile."
+    },
+    {
+      "id": "07-03-1608",
+      "anno": 1608,
+      "titolo": "Nasce Québec",
+      "testo": "L'esploratore francese Samuel de Champlain fonda sul fiume San Lorenzo la città di Québec.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Québec (città)",
+      "tono": "storico",
+      "indizio": "Domani: sul fiume San Lorenzo un francese fonda una città."
+    },
+    {
+      "id": "07-03-1849",
+      "anno": 1849,
+      "titolo": "Cade la Repubblica romana",
+      "testo": "Dopo un mese di assedio i francesi entrano a Roma: finisce la Repubblica romana di Mazzini, Saffi e Armellini, mentre Garibaldi si ritira verso nord.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Repubblica Romana (1849)",
+      "tono": "storico",
+      "indizio": "Domani: i francesi entrano a Roma e finisce la Repubblica romana."
+    },
+    {
+      "id": "07-03-1953",
+      "anno": 1953,
+      "titolo": "Da solo sul Nanga Parbat",
+      "testo": "L'austriaco Hermann Buhl arriva da solo in cima al Nanga Parbat, ottomila metri, senza ossigeno: passa la notte in piedi sulla parete prima di scendere.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Hermann Buhl",
+      "tono": "leggero",
+      "indizio": "Domani: un alpinista austriaco arriva da solo in cima a un ottomila."
+    },
+    {
+      "id": "07-03-1884",
+      "anno": 1884,
+      "titolo": "Il primo indice Dow Jones",
+      "testo": "Charles Dow pubblica il primo indice di borsa: la media di undici titoli, quasi tutti di ferrovie.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Dow Jones Industrial Average",
+      "tono": "leggero",
+      "indizio": "Domani: nasce il primo indice di borsa."
+    },
+    {
+      "id": "07-03-1866",
+      "anno": 1866,
+      "titolo": "Garibaldi a Monte Suello",
+      "testo": "Nella battaglia di Monte Suello, vicino al lago d'Idro, Garibaldi batte gli austriaci ma viene ferito a una coscia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Monte Suello",
+      "tono": "storico"
+    },
+    {
+      "id": "07-03-1971",
+      "anno": 1971,
+      "titolo": "Jim Morrison",
+      "testo": "A Parigi muore a ventisette anni Jim Morrison, il cantante dei Doors.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Jim Morrison",
+      "tono": "storico"
+    },
+    {
+      "id": "07-03-1976",
+      "anno": 1976,
+      "titolo": "L'operazione Entebbe",
+      "testo": "In Uganda un commando israeliano libera nella notte gli ostaggi di un aereo dirottato.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Operazione Entebbe",
+      "tono": "storico"
+    },
+    {
+      "id": "07-03-1985b",
+      "anno": 1985,
+      "titolo": "Cossiga giura",
+      "testo": "Francesco Cossiga giura come ottavo presidente della Repubblica.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Francesco Cossiga",
+      "tono": "storico"
+    },
+    {
+      "id": "07-03-2022",
+      "anno": 2022,
+      "titolo": "La Marmolada",
+      "testo": "Un seracco si stacca dal ghiacciaio della Marmolada.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Valanga della Marmolada del 2022",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Leoš Janáček",
+      "anno": 1854,
+      "chi": "compositore ceco",
+      "wiki": "Leoš Janáček"
+    },
+    {
+      "nome": "Franz Kafka",
+      "anno": 1883,
+      "chi": "scrittore",
+      "wiki": "Franz Kafka"
+    },
+    {
+      "nome": "Tom Stoppard",
+      "anno": 1937,
+      "chi": "drammaturgo",
+      "wiki": "Tom Stoppard"
+    },
+    {
+      "nome": "Tom Cruise",
+      "anno": 1962,
+      "chi": "attore",
+      "wiki": "Tom Cruise"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "San Tommaso a Ortona",
+      "testo": "Le reliquie di san Tommaso arrivarono a Ortona nel 1258, portate da Chio dal navigatore ortonese Leone Acciaiuoli. Ogni anno, a maggio, la città lo festeggia con il corteo del Perdono."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Una macchina del tempo da 141 all'ora",
+      "testo": "Nel film la DeLorean viaggia nel tempo quando raggiunge le 88 miglia orarie, circa 141 chilometri all'ora: molto meno della Mallard del 1938. La vera DeLorean era prodotta in Irlanda del Nord e fu un fiasco commerciale."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il racconto bruciato",
+      "testo": "Kafka, nato oggi a Praga, chiese all'amico Max Brod di bruciare tutti i suoi scritti dopo la sua morte. Brod non lo fece e pubblicò Il processo e Il castello."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Se non vedo nelle sue mani il segno dei chiodi, io non crederò.",
+      "autore": "Vangelo di Giovanni",
+      "fonte": "20,25"
+    },
+    {
+      "testo": "Un libro dev'essere un'ascia per il mare gelato dentro di noi.",
+      "autore": "Franz Kafka",
+      "fonte": "lettera a Oskar Pollak, 1904"
+    },
+    {
+      "testo": "Vedere per credere.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Nun tuccari lu culu a la cicala.",
+      "regione": "Sicilia",
+      "traduzione": "Non toccare il sedere alla cicala.",
+      "spiegazione": "Non stuzzicare chi chiacchiera già troppo, o rischi di non farlo più smettere.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Dovve i Zeneixi vàn, 'n'ätra Zena fan.",
+      "regione": "Liguria",
+      "traduzione": "Dove vanno i genovesi, fanno un'altra Genova.",
+      "spiegazione": "I genovesi emigrati portano con sé la loro città e le loro abitudini, ovunque vadano.",
+      "fonte": "Wikiquote, Proverbi genovesi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "giorno": "07-20",
+  "santo": {
+    "nome": "Sant'Apollinare",
+    "nota": "Secondo la tradizione discepolo di san Pietro, fu il primo vescovo di Ravenna e vi morì martire. Sulla sua tomba, a Classe, sorge la basilica di Sant'Apollinare, con il grande mosaico verde e oro in cui il santo appare in mezzo a un prato pieno di pecore.",
+    "altri": [
+      "Sant'Elia profeta",
+      "Santa Margherita di Antiochia",
+      "Beato Luigi Novarese"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale della Luna",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-20-1969",
+      "anno": 1969,
+      "titolo": "L'uomo sulla Luna",
+      "testo": "Alle 22:17 ora italiana il modulo lunare Eagle di Neil Armstrong e Buzz Aldrin si posa nel mare della Tranquillità. Poche ore dopo Armstrong scende la scaletta e posa il primo piede umano sulla Luna. In Italia si resta svegli tutta la notte davanti alla televisione.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Apollo 11",
+      "tono": "storico",
+      "indizio": "Domani: due uomini si preparano a scendere sulla Luna."
+    },
+    {
+      "id": "07-20-1976",
+      "anno": 1976,
+      "titolo": "Viking su Marte",
+      "testo": "Il lander della sonda Viking 1 atterra su Marte e scatta la prima fotografia dalla superficie del pianeta: un deserto rossiccio pieno di sassi.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Viking 1",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda atterra su Marte e scatta la prima foto da terra."
+    },
+    {
+      "id": "07-20-1940",
+      "anno": 1940,
+      "titolo": "La prima hit parade",
+      "testo": "La rivista americana Billboard pubblica la prima classifica dei dischi più venduti: al primo posto c'è Frank Sinatra con l'orchestra di Tommy Dorsey.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Billboard Hot 100",
+      "tono": "leggero",
+      "indizio": "Domani: una rivista americana pubblica la prima classifica dei dischi più venduti."
+    },
+    {
+      "id": "07-20-1985",
+      "anno": 1985,
+      "titolo": "Il tesoro dell'Atocha",
+      "testo": "Dopo sedici anni di ricerche il cercatore di tesori Mel Fisher trova al largo della Florida il relitto del galeone spagnolo Atocha, affondato nel 1622: è pieno di argento, oro e smeraldi.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Nuestra Señora de Atocha",
+      "tono": "leggero",
+      "indizio": "Domani: un cercatore di tesori trova un galeone spagnolo pieno d'argento."
+    },
+    {
+      "id": "07-20-2001",
+      "anno": 2001,
+      "titolo": "La città incantata",
+      "testo": "Esce in Giappone La città incantata di Hayao Miyazaki: la piccola Chihiro lavora nelle terme degli spiriti per salvare i suoi genitori trasformati in maiali. Vincerà l'Oscar.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "La città incantata",
+      "tono": "leggero",
+      "indizio": "Domani: al cinema una bambina lavora nelle terme degli spiriti."
+    },
+    {
+      "id": "07-20-1865",
+      "anno": 1865,
+      "titolo": "Le capitanerie di porto",
+      "testo": "Nasce il Corpo delle capitanerie di porto, che oggi è anche la guardia costiera.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Corpo delle capitanerie di porto - Guardia costiera",
+      "tono": "storico"
+    },
+    {
+      "id": "07-20-1866",
+      "anno": 1866,
+      "titolo": "La battaglia di Lissa",
+      "testo": "Nell'Adriatico la flotta austriaca dell'ammiraglio Tegetthoff sconfigge a Lissa la flotta italiana, più numerosa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Lissa (1866)",
+      "tono": "storico"
+    },
+    {
+      "id": "07-20-1944",
+      "anno": 1944,
+      "titolo": "L'attentato a Hitler",
+      "testo": "Una bomba nascosta in una borsa dal colonnello von Stauffenberg esplode nel quartier generale di Hitler, che però sopravvive.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Attentato a Hitler del 20 luglio 1944",
+      "tono": "storico",
+      "indizio": "Domani: una bomba esplode nel quartier generale di Hitler."
+    },
+    {
+      "id": "07-20-1810",
+      "anno": 1810,
+      "titolo": "L'indipendenza della Colombia",
+      "testo": "A Bogotà una lite per un vaso di fiori dà il via alla rivolta contro la Spagna.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Indipendenza della Colombia",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Francesco Petrarca",
+      "anno": 1304,
+      "chi": "poeta del Canzoniere",
+      "wiki": "Francesco Petrarca"
+    },
+    {
+      "nome": "Gregor Mendel",
+      "anno": 1822,
+      "chi": "padre della genetica",
+      "wiki": "Gregor Mendel"
+    },
+    {
+      "nome": "Alberto Santos-Dumont",
+      "anno": 1873,
+      "chi": "pioniere dell'aviazione",
+      "wiki": "Alberto Santos-Dumont"
+    },
+    {
+      "nome": "Edmund Hillary",
+      "anno": 1919,
+      "chi": "primo sull'Everest",
+      "wiki": "Edmund Hillary"
+    },
+    {
+      "nome": "Carlos Santana",
+      "anno": 1947,
+      "chi": "chitarrista",
+      "wiki": "Carlos Santana"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "spazio",
+      "titolo": "Ha toccato!",
+      "testo": "In Italia la diretta dello sbarco sulla Luna fu condotta dalla Rai con Tito Stagno, da Roma, e Ruggero Orlando, da Houston. I due si contraddissero sul momento esatto dell'allunaggio: Stagno gridò ha toccato! qualche secondo prima che succedesse davvero."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Le impronte resteranno",
+      "testo": "Sulla Luna non c'è vento né pioggia: le impronte lasciate dagli astronauti dell'Apollo 11 resteranno lì per milioni di anni. La bandiera americana piantata quel giorno, invece, è stata probabilmente rovesciata dal getto del motore alla partenza."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il gatto di Petrarca",
+      "testo": "Nella casa di Arquà, sui colli Euganei, dove Petrarca passò gli ultimi anni, si conserva una gatta imbalsamata che secondo la tradizione era la sua compagna preferita. Un'iscrizione in latino la dice seconda solo a Laura."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Chiare, fresche et dolci acque.",
+      "autore": "Francesco Petrarca",
+      "fonte": "Canzoniere"
+    },
+    {
+      "testo": "Ha toccato!",
+      "autore": "Tito Stagno",
+      "fonte": "telecronaca Rai, 1969"
+    },
+    {
+      "testo": "Houston, qui base della Tranquillità. L'Aquila è atterrata.",
+      "autore": "Neil Armstrong",
+      "fonte": "1969"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Scupa nova faci scrusciu.",
+      "regione": "Calabria",
+      "traduzione": "La scopa nuova fa rumore.",
+      "spiegazione": "Chi arriva per ultimo si fa notare con l'entusiasmo dei primi giorni, poi si calma.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "Chi vuole un buon rapuglio, lo semini di luglio.",
+      "regione": "Toscana",
+      "traduzione": "Chi vuole buone cime di rapa le semini a luglio.",
+      "spiegazione": "Per avere verdure buone in autunno bisogna seminarle nel caldo dell'estate.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

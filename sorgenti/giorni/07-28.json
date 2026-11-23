@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "giorno": "07-28",
+  "santo": {
+    "nome": "Santi Nazario e Celso",
+    "nota": "Martiri dei primi secoli venerati a Milano. Nel 395 sant'Ambrogio ne ritrovò i corpi in un orto fuori dalla città e li fece portare nelle basiliche milanesi. A Milano è loro dedicata la chiesa di San Nazaro in Brolo.",
+    "altri": [
+      "Sant'Innocenzo I papa",
+      "San Vittore I papa",
+      "Sant'Alfonsa"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale contro l'epatite",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-28-1980",
+      "anno": 1980,
+      "titolo": "Mennea campione olimpico",
+      "testo": "Alle Olimpiadi di Mosca Pietro Mennea, partito dalla corsia otto, la più esterna, rimonta tutti nel rettilineo e vince l'oro dei 200 metri per due centesimi.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Pietro Mennea",
+      "tono": "leggero",
+      "indizio": "Domani: un velocista di Barletta corre i 200 metri alle Olimpiadi."
+    },
+    {
+      "id": "07-28-1976",
+      "anno": 1976,
+      "titolo": "Le televisioni private",
+      "testo": "La Corte costituzionale dichiara che la Rai non può avere il monopolio delle trasmissioni locali: in pochi mesi in Italia nascono centinaia di radio e televisioni private.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Televisione in Italia",
+      "tono": "leggero",
+      "indizio": "Domani: una sentenza apre l'Italia alle televisioni private."
+    },
+    {
+      "id": "07-28-1914",
+      "anno": 1914,
+      "titolo": "Comincia la Grande guerra",
+      "testo": "Un mese dopo l'attentato di Sarajevo l'Austria-Ungheria dichiara guerra alla Serbia: è l'inizio della prima guerra mondiale.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Prima guerra mondiale",
+      "tono": "storico",
+      "indizio": "Domani: l'Austria dichiara guerra alla Serbia."
+    },
+    {
+      "id": "07-28-1973",
+      "anno": 1973,
+      "titolo": "Seicentomila a Watkins Glen",
+      "testo": "Alla pista automobilistica di Watkins Glen, nello stato di New York, seicentomila persone ascoltano Grateful Dead, Allman Brothers e The Band: è uno dei concerti con più pubblico della storia.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Summer Jam at Watkins Glen",
+      "tono": "leggero",
+      "indizio": "Domani: seicentomila persone vanno a un concerto rock in una pista automobilistica."
+    },
+    {
+      "id": "07-28-1866",
+      "anno": 1866,
+      "titolo": "Il metro in America",
+      "testo": "Il Congresso americano rende legale il sistema metrico decimale negli Stati Uniti: ma nessuno sarà obbligato a usarlo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Sistema metrico decimale",
+      "tono": "leggero"
+    },
+    {
+      "id": "07-28-1364",
+      "anno": 1364,
+      "titolo": "La battaglia di Cascina",
+      "testo": "A Cascina i fiorentini sorprendono i pisani mentre fanno il bagno nell'Arno e li sconfiggono. Michelangelo doveva dipingere la scena in Palazzo Vecchio.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Cascina",
+      "tono": "storico"
+    },
+    {
+      "id": "07-28-1830",
+      "anno": 1830,
+      "titolo": "La Libertà che guida il popolo",
+      "testo": "Durante la Rivoluzione di luglio i parigini conquistano l'Hôtel de Ville: Delacroix dipingerà la scena nella Libertà che guida il popolo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "La Libertà che guida il popolo",
+      "tono": "storico",
+      "indizio": "Domani: i parigini prendono il municipio, e Delacroix li dipinge."
+    },
+    {
+      "id": "07-28-1945",
+      "anno": 1945,
+      "titolo": "L'aereo nel grattacielo",
+      "testo": "Nella nebbia un bombardiere B-25 si schianta contro il settantanovesimo piano dell'Empire State Building. Una ragazza dell'ascensore sopravvive a una caduta di settantacinque piani.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Incidente del B-25 contro l'Empire State Building",
+      "tono": "storico",
+      "indizio": "Domani: un bombardiere sbaglia strada nella nebbia di New York."
+    },
+    {
+      "id": "07-28-1978",
+      "anno": 1978,
+      "titolo": "Animal House",
+      "testo": "Esce negli Stati Uniti Animal House, la commedia sugli studenti scatenati di un college.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Animal House",
+      "tono": "leggero",
+      "indizio": "Domani: esce una commedia su un college scatenato."
+    },
+    {
+      "id": "07-28-2005",
+      "anno": 2005,
+      "titolo": "L'IRA depone le armi",
+      "testo": "L'IRA annuncia la fine della lotta armata in Irlanda del Nord.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Irish Republican Army",
+      "tono": "storico"
+    },
+    {
+      "id": "07-28-1883",
+      "anno": 1883,
+      "titolo": "Casamicciola",
+      "testo": "Un terremoto distrugge Casamicciola, sull'isola d'Ischia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto di Casamicciola del 1883",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Beatrix Potter",
+      "anno": 1866,
+      "chi": "autrice di Peter Coniglio",
+      "wiki": "Beatrix Potter"
+    },
+    {
+      "nome": "Marcel Duchamp",
+      "anno": 1887,
+      "chi": "artista",
+      "wiki": "Marcel Duchamp"
+    },
+    {
+      "nome": "Karl Popper",
+      "anno": 1902,
+      "chi": "filosofo",
+      "wiki": "Karl Popper"
+    },
+    {
+      "nome": "Jacqueline Kennedy",
+      "anno": 1929,
+      "chi": "first lady",
+      "wiki": "Jacqueline Kennedy"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Il record di Città del Messico",
+      "testo": "Un anno prima di Mosca, alle Universiadi di Città del Messico, Mennea aveva corso i 200 metri in 19 secondi e 72: rimase record del mondo per diciassette anni ed è ancora il record europeo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Fare un casamicciola",
+      "testo": "Dopo il terremoto di Casamicciola del 1883 il nome del paese entrò nella lingua italiana: un casamicciola, in molte regioni, vuol dire un gran disordine, una confusione."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il coniglio della lettera",
+      "testo": "Beatrix Potter, nata oggi a Londra, inventò Peter Coniglio in una lettera illustrata scritta nel 1893 al figlio malato della sua vecchia istitutrice. Nessun editore volle il libro e lei se lo stampò da sola."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "La fatica non è mai sprecata: soffri, ma sogni.",
+      "autore": "Pietro Mennea",
+      "fonte": "motto"
+    },
+    {
+      "testo": "Chi si ferma è perduto.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "Chi va piano va sano e va lontano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Fin che i sassi i van a fondo, a ghe saàn de semi ar mondo.",
+      "regione": "Liguria",
+      "traduzione": "Finché i sassi andranno a fondo, ci saranno sciocchi al mondo.",
+      "spiegazione": "La stupidità non finirà mai, come la legge di gravità.",
+      "fonte": "Wikiquote, Proverbi spezzini"
+    },
+    {
+      "testo": "A laua' la ciocca agli asini s' ietta temp' i sapon'.",
+      "regione": "Lazio",
+      "traduzione": "A lavare la testa all'asino si perde tempo e sapone.",
+      "spiegazione": "È inutile fare del bene a chi non sa apprezzarlo o non vuole imparare.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

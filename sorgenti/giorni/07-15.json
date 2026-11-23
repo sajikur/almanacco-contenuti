@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "giorno": "07-15",
+  "santo": {
+    "nome": "San Bonaventura",
+    "nota": "Nato a Bagnoregio, vicino a Viterbo, nel 1217 come Giovanni Fidanza, si dice che da bambino fu guarito da san Francesco, che esclamò: o buona ventura! Fu un grande teologo a Parigi, ministro generale dei francescani e cardinale. Lo chiamano dottore serafico.",
+    "altri": [
+      "San Vladimiro di Kiev",
+      "San Terenzio di Luni",
+      "Sant'Atanasio di Napoli"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festino di Santa Rosalia a Palermo",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "07-15-1799",
+      "anno": 1799,
+      "titolo": "La stele di Rosetta",
+      "testo": "Durante la spedizione di Napoleone in Egitto, il capitano Pierre Bouchard trova vicino a Rashid, che i francesi chiamano Rosetta, una pietra con lo stesso testo scritto in geroglifici, in demotico e in greco: sarà la chiave per leggere i geroglifici.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Stele di Rosetta",
+      "tono": "leggero",
+      "indizio": "Domani: in Egitto un capitano francese trova una pietra scritta in tre modi."
+    },
+    {
+      "id": "07-15-1989",
+      "anno": 1989,
+      "titolo": "I Pink Floyd a Venezia",
+      "testo": "Davanti a San Marco, su un palco galleggiante, i Pink Floyd suonano gratis davanti a circa duecentomila persone. La città resta piena di rifiuti e la giunta comunale si dimette.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Pink Floyd a Venezia",
+      "tono": "leggero",
+      "indizio": "Domani: i Pink Floyd suonano su un palco galleggiante davanti a San Marco."
+    },
+    {
+      "id": "07-15-1815",
+      "anno": 1815,
+      "titolo": "Napoleone si arrende",
+      "testo": "Dopo Waterloo, Napoleone sale a bordo della nave inglese Bellerophon e si consegna agli inglesi: finirà i suoi giorni a Sant'Elena.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Napoleone Bonaparte",
+      "tono": "storico",
+      "indizio": "Domani: Napoleone sale su una nave inglese e si arrende."
+    },
+    {
+      "id": "07-15-1916",
+      "anno": 1916,
+      "titolo": "Nasce la Boeing",
+      "testo": "A Seattle il commerciante di legname William Boeing fonda la sua società di aerei.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Boeing",
+      "tono": "leggero",
+      "indizio": "Domani: un commerciante di legname fonda una fabbrica di aeroplani."
+    },
+    {
+      "id": "07-15-1983",
+      "anno": 1983,
+      "titolo": "Il Famicom",
+      "testo": "In Giappone la Nintendo mette in vendita il Family Computer, la console che in Occidente si chiamerà NES.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Nintendo Entertainment System",
+      "tono": "leggero",
+      "indizio": "Domani: in Giappone esce la console di videogiochi della famiglia."
+    },
+    {
+      "id": "07-15-2006",
+      "anno": 2006,
+      "titolo": "Nasce Twitter",
+      "testo": "Viene aperto al pubblico Twitter, il servizio per scrivere messaggi brevi, all'inizio al massimo di 140 caratteri come gli SMS.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Twitter",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un servizio per scrivere messaggi brevissimi."
+    },
+    {
+      "id": "07-15-1877",
+      "anno": 1877,
+      "titolo": "La legge Coppino",
+      "testo": "La legge Coppino rende obbligatoria la scuola elementare dai sei ai nove anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Legge Coppino",
+      "tono": "storico",
+      "indizio": "Domani: la scuola elementare diventa obbligatoria."
+    },
+    {
+      "id": "07-15-1801",
+      "anno": 1801,
+      "titolo": "Il Concordato",
+      "testo": "Napoleone e papa Pio VII firmano il Concordato, che riporta la pace tra la Francia e la Chiesa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Concordato del 1801",
+      "tono": "storico"
+    },
+    {
+      "id": "07-15-1099",
+      "anno": 1099,
+      "titolo": "I crociati a Gerusalemme",
+      "testo": "I crociati conquistano Gerusalemme.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assedio di Gerusalemme (1099)",
+      "tono": "storico"
+    },
+    {
+      "id": "07-15-1410",
+      "anno": 1410,
+      "titolo": "Grunwald",
+      "testo": "Polacchi e lituani sconfiggono i cavalieri teutonici a Grunwald.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Battaglia di Grunwald",
+      "tono": "storico"
+    },
+    {
+      "id": "07-15-1975",
+      "anno": 1975,
+      "titolo": "Apollo e Sojuz",
+      "testo": "Partono la navicella sovietica Sojuz e l'americana Apollo: si incontreranno in orbita.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Programma test Apollo-Sojuz",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Rembrandt",
+      "anno": 1606,
+      "chi": "pittore olandese",
+      "wiki": "Rembrandt"
+    },
+    {
+      "nome": "Francesca Saverio Cabrini",
+      "anno": 1850,
+      "chi": "santa degli emigrati",
+      "wiki": "Francesca Saverio Cabrini"
+    },
+    {
+      "nome": "Iris Murdoch",
+      "anno": 1919,
+      "chi": "scrittrice",
+      "wiki": "Iris Murdoch"
+    },
+    {
+      "nome": "Forest Whitaker",
+      "anno": 1961,
+      "chi": "attore",
+      "wiki": "Forest Whitaker"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La Santuzza",
+      "testo": "Nel 1624, durante la peste, sul Monte Pellegrino furono trovate le ossa di santa Rosalia, che vi era vissuta da eremita. Portate in processione, si dice che fecero finire l'epidemia. Da allora Palermo la festeggia la notte del 14 luglio con un carro altissimo e i fuochi sul mare."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il ragazzo che lesse i geroglifici",
+      "testo": "A decifrare i geroglifici grazie alla stele di Rosetta fu il francese Jean-François Champollion nel 1822: si racconta che corse dal fratello gridando ce l'ho fatta e poi svenne. La stele è al British Museum di Londra dal 1802."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il palco sull'acqua",
+      "testo": "Per il concerto di Venezia il volume fu abbassato e il palco ancorato in bacino di San Marco per proteggere i palazzi. La Rai lo trasmise in diretta in mezzo mondo. Per ripulire piazza San Marco servirono giorni di lavoro."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "A ogni santo la sua candela.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    },
+    {
+      "testo": "O buona ventura!",
+      "autore": "San Francesco, secondo la tradizione",
+      "fonte": "guarendo il piccolo Bonaventura"
+    },
+    {
+      "testo": "Le parole volano, gli scritti restano.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quandu canta 'a cicala, vattìndi alla ficàra.",
+      "regione": "Calabria",
+      "traduzione": "Quando canta la cicala, vattene al fico.",
+      "spiegazione": "Quando si sentono le cicale i fichi sono maturi: è il momento di andare a coglierli.",
+      "fonte": "Wikiquote, Proverbi reggini"
+    },
+    {
+      "testo": "I proverbi fallen minga, perché gh'hann mettuu cent agn a fai.",
+      "regione": "Lombardia",
+      "traduzione": "I proverbi non sbagliano, perché ci hanno messo cento anni a farli.",
+      "spiegazione": "La saggezza popolare nasce dall'esperienza di generazioni.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    }
+  ],
+  "prima_pagina": null
+}
