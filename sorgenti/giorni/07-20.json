@@ -36,7 +36,7 @@
       "testo": "Il lander della sonda Viking 1 atterra su Marte e scatta la prima fotografia dalla superficie del pianeta: un deserto rossiccio pieno di sassi.",
       "ambito": "mondo",
       "categoria": "spazio",
-      "peso": 4,
+      "peso": 2,
       "wiki": "Viking 1",
       "tono": "leggero",
       "indizio": "Domani: una sonda atterra su Marte e scatta la prima foto da terra."
@@ -48,7 +48,7 @@
       "testo": "La rivista americana Billboard pubblica la prima classifica dei dischi più venduti: al primo posto c'è Frank Sinatra con l'orchestra di Tommy Dorsey.",
       "ambito": "mondo",
       "categoria": "cultura",
-      "peso": 4,
+      "peso": 2,
       "wiki": "Billboard Hot 100",
       "tono": "leggero",
       "indizio": "Domani: una rivista americana pubblica la prima classifica dei dischi più venduti."
@@ -60,7 +60,7 @@
       "testo": "Dopo sedici anni di ricerche il cercatore di tesori Mel Fisher trova al largo della Florida il relitto del galeone spagnolo Atocha, affondato nel 1622: è pieno di argento, oro e smeraldi.",
       "ambito": "mondo",
       "categoria": "curiosita",
-      "peso": 4,
+      "peso": 2,
       "wiki": "Nuestra Señora de Atocha",
       "tono": "leggero",
       "indizio": "Domani: un cercatore di tesori trova un galeone spagnolo pieno d'argento."
@@ -72,7 +72,7 @@
       "testo": "Esce in Giappone La città incantata di Hayao Miyazaki: la piccola Chihiro lavora nelle terme degli spiriti per salvare i suoi genitori trasformati in maiali. Vincerà l'Oscar.",
       "ambito": "mondo",
       "categoria": "cultura",
-      "peso": 4,
+      "peso": 2,
       "wiki": "La città incantata",
       "tono": "leggero",
       "indizio": "Domani: al cinema una bambina lavora nelle terme degli spiriti."
@@ -84,7 +84,7 @@
       "testo": "Nasce il Corpo delle capitanerie di porto, che oggi è anche la guardia costiera.",
       "ambito": "italia",
       "categoria": "storia",
-      "peso": 3,
+      "peso": 2,
       "wiki": "Corpo delle capitanerie di porto - Guardia costiera",
       "tono": "storico"
     },
@@ -95,7 +95,7 @@
       "testo": "Nell'Adriatico la flotta austriaca dell'ammiraglio Tegetthoff sconfigge a Lissa la flotta italiana, più numerosa.",
       "ambito": "italia",
       "categoria": "storia",
-      "peso": 3,
+      "peso": 2,
       "wiki": "Battaglia di Lissa (1866)",
       "tono": "storico"
     },
@@ -106,7 +106,7 @@
       "testo": "Una bomba nascosta in una borsa dal colonnello von Stauffenberg esplode nel quartier generale di Hitler, che però sopravvive.",
       "ambito": "mondo",
       "categoria": "storia",
-      "peso": 3,
+      "peso": 2,
       "wiki": "Attentato a Hitler del 20 luglio 1944",
       "tono": "storico",
       "indizio": "Domani: una bomba esplode nel quartier generale di Hitler."

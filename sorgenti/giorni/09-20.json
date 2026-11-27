@@ -36,7 +36,7 @@
       "testo": "Allo stadio Astrodome di Houston, davanti a trentamila spettatori e a cinquanta milioni di telespettatori, la campionessa di tennis Billie Jean King batte in tre set l'ex campione Bobby Riggs, che si era vantato che una donna non avrebbe mai potuto batterlo.",
       "ambito": "mondo",
       "categoria": "sport",
-      "peso": 5,
+      "peso": 2,
       "wiki": "Battaglia dei sessi",
       "tono": "leggero",
       "indizio": "Domani: una campionessa di tennis zittisce un campione che diceva che le donne non possono vincere."
@@ -48,7 +48,7 @@
       "testo": "Proprio davanti a Porta Pia, a Roma, si proietta all'aperto La presa di Roma di Filoteo Alberini, il primo film italiano con una storia: dura una decina di minuti e ricostruisce la breccia di trentacinque anni prima.",
       "ambito": "italia",
       "categoria": "cultura",
-      "peso": 4,
+      "peso": 2,
       "wiki": "La presa di Roma (film)",
       "tono": "leggero",
       "indizio": "Domani: a Roma si proietta all'aperto il primo film italiano con una trama."
@@ -60,7 +60,7 @@
       "testo": "Cinque navi con più di duecento uomini lasciano il porto spagnolo di Sanlúcar de Barrameda agli ordini del portoghese Ferdinando Magellano: vogliono arrivare alle isole delle spezie navigando verso ovest. Sarà il primo giro del mondo.",
       "ambito": "mondo",
       "categoria": "storia",
-      "peso": 4,
+      "peso": 2,
       "wiki": "Spedizione di Magellano",
       "tono": "storico",
       "indizio": "Domani: cinque navi partono dalla Spagna per arrivare in Oriente da ovest."
@@ -72,7 +72,7 @@
       "testo": "Si apre in Costa Azzurra il primo festival del cinema di Cannes, che doveva cominciare nel 1939 ed era stato fermato dalla guerra. Tra i film premiati c'è Roma città aperta di Rossellini.",
       "ambito": "mondo",
       "categoria": "cultura",
-      "peso": 4,
+      "peso": 2,
       "wiki": "Festival di Cannes 1946",
       "tono": "leggero",
       "indizio": "Domani: in Costa Azzurra si apre per la prima volta un festival del cinema."
@@ -84,7 +84,7 @@
       "testo": "Nel convento di San Giovanni Rotondo, sul Gargano, il cappuccino padre Pio, trentunenne, riceve secondo il suo racconto le stimmate mentre prega nel coro della chiesa. Le porterà per cinquant'anni.",
       "ambito": "italia",
       "categoria": "storia",
-      "peso": 4,
+      "peso": 2,
       "wiki": "Padre Pio",
       "tono": "storico",
       "indizio": "Domani: un giovane frate del Gargano racconta di aver ricevuto le ferite di Cristo."
@@ -96,7 +96,7 @@
       "testo": "Entra in vigore la legge proposta dalla senatrice socialista Lina Merlin: chiudono in Italia le case di tolleranza.",
       "ambito": "italia",
       "categoria": "storia",
-      "peso": 3,
+      "peso": 2,
       "wiki": "Legge Merlin",
       "tono": "storico"
     },
@@ -107,7 +107,7 @@
       "testo": "A Valmy, in Champagne, l'esercito della Francia rivoluzionaria ferma i prussiani. Il giorno dopo la Francia diventerà una repubblica.",
       "ambito": "mondo",
       "categoria": "storia",
-      "peso": 3,
+      "peso": 2,
       "wiki": "Battaglia di Valmy",
       "tono": "storico",
       "indizio": "Domani: la Francia rivoluzionaria ferma i prussiani a Valmy."
@@ -119,7 +119,7 @@
       "testo": "A Fondi i cardinali francesi eleggono un antipapa, Clemente VII: per quarant'anni la Chiesa avrà due papi, uno a Roma e uno ad Avignone.",
       "ambito": "italia",
       "categoria": "storia",
-      "peso": 3,
+      "peso": 2,
       "wiki": "Scisma d'Occidente",
       "tono": "storico",
       "indizio": "Domani: dei cardinali eleggono un secondo papa: comincia uno scisma."
