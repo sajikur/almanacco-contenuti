@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "giorno": "10-03",
+  "santo": {
+    "nome": "San Dionigi l'Areopagita",
+    "nota": "Secondo gli Atti degli apostoli era un giudice dell'Areopago, il tribunale di Atene, che si convertì ascoltando il discorso di san Paolo sul Dio ignoto. La tradizione ne fece il primo vescovo di Atene, e nel Medioevo fu confuso con san Dionigi di Parigi e con un misterioso autore di libri mistici del V secolo.",
+    "altri": [
+      "San Gerardo di Brogne",
+      "San Benedetto di Como",
+      "Santa Candida di Roma"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata dell'unità tedesca",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata nazionale in memoria delle vittime dell'immigrazione",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-03-1839",
+      "anno": 1839,
+      "titolo": "La Napoli-Portici",
+      "testo": "Il re Ferdinando II inaugura la ferrovia tra Napoli e Portici, la prima della penisola italiana: sette chilometri lungo il mare, percorsi in poco più di nove minuti dalla locomotiva Vesuvio, costruita in Inghilterra.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Ferrovia Napoli-Portici",
+      "tono": "leggero",
+      "indizio": "Domani: un re inaugura la prima ferrovia d'Italia, lungo il mare."
+    },
+    {
+      "id": "10-03-1990",
+      "anno": 1990,
+      "titolo": "La Germania riunita",
+      "testo": "A mezzanotte la Repubblica democratica tedesca cessa di esistere ed entra nella Repubblica federale: dopo quarantacinque anni la Germania è di nuovo un solo paese. Davanti al Reichstag di Berlino sventola una grande bandiera.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Riunificazione tedesca",
+      "tono": "storico",
+      "indizio": "Domani: a mezzanotte due paesi diventano uno solo nel centro dell'Europa."
+    },
+    {
+      "id": "10-03-1866",
+      "anno": 1866,
+      "titolo": "Il Veneto all'Italia",
+      "testo": "Con la pace di Vienna l'Austria cede il Veneto, che pochi giorni dopo passerà al Regno d'Italia con un plebiscito: finisce la terza guerra d'indipendenza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Vienna (1866)",
+      "tono": "storico",
+      "indizio": "Domani: un trattato di pace porta il Veneto all'Italia."
+    },
+    {
+      "id": "10-03-1909",
+      "anno": 1909,
+      "titolo": "Nasce il Bologna",
+      "testo": "Nella birreria Ronzani, in via Spaderie, alcuni sportivi guidati dall'austriaco Emilio Arnstein fondano il Bologna Football Club.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Bologna Football Club 1909",
+      "tono": "leggero",
+      "indizio": "Domani: in una birreria bolognese nasce una squadra di calcio."
+    },
+    {
+      "id": "10-03-1888",
+      "anno": 1888,
+      "titolo": "Nansen attraversa la Groenlandia",
+      "testo": "Il giovane esploratore norvegese Fridtjof Nansen arriva con cinque compagni a Godthåb, sulla costa occidentale, dopo aver attraversato con gli sci la calotta di ghiaccio della Groenlandia: nessuno ci era mai riuscito.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Fridtjof Nansen",
+      "tono": "leggero",
+      "indizio": "Domani: un esploratore norvegese attraversa con gli sci la calotta della Groenlandia."
+    },
+    {
+      "id": "10-03-1863",
+      "anno": 1863,
+      "titolo": "Il giorno del ringraziamento",
+      "testo": "Abraham Lincoln stabilisce che negli Stati Uniti il giorno del ringraziamento si festeggi ogni anno l'ultimo giovedì di novembre.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Giorno del ringraziamento",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-03-1962",
+      "anno": 1962,
+      "titolo": "Sigma 7",
+      "testo": "L'astronauta americano Wally Schirra compie sei giri della Terra con la capsula Sigma 7.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mercury-Atlas 8",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-03-1954",
+      "anno": 1954,
+      "titolo": "San Petronio consacrata",
+      "testo": "A Bologna viene consacrata la basilica di San Petronio, cominciata quasi seicento anni prima e mai finita: la facciata è ancora per metà senza marmi.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Basilica di San Petronio",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-03-1935",
+      "anno": 1935,
+      "titolo": "La guerra d'Etiopia",
+      "testo": "L'esercito italiano invade l'Etiopia dall'Eritrea.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Guerra d'Etiopia",
+      "tono": "tragico"
+    },
+    {
+      "id": "10-03-2013",
+      "anno": 2013,
+      "titolo": "Il naufragio di Lampedusa",
+      "testo": "A poche centinaia di metri da Lampedusa affonda un barcone di migranti: muoiono 368 persone.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Naufragio di Lampedusa del 3 ottobre 2013",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Eleonora Duse",
+      "anno": 1858,
+      "chi": "attrice",
+      "wiki": "Eleonora Duse"
+    },
+    {
+      "nome": "Thomas Wolfe",
+      "anno": 1900,
+      "chi": "scrittore",
+      "wiki": "Thomas Wolfe"
+    },
+    {
+      "nome": "Stevie Ray Vaughan",
+      "anno": 1954,
+      "chi": "chitarrista blues",
+      "wiki": "Stevie Ray Vaughan"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il treno del re",
+      "testo": "Ferdinando II fece costruire la Napoli-Portici per arrivare più in fretta alla reggia di Portici, e al primo viaggio fece salire anche soldati e cortigiani. Poco dopo nascerà a Pietrarsa, lì vicino, la prima fabbrica di locomotive italiana, oggi museo ferroviario."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Gli sci di Nansen",
+      "testo": "Per attraversare la Groenlandia Nansen scelse di partire dalla costa disabitata, a est: così non avrebbe avuto la possibilità di tornare indietro. Lui e i compagni trainarono le slitte a mano e usarono le vele per scendere più veloci."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La Duse",
+      "testo": "Eleonora Duse, nata in un albergo di Vigevano durante una tournée della compagnia dei genitori, recitò per la prima volta a quattro anni. Fu considerata la più grande attrice del suo tempo e recitava senza trucco, cosa allora rarissima."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Al Dio ignoto.",
+      "autore": "iscrizione di un altare di Atene",
+      "fonte": "Atti degli apostoli"
+    },
+    {
+      "testo": "Noi siamo un popolo.",
+      "autore": "slogan dei tedeschi dell'Est",
+      "fonte": "1989"
+    },
+    {
+      "testo": "Il difficile è ciò che richiede un po' di tempo; l'impossibile è ciò che richiede un po' di più.",
+      "autore": "attribuita a Fridtjof Nansen",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ottommrə: vin'e candinə ser'e matinə.",
+      "regione": "Puglia",
+      "traduzione": "Ottobre: vino e cantina dalla sera al mattino.",
+      "spiegazione": "Ottobre è il mese del vino nuovo, che si assaggia in cantina in compagnia.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Homine fattu cum dinari, non balet a nudda.",
+      "regione": "Sardegna",
+      "traduzione": "Uomo fatto con il denaro non vale niente.",
+      "spiegazione": "Chi ha raggiunto una posizione solo grazie ai soldi, e non al merito, non è stimato da nessuno.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

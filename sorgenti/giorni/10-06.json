@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "giorno": "10-06",
+  "santo": {
+    "nome": "San Bruno",
+    "nota": "Nato a Colonia verso il 1030, fu un maestro famoso a Reims, ma lasciò l'insegnamento per ritirarsi con sei compagni in una valle selvaggia delle Alpi francesi, la Chartreuse: lì nacquero i certosini, monaci del silenzio. Chiamato a Roma da papa Urbano II, suo ex allievo, finì la vita in Calabria, nel bosco dove sorge Serra San Bruno.",
+    "altri": [
+      "Santa Maria Francesca delle Cinque Piaghe",
+      "San Magno di Oderzo",
+      "Santa Fede di Agen"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-06-1600",
+      "anno": 1600,
+      "titolo": "L'Euridice",
+      "testo": "A Palazzo Pitti, a Firenze, per le nozze di Maria de' Medici con il re di Francia, si rappresenta l'Euridice di Jacopo Peri, su parole di Ottavio Rinuccini: è la più antica opera lirica di cui sia arrivata fino a noi la musica.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Euridice (Peri)",
+      "tono": "leggero",
+      "indizio": "Domani: a Firenze si canta la più antica opera lirica arrivata fino a noi."
+    },
+    {
+      "id": "10-06-1927",
+      "anno": 1927,
+      "titolo": "Il cinema parla",
+      "testo": "A New York esce Il cantante di jazz, con Al Jolson: è il primo film lungo con dialoghi e canzoni sincronizzati con le immagini. Quando Jolson dice al pubblico aspettate, non avete ancora sentito niente, in sala si applaude.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Il cantante di jazz",
+      "tono": "leggero",
+      "indizio": "Domani: per la prima volta un attore parla dallo schermo di un cinema."
+    },
+    {
+      "id": "10-06-1924",
+      "anno": 1924,
+      "titolo": "La radio italiana",
+      "testo": "Alle nove di sera, da Roma, l'Unione radiofonica italiana comincia le trasmissioni regolari con un quartetto di Haydn: la voce dell'annunciatrice Ines Viviani Donarelli è la prima a parlare agli ascoltatori italiani.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Unione Radiofonica Italiana",
+      "tono": "leggero",
+      "indizio": "Domani: da Roma comincia a trasmettere la prima radio italiana."
+    },
+    {
+      "id": "10-06-1929",
+      "anno": 1929,
+      "titolo": "La prima Serie A",
+      "testo": "Si gioca la prima giornata della Serie A a girone unico: diciotto squadre in un solo campionato nazionale. Lo vincerà l'Ambrosiana, l'Inter di allora, trascinata dal giovane Giuseppe Meazza.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Serie A 1929-1930",
+      "tono": "leggero",
+      "indizio": "Domani: si gioca la prima giornata di un campionato di calcio con tutte le squadre insieme."
+    },
+    {
+      "id": "10-06-1889",
+      "anno": 1889,
+      "titolo": "Il Moulin Rouge",
+      "testo": "A Parigi, ai piedi di Montmartre, apre il Moulin Rouge, il cabaret con il mulino rosso sul tetto, dove si balla il can can.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Moulin Rouge",
+      "tono": "leggero",
+      "indizio": "Domani: a Montmartre apre un cabaret con un mulino rosso sul tetto."
+    },
+    {
+      "id": "10-06-1995",
+      "anno": 1995,
+      "titolo": "Il primo pianeta di un'altra stella",
+      "testo": "A un congresso a Firenze gli astronomi svizzeri Michel Mayor e Didier Queloz annunciano di aver scoperto un pianeta che gira intorno a 51 Pegasi, una stella simile al Sole: è il primo. Ventiquattro anni dopo riceveranno il Nobel.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "51 Pegasi b",
+      "tono": "leggero",
+      "indizio": "Domani: a Firenze si annuncia il primo pianeta trovato intorno a un altro sole."
+    },
+    {
+      "id": "10-06-2010",
+      "anno": 2010,
+      "titolo": "Instagram",
+      "testo": "Esce Instagram, un'applicazione per telefono che permette di fotografare, mettere un filtro e condividere: in un giorno la scaricano venticinquemila persone.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Instagram",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-06-1908",
+      "anno": 1908,
+      "titolo": "L'annessione della Bosnia",
+      "testo": "L'Austria-Ungheria si annette la Bosnia ed Erzegovina, che occupava da trent'anni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Crisi bosniaca",
+      "tono": "storico"
+    },
+    {
+      "id": "10-06-1973",
+      "anno": 1973,
+      "titolo": "La guerra del Kippur",
+      "testo": "Nel giorno più sacro dell'ebraismo, Egitto e Siria attaccano Israele.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Guerra del Kippur",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jenny Lind",
+      "anno": 1820,
+      "chi": "soprano",
+      "wiki": "Jenny Lind"
+    },
+    {
+      "nome": "Le Corbusier",
+      "anno": 1887,
+      "chi": "architetto",
+      "wiki": "Le Corbusier"
+    },
+    {
+      "nome": "Thor Heyerdahl",
+      "anno": 1914,
+      "chi": "esploratore del Kon-Tiki",
+      "wiki": "Thor Heyerdahl"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il bosco di San Bruno",
+      "testo": "A Serra San Bruno, nelle Serre calabresi, c'è ancora la certosa fondata dal santo, dove i monaci vivono in clausura. Nel bosco vicino c'è un laghetto dove, secondo la tradizione, il santo pregava immerso nell'acqua gelida."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il canto e il recitar cantando",
+      "testo": "Gli inventori dell'opera, a Firenze, volevano far rinascere la tragedia greca, che credevano fosse tutta cantata. Inventarono il recitar cantando, una via di mezzo tra il parlare e il cantare. Peri stesso cantò la parte di Orfeo."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il primo capocannoniere",
+      "testo": "Nella prima Serie A Giuseppe Meazza, diciannovenne, segnò trentuno gol. Il suo nome è oggi quello dello stadio di San Siro, a Milano."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Aspettate, non avete ancora sentito niente!",
+      "autore": "Al Jolson",
+      "fonte": "Il cantante di jazz, 1927"
+    },
+    {
+      "testo": "La casa è una macchina per abitare.",
+      "autore": "Le Corbusier",
+      "fonte": "Verso un'architettura"
+    },
+    {
+      "testo": "O Bonitas!",
+      "autore": "attribuita a San Bruno",
+      "fonte": "tradizione certosina"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Jetta simenza ca Diu ci penza.",
+      "regione": "Sicilia",
+      "traduzione": "Getta il seme, che al resto pensa Dio.",
+      "spiegazione": "Chi fa la sua parte con fiducia può lasciare il resto alla Provvidenza.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Chi a veul tut a oten gnente.",
+      "regione": "Piemonte",
+      "traduzione": "Chi vuole tutto non ottiene niente.",
+      "spiegazione": "Chi pretende troppo finisce per restare a mani vuote: come dire chi troppo vuole nulla stringe.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

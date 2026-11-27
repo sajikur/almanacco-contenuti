@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "giorno": "10-26",
+  "santo": {
+    "nome": "Sant'Evaristo papa",
+    "nota": "Secondo le liste antiche fu il quarto successore di san Pietro come vescovo di Roma, verso l'anno 100, durante l'impero di Traiano. Il Liber pontificalis dice che era figlio di un ebreo di Betlemme e che divise Roma in zone affidate ciascuna a un prete: un primo abbozzo delle parrocchie. È venerato come martire, anche se della sua morte non si sa nulla di certo.",
+    "altri": [
+      "San Folco Scotti",
+      "San Rustico di Narbona",
+      "Sant'Amando di Strasburgo"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-26-1860",
+      "anno": 1860,
+      "titolo": "L'incontro di Teano",
+      "testo": "Vicino a Teano, in Campania, Giuseppe Garibaldi va incontro al re Vittorio Emanuele II, che arriva dal Nord con l'esercito, e lo saluta re d'Italia: i Mille gli consegnano il Mezzogiorno conquistato. Garibaldi tornerà poco dopo a Caprera con un sacco di sementi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Incontro di Teano",
+      "tono": "storico",
+      "indizio": "Domani: un generale con la camicia rossa saluta un re lungo una strada di campagna."
+    },
+    {
+      "id": "10-26-1954",
+      "anno": 1954,
+      "titolo": "Trieste torna all'Italia",
+      "testo": "Sotto la pioggia, tra le bandiere e le campane a festa, i bersaglieri entrano a Trieste: dopo nove anni di amministrazione degli Alleati, la città torna all'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Territorio Libero di Trieste",
+      "tono": "storico",
+      "indizio": "Domani: sotto la pioggia i bersaglieri entrano in una città che torna italiana."
+    },
+    {
+      "id": "10-26-1825",
+      "anno": 1825,
+      "titolo": "Il canale Erie",
+      "testo": "Si apre il canale Erie, lungo quasi seicento chilometri, che collega i Grandi Laghi al fiume Hudson e a New York. Quando arriverà a New York, il governatore DeWitt Clinton verserà nell'oceano un barile d'acqua del lago Erie: le nozze delle acque.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Canale Erie",
+      "tono": "leggero",
+      "indizio": "Domani: un canale unisce i Grandi Laghi americani all'oceano."
+    },
+    {
+      "id": "10-26-1863",
+      "anno": 1863,
+      "titolo": "Nasce la Football Association",
+      "testo": "Nella taverna dei Liberi muratori, a Londra, i rappresentanti di undici club fondano la Football Association e scrivono le prime regole del calcio moderno: niente palla in mano e niente calci negli stinchi.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "The Football Association",
+      "tono": "leggero",
+      "indizio": "Domani: in una taverna londinese undici club scrivono le prime regole del calcio."
+    },
+    {
+      "id": "10-26-1881",
+      "anno": 1881,
+      "titolo": "La sfida dell'O.K. Corral",
+      "testo": "A Tombstone, in Arizona, lo sceriffo Wyatt Earp, i suoi fratelli e Doc Holliday si scontrano a colpi di pistola con una banda di cowboy: la sparatoria dura una trentina di secondi e diventerà la più famosa del Far West.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sparatoria all'O.K. Corral",
+      "tono": "storico",
+      "indizio": "Domani: nel Far West si combatte la sparatoria più famosa della storia."
+    },
+    {
+      "id": "10-26-1977",
+      "anno": 1977,
+      "titolo": "L'ultimo vaiolo",
+      "testo": "A Merca, in Somalia, il cuoco d'ospedale Ali Maow Maalin si ammala di vaiolo: è l'ultimo caso naturale della malattia nel mondo. Guarisce, e passerà il resto della vita a vaccinare i bambini contro la poliomielite.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Vaiolo",
+      "tono": "leggero",
+      "indizio": "Domani: in Somalia un cuoco è l'ultima persona al mondo ad ammalarsi di vaiolo."
+    },
+    {
+      "id": "10-26-1896",
+      "anno": 1896,
+      "titolo": "La pace di Addis Abeba",
+      "testo": "Dopo la sconfitta di Adua, l'Italia firma la pace con l'Etiopia e ne riconosce l'indipendenza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Trattato di Addis Abeba",
+      "tono": "storico",
+      "indizio": "Domani: l'Italia firma la pace con l'Etiopia dopo Adua."
+    },
+    {
+      "id": "10-26-1905",
+      "anno": 1905,
+      "titolo": "La Norvegia indipendente",
+      "testo": "La Svezia riconosce l'indipendenza della Norvegia, che sceglierà un principe danese come re.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dissoluzione dell'unione tra Norvegia e Svezia",
+      "tono": "storico"
+    },
+    {
+      "id": "10-26-1965",
+      "anno": 1965,
+      "titolo": "I Beatles a Buckingham Palace",
+      "testo": "La regina Elisabetta nomina i Beatles membri dell'Ordine dell'Impero britannico: alcuni decorati per la guerra restituiscono per protesta le loro medaglie.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "The Beatles",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-26-2004",
+      "anno": 2004,
+      "titolo": "Titano da vicino",
+      "testo": "La sonda Cassini passa vicino a Titano, la luna più grande di Saturno, e manda le prime immagini dettagliate della sua superficie nascosta dalla nebbia.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Titano (astronomia)",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Domenico Scarlatti",
+      "anno": 1685,
+      "chi": "compositore",
+      "wiki": "Domenico Scarlatti"
+    },
+    {
+      "nome": "Georges Danton",
+      "anno": 1759,
+      "chi": "rivoluzionario francese",
+      "wiki": "Georges Danton"
+    },
+    {
+      "nome": "Mahalia Jackson",
+      "anno": 1911,
+      "chi": "cantante gospel",
+      "wiki": "Mahalia Jackson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il saluto di Teano",
+      "testo": "Si racconta che Garibaldi si tolse il cappello e disse saluto il primo re d'Italia, e che il re gli strinse la mano. Ma Vittorio Emanuele non volle che i garibaldini entrassero nel nuovo esercito, e molti di loro tornarono a casa delusi."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La pioggia di Trieste",
+      "testo": "Il 26 ottobre 1954 a Trieste pioveva forte, ma la gente rimase in piazza dell'Unità per ore ad aspettare i bersaglieri. Da allora per la città il 26 ottobre è un giorno di festa."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Lo stinco libero",
+      "testo": "Nella riunione del 1863 un club, il Blackheath, voleva che fosse permesso dare calci negli stinchi e prendere la palla in mano. Perse il voto e se ne andò: anni dopo contribuirà a fondare la federazione del rugby."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Saluto il primo re d'Italia!",
+      "autore": "Giuseppe Garibaldi",
+      "fonte": "Teano, 1860"
+    },
+    {
+      "testo": "Non aspettarti in questi componimenti il profondo intendimento, ma bensì lo scherzo ingegnoso dell'arte.",
+      "autore": "Domenico Scarlatti",
+      "fonte": "prefazione agli Essercizi per gravicembalo"
+    },
+    {
+      "testo": "Il calcio è la cosa più importante delle cose meno importanti.",
+      "autore": "attribuita a Jorge Valdano",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "La guerra di li lupi è la paci di l'agneddi.",
+      "regione": "Sicilia",
+      "traduzione": "La guerra dei lupi è la pace degli agnelli.",
+      "spiegazione": "Quando i prepotenti litigano tra loro, i deboli possono finalmente stare tranquilli.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Chi magna puina, poco camina.",
+      "regione": "Veneto",
+      "traduzione": "Chi mangia ricotta cammina poco.",
+      "spiegazione": "Chi si nutre di cibi leggeri e poveri non ha forza per lavorare: per faticare serve un pasto sostanzioso.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

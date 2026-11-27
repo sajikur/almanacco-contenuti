@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "giorno": "11-05",
+  "santo": {
+    "nome": "San Guido Maria Conforti",
+    "nota": "Nato a Casalora di Ravadese, vicino a Parma, nel 1865, da ragazzo pregava davanti a un crocifisso nella chiesa dove andava a scuola e sognava di fare il missionario, ma la salute non glielo permise. Fondò allora a Parma i missionari saveriani, dedicati a san Francesco Saverio, per mandare altri in Cina al suo posto. Fu vescovo di Ravenna e poi di Parma, ed è santo dal 2011.",
+    "altri": [
+      "Santa Trofimena",
+      "Santa Bertilla di Chelles",
+      "San Domenico Mau"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Notte di Guy Fawkes nel Regno Unito",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "11-05-2007",
+      "anno": 2007,
+      "titolo": "Nasce Android",
+      "testo": "Google annuncia Android, un sistema operativo libero per telefoni cellulari sviluppato insieme a un gruppo di aziende: in pochi anni diventerà il sistema più diffuso al mondo, presente su miliardi di telefoni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Android",
+      "tono": "leggero",
+      "indizio": "Domani: un'azienda californiana annuncia un sistema per far funzionare i telefoni."
+    },
+    {
+      "id": "11-05-1605",
+      "anno": 1605,
+      "titolo": "La congiura delle polveri",
+      "testo": "Poco prima di mezzanotte, nelle cantine sotto il Parlamento di Londra, viene sorpreso Guy Fawkes, un soldato cattolico, accanto a trentasei barili di polvere da sparo: lui e i suoi complici volevano far saltare in aria il re Giacomo I durante l'apertura del Parlamento.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Congiura delle polveri",
+      "tono": "storico",
+      "indizio": "Domani: nelle cantine del Parlamento di Londra si scopre un uomo con trentasei barili di polvere."
+    },
+    {
+      "id": "11-05-1935",
+      "anno": 1935,
+      "titolo": "Monopoly",
+      "testo": "L'azienda americana Parker Brothers mette in vendita Monopoly, il gioco da tavolo dove si comprano strade e si costruiscono case e alberghi. Diventerà uno dei giochi più venduti di sempre.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Monopoly",
+      "tono": "leggero",
+      "indizio": "Domani: esce un gioco da tavolo dove si comprano strade e si costruiscono alberghi."
+    },
+    {
+      "id": "11-05-1872",
+      "anno": 1872,
+      "titolo": "Susan Anthony vota",
+      "testo": "A Rochester, nello stato di New York, Susan B. Anthony e altre quattordici donne votano alle elezioni presidenziali: due settimane dopo saranno arrestate. Anthony sarà multata di cento dollari e non li pagherà mai.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Susan B. Anthony",
+      "tono": "storico",
+      "indizio": "Domani: una donna americana va a votare quando le donne non possono farlo."
+    },
+    {
+      "id": "11-05-1994",
+      "anno": 1994,
+      "titolo": "Foreman campione a quarantacinque anni",
+      "testo": "A Las Vegas George Foreman, a quarantacinque anni, mette al tappeto il giovane Michael Moorer e torna campione del mondo dei pesi massimi vent'anni dopo averlo perso con Ali: è il campione più anziano della storia.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "George Foreman",
+      "tono": "leggero",
+      "indizio": "Domani: un pugile di quarantacinque anni torna campione del mondo."
+    },
+    {
+      "id": "11-05--333",
+      "anno": -333,
+      "titolo": "Isso",
+      "testo": "Secondo la data tradizionale, nella pianura di Isso, al confine tra la Turchia e la Siria, Alessandro Magno sconfigge per la prima volta il re persiano Dario III, che fugge lasciando la famiglia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Isso",
+      "tono": "storico",
+      "indizio": "Domani: Alessandro Magno mette in fuga per la prima volta il re di Persia."
+    },
+    {
+      "id": "11-05-1860",
+      "anno": 1860,
+      "titolo": "L'assedio di Gaeta",
+      "testo": "Comincia l'assedio di Gaeta, dove si è rifugiato l'ultimo re di Napoli, Francesco II, con la regina Maria Sofia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assedio di Gaeta (1860-1861)",
+      "tono": "storico"
+    },
+    {
+      "id": "11-05-1384",
+      "anno": 1384,
+      "titolo": "Arezzo venduta",
+      "testo": "Il capitano di ventura Enguerrand di Coucy vende Arezzo alla Repubblica di Firenze per quarantamila fiorini.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Arezzo",
+      "tono": "storico",
+      "indizio": "Domani: un capitano di ventura vende Arezzo a Firenze."
+    },
+    {
+      "id": "11-05-1943",
+      "anno": 1943,
+      "titolo": "Bombe sul Vaticano",
+      "testo": "Un aereo non identificato sgancia quattro bombe sulla Città del Vaticano, danneggiando lo studio del mosaico vicino alla stazione.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Bombardamento della Città del Vaticano",
+      "tono": "storico",
+      "indizio": "Domani: cadono delle bombe sulla Città del Vaticano."
+    },
+    {
+      "id": "11-05-1895",
+      "anno": 1895,
+      "titolo": "Il brevetto dell'automobile",
+      "testo": "L'avvocato americano George Selden ottiene il primo brevetto statunitense per un'automobile a benzina, che non aveva mai costruito.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "George B. Selden",
+      "tono": "leggero",
+      "indizio": "Domani: un avvocato brevetta un'automobile che non ha mai costruito."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Roy Rogers",
+      "anno": 1911,
+      "chi": "attore e cantante western",
+      "wiki": "Roy Rogers"
+    },
+    {
+      "nome": "Vivien Leigh",
+      "anno": 1913,
+      "chi": "attrice di Via col vento",
+      "wiki": "Vivien Leigh"
+    },
+    {
+      "nome": "Art Garfunkel",
+      "anno": 1941,
+      "chi": "cantante",
+      "wiki": "Art Garfunkel"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Ricordate il cinque novembre",
+      "testo": "In Inghilterra la notte del 5 novembre si accendono falò e fuochi d'artificio e si bruciano pupazzi di Guy Fawkes. La maschera con i baffi e il pizzetto del congiurato, disegnata per un fumetto, è diventata il simbolo di molti movimenti di protesta."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il gioco dei padroni di casa",
+      "testo": "Monopoly deriva dal Landlord's Game, il gioco dei padroni di casa, inventato nel 1903 dall'americana Lizzie Magie per mostrare quanto fossero ingiusti gli affitti. Le strade della prima versione famosa sono quelle di Atlantic City."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il nome di un robot",
+      "testo": "Il nome Android viene dal soprannome di uno dei fondatori, Andy Rubin, che i colleghi chiamavano così per la sua passione per i robot. Per anni le versioni hanno avuto nomi di dolci in ordine alfabetico: Cupcake, Donut, Eclair e così via."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ricordate, ricordate il cinque di novembre.",
+      "autore": "filastrocca inglese",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Fare del mondo una sola famiglia.",
+      "autore": "San Guido Maria Conforti",
+      "fonte": "motto"
+    },
+    {
+      "testo": "Ci penserò domani.",
+      "autore": "Margaret Mitchell",
+      "fonte": "Via col vento"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A tutt i Sant, guantin e guant.",
+      "regione": "Lombardia",
+      "traduzione": "Da Ognissanti, guanti e guantini.",
+      "spiegazione": "All'inizio di novembre arriva il freddo e bisogna tirare fuori i guanti.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Novembre 'nchiatratu, addiu simminatu.",
+      "regione": "Calabria",
+      "traduzione": "Se novembre gela, addio seminato.",
+      "spiegazione": "Un gelo precoce a novembre rovina il grano appena seminato.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "giorno": "10-11",
+  "santo": {
+    "nome": "San Giovanni XXIII",
+    "nota": "Angelo Giuseppe Roncalli nacque nel 1881 a Sotto il Monte, nella Bergamasca, quarto di tredici figli di una famiglia di mezzadri. Diplomatico in Bulgaria, in Turchia e in Francia, poi patriarca di Venezia, fu eletto papa a settantasei anni: tutti pensavano a un papa di passaggio, e invece convocò il Concilio Vaticano II. Per la sua bontà lo chiamarono il papa buono.",
+    "altri": [
+      "Sant'Alessandro Sauli",
+      "San Filippo diacono",
+      "Santa Zenaide di Tarso"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-11-1962",
+      "anno": 1962,
+      "titolo": "Il Concilio e il discorso della luna",
+      "testo": "Nella basilica di San Pietro si apre il Concilio Vaticano II, con più di duemila vescovi da tutto il mondo. La sera, dalla finestra, papa Giovanni XXIII parla alla folla venuta con le fiaccole: guardate, anche la luna stasera è venuta a vedere. Tornando a casa, dice, date una carezza ai vostri bambini.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Concilio Vaticano II",
+      "tono": "storico",
+      "indizio": "Domani: si apre in San Pietro un concilio, e la sera un papa parla alla luna."
+    },
+    {
+      "id": "10-11-1796",
+      "anno": 1796,
+      "titolo": "La bandiera della Legione lombarda",
+      "testo": "A Milano Napoleone approva la bandiera della Legione lombarda, il corpo di volontari italiani che combatte con i francesi: è verde, bianca e rossa. È il primo tricolore italiano, che pochi mesi dopo diventerà la bandiera della Repubblica cispadana.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Legione Lombarda",
+      "tono": "storico",
+      "indizio": "Domani: a Milano un corpo di volontari riceve una bandiera verde, bianca e rossa."
+    },
+    {
+      "id": "10-11-1939",
+      "anno": 1939,
+      "titolo": "La lettera di Einstein",
+      "testo": "L'economista Alexander Sachs consegna al presidente Roosevelt una lettera firmata da Albert Einstein: avverte che la Germania potrebbe costruire una bomba atomica. È l'inizio della corsa che porterà al progetto Manhattan.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Lettera Einstein-Szilárd",
+      "tono": "storico",
+      "indizio": "Domani: una lettera firmata da Einstein arriva sulla scrivania del presidente americano."
+    },
+    {
+      "id": "10-11-1968",
+      "anno": 1968,
+      "titolo": "Apollo 7",
+      "testo": "Parte la prima missione Apollo con astronauti a bordo: Schirra, Eisele e Cunningham girano intorno alla Terra per undici giorni e fanno la prima diretta televisiva da una navicella americana.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Apollo 7",
+      "tono": "leggero",
+      "indizio": "Domani: tre astronauti americani trasmettono in diretta televisiva dallo spazio."
+    },
+    {
+      "id": "10-11-1971",
+      "anno": 1971,
+      "titolo": "Imagine",
+      "testo": "Negli Stati Uniti esce come singolo Imagine di John Lennon, la canzone che immagina un mondo senza confini e senza guerre.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Imagine (singolo)",
+      "tono": "leggero",
+      "indizio": "Domani: esce una canzone che immagina un mondo senza guerre."
+    },
+    {
+      "id": "10-11-1811",
+      "anno": 1811,
+      "titolo": "Il primo traghetto a vapore",
+      "testo": "Il battello Juliana dell'inventore John Stevens comincia a fare la spola tra New York e Hoboken: è il primo traghetto a vapore del mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "John Stevens",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-11-1984",
+      "anno": 1984,
+      "titolo": "La prima passeggiata americana",
+      "testo": "Kathryn Sullivan è la prima donna americana a uscire nello spazio, dallo shuttle Challenger.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Kathryn D. Sullivan",
+      "tono": "leggero",
+      "indizio": "Domani: una donna americana esce per la prima volta nello spazio."
+    },
+    {
+      "id": "10-11-1986",
+      "anno": 1986,
+      "titolo": "Reykjavík",
+      "testo": "In una casa sul mare di Reykjavík Reagan e Gorbačëv arrivano vicini a un accordo per eliminare le armi nucleari, ma non lo firmano.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Vertice di Reykjavík",
+      "tono": "storico",
+      "indizio": "Domani: in una casa sul mare d'Islanda si sfiora un accordo per abolire le armi nucleari."
+    },
+    {
+      "id": "10-11-1950",
+      "anno": 1950,
+      "titolo": "La televisione a colori",
+      "testo": "Negli Stati Uniti la CBS ottiene la prima licenza per trasmettere programmi televisivi a colori.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Televisione a colori",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Henry John Heinz",
+      "anno": 1844,
+      "chi": "industriale del ketchup",
+      "wiki": "Henry John Heinz"
+    },
+    {
+      "nome": "Eleanor Roosevelt",
+      "anno": 1884,
+      "chi": "attivista e first lady",
+      "wiki": "Eleanor Roosevelt"
+    },
+    {
+      "nome": "François Mauriac",
+      "anno": 1885,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "François Mauriac"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il discorso della luna",
+      "testo": "Il discorso della luna non era preparato: Giovanni XXIII si affacciò quasi controvoglia, chiamato dalla folla che riempiva piazza San Pietro con le fiaccole. Disse che la sua persona non contava niente e che chi parlava era un fratello diventato padre."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le cinquantasette varietà",
+      "testo": "Sulle bottiglie di ketchup Heinz c'è scritto cinquantasette varietà, ma l'azienda produceva già più di sessanta prodotti. Heinz scelse il numero perché gli piaceva: il cinque era il suo numero fortunato e il sette quello della moglie."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il tricolore di Reggio",
+      "testo": "La Legione lombarda ebbe il primo tricolore, ma come bandiera di uno stato il verde, bianco e rosso fu adottato a Reggio Emilia il 7 gennaio 1797. Per questo a Reggio c'è la sala del Tricolore, e il 7 gennaio è la festa della bandiera."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Vedere tutto, sorvolare su molto, correggere poco.",
+      "autore": "San Giovanni XXIII",
+      "fonte": "Il giornale dell'anima"
+    },
+    {
+      "testo": "Nessuno può farti sentire inferiore senza il tuo consenso.",
+      "autore": "attribuita a Eleanor Roosevelt",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Potrebbe diventare possibile avviare una reazione nucleare a catena in una grande massa di uranio.",
+      "autore": "Albert Einstein",
+      "fonte": "lettera a Roosevelt, 1939"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Megghiu sudari chi trimari.",
+      "regione": "Sicilia",
+      "traduzione": "Meglio sudare che tremare.",
+      "spiegazione": "Meglio il caldo del lavoro che il freddo della miseria: meglio faticare per vivere che soffrire.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Moje ggiovine e vvino vecchio, e quanno sei imbriaco méttete a lletto.",
+      "regione": "Lazio",
+      "traduzione": "Moglie giovane e vino vecchio, e quando sei ubriaco mettiti a letto.",
+      "spiegazione": "Un consiglio scherzoso per vivere bene: il vino migliore è quello invecchiato, ma chi esagera vada a dormire.",
+      "fonte": "Wikiquote, Proverbi romani"
+    }
+  ],
+  "prima_pagina": null
+}

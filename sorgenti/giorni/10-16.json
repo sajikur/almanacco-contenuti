@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "giorno": "10-16",
+  "santo": {
+    "nome": "San Gerardo Maiella",
+    "nota": "Nato a Muro Lucano, in Basilicata, nel 1726, figlio di un sarto, fece l'apprendista sarto e il servitore prima di entrare tra i redentoristi di sant'Alfonso. Visse pochi anni, quasi sempre come fratello laico, e morì a ventinove anni a Materdomini, in Irpinia. È il protettore delle mamme e dei bambini che devono nascere.",
+    "altri": [
+      "San Gallo abate",
+      "Santa Margherita Maria Alacoque",
+      "Santa Edvige"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale dell'alimentazione",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-16-1986",
+      "anno": 1986,
+      "titolo": "Tutti i quattordici ottomila",
+      "testo": "Arrivando in cima al Lhotse, in Himalaya, l'altoatesino Reinhold Messner diventa il primo uomo ad aver scalato tutte le quattordici montagne più alte di ottomila metri, tutte senza bombole di ossigeno.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Reinhold Messner",
+      "tono": "leggero",
+      "indizio": "Domani: un alpinista altoatesino completa la salita di tutte le vette più alte del mondo."
+    },
+    {
+      "id": "10-16-1978",
+      "anno": 1978,
+      "titolo": "Un papa da un paese lontano",
+      "testo": "Il conclave elegge papa il cardinale polacco Karol Wojtyła, che prende il nome di Giovanni Paolo II: è il primo papa non italiano dopo quattrocentocinquantacinque anni. Dalla loggia dice: se mi sbaglio mi corigerete.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Papa Giovanni Paolo II",
+      "tono": "storico",
+      "indizio": "Domani: un cardinale polacco diventa il primo papa non italiano da secoli."
+    },
+    {
+      "id": "10-16-1923",
+      "anno": 1923,
+      "titolo": "Nasce la Disney",
+      "testo": "A Los Angeles i fratelli Walt e Roy Disney firmano un contratto per una serie di cortometraggi: è la nascita della Disney Brothers Cartoon Studio. Topolino arriverà cinque anni dopo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "The Walt Disney Company",
+      "tono": "leggero",
+      "indizio": "Domani: due fratelli firmano il contratto che darà vita a uno studio di cartoni animati."
+    },
+    {
+      "id": "10-16-1846",
+      "anno": 1846,
+      "titolo": "L'anestesia",
+      "testo": "Nell'anfiteatro dell'ospedale di Boston il dentista William Morton fa respirare dell'etere a un paziente, e il chirurgo gli toglie un tumore dal collo senza che lui senta dolore. Il chirurgo dice al pubblico: signori, questa non è una truffa.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Anestesia",
+      "tono": "leggero",
+      "indizio": "Domani: a Boston un paziente viene operato senza sentire dolore."
+    },
+    {
+      "id": "10-16-1843",
+      "anno": 1843,
+      "titolo": "I quaternioni sul ponte",
+      "testo": "Passeggiando con la moglie lungo un canale di Dublino, il matematico William Hamilton ha l'idea dei quaternioni, un nuovo tipo di numeri, e ne incide la formula con un coltello sulla pietra del ponte di Broom. Oggi c'è una targa.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Quaternione",
+      "tono": "leggero",
+      "indizio": "Domani: un matematico incide una formula sulla pietra di un ponte di Dublino."
+    },
+    {
+      "id": "10-16-1817",
+      "anno": 1817,
+      "titolo": "Belzoni e la tomba di Seti",
+      "testo": "Nella Valle dei Re, in Egitto, l'esploratore padovano Giovanni Battista Belzoni scopre la tomba del faraone Seti I, la più grande e decorata della valle.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Giovanni Battista Belzoni",
+      "tono": "leggero",
+      "indizio": "Domani: un esploratore padovano scopre la tomba più bella della Valle dei Re."
+    },
+    {
+      "id": "10-16-1869",
+      "anno": 1869,
+      "titolo": "Il gigante di Cardiff",
+      "testo": "Scavando un pozzo in una fattoria di Cardiff, nello stato di New York, due operai trovano un gigante di pietra alto tre metri: migliaia di persone pagano per vederlo. È una statua di gesso fatta scolpire e seppellire da un burlone.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Gigante di Cardiff",
+      "tono": "leggero",
+      "indizio": "Domani: in una fattoria americana si trova un gigante di pietra che è uno scherzo."
+    },
+    {
+      "id": "10-16-1968",
+      "anno": 1968,
+      "titolo": "I pugni guanto nero",
+      "testo": "Sul podio dei duecento metri a Città del Messico gli americani Tommie Smith e John Carlos alzano un pugno chiuso con un guanto nero per protestare contro il razzismo. Verranno espulsi dai Giochi.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Saluto del Black Power alle Olimpiadi del 1968",
+      "tono": "storico",
+      "indizio": "Domani: sul podio delle Olimpiadi due atleti alzano un pugno con un guanto nero."
+    },
+    {
+      "id": "10-16-1945",
+      "anno": 1945,
+      "titolo": "Nasce la FAO",
+      "testo": "A Québec, in Canada, nasce l'Organizzazione delle Nazioni Unite per l'alimentazione e l'agricoltura, che avrà poi sede a Roma.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "FAO",
+      "tono": "storico",
+      "indizio": "Domani: nasce un'organizzazione dell'ONU contro la fame che avrà sede a Roma."
+    },
+    {
+      "id": "10-16-1834",
+      "anno": 1834,
+      "titolo": "Brucia Westminster",
+      "testo": "A Londra un incendio distrugge gran parte del vecchio palazzo del Parlamento: quello che vediamo oggi, con il Big Ben, nascerà dalla ricostruzione.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Incendio del Palazzo di Westminster",
+      "tono": "storico",
+      "indizio": "Domani: un incendio distrugge il vecchio Parlamento di Londra."
+    },
+    {
+      "id": "10-16-1943",
+      "anno": 1943,
+      "titolo": "La razzia del ghetto",
+      "testo": "All'alba i tedeschi rastrellano il ghetto di Roma e deportano più di mille ebrei ad Auschwitz.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Rastrellamento del ghetto di Roma",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Noah Webster",
+      "anno": 1758,
+      "chi": "autore del dizionario americano",
+      "wiki": "Noah Webster"
+    },
+    {
+      "nome": "Oscar Wilde",
+      "anno": 1854,
+      "chi": "scrittore",
+      "wiki": "Oscar Wilde"
+    },
+    {
+      "nome": "Eugene O'Neill",
+      "anno": 1888,
+      "chi": "drammaturgo, premio Nobel",
+      "wiki": "Eugene O'Neill"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il grande Belzoni",
+      "testo": "Prima di diventare esploratore, Giovanni Battista Belzoni, alto più di due metri, si esibiva nei circhi di Londra come forzuto: portava sulle spalle una piramide di dodici uomini. In Egitto spostò anche il busto colossale di Ramses II, oggi al British Museum."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Ottomila senza ossigeno",
+      "testo": "Messner cominciò la serie nel 1970 con il Nanga Parbat, dove morì il fratello Günther, e la finì sedici anni dopo. Nel 1978, con Peter Habeler, era stato il primo a salire sull'Everest senza bombole d'ossigeno."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La città di san Gallo",
+      "testo": "San Gallo, ricordato oggi, era un monaco irlandese compagno di san Colombano che si fermò a vivere in un bosco della Svizzera. Sulla sua cella nacque un monastero famoso per la biblioteca, e intorno la città di San Gallo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Se mi sbaglio mi corigerete.",
+      "autore": "Giovanni Paolo II",
+      "fonte": "dalla loggia di San Pietro, 1978"
+    },
+    {
+      "testo": "i al quadrato uguale j al quadrato uguale k al quadrato uguale ijk uguale meno uno.",
+      "autore": "William Rowan Hamilton",
+      "fonte": "incisione sul ponte di Broom"
+    },
+    {
+      "testo": "Posso resistere a tutto tranne che alle tentazioni.",
+      "autore": "Oscar Wilde",
+      "fonte": "Il ventaglio di Lady Windermere"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Se 'l fa bèl a San Gal, al fa bèl fin a Nedàl.",
+      "regione": "Lombardia",
+      "traduzione": "Se fa bello a San Gallo, fa bello fino a Natale.",
+      "spiegazione": "Secondo i contadini della Valcamonica il tempo del 16 ottobre annuncia quello di tutto l'autunno.",
+      "fonte": "Wikiquote, Proverbi camuni"
+    },
+    {
+      "testo": "Da San Gallo ara il monte e semina la valle.",
+      "regione": "Toscana",
+      "traduzione": "Da San Gallo ara in collina e semina in pianura.",
+      "spiegazione": "A metà ottobre si prepara la terra in collina e si semina il grano nei campi della valle.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    }
+  ],
+  "prima_pagina": null
+}

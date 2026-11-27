@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "10-15",
+  "santo": {
+    "nome": "Santa Teresa d'Avila",
+    "nota": "Nata ad Ávila nel 1515 da una famiglia nobile, entrò giovane nel Carmelo e dopo anni di dubbi e malattie riformò l'ordine, fondando in tutta la Spagna monasteri poveri e silenziosi: viaggiava su carri scomodi, con molto senso dell'umorismo. Scrisse libri di mistica in uno spagnolo vivace. Nel 1970 fu la prima donna proclamata dottore della Chiesa.",
+    "altri": [
+      "Sant'Eusebia di Vercelli",
+      "Santa Tecla di Kitzingen",
+      "San Severo di Treviri"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-15-1872",
+      "anno": 1872,
+      "titolo": "Nascono gli alpini",
+      "testo": "Il re Vittorio Emanuele II firma a Napoli il decreto che crea le prime quindici compagnie alpine, soldati reclutati nelle valli di montagna per difendere i confini sulle Alpi. Saranno riconoscibili dal cappello con la penna nera.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Alpini",
+      "tono": "storico",
+      "indizio": "Domani: un decreto reale crea i soldati delle montagne con la penna sul cappello."
+    },
+    {
+      "id": "10-15-1764",
+      "anno": 1764,
+      "titolo": "Gibbon tra le rovine",
+      "testo": "A Roma, seduto tra le rovine del Campidoglio mentre i frati cantano i vespri nel tempio di Giove, il giovane inglese Edward Gibbon ha l'idea di scrivere la storia della decadenza e caduta dell'impero romano. Gli serviranno più di vent'anni.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Edward Gibbon",
+      "tono": "leggero",
+      "indizio": "Domani: tra le rovine del Campidoglio un giovane inglese ha l'idea di un grande libro di storia."
+    },
+    {
+      "id": "10-15-1815",
+      "anno": 1815,
+      "titolo": "Napoleone a Sant'Elena",
+      "testo": "La nave inglese Northumberland getta l'ancora davanti a Sant'Elena, un'isola sperduta nell'Atlantico meridionale: Napoleone vi passerà gli ultimi anni della sua vita.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Esilio di Napoleone a Sant'Elena",
+      "tono": "storico",
+      "indizio": "Domani: una nave inglese porta un ex imperatore su un'isola sperduta nell'oceano."
+    },
+    {
+      "id": "10-15-1880",
+      "anno": 1880,
+      "titolo": "Il duomo di Colonia",
+      "testo": "Con una grande festa alla presenza dell'imperatore Guglielmo I si celebra la fine dei lavori del duomo di Colonia, cominciato più di seicento anni prima, nel 1248, e rimasto per secoli con una gru di legno in cima a una torre.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Duomo di Colonia",
+      "tono": "leggero",
+      "indizio": "Domani: in Germania si finisce dopo più di seicento anni una cattedrale."
+    },
+    {
+      "id": "10-15-1924",
+      "anno": 1924,
+      "titolo": "Il manifesto surrealista",
+      "testo": "A Parigi André Breton pubblica il Manifesto del surrealismo: l'arte deve dare voce ai sogni e all'inconscio.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Surrealismo",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi un poeta pubblica il manifesto di un'arte fatta di sogni."
+    },
+    {
+      "id": "10-15-1940",
+      "anno": 1940,
+      "titolo": "Il grande dittatore",
+      "testo": "A New York esce Il grande dittatore di Charlie Chaplin, che prende in giro Hitler e Mussolini quando gli Stati Uniti non sono ancora in guerra. È il primo film davvero parlato di Chaplin.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Il grande dittatore",
+      "tono": "leggero",
+      "indizio": "Domani: esce un film di Charlot che prende in giro i dittatori d'Europa."
+    },
+    {
+      "id": "10-15-1997",
+      "anno": 1997,
+      "titolo": "Più veloce del suono, in auto",
+      "testo": "Nel deserto del Nevada l'inglese Andy Green, con l'auto a reazione ThrustSSC, supera per la prima volta la velocità del suono su terra: più di milleduecento chilometri all'ora. Lo stesso giorno parte da Cape Canaveral la sonda Cassini verso Saturno.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "ThrustSSC",
+      "tono": "leggero",
+      "indizio": "Domani: nel deserto un'automobile supera la velocità del suono."
+    },
+    {
+      "id": "10-15-2003",
+      "anno": 2003,
+      "titolo": "Il primo astronauta cinese",
+      "testo": "Con la capsula Shenzhou 5 Yang Liwei diventa il primo cinese nello spazio: la Cina è il terzo paese a mandare un uomo in orbita.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Yang Liwei",
+      "tono": "leggero",
+      "indizio": "Domani: la Cina manda per la prima volta un uomo nello spazio."
+    },
+    {
+      "id": "10-15-1822",
+      "anno": 1822,
+      "titolo": "Il Corpo forestale",
+      "testo": "Nel Regno di Sardegna nasce l'Amministrazione forestale, l'antenata del Corpo forestale dello Stato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Corpo forestale dello Stato",
+      "tono": "storico"
+    },
+    {
+      "id": "10-15-1911",
+      "anno": 1911,
+      "titolo": "L'ultima gara di Dorando",
+      "testo": "A Göteborg, in Svezia, Dorando Pietri vince la sua ultima gara internazionale prima di ritirarsi.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Dorando Pietri",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-15-1917",
+      "anno": 1917,
+      "titolo": "Mata Hari",
+      "testo": "A Vincennes viene fucilata come spia la danzatrice olandese Mata Hari.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Mata Hari",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Publio Virgilio Marone",
+      "anno": -70,
+      "chi": "poeta dell'Eneide",
+      "wiki": "Publio Virgilio Marone"
+    },
+    {
+      "nome": "Friedrich Nietzsche",
+      "anno": 1844,
+      "chi": "filosofo",
+      "wiki": "Friedrich Nietzsche"
+    },
+    {
+      "nome": "Italo Calvino",
+      "anno": 1923,
+      "chi": "scrittore",
+      "wiki": "Italo Calvino"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "La penna nera",
+      "testo": "Il cappello degli alpini ha una penna di corvo, nera per i soldati e i sottufficiali, bianca per gli ufficiali superiori. Si porta inclinata a sinistra. Gli alpini si chiamano tra loro veci e bocia, vecchi e ragazzi."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Nato a Cuba",
+      "testo": "Italo Calvino, nato oggi, venne al mondo a Santiago de las Vegas, vicino all'Avana, dove i genitori, due botanici, dirigevano una stazione sperimentale agraria. Tornò in Italia a due anni e crebbe a Sanremo, tra gli orti e le serre della villa di famiglia."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La santa che saltò dieci giorni",
+      "testo": "Teresa d'Avila morì nella notte tra il 4 e il 15 ottobre 1582, proprio quando entrava in vigore il nuovo calendario gregoriano: per questo la sua festa è il 15 ottobre, il giorno dopo la sua morte."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tra le pentole cammina il Signore.",
+      "autore": "Santa Teresa d'Avila",
+      "fonte": "Libro delle fondazioni"
+    },
+    {
+      "testo": "Sedevo meditando tra le rovine del Campidoglio.",
+      "autore": "Edward Gibbon",
+      "fonte": "Memorie"
+    },
+    {
+      "testo": "Più che macchine, ci serve umanità.",
+      "autore": "Charlie Chaplin",
+      "fonte": "Il grande dittatore"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A Santa Teresa se somenna a la distesa.",
+      "regione": "Lombardia",
+      "traduzione": "A Santa Teresa si semina a distesa.",
+      "spiegazione": "A metà ottobre è il momento giusto per seminare il grano dappertutto, con abbondanza.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Nisciuno è nato 'mparato.",
+      "regione": "Campania",
+      "traduzione": "Nessuno è nato istruito.",
+      "spiegazione": "Tutto quello che sappiamo l'abbiamo imparato: non bisogna vergognarsi di non sapere, ma di non voler imparare.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

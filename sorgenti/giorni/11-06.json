@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "giorno": "11-06",
+  "santo": {
+    "nome": "San Leonardo di Noblac",
+    "nota": "Nobile franco del VI secolo, battezzato secondo la tradizione da san Remigio, rifiutò un vescovado e si ritirò da eremita nella foresta di Noblac, nel Limosino. Il re gli concesse di liberare i prigionieri che andava a visitare, e per questo è rappresentato con le catene in mano. È il patrono dei carcerati e del bestiame, e in Italia gli sono dedicate molte chiese di campagna.",
+    "altri": [
+      "San Felice di Genova",
+      "San Valentino di Genova",
+      "Santa Beatrice d'Olive"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-06-1869",
+      "anno": 1869,
+      "titolo": "La prima partita di football",
+      "testo": "A New Brunswick, nel New Jersey, gli studenti di Rutgers e di Princeton giocano la prima partita di football tra università americane, venticinque contro venticinque: la palla si può solo calciare o colpire con la testa, e vince Rutgers sei a quattro.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Partita di football Rutgers-Princeton 1869",
+      "tono": "leggero",
+      "indizio": "Domani: due università americane giocano la prima partita di football, venticinque contro venticinque."
+    },
+    {
+      "id": "11-06-1881",
+      "anno": 1881,
+      "titolo": "L'Accademia navale di Livorno",
+      "testo": "A Livorno si inaugura l'Accademia navale, dove da allora si formano gli ufficiali della marina militare italiana: riunisce le vecchie scuole di Napoli e di Genova.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Accademia navale di Livorno",
+      "tono": "storico",
+      "indizio": "Domani: a Livorno si apre la scuola degli ufficiali della marina italiana."
+    },
+    {
+      "id": "11-06-1860",
+      "anno": 1860,
+      "titolo": "Lincoln presidente",
+      "testo": "Abraham Lincoln, un avvocato dell'Illinois cresciuto in una capanna di tronchi, viene eletto presidente degli Stati Uniti. Pochi mesi dopo gli stati del Sud si separeranno.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Elezioni presidenziali negli Stati Uniti d'America del 1860",
+      "tono": "storico",
+      "indizio": "Domani: un avvocato cresciuto in una capanna di tronchi viene eletto presidente."
+    },
+    {
+      "id": "11-06-1935",
+      "anno": 1935,
+      "titolo": "La modulazione di frequenza",
+      "testo": "L'ingegnere americano Edwin Armstrong presenta a New York la radio a modulazione di frequenza, l'FM, che elimina quasi tutti i fruscii: per dimostrarlo fa sentire una bottiglia d'acqua versata in un bicchiere.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Modulazione di frequenza",
+      "tono": "leggero",
+      "indizio": "Domani: un ingegnere fa sentire alla radio il rumore di un bicchiere d'acqua senza fruscii."
+    },
+    {
+      "id": "11-06-1928",
+      "anno": 1928,
+      "titolo": "La lava di Mascali",
+      "testo": "La lava dell'Etna, scesa a bassa quota, seppellisce in poche ore il paese di Mascali: gli abitanti fanno in tempo a fuggire. Il paese sarà ricostruito più in basso, vicino al mare.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Mascali",
+      "tono": "storico",
+      "indizio": "Domani: la lava dell'Etna seppellisce un paese siciliano."
+    },
+    {
+      "id": "11-06-1528",
+      "anno": 1528,
+      "titolo": "Cabeza de Vaca in Texas",
+      "testo": "Dopo un naufragio, lo spagnolo Álvar Núñez Cabeza de Vaca arriva sulla costa del Texas: vagherà per otto anni tra gli indiani prima di tornare tra gli spagnoli.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Álvar Núñez Cabeza de Vaca",
+      "tono": "storico",
+      "indizio": "Domani: un naufrago spagnolo arriva sulla costa del Texas."
+    },
+    {
+      "id": "11-06-1913",
+      "anno": 1913,
+      "titolo": "La marcia di Gandhi",
+      "testo": "In Sudafrica Gandhi guida una marcia di migliaia di minatori indiani contro le leggi ingiuste e viene arrestato.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Mahatma Gandhi",
+      "tono": "storico"
+    },
+    {
+      "id": "11-06-1942",
+      "anno": 1942,
+      "titolo": "La resa della Folgore",
+      "testo": "Dopo El Alamein, gli ultimi paracadutisti della Folgore, rimasti senza munizioni, si arrendono agli inglesi, che rendono loro l'onore delle armi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "185ª Divisione paracadutisti Folgore",
+      "tono": "storico",
+      "indizio": "Domani: gli ultimi paracadutisti della Folgore si arrendono con l'onore delle armi."
+    },
+    {
+      "id": "11-06-1994",
+      "anno": 1994,
+      "titolo": "L'alluvione del Tanaro",
+      "testo": "Il Tanaro e altri fiumi del Piemonte straripano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Alluvione del Piemonte del 1994",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Adolphe Sax",
+      "anno": 1814,
+      "chi": "inventore del sassofono",
+      "wiki": "Adolphe Sax"
+    },
+    {
+      "nome": "John Philip Sousa",
+      "anno": 1854,
+      "chi": "compositore di marce",
+      "wiki": "John Philip Sousa"
+    },
+    {
+      "nome": "James Naismith",
+      "anno": 1861,
+      "chi": "inventore della pallacanestro",
+      "wiki": "James Naismith"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Le catene di san Leonardo",
+      "testo": "Nelle chiese dedicate a san Leonardo, in Baviera e in Austria, si vedono ancora catene appese alle pareti come ex voto dei prigionieri liberati. In alcuni paesi il 6 novembre si benedicono i cavalli e il bestiame."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il pallone e la cesta delle pesche",
+      "testo": "James Naismith, nato oggi in Canada, era un insegnante di educazione fisica che nel 1891 doveva inventare un gioco da fare al chiuso d'inverno. Appese due cestini delle pesche ai balconi della palestra: è nata la pallacanestro."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il sassofono",
+      "testo": "Adolphe Sax, nato oggi in Belgio, da bambino cadde da tre piani, bevve dell'acido e si salvò da un'esplosione di polvere: la madre diceva che era destinato alla sfortuna. Inventò il sassofono verso il 1840, lo brevettò a Parigi nel 1846 e passò la vita a fare causa a chi lo copiava."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Una casa divisa contro se stessa non può reggersi.",
+      "autore": "Abraham Lincoln",
+      "fonte": "discorso di Springfield, 1858"
+    },
+    {
+      "testo": "Il mare unisce i paesi che separa.",
+      "autore": "Alexander Pope",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Liberate i prigionieri.",
+      "autore": "attribuita a San Leonardo",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Də San Leonardə, chiandə 'a fafə ca jé tardə.",
+      "regione": "Puglia",
+      "traduzione": "Per San Leonardo pianta la fava, perché è già tardi.",
+      "spiegazione": "Il 6 novembre è l'ultimo momento utile per seminare le fave: dopo sarebbe troppo tardi.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Chi tene 'na voglia prest' s'aspoglia.",
+      "regione": "Basilicata",
+      "traduzione": "Chi ha una voglia presto si spoglia.",
+      "spiegazione": "Chi desidera troppo una cosa finisce per spendere tutto quello che ha pur di ottenerla.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "10-28",
+  "santo": {
+    "nome": "Santi Simone e Giuda apostoli",
+    "nota": "Simone, detto lo Zelota, e Giuda Taddeo, da non confondere con Giuda Iscariota, erano due dei dodici apostoli. Secondo la tradizione predicarono insieme in Persia e lì furono martirizzati. San Giuda Taddeo è invocato da molti come il santo delle cause disperate.",
+    "altri": [
+      "San Fedele di Como",
+      "San Ferruccio di Magonza",
+      "Santa Cirilla di Roma"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-28-312",
+      "anno": 312,
+      "titolo": "Ponte Milvio",
+      "testo": "Alle porte di Roma l'esercito di Costantino sconfigge quello di Massenzio, che annega nel Tevere. Secondo la tradizione, prima della battaglia Costantino aveva visto in cielo una croce con la scritta in questo segno vincerai: l'anno dopo concederà la libertà di culto ai cristiani.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Ponte Milvio",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore vede in cielo un segno e vince una battaglia alle porte di Roma."
+    },
+    {
+      "id": "10-28-1886",
+      "anno": 1886,
+      "titolo": "La Statua della Libertà",
+      "testo": "Nel porto di New York, sotto la pioggia, il presidente Grover Cleveland inaugura la Statua della Libertà, il regalo della Francia agli Stati Uniti: l'ha disegnata lo scultore Bartholdi e la struttura interna l'ha progettata Gustave Eiffel.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Statua della Libertà",
+      "tono": "leggero",
+      "indizio": "Domani: nel porto di New York si inaugura una gigantesca statua regalata dalla Francia."
+    },
+    {
+      "id": "10-28-1868",
+      "anno": 1868,
+      "titolo": "Il primo brevetto di Edison",
+      "testo": "Il ventunenne Thomas Edison deposita la domanda del suo primo brevetto: un apparecchio per contare i voti in un'assemblea. Nessun politico lo vuole, perché rende le votazioni troppo veloci. Edison giurerà di non inventare più niente che nessuno voglia comprare.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Thomas Edison",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane inventore brevetta una macchina che nessuno vuole comprare."
+    },
+    {
+      "id": "10-28-1636",
+      "anno": 1636,
+      "titolo": "Nasce Harvard",
+      "testo": "Il governo della colonia del Massachusetts stanzia quattrocento sterline per fondare un collegio a Newtowne: diventerà l'università di Harvard, la più antica degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Università di Harvard",
+      "tono": "leggero",
+      "indizio": "Domani: una colonia americana stanzia i soldi per fondare un collegio."
+    },
+    {
+      "id": "10-28-1958",
+      "anno": 1958,
+      "titolo": "Il papa buono",
+      "testo": "All'undicesimo scrutinio il conclave elegge papa il patriarca di Venezia Angelo Roncalli, quasi settantasettenne: prende il nome di Giovanni XXIII.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Papa Giovanni XXIII",
+      "tono": "storico",
+      "indizio": "Domani: il patriarca di Venezia viene eletto papa a quasi settantasette anni."
+    },
+    {
+      "id": "10-28-1962",
+      "anno": 1962,
+      "titolo": "Finisce la crisi di Cuba",
+      "testo": "Il leader sovietico Chruščëv annuncia alla radio che smonterà i missili a Cuba: il mondo tira un sospiro di sollievo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Crisi dei missili di Cuba",
+      "tono": "storico",
+      "indizio": "Domani: un leader sovietico annuncia alla radio che smonterà i missili."
+    },
+    {
+      "id": "10-28-1965",
+      "anno": 1965,
+      "titolo": "L'arco di Saint Louis",
+      "testo": "A Saint Louis viene posato l'ultimo pezzo del Gateway Arch, un arco d'acciaio alto centonovantadue metri, il monumento più alto degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Gateway Arch",
+      "tono": "leggero",
+      "indizio": "Domani: si completa un arco d'acciaio alto quasi duecento metri."
+    },
+    {
+      "id": "10-28-1891",
+      "anno": 1891,
+      "titolo": "Nova Veneza",
+      "testo": "Nello stato brasiliano di Santa Catarina un gruppo di emigranti veneti fonda la colonia di Nova Veneza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Nova Veneza (Santa Catarina)",
+      "tono": "storico",
+      "indizio": "Domani: degli emigranti veneti fondano una colonia in Brasile."
+    },
+    {
+      "id": "10-28-1922",
+      "anno": 1922,
+      "titolo": "La marcia su Roma",
+      "testo": "Le squadre fasciste convergono su Roma; il re rifiuta di firmare lo stato d'assedio e due giorni dopo chiamerà Mussolini al governo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Marcia su Roma",
+      "tono": "storico"
+    },
+    {
+      "id": "10-28-1918",
+      "anno": 1918,
+      "titolo": "La Cecoslovacchia",
+      "testo": "A Praga viene proclamata l'indipendenza della Cecoslovacchia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Cecoslovacchia",
+      "tono": "storico"
+    },
+    {
+      "id": "10-28-1940",
+      "anno": 1940,
+      "titolo": "L'attacco alla Grecia",
+      "testo": "L'Italia invade la Grecia dall'Albania.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Campagna italiana di Grecia",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Erasmo da Rotterdam",
+      "anno": 1466,
+      "chi": "umanista",
+      "wiki": "Erasmo da Rotterdam"
+    },
+    {
+      "nome": "Jonas Salk",
+      "anno": 1914,
+      "chi": "medico del vaccino contro la poliomielite",
+      "wiki": "Jonas Salk"
+    },
+    {
+      "nome": "Bill Gates",
+      "anno": 1955,
+      "chi": "fondatore della Microsoft",
+      "wiki": "Bill Gates"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La statua verde",
+      "testo": "La Statua della Libertà è fatta di sottili lastre di rame e all'inizio era color bronzo: in una trentina d'anni l'aria e la pioggia l'hanno fatta diventare verde. Il suo nome vero è La Libertà che illumina il mondo."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "In hoc signo vinces",
+      "testo": "Secondo lo storico Eusebio, Costantino fece dipingere sugli scudi dei soldati il monogramma di Cristo, le lettere greche chi e rho intrecciate. L'arco di Costantino, accanto al Colosseo, fu costruito per ricordare questa vittoria."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il vaccino senza brevetto",
+      "testo": "Jonas Salk, nato oggi, non brevettò mai il suo vaccino contro la poliomielite. A un giornalista che gli chiedeva chi ne avesse il brevetto rispose che apparteneva alla gente, e chiese se si potesse brevettare il sole."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "In hoc signo vinces.",
+      "autore": "tradizione costantiniana",
+      "fonte": "Eusebio di Cesarea"
+    },
+    {
+      "testo": "Datemi i vostri stanchi, i vostri poveri.",
+      "autore": "Emma Lazarus",
+      "fonte": "Il nuovo colosso"
+    },
+    {
+      "testo": "Nel paese dei ciechi anche chi ha un occhio solo è re.",
+      "autore": "Erasmo da Rotterdam",
+      "fonte": "Adagia"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Dio manda il freddo secondo i panni.",
+      "regione": "Toscana",
+      "traduzione": "Dio manda il freddo secondo i vestiti che uno ha.",
+      "spiegazione": "La Provvidenza non manda mai prove più grandi di quelle che ciascuno può sopportare.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "La cammisa de gliu pòvere se la spàrtene glie pezziente.",
+      "regione": "Lazio",
+      "traduzione": "La camicia del povero se la spartiscono i pezzenti.",
+      "spiegazione": "Chi ha poco viene spogliato anche di quel poco da chi ha ancora meno: tra i poveri non c'è pietà.",
+      "fonte": "Wikiquote, Proverbi gaetani"
+    }
+  ],
+  "prima_pagina": null
+}

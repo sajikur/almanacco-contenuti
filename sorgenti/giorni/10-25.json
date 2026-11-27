@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "giorno": "10-25",
+  "santo": {
+    "nome": "San Miniato",
+    "nota": "Secondo la tradizione era un soldato, forse un principe armeno, che viveva da eremita vicino a Firenze e fu martirizzato sotto l'imperatore Decio, verso il 250. La leggenda racconta che, decapitato in riva all'Arno, raccolse la sua testa, attraversò il fiume e salì sul colle dove volle essere sepolto: lì sorge la basilica di San Miniato al Monte, che guarda tutta la città.",
+    "altri": [
+      "Santi Crispino e Crispiniano",
+      "San Gaudenzio di Brescia",
+      "Beato Carlo Gnocchi"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-25-1415",
+      "anno": 1415,
+      "titolo": "Azincourt",
+      "testo": "Nel giorno di san Crispino, ad Azincourt, nel nord della Francia, il piccolo esercito inglese di Enrico V, stanco e malato, sconfigge una cavalleria francese molto più numerosa: gli arcieri inglesi con i loro archi lunghi fermano i cavalieri impantanati nel fango.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Azincourt",
+      "tono": "storico",
+      "indizio": "Domani: nel fango della Francia del nord gli arcieri inglesi fermano i cavalieri francesi."
+    },
+    {
+      "id": "10-25-1671",
+      "anno": 1671,
+      "titolo": "La luna di Cassini",
+      "testo": "Dall'osservatorio di Parigi l'astronomo ligure Giovanni Domenico Cassini, nato a Perinaldo, scopre Giapeto, una luna di Saturno. Si accorge che è luminosa da una parte e scura dall'altra.",
+      "ambito": "italia",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Giapeto (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: un astronomo ligure scopre una luna di Saturno metà chiara e metà scura."
+    },
+    {
+      "id": "10-25-2001",
+      "anno": 2001,
+      "titolo": "Windows XP",
+      "testo": "La Microsoft mette in vendita Windows XP, con il famoso sfondo della collina verde sotto il cielo azzurro: resterà per anni il sistema operativo più usato al mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Windows XP",
+      "tono": "leggero",
+      "indizio": "Domani: esce un sistema operativo con lo sfondo di una collina verde."
+    },
+    {
+      "id": "10-25-1854",
+      "anno": 1854,
+      "titolo": "La carica della brigata leggera",
+      "testo": "Nella battaglia di Balaklava, in Crimea, per un ordine frainteso seicento cavalieri inglesi caricano dritti contro i cannoni russi lungo una valle. Il poeta Tennyson ne farà una poesia famosa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Carica della brigata leggera",
+      "tono": "storico",
+      "indizio": "Domani: per un ordine frainteso seicento cavalieri caricano contro i cannoni."
+    },
+    {
+      "id": "10-25-2007",
+      "anno": 2007,
+      "titolo": "Il primo volo dell'A380",
+      "testo": "L'Airbus A380 della Singapore Airlines, l'aereo di linea più grande del mondo, a due piani, fa il primo volo con passeggeri da Singapore a Sydney.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Airbus A380",
+      "tono": "leggero",
+      "indizio": "Domani: l'aereo di linea più grande del mondo porta i suoi primi passeggeri."
+    },
+    {
+      "id": "10-25-1616",
+      "anno": 1616,
+      "titolo": "Il piatto di Hartog",
+      "testo": "Il navigatore olandese Dirk Hartog sbarca su un'isola della costa occidentale dell'Australia e vi lascia un piatto di peltro inchiodato a un palo con il suo nome inciso: è il più antico oggetto lasciato da un europeo in Australia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dirk Hartog",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-25-1962",
+      "anno": 1962,
+      "titolo": "Le foto all'ONU",
+      "testo": "All'ONU l'ambasciatore americano Adlai Stevenson mostra le fotografie dei missili sovietici a Cuba e dice che aspetterà la risposta finché l'inferno non gela.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Crisi dei missili di Cuba",
+      "tono": "storico"
+    },
+    {
+      "id": "10-25-1955",
+      "anno": 1955,
+      "titolo": "Le gru di Sadako",
+      "testo": "A Hiroshima muore Sadako Sasaki, una ragazza di dodici anni ammalata per le radiazioni della bomba, che aveva cercato di piegare mille gru di carta per guarire.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Sadako Sasaki",
+      "tono": "storico"
+    },
+    {
+      "id": "10-25-1867",
+      "anno": 1867,
+      "titolo": "Monterotondo",
+      "testo": "I volontari di Garibaldi conquistano Monterotondo, alle porte di Roma, nella marcia che finirà a Mentana.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Monterotondo",
+      "tono": "storico"
+    },
+    {
+      "id": "10-25-1971",
+      "anno": 1971,
+      "titolo": "La Cina all'ONU",
+      "testo": "L'assemblea delle Nazioni Unite assegna il seggio della Cina alla Repubblica popolare di Pechino.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Risoluzione 2758 dell'Assemblea generale delle Nazioni Unite",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Johann Strauss figlio",
+      "anno": 1825,
+      "chi": "compositore del Bel Danubio blu",
+      "wiki": "Johann Strauss figlio"
+    },
+    {
+      "nome": "Georges Bizet",
+      "anno": 1838,
+      "chi": "compositore della Carmen",
+      "wiki": "Georges Bizet"
+    },
+    {
+      "nome": "Pablo Picasso",
+      "anno": 1881,
+      "chi": "pittore",
+      "wiki": "Pablo Picasso"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Noi pochi, noi felici pochi",
+      "testo": "Nell'Enrico V di Shakespeare il re incoraggia i suoi soldati prima di Azincourt con il discorso del giorno di san Crispino: chi combatterà oggi, dice, sarà suo fratello. Crispino e Crispiniano, festeggiati oggi, sono i santi patroni dei calzolai."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Un nome lunghissimo",
+      "testo": "Picasso, nato oggi a Málaga, fu battezzato con un nome di quasi venti parole: Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima Trinidad Ruiz y Picasso. Firmò con il cognome della madre."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il santo che attraversò l'Arno",
+      "testo": "San Miniato al Monte, sopra Firenze, è una delle chiese romaniche più belle d'Italia, con la facciata a marmi bianchi e verdi. Dal piazzale davanti alla chiesa si vede tutta Firenze, e i monaci olivetani che la custodiscono cantano ancora i vespri in gregoriano."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Noi pochi, noi felici pochi, noi manipolo di fratelli.",
+      "autore": "William Shakespeare",
+      "fonte": "Enrico V"
+    },
+    {
+      "testo": "Non sta a loro chiedere perché, sta a loro fare e morire.",
+      "autore": "Alfred Tennyson",
+      "fonte": "La carica della brigata leggera"
+    },
+    {
+      "testo": "Ci vuole molto tempo per diventare giovani.",
+      "autore": "attribuita a Pablo Picasso",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi semina nella polvere, faccia i granaj di rovere.",
+      "regione": "Toscana",
+      "traduzione": "Chi semina nella terra asciutta prepari granai di rovere.",
+      "spiegazione": "Il grano seminato nella terra asciutta, non fangosa, darà un raccolto abbondante: serviranno granai robusti.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Più pressa se à, più el diaul tenta.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Più fretta si ha, più il diavolo tenta.",
+      "spiegazione": "Chi ha fretta sbaglia più facilmente: proprio quando si corre succedono gli intoppi.",
+      "fonte": "Wikiquote, Proverbi bisiachi"
+    }
+  ],
+  "prima_pagina": null
+}

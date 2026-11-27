@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "giorno": "11-07",
+  "santo": {
+    "nome": "San Prosdocimo",
+    "nota": "Secondo la tradizione fu mandato da san Pietro a portare il Vangelo nel Veneto e fu il primo vescovo di Padova, nel I o nel II secolo. Il suo corpo è conservato nella basilica di Santa Giustina, accanto alla santa che lui stesso, si racconta, aveva battezzato. È il patrono di Padova insieme a sant'Antonio e a santa Giustina.",
+    "altri": [
+      "Sant'Ercolano di Perugia",
+      "San Villibrordo",
+      "San Vincenzo Grossi"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-07-1940",
+      "anno": 1940,
+      "titolo": "Il ponte che ballava",
+      "testo": "Sullo stretto di Tacoma, nello stato di Washington, il nuovo ponte sospeso che gli abitanti chiamano Galloping Gertie, Gertrude al galoppo, comincia a ondeggiare e a torcersi nel vento fino a spezzarsi e a crollare nell'acqua. L'unica vittima è un cagnolino rimasto in un'auto abbandonata.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Ponte di Tacoma",
+      "tono": "leggero",
+      "indizio": "Domani: un ponte americano comincia a ballare nel vento fino a spezzarsi."
+    },
+    {
+      "id": "11-07-1492",
+      "anno": 1492,
+      "titolo": "La pietra caduta dal cielo",
+      "testo": "A mezzogiorno, vicino a Ensisheim, in Alsazia, un bambino vede cadere in un campo di grano una pietra di più di cento chili: è il più antico meteorite europeo di cui si conservi ancora il pezzo, appeso per secoli nella chiesa del paese.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Meteorite di Ensisheim",
+      "tono": "leggero",
+      "indizio": "Domani: un bambino vede cadere dal cielo una grande pietra in un campo d'Alsazia."
+    },
+    {
+      "id": "11-07-1963",
+      "anno": 1963,
+      "titolo": "Il miracolo di Lengede",
+      "testo": "In Germania, dopo quattordici giorni sottoterra in una miniera allagata, undici minatori dati per morti vengono tirati fuori vivi uno alla volta con una capsula calata in un pozzo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Disastro di Lengede",
+      "tono": "storico",
+      "indizio": "Domani: undici minatori dati per morti vengono salvati dopo quattordici giorni."
+    },
+    {
+      "id": "11-07-1885",
+      "anno": 1885,
+      "titolo": "L'ultimo chiodo della ferrovia canadese",
+      "testo": "A Craigellachie, sulle Montagne Rocciose, si pianta l'ultimo chiodo della Canadian Pacific Railway: il Canada è unito da una ferrovia dall'Atlantico al Pacifico.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Canadian Pacific Railway",
+      "tono": "leggero",
+      "indizio": "Domani: sulle Montagne Rocciose si pianta l'ultimo chiodo di una ferrovia da un oceano all'altro."
+    },
+    {
+      "id": "11-07-1917",
+      "anno": 1917,
+      "titolo": "La rivoluzione d'ottobre",
+      "testo": "A Pietrogrado le guardie rosse dei bolscevichi assaltano il Palazzo d'Inverno, sede del governo provvisorio. Per il vecchio calendario russo è il 25 ottobre: per questo si chiama rivoluzione d'ottobre.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Rivoluzione d'ottobre",
+      "tono": "storico",
+      "indizio": "Domani: in Russia i bolscevichi assaltano il Palazzo d'Inverno."
+    },
+    {
+      "id": "11-07-1929",
+      "anno": 1929,
+      "titolo": "Nasce il MoMA",
+      "testo": "A New York apre il Museum of Modern Art, il museo d'arte moderna, in alcune stanze di un palazzo per uffici sulla Quinta Strada.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Museum of Modern Art",
+      "tono": "leggero",
+      "indizio": "Domani: a New York apre in poche stanze un museo d'arte moderna."
+    },
+    {
+      "id": "11-07-1916",
+      "anno": 1916,
+      "titolo": "La prima deputata",
+      "testo": "Jeannette Rankin, del Montana, è la prima donna eletta alla Camera dei rappresentanti degli Stati Uniti, quattro anni prima che le donne possano votare in tutto il paese.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Jeannette Rankin",
+      "tono": "storico",
+      "indizio": "Domani: per la prima volta una donna viene eletta al Congresso americano."
+    },
+    {
+      "id": "11-07-1665",
+      "anno": 1665,
+      "titolo": "La London Gazette",
+      "testo": "Esce il primo numero della Oxford Gazette, che diventerà la London Gazette: è il più antico giornale inglese ancora pubblicato.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "London Gazette",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-07-1504",
+      "anno": 1504,
+      "titolo": "L'ultimo ritorno di Colombo",
+      "testo": "Cristoforo Colombo, malato, torna in Spagna dal suo quarto e ultimo viaggio nelle Americhe.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Quarto viaggio di Cristoforo Colombo",
+      "tono": "storico"
+    },
+    {
+      "id": "11-07-1944",
+      "anno": 1944,
+      "titolo": "Porta Lame",
+      "testo": "A Bologna i partigiani asserragliati nella zona di Porta Lame combattono per un giorno intero contro i tedeschi e riescono a rompere l'accerchiamento.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Porta Lame",
+      "tono": "storico",
+      "indizio": "Domani: i partigiani bolognesi combattono un giorno intero a Porta Lame."
+    },
+    {
+      "id": "11-07-1996",
+      "anno": 1996,
+      "titolo": "Mars Global Surveyor",
+      "testo": "Parte la sonda americana Mars Global Surveyor, che fotograferà Marte per quasi dieci anni.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mars Global Surveyor",
+      "tono": "leggero",
+      "indizio": "Domani: parte una sonda che fotograferà Marte per quasi dieci anni."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "James Cook",
+      "anno": 1728,
+      "chi": "navigatore ed esploratore",
+      "wiki": "James Cook"
+    },
+    {
+      "nome": "Marie Curie",
+      "anno": 1867,
+      "chi": "fisica e chimica, due volte premio Nobel",
+      "wiki": "Marie Curie"
+    },
+    {
+      "nome": "Albert Camus",
+      "anno": 1913,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "Albert Camus"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Gertrude al galoppo",
+      "testo": "Il ponte di Tacoma era così sottile e flessibile che ondeggiava anche con poco vento, e la gente ci andava apposta per farsi un giro sulle montagne russe. Il crollo fu filmato da un negozio di macchine fotografiche: il film si studia ancora nelle facoltà di ingegneria."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La pietra incatenata",
+      "testo": "Il meteorite di Ensisheim fu considerato un segno del cielo: l'imperatore Massimiliano lo fece appendere nella chiesa del paese, legato con catene di ferro perché non volasse via. Oggi è esposto nel museo del municipio."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "La donna dei due Nobel",
+      "testo": "Marie Curie, nata oggi a Varsavia, è stata la prima donna a vincere un premio Nobel e l'unica persona a vincerlo in due scienze diverse, la fisica e la chimica. I suoi quaderni sono ancora così radioattivi che si consultano con i guanti."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Sono tra coloro che pensano che la scienza abbia una grande bellezza.",
+      "autore": "Marie Curie",
+      "fonte": "1933"
+    },
+    {
+      "testo": "Nel mezzo dell'inverno ho scoperto in me un'invincibile estate.",
+      "autore": "Albert Camus",
+      "fonte": "Ritorno a Tipasa"
+    },
+    {
+      "testo": "Non si può vincere una guerra più di quanto si possa vincere un terremoto.",
+      "autore": "attribuita a Jeannette Rankin",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Novembrə rəscəlatə, amə persə 'a səmənatə.",
+      "regione": "Puglia",
+      "traduzione": "Novembre gelato, abbiamo perso la semina.",
+      "spiegazione": "Se a novembre arriva il gelo, il grano appena seminato muore prima di germogliare.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Chi lavora ga una camisa, chi che no lavora ghe ne ga do.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Chi lavora ha una camicia, chi non lavora ne ha due.",
+      "spiegazione": "Spesso chi fatica è povero, mentre chi non fa niente vive meglio: un'amara osservazione sulle ingiustizie del mondo.",
+      "fonte": "Wikiquote, Proverbi bisiachi"
+    }
+  ],
+  "prima_pagina": null
+}

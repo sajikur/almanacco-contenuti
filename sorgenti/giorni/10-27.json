@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "giorno": "10-27",
+  "santo": {
+    "nome": "Santi Gavino, Proto e Gianuario",
+    "nota": "Secondo la tradizione Proto, un prete, e Gianuario, un diacono, predicavano il Vangelo a Turris Libisonis, l'odierna Porto Torres, quando furono arrestati. Il soldato Gavino, che doveva sorvegliarli, si convertì e fu martirizzato con loro, verso il 304, durante la persecuzione di Diocleziano. Sono i martiri turritani, patroni di Porto Torres e di Sassari.",
+    "altri": [
+      "San Gaudioso di Napoli",
+      "Santa Claudia Procula",
+      "Beato Bartolomeo da Breganze"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-27-1904",
+      "anno": 1904,
+      "titolo": "La metropolitana di New York",
+      "testo": "Alle due e mezza del pomeriggio il sindaco George McClellan guida il primo treno della metropolitana di New York, da Manhattan fino alla 145ª strada: si diverte tanto che non lascia la leva per mezz'ora. La sera viaggiano già centomila persone, per cinque centesimi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Metropolitana di New York",
+      "tono": "leggero",
+      "indizio": "Domani: il sindaco di New York guida il primo treno della sua metropolitana."
+    },
+    {
+      "id": "10-27-1275",
+      "anno": 1275,
+      "titolo": "Amsterdam sulla carta",
+      "testo": "In un documento del conte d'Olanda, che esenta gli abitanti dalle tasse sui ponti, compare per la prima volta il nome di Amestelledamme, il villaggio della diga sul fiume Amstel: è il primo documento su Amsterdam.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Amsterdam",
+      "tono": "leggero",
+      "indizio": "Domani: in un documento sulle tasse compare per la prima volta il nome di una città olandese."
+    },
+    {
+      "id": "10-27-1986",
+      "anno": 1986,
+      "titolo": "La preghiera di Assisi",
+      "testo": "Su invito di Giovanni Paolo II, i rappresentanti di tutte le grandi religioni del mondo si ritrovano ad Assisi per pregare per la pace, ognuno a suo modo. Per un giorno in molti paesi in guerra si depongono le armi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Giornata mondiale di preghiera per la pace",
+      "tono": "storico",
+      "indizio": "Domani: ad Assisi i capi delle religioni del mondo pregano insieme per la pace."
+    },
+    {
+      "id": "10-27-2004",
+      "anno": 2004,
+      "titolo": "La fine della maledizione",
+      "testo": "I Boston Red Sox vincono le World Series di baseball dopo ottantasei anni: secondo i tifosi la squadra era colpita dalla maledizione del Bambino, per aver venduto il campione Babe Ruth agli Yankees nel 1920.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Boston Red Sox",
+      "tono": "leggero",
+      "indizio": "Domani: una squadra di baseball spezza una maledizione durata ottantasei anni."
+    },
+    {
+      "id": "10-27-1682",
+      "anno": 1682,
+      "titolo": "William Penn a Filadelfia",
+      "testo": "Il quacchero William Penn arriva nella colonia che porta il suo nome, la Pennsylvania, e fonda Filadelfia, la città dell'amore fraterno.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Filadelfia",
+      "tono": "storico",
+      "indizio": "Domani: un quacchero fonda la città dell'amore fraterno."
+    },
+    {
+      "id": "10-27-1991",
+      "anno": 1991,
+      "titolo": "Brucia il Petruzzelli",
+      "testo": "A Bari un incendio doloso distrugge il teatro Petruzzelli, uno dei più grandi d'Italia: riaprirà solo diciotto anni dopo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Teatro Petruzzelli",
+      "tono": "storico",
+      "indizio": "Domani: un incendio distrugge un grande teatro di Bari."
+    },
+    {
+      "id": "10-27-1848",
+      "anno": 1848,
+      "titolo": "La sortita di Marghera",
+      "testo": "Durante l'assedio austriaco di Venezia, i difensori del forte di Marghera fanno una sortita: viene ferito a morte il poeta napoletano Alessandro Poerio.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Alessandro Poerio",
+      "tono": "storico"
+    },
+    {
+      "id": "10-27-1961",
+      "anno": 1961,
+      "titolo": "Il primo Saturn",
+      "testo": "Da Cape Canaveral parte il primo razzo Saturn I, antenato del Saturn V che porterà l'uomo sulla Luna.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Saturn I",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-27-1962",
+      "anno": 1962,
+      "titolo": "La morte di Mattei",
+      "testo": "Nelle campagne di Bascapè, vicino a Pavia, precipita l'aereo su cui viaggia Enrico Mattei, il presidente dell'ENI.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Enrico Mattei",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Niccolò Paganini",
+      "anno": 1782,
+      "chi": "violinista",
+      "wiki": "Niccolò Paganini"
+    },
+    {
+      "nome": "Theodore Roosevelt",
+      "anno": 1858,
+      "chi": "presidente degli Stati Uniti",
+      "wiki": "Theodore Roosevelt"
+    },
+    {
+      "nome": "Dylan Thomas",
+      "anno": 1914,
+      "chi": "poeta",
+      "wiki": "Dylan Thomas"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Paganini non ripete",
+      "testo": "Niccolò Paganini, nato oggi a Genova, era così bravo che si diceva avesse venduto l'anima al diavolo. Non concedeva quasi mai un bis: da qui il modo di dire Paganini non ripete. Il suo violino preferito, il Cannone, è conservato nel palazzo comunale di Genova."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "La maledizione del Bambino",
+      "testo": "Babe Ruth era chiamato il Bambino. Dopo la sua vendita agli Yankees, i Red Sox non vinsero più per ottantasei anni, mentre gli Yankees vinsero ventisei titoli. Nel 2004 i Red Sox vinsero rimontando da zero a tre proprio contro gli Yankees."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Cinque centesimi",
+      "testo": "Per i primi quarantaquattro anni il biglietto della metropolitana di New York costò sempre cinque centesimi, un nickel. Oggi la rete ha più di quattrocento stazioni e funziona ventiquattro ore su ventiquattro."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Paganini non ripete.",
+      "autore": "attribuita a Niccolò Paganini",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Non andartene docile in quella buona notte.",
+      "autore": "Dylan Thomas",
+      "fonte": "1951"
+    },
+    {
+      "testo": "La pace attende i suoi profeti.",
+      "autore": "Giovanni Paolo II",
+      "fonte": "Assisi, 1986"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Loeuva ben vestida, invern fregg e marsciottent.",
+      "regione": "Lombardia",
+      "traduzione": "Pannocchia ben vestita, inverno freddo e marcio.",
+      "spiegazione": "Se le pannocchie di mais hanno molte foglie a proteggerle, la natura annuncia un inverno freddo e umido.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Su cangiati li sonaturi, ma la musica è sempre la stessa.",
+      "regione": "Calabria",
+      "traduzione": "Sono cambiati i suonatori, ma la musica è sempre la stessa.",
+      "spiegazione": "Cambia chi comanda, ma le cose restano come prima.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

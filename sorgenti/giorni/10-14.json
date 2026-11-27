@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "10-14",
+  "santo": {
+    "nome": "San Callisto I",
+    "nota": "Schiavo di un cristiano di Roma, fu condannato ai lavori forzati nelle miniere della Sardegna e poi liberato. Diventato diacono, papa Zefirino gli affidò il primo grande cimitero della Chiesa sulla via Appia, che porta ancora il suo nome: le catacombe di San Callisto. Fu papa dal 217 e morì martire nel 222, a Trastevere.",
+    "altri": [
+      "San Gaudenzio di Rimini",
+      "San Fortunato di Todi",
+      "San Domenico Loricato"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-14-1066",
+      "anno": 1066,
+      "titolo": "Hastings",
+      "testo": "Sulla collina di Senlac, vicino a Hastings, l'esercito normanno di Guglielmo il Conquistatore sconfigge gli inglesi: il re Aroldo muore, colpito secondo la tradizione da una freccia in un occhio. Il giorno di Natale Guglielmo sarà incoronato re d'Inghilterra.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Hastings",
+      "tono": "storico",
+      "indizio": "Domani: un duca normanno conquista l'Inghilterra in una sola battaglia."
+    },
+    {
+      "id": "10-14-1947",
+      "anno": 1947,
+      "titolo": "Il muro del suono",
+      "testo": "Sopra il deserto della California il pilota americano Chuck Yeager, con due costole rotte che ha tenuto nascoste, supera per primo il muro del suono con l'aereo a razzo Bell X-1, chiamato Glamorous Glennis come sua moglie.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Chuck Yeager",
+      "tono": "leggero",
+      "indizio": "Domani: un pilota con due costole rotte vola più veloce del suono."
+    },
+    {
+      "id": "10-14-1888",
+      "anno": 1888,
+      "titolo": "Il primo film",
+      "testo": "Nel giardino di una casa di Leeds, in Inghilterra, l'inventore francese Louis Le Prince filma per due secondi quattro persone che camminano in tondo: è il più antico film arrivato fino a noi. Due anni dopo Le Prince sparirà nel nulla su un treno.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Roundhay Garden Scene",
+      "tono": "leggero",
+      "indizio": "Domani: in un giardino inglese si gira il più antico film arrivato fino a noi."
+    },
+    {
+      "id": "10-14-1926",
+      "anno": 1926,
+      "titolo": "Winnie the Pooh",
+      "testo": "A Londra esce Winnie the Pooh di Alan Alexander Milne, con le storie dell'orsetto goloso di miele e dei giocattoli di suo figlio Christopher Robin, nel bosco dei Cento acri.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Winnie the Pooh (libro)",
+      "tono": "leggero",
+      "indizio": "Domani: esce il libro di un orsetto goloso di miele."
+    },
+    {
+      "id": "10-14-1962",
+      "anno": 1962,
+      "titolo": "Le foto di Cuba",
+      "testo": "Un aereo spia americano fotografa a Cuba le rampe dei missili sovietici: comincia la crisi dei missili, i tredici giorni in cui il mondo arriverà più vicino alla guerra atomica.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Crisi dei missili di Cuba",
+      "tono": "storico",
+      "indizio": "Domani: un aereo spia fotografa delle rampe di missili su un'isola dei Caraibi."
+    },
+    {
+      "id": "10-14-1968",
+      "anno": 1968,
+      "titolo": "Sotto i dieci secondi",
+      "testo": "Alle Olimpiadi di Città del Messico l'americano Jim Hines vince i cento metri in nove secondi e novantacinque: è il primo a scendere sotto i dieci secondi con il cronometraggio elettronico.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Jim Hines",
+      "tono": "leggero",
+      "indizio": "Domani: un velocista corre per la prima volta i cento metri sotto i dieci secondi."
+    },
+    {
+      "id": "10-14-1980",
+      "anno": 1980,
+      "titolo": "La marcia dei quarantamila",
+      "testo": "A Torino migliaia di quadri e impiegati della Fiat sfilano in silenzio per le strade chiedendo di tornare al lavoro, dopo trentacinque giorni di blocco dei cancelli: lo sciopero finisce il giorno stesso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Marcia dei quarantamila",
+      "tono": "storico",
+      "indizio": "Domani: a Torino migliaia di impiegati sfilano in silenzio per tornare in fabbrica."
+    },
+    {
+      "id": "10-14-2012",
+      "anno": 2012,
+      "titolo": "Il salto dalla stratosfera",
+      "testo": "L'austriaco Felix Baumgartner si lancia con il paracadute da una capsula appesa a un pallone a trentanovemila metri d'altezza e supera, cadendo, la velocità del suono. Lo guardano in diretta milioni di persone.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Felix Baumgartner",
+      "tono": "leggero",
+      "indizio": "Domani: un uomo si lancia dalla stratosfera e cade più veloce del suono."
+    },
+    {
+      "id": "10-14-1912",
+      "anno": 1912,
+      "titolo": "Il discorso con la pallottola",
+      "testo": "A Milwaukee un uomo spara all'ex presidente Theodore Roosevelt: la pallottola si ferma nel petto, frenata dal discorso piegato in tasca. Roosevelt parla lo stesso per novanta minuti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Theodore Roosevelt",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-14-1806",
+      "anno": 1806,
+      "titolo": "Jena",
+      "testo": "A Jena e ad Auerstädt Napoleone sconfigge in un solo giorno l'esercito prussiano.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Jena-Auerstedt",
+      "tono": "storico"
+    },
+    {
+      "id": "10-14-2021",
+      "anno": 2021,
+      "titolo": "L'ultimo volo Alitalia",
+      "testo": "Atterra a Roma da Cagliari l'ultimo volo della compagnia di bandiera Alitalia, dopo settantaquattro anni.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Alitalia",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Katherine Mansfield",
+      "anno": 1888,
+      "chi": "scrittrice",
+      "wiki": "Katherine Mansfield"
+    },
+    {
+      "nome": "Hannah Arendt",
+      "anno": 1906,
+      "chi": "filosofa",
+      "wiki": "Hannah Arendt"
+    },
+    {
+      "nome": "Roger Moore",
+      "anno": 1927,
+      "chi": "attore, James Bond",
+      "wiki": "Roger Moore"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "L'orso di Winnipeg",
+      "testo": "Winnie era il nome di un'orsa nera dello zoo di Londra, arrivata dal Canada con un soldato che l'aveva chiamata come la sua città, Winnipeg. Christopher Robin, il figlio di Milne, andava a trovarla e diede il suo nome al suo orsetto di pezza."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La freccia nell'occhio",
+      "testo": "Della battaglia di Hastings parla l'arazzo di Bayeux, un ricamo lungo quasi settanta metri. In una scena un soldato si tiene una freccia nell'occhio, accanto alla scritta qui il re Aroldo è stato ucciso, ma gli storici discutono se sia davvero lui."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il manico di scopa",
+      "testo": "La sera prima del volo Yeager era caduto da cavallo e si era rotto due costole. Per chiudere il portello del Bell X-1, che non riusciva a spingere con il braccio dolorante, usò un pezzo di manico di scopa."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "La banalità del male.",
+      "autore": "Hannah Arendt",
+      "fonte": "1963"
+    },
+    {
+      "testo": "Nihil difficile volenti.",
+      "autore": "motto latino",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Ci vuole più di una pallottola per uccidere un alce.",
+      "autore": "Theodore Roosevelt",
+      "fonte": "Milwaukee, 1912"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'aliə quannə cchiù ppennə, cchiù rennə.",
+      "regione": "Puglia",
+      "traduzione": "L'olivo quanto più pende, tanto più rende.",
+      "spiegazione": "Un olivo con i rami piegati dal peso delle olive promette un raccolto ricco.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Tut a ven a taj, fin-a j'unge për plé l'aj.",
+      "regione": "Piemonte",
+      "traduzione": "Tutto torna utile, perfino le unghie per pelare l'aglio.",
+      "spiegazione": "Non si butta via niente: ogni cosa, anche la più piccola, prima o poi serve.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

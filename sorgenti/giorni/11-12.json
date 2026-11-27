@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "11-12",
+  "santo": {
+    "nome": "San Giosafat",
+    "nota": "Giovanni Kuncewycz, nato in Volinia, nell'attuale Ucraina, verso il 1580, si fece monaco con il nome di Giosafat e diventò arcivescovo di Polock. Lavorò tutta la vita per l'unione tra i cristiani ortodossi e la Chiesa di Roma, e per questo fu ucciso nel 1623 a Vicebsk da una folla di avversari. È il primo santo delle Chiese orientali unite a Roma canonizzato con un processo regolare.",
+    "altri": [
+      "San Diego d'Alcalá",
+      "Sant'Emiliano della Cogolla",
+      "Beato Giovanni della Pace"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-12-2014",
+      "anno": 2014,
+      "titolo": "Philae sulla cometa",
+      "testo": "Dopo dieci anni di viaggio, il piccolo lander europeo Philae si stacca dalla sonda Rosetta e si posa sulla cometa Churyumov-Gerasimenko, a più di cinquecento milioni di chilometri dalla Terra: è il primo atterraggio su una cometa. Rimbalza due volte e si ferma all'ombra di una parete.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Philae (sonda)",
+      "tono": "leggero",
+      "indizio": "Domani: un piccolo robot europeo atterra per la prima volta su una cometa."
+    },
+    {
+      "id": "11-12-1970",
+      "anno": 1970,
+      "titolo": "La balena esplosa",
+      "testo": "Sulla spiaggia di Florence, in Oregon, una balena morta di otto tonnellate puzza in modo insopportabile: gli operai della strada statale decidono di farla saltare con mezza tonnellata di dinamite. I pezzi piovono su tutta la spiaggia e uno schiaccia un'automobile.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Balena esplosa",
+      "tono": "leggero",
+      "indizio": "Domani: in Oregon si fa saltare con la dinamite una balena arenata."
+    },
+    {
+      "id": "11-12-1954",
+      "anno": 1954,
+      "titolo": "Chiude Ellis Island",
+      "testo": "Nella baia di New York chiude il centro di Ellis Island, da cui in sessant'anni sono passati dodici milioni di immigrati, tra cui più di quattro milioni di italiani. Oggi è un museo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Ellis Island",
+      "tono": "storico",
+      "indizio": "Domani: chiude l'isola da cui sono entrati in America milioni di emigranti italiani."
+    },
+    {
+      "id": "11-12-1990",
+      "anno": 1990,
+      "titolo": "La proposta del web",
+      "testo": "Al CERN di Ginevra Tim Berners-Lee e il belga Robert Cailliau presentano la proposta di un sistema per collegare i documenti con dei rimandi cliccabili: lo chiamano WorldWideWeb.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "World Wide Web",
+      "tono": "leggero",
+      "indizio": "Domani: due ricercatori del CERN propongono un sistema per collegare documenti con dei rimandi."
+    },
+    {
+      "id": "11-12-1927",
+      "anno": 1927,
+      "titolo": "Il tunnel Holland",
+      "testo": "Si inaugura sotto il fiume Hudson il tunnel Holland, tra Manhattan e il New Jersey: è il primo grande tunnel sottomarino per le automobili, con enormi ventilatori per far uscire i gas di scarico.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Holland Tunnel",
+      "tono": "leggero",
+      "indizio": "Domani: sotto il fiume Hudson si apre un tunnel per le automobili."
+    },
+    {
+      "id": "11-12-1980",
+      "anno": 1980,
+      "titolo": "Voyager 1 a Saturno",
+      "testo": "La sonda Voyager 1 passa vicino a Saturno e fotografa i suoi anelli, scoprendo che sono fatti di centinaia di anelli più sottili, intrecciati come trecce.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Voyager 1",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda passa vicino a Saturno e fotografa i suoi anelli intrecciati."
+    },
+    {
+      "id": "11-12-1918",
+      "anno": 1918,
+      "titolo": "La repubblica austriaca",
+      "testo": "A Vienna, il giorno dopo la rinuncia al trono dell'ultimo imperatore Carlo, viene proclamata la Repubblica dell'Austria tedesca.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Prima Repubblica austriaca",
+      "tono": "storico"
+    },
+    {
+      "id": "11-12-1283",
+      "anno": 1283,
+      "titolo": "Gherardo da Camino",
+      "testo": "Gherardo III da Camino diventa signore di Treviso: Dante lo ricorderà nel Purgatorio come il buon Gherardo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Gherardo III da Camino",
+      "tono": "storico",
+      "indizio": "Domani: un signore che Dante chiamerà buono prende il potere a Treviso."
+    },
+    {
+      "id": "11-12-1944",
+      "anno": 1944,
+      "titolo": "L'affondamento della Tirpitz",
+      "testo": "Al largo della Norvegia i bombardieri inglesi affondano con bombe gigantesche la corazzata tedesca Tirpitz.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Tirpitz (nave da battaglia)",
+      "tono": "storico",
+      "indizio": "Domani: i bombardieri inglesi affondano una corazzata tedesca in Norvegia."
+    },
+    {
+      "id": "11-12-2003",
+      "anno": 2003,
+      "titolo": "Nassiriya",
+      "testo": "In Iraq un camion bomba esplode davanti alla base dei carabinieri italiani a Nassiriya.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di Nassiriya",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Auguste Rodin",
+      "anno": 1840,
+      "chi": "scultore del Pensatore",
+      "wiki": "Auguste Rodin"
+    },
+    {
+      "nome": "Grace Kelly",
+      "anno": 1929,
+      "chi": "attrice e principessa di Monaco",
+      "wiki": "Grace Kelly"
+    },
+    {
+      "nome": "Michael Ende",
+      "anno": 1929,
+      "chi": "scrittore della Storia infinita",
+      "wiki": "Michael Ende"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La pioggia di balena",
+      "testo": "La scena della balena esplosa fu filmata da un giornalista televisivo e diventò famosa venticinque anni dopo, quando il filmato cominciò a girare su Internet. Florence ha intitolato alla balena esplosa un parco, l'Exploding Whale Memorial Park."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La lacrima di Ellis Island",
+      "testo": "Gli immigrati che arrivavano a Ellis Island venivano visitati da medici che segnavano con il gesso sui vestiti una lettera per ogni malattia sospetta: la E per gli occhi, la H per il cuore. Chi era segnato rischiava di essere rimandato indietro, e per questo l'isola era chiamata anche l'isola delle lacrime."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "Il robot che si svegliò",
+      "testo": "Philae, finito in ombra, rimase senza energia dopo sessanta ore. Sette mesi dopo, avvicinandosi la cometa al Sole, si risvegliò e mandò qualche messaggio, poi tacque per sempre. Il suo nome viene da un'isola del Nilo dove fu trovato un obelisco che aiutò a decifrare i geroglifici."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Questa è un'altra storia, e si dovrà raccontare un'altra volta.",
+      "autore": "Michael Ende",
+      "fonte": "La storia infinita"
+    },
+    {
+      "testo": "Questo è per tutti.",
+      "autore": "Tim Berners-Lee",
+      "fonte": "2012"
+    },
+    {
+      "testo": "L'America ha le strade lastricate d'oro.",
+      "autore": "detto degli emigranti",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A ogni porcu veni lu sò san Martinu.",
+      "regione": "Sicilia",
+      "traduzione": "A ogni maiale arriva il suo San Martino.",
+      "spiegazione": "A San Martino si ammazzava il maiale: prima o poi a tutti, soprattutto ai prepotenti, arriva il momento di pagare.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Pe' San Martinu ogni mustu è vinu.",
+      "regione": "Calabria",
+      "traduzione": "Per San Martino ogni mosto è vino.",
+      "spiegazione": "A metà novembre il mosto ha finito di fermentare ed è diventato vino nuovo: è il momento di assaggiarlo.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    }
+  ],
+  "prima_pagina": null
+}

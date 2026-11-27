@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "giorno": "10-08",
+  "santo": {
+    "nome": "Santa Reparata",
+    "nota": "Secondo la tradizione era una ragazza di dodici anni di Cesarea di Palestina, martirizzata nel III secolo. Fu la prima patrona di Firenze: i fiorentini le attribuirono la vittoria sui Goti di Radagaiso, avvenuta nel 406 nel giorno della sua festa, e le dedicarono la cattedrale. I resti della chiesa di Santa Reparata si visitano ancora sotto il pavimento del Duomo.",
+    "altri": [
+      "Sant'Ugo Canefri",
+      "San Felice di Como",
+      "Santa Taide"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-08-2000",
+      "anno": 2000,
+      "titolo": "Schumacher campione con la Ferrari",
+      "testo": "A Suzuka, in Giappone, Michael Schumacher vince il Gran Premio e diventa campione del mondo di Formula 1 con la Ferrari: a Maranello aspettavano un pilota campione del mondo da ventun anni. In Italia le campane suonano a festa.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Michael Schumacher",
+      "tono": "leggero",
+      "indizio": "Domani: dopo ventun anni di attesa la Ferrari ha di nuovo un pilota campione del mondo."
+    },
+    {
+      "id": "10-08-1958",
+      "anno": 1958,
+      "titolo": "Il primo pacemaker",
+      "testo": "A Stoccolma il chirurgo Åke Senning impianta nel petto di Arne Larsson, un ingegnere di quarantatré anni con il cuore malato, il primo pacemaker interno, progettato da Rune Elmqvist. Il primo apparecchio dura poche ore, ma Larsson vivrà fino a ottantasei anni cambiandone ventisei.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Pacemaker",
+      "tono": "leggero",
+      "indizio": "Domani: a Stoccolma un chirurgo impianta il primo apparecchio che fa battere il cuore."
+    },
+    {
+      "id": "10-08-1945",
+      "anno": 1945,
+      "titolo": "Il forno a microonde",
+      "testo": "L'ingegnere americano Percy Spencer deposita il brevetto del forno a microonde. L'idea gli era venuta quando una barretta di cioccolato si era sciolta nella sua tasca mentre lavorava vicino a un radar.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Forno a microonde",
+      "tono": "leggero",
+      "indizio": "Domani: un ingegnere brevetta un forno nato da una barretta di cioccolato sciolta in tasca."
+    },
+    {
+      "id": "10-08-1600",
+      "anno": 1600,
+      "titolo": "Gli statuti di San Marino",
+      "testo": "La Repubblica di San Marino approva i suoi statuti in latino, divisi in sei libri: è la più antica costituzione scritta ancora in vigore al mondo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Statuti di San Marino",
+      "tono": "storico",
+      "indizio": "Domani: una piccola repubblica approva la costituzione più antica ancora in vigore."
+    },
+    {
+      "id": "10-08-1815",
+      "anno": 1815,
+      "titolo": "Murat a Pizzo",
+      "testo": "Gioacchino Murat, l'ex re di Napoli cognato di Napoleone, sbarca a Pizzo, in Calabria, con pochi uomini per riconquistare il suo regno. La gente non lo segue e viene arrestato: cinque giorni dopo sarà fucilato nel castello.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Gioacchino Murat",
+      "tono": "storico",
+      "indizio": "Domani: un ex re sbarca in Calabria per riprendersi il regno."
+    },
+    {
+      "id": "10-08-1451",
+      "anno": 1451,
+      "titolo": "Il patriarcato di Venezia",
+      "testo": "Papa Niccolò V trasferisce a Venezia il titolo di patriarca, che era della vicina Grado.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Patriarcato di Venezia",
+      "tono": "storico"
+    },
+    {
+      "id": "10-08-1956",
+      "anno": 1956,
+      "titolo": "La partita perfetta",
+      "testo": "Nelle World Series di baseball il lanciatore degli Yankees Don Larsen elimina tutti i ventisette battitori avversari: è l'unica partita perfetta nella storia delle finali.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Don Larsen",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-08-1918",
+      "anno": 1918,
+      "titolo": "Il sergente York",
+      "testo": "Nella foresta delle Argonne il caporale americano Alvin York, quasi da solo, cattura centotrentadue soldati tedeschi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Alvin York",
+      "tono": "storico"
+    },
+    {
+      "id": "10-08-1480",
+      "anno": 1480,
+      "titolo": "Il fiume Ugra",
+      "testo": "Sulle rive del fiume Ugra l'esercito di Ivan III ferma i tatari dell'Orda d'oro: dopo settimane di attesa si ritireranno senza combattere, e la Russia sarà libera dal tributo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Grande sosta sul fiume Ugra",
+      "tono": "storico",
+      "indizio": "Domani: due eserciti si guardano per settimane sulle rive di un fiume russo."
+    },
+    {
+      "id": "10-08-1871",
+      "anno": 1871,
+      "titolo": "L'incendio di Chicago",
+      "testo": "Comincia il grande incendio che in due giorni distrugge il centro di Chicago.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Grande incendio di Chicago",
+      "tono": "tragico"
+    },
+    {
+      "id": "10-08-2001",
+      "anno": 2001,
+      "titolo": "Linate",
+      "testo": "Nella nebbia dell'aeroporto di Linate un aereo di linea si scontra in pista con un piccolo jet.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Disastro di Linate",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Eddie Rickenbacker",
+      "anno": 1890,
+      "chi": "pilota della prima guerra mondiale",
+      "wiki": "Eddie Rickenbacker"
+    },
+    {
+      "nome": "Marina Cvetaeva",
+      "anno": 1892,
+      "chi": "poetessa",
+      "wiki": "Marina Cvetaeva"
+    },
+    {
+      "nome": "Sigourney Weaver",
+      "anno": 1949,
+      "chi": "attrice",
+      "wiki": "Sigourney Weaver"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Mirate al cuore",
+      "testo": "Al momento della fucilazione nel castello di Pizzo, Murat rifiutò la benda e disse ai soldati di salvare il viso e mirare al cuore. Prima di morire scrisse una lettera d'addio alla moglie e ai figli."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Le campane di Maranello",
+      "testo": "L'ultimo pilota della Ferrari campione del mondo era stato il sudafricano Jody Scheckter, nel 1979. La notte della vittoria di Schumacher, a Maranello, il parroco fece suonare le campane della chiesa, come per una festa del paese."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il pop corn e l'uovo",
+      "testo": "Dopo la barretta di cioccolato, Percy Spencer provò con i chicchi di mais, che scoppiarono, e con un uovo, che esplose in faccia a un collega. Il primo forno a microonde era alto quasi due metri e pesava più di trecento chili."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Salvate il viso, mirate al cuore. Fuoco!",
+      "autore": "Gioacchino Murat",
+      "fonte": "Pizzo, 1815"
+    },
+    {
+      "testo": "Gutta cavat lapidem.",
+      "autore": "Ovidio",
+      "fonte": "Epistulae ex Ponto"
+    },
+    {
+      "testo": "Dio ci ha dato due orecchie e una bocca sola.",
+      "autore": "attribuita a Zenone di Cizio",
+      "fonte": "Diogene Laerzio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi vuol tutte l'ulive non ha tutto l'olio.",
+      "regione": "Toscana",
+      "traduzione": "Chi vuole tutte le olive non ha tutto l'olio.",
+      "spiegazione": "Per fare un olio buono bisogna aspettare il momento giusto e rassegnarsi a perdere le olive cadute: l'avidità rovina il raccolto.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Li soldi fane venì l'uogli sante ra Roma.",
+      "regione": "Basilicata",
+      "traduzione": "I soldi fanno arrivare l'olio santo da Roma.",
+      "spiegazione": "Con il denaro si ottiene qualsiasi cosa, anche la più lontana e difficile.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    }
+  ],
+  "prima_pagina": null
+}

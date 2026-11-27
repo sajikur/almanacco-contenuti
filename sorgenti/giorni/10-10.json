@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "giorno": "10-10",
+  "santo": {
+    "nome": "San Daniele Comboni",
+    "nota": "Nato a Limone sul Garda nel 1831, figlio di giardinieri poveri, partì giovanissimo per l'Africa centrale e vi dedicò tutta la vita. Il suo motto era salvare l'Africa con l'Africa: voleva formare preti, maestri e medici africani. Fondò i missionari comboniani e morì a Khartum, in Sudan, il 10 ottobre 1881, da primo vescovo dell'Africa centrale.",
+    "altri": [
+      "San Cerbone di Populonia",
+      "San Paolino di York",
+      "Beato Galeotto Roberto Malatesta"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-10-1964",
+      "anno": 1964,
+      "titolo": "Le Olimpiadi di Tokyo",
+      "testo": "Si aprono le Olimpiadi di Tokyo, le prime in Asia e le prime trasmesse in diretta via satellite. L'ultimo tedoforo, che accende il braciere, è Yoshinori Sakai, uno studente nato vicino a Hiroshima il giorno della bomba atomica.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Giochi della XVIII Olimpiade",
+      "tono": "leggero",
+      "indizio": "Domani: in Asia si aprono per la prima volta le Olimpiadi."
+    },
+    {
+      "id": "10-10-1913",
+      "anno": 1913,
+      "titolo": "Il canale che si unisce",
+      "testo": "Da un ufficio della Casa Bianca il presidente Woodrow Wilson preme un bottone e, con un segnale telegrafico, fa saltare la diga di Gamboa a più di tremila chilometri di distanza: le acque dei due tratti del canale di Panama si uniscono.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Canale di Panama",
+      "tono": "leggero",
+      "indizio": "Domani: da Washington un presidente fa saltare una diga a Panama premendo un bottone."
+    },
+    {
+      "id": "10-10-1944",
+      "anno": 1944,
+      "titolo": "La repubblica di Alba",
+      "testo": "I partigiani entrano ad Alba, nelle Langhe, e la tengono per ventitré giorni come una piccola repubblica libera. Beppe Fenoglio, che era tra loro, la racconterà in un libro.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Repubblica partigiana di Alba",
+      "tono": "storico",
+      "indizio": "Domani: nelle Langhe i partigiani entrano in una città e la tengono libera per ventitré giorni."
+    },
+    {
+      "id": "10-10-1985",
+      "anno": 1985,
+      "titolo": "La notte di Sigonella",
+      "testo": "Nella base siciliana di Sigonella, dove sono stati fatti atterrare i dirottatori dell'Achille Lauro, i carabinieri italiani circondano i soldati americani della Delta Force che vogliono prenderli. Il governo Craxi tiene il punto: è la più grave crisi tra Italia e Stati Uniti.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Crisi di Sigonella",
+      "tono": "storico",
+      "indizio": "Domani: in una base siciliana carabinieri e soldati americani si fronteggiano nella notte."
+    },
+    {
+      "id": "10-10-732",
+      "anno": 732,
+      "titolo": "Poitiers",
+      "testo": "Secondo la data tradizionale, tra Poitiers e Tours il capo dei Franchi Carlo Martello ferma l'avanzata degli arabi in Europa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Poitiers (732)",
+      "tono": "storico",
+      "indizio": "Domani: il capo dei Franchi ferma gli arabi nel cuore della Francia."
+    },
+    {
+      "id": "10-10-1846",
+      "anno": 1846,
+      "titolo": "La luna di Nettuno",
+      "testo": "Diciassette giorni dopo la scoperta di Nettuno, l'astronomo dilettante inglese William Lassell, un birraio di Liverpool, scopre la sua luna più grande, Tritone.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Tritone (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: un birraio inglese scopre la luna di un pianeta appena trovato."
+    },
+    {
+      "id": "10-10-1903",
+      "anno": 1903,
+      "titolo": "Le suffragette",
+      "testo": "A Manchester Emmeline Pankhurst fonda l'Unione sociale e politica delle donne: le sue militanti si faranno chiamare suffragette.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Women's Social and Political Union",
+      "tono": "storico"
+    },
+    {
+      "id": "10-10-1969",
+      "anno": 1969,
+      "titolo": "Il re cremisi",
+      "testo": "Esce In the Court of the Crimson King dei King Crimson, uno dei primi album del rock progressivo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "In the Court of the Crimson King",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-10-1967",
+      "anno": 1967,
+      "titolo": "Il trattato dello spazio",
+      "testo": "Entra in vigore il trattato che vieta di portare armi nucleari nello spazio e di rivendicare la Luna e i pianeti.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Trattato sullo spazio extra-atmosferico",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Antoine Watteau",
+      "anno": 1684,
+      "chi": "pittore",
+      "wiki": "Antoine Watteau"
+    },
+    {
+      "nome": "Giuseppe Verdi",
+      "anno": 1813,
+      "chi": "compositore",
+      "wiki": "Giuseppe Verdi"
+    },
+    {
+      "nome": "Fridtjof Nansen",
+      "anno": 1861,
+      "chi": "esploratore e premio Nobel per la pace",
+      "wiki": "Fridtjof Nansen"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "L'osteria delle Roncole",
+      "testo": "Giuseppe Verdi nacque alle Roncole, una frazione di Busseto, nella casa dove il padre teneva un'osteria e una bottega. Fu registrato all'anagrafe, allora francese, con il nome di Joseph Fortunin François, e da ragazzo suonava l'organo della chiesa del paese."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "I ventitré giorni",
+      "testo": "Il racconto di Fenoglio comincia così: Alba la presero in duemila il 10 ottobre e la persero in duecento il 2 novembre del 1944. È un libro ironico e malinconico sulla Resistenza, scritto da chi l'aveva vissuta."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "O Nigrizia o morte",
+      "testo": "Daniele Comboni attraversò il Sahara e risalì il Nilo molte volte, in un'epoca in cui un missionario su due moriva di febbre. A Limone sul Garda la sua casa natale, in mezzo alle limonaie, è oggi un piccolo museo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Torniamo all'antico e sarà un progresso.",
+      "autore": "Giuseppe Verdi",
+      "fonte": "lettera a Francesco Florimo, 1871"
+    },
+    {
+      "testo": "O Nigrizia o morte!",
+      "autore": "San Daniele Comboni",
+      "fonte": "motto"
+    },
+    {
+      "testo": "Alba la presero in duemila il 10 ottobre.",
+      "autore": "Beppe Fenoglio",
+      "fonte": "I ventitré giorni della città di Alba"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Lavora o abborraccia, ma semina finché non diaccia.",
+      "regione": "Toscana",
+      "traduzione": "Lavora bene o lavora male, ma semina finché non gela.",
+      "spiegazione": "In autunno il contadino deve seminare il grano prima che arrivi il gelo, anche a costo di farlo in fretta.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Mei on gran de pevar che na zuca.",
+      "regione": "Lombardia",
+      "traduzione": "Meglio un grano di pepe che una zucca.",
+      "spiegazione": "Meglio una cosa piccola ma di valore che una grande e insipida: un elogio del piccolo risparmio.",
+      "fonte": "Wikiquote, Proverbi valtellinesi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "10-21",
+  "santo": {
+    "nome": "Sant'Orsola e compagne",
+    "nota": "Secondo una leggenda medievale Orsola era una principessa della Britannia che, partita in pellegrinaggio verso Roma con molte compagne, fu uccisa con loro dagli Unni al ritorno, a Colonia. Un'iscrizione antica parlava di undici vergini, e un errore di lettura le fece diventare undicimila. È la patrona delle ragazze e delle maestre.",
+    "altri": [
+      "San Gaspare del Bufalo",
+      "Sant'Ilarione",
+      "Beato Carlo I d'Austria"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-21-1805",
+      "anno": 1805,
+      "titolo": "Trafalgar",
+      "testo": "Al largo del capo di Trafalgar, in Spagna, la flotta inglese dell'ammiraglio Horatio Nelson distrugge quella francese e spagnola: Napoleone non potrà mai invadere l'Inghilterra. Nelson, colpito da un tiratore, muore a bordo della Victory sapendo di aver vinto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Trafalgar",
+      "tono": "storico",
+      "indizio": "Domani: un ammiraglio inglese vince la battaglia navale più famosa e muore sulla sua nave."
+    },
+    {
+      "id": "10-21-1879",
+      "anno": 1879,
+      "titolo": "La lampadina che resiste",
+      "testo": "Nel laboratorio di Menlo Park Thomas Edison accende una lampadina con un filamento di filo di cotone carbonizzato: resta accesa per più di tredici ore. Dopo migliaia di prove, la luce elettrica per le case è finalmente possibile.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Lampada a incandescenza",
+      "tono": "leggero",
+      "indizio": "Domani: in un laboratorio americano una lampadina resta accesa per tredici ore."
+    },
+    {
+      "id": "10-21-1860",
+      "anno": 1860,
+      "titolo": "Il plebiscito del Sud",
+      "testo": "Gli abitanti delle province di Napoli e della Sicilia votano per l'annessione al Regno di Vittorio Emanuele II: i sì sono quasi tutti.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Plebiscito delle province napoletane del 1860",
+      "tono": "storico",
+      "indizio": "Domani: Napoli e la Sicilia votano per entrare nel regno di Vittorio Emanuele."
+    },
+    {
+      "id": "10-21-1959",
+      "anno": 1959,
+      "titolo": "Il Guggenheim",
+      "testo": "A New York apre il museo Guggenheim di Frank Lloyd Wright, una grande spirale bianca dove i quadri si guardano scendendo lungo una rampa. L'architetto è morto sei mesi prima.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Museo Solomon R. Guggenheim",
+      "tono": "leggero",
+      "indizio": "Domani: a New York apre un museo a forma di spirale."
+    },
+    {
+      "id": "10-21-2007",
+      "anno": 2007,
+      "titolo": "Räikkönen campione con la Ferrari",
+      "testo": "A Interlagos, in Brasile, il finlandese Kimi Räikkönen vince l'ultima gara e diventa campione del mondo di Formula 1 con la Ferrari per un solo punto, rimontando sette punti nell'ultima gara.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Kimi Räikkönen",
+      "tono": "leggero",
+      "indizio": "Domani: un pilota finlandese vince il mondiale con la Ferrari per un solo punto."
+    },
+    {
+      "id": "10-21-2015",
+      "anno": 2015,
+      "titolo": "Il giorno del futuro",
+      "testo": "È il giorno in cui, nel film Ritorno al futuro parte II del 1989, Marty McFly arriva nel futuro con la DeLorean. In tutto il mondo si festeggia confrontando le previsioni del film con la realtà: lo skateboard volante non c'è, le videochiamate sì.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Ritorno al futuro - Parte II",
+      "tono": "leggero",
+      "indizio": "Domani: arriva il giorno del futuro immaginato da un film di fantascienza."
+    },
+    {
+      "id": "10-21--63",
+      "anno": -63,
+      "titolo": "Il senato contro Catilina",
+      "testo": "Il console Marco Tullio Cicerone ottiene dal senato i pieni poteri contro la congiura di Lucio Sergio Catilina.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Congiura di Catilina",
+      "tono": "storico",
+      "indizio": "Domani: Cicerone ottiene i pieni poteri contro una congiura."
+    },
+    {
+      "id": "10-21-1824",
+      "anno": 1824,
+      "titolo": "Il cemento Portland",
+      "testo": "Il muratore inglese Joseph Aspdin brevetta il cemento Portland, chiamato così perché somiglia alla pietra dell'isola di Portland.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Cemento Portland",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-21-1797",
+      "anno": 1797,
+      "titolo": "La Constitution",
+      "testo": "A Boston si vara la fregata USS Constitution: è la nave da guerra più antica ancora in servizio nel mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "USS Constitution",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-21-1494",
+      "anno": 1494,
+      "titolo": "Ludovico il Moro duca",
+      "testo": "Morto il nipote Gian Galeazzo, Ludovico Sforza detto il Moro diventa duca di Milano: è il signore di Leonardo da Vinci.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Ludovico il Moro",
+      "tono": "storico",
+      "indizio": "Domani: il signore di Leonardo da Vinci diventa duca di Milano."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Samuel Taylor Coleridge",
+      "anno": 1772,
+      "chi": "poeta",
+      "wiki": "Samuel Taylor Coleridge"
+    },
+    {
+      "nome": "Alfred Nobel",
+      "anno": 1833,
+      "chi": "inventore della dinamite e del premio",
+      "wiki": "Alfred Nobel"
+    },
+    {
+      "nome": "Dizzy Gillespie",
+      "anno": 1917,
+      "chi": "trombettista jazz",
+      "wiki": "Dizzy Gillespie"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il barile di brandy",
+      "testo": "Per riportare in Inghilterra il corpo di Nelson senza che si guastasse, i marinai lo misero in un barile di brandy. Una leggenda racconta che durante il viaggio ne bevvero di nascosto, e per questo il rum della marina inglese è stato chiamato il sangue di Nelson."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le previsioni del film",
+      "testo": "Ritorno al futuro parte II prevedeva per il 2015 le scarpe che si allacciano da sole, i televisori piatti appesi al muro e la vittoria dei Chicago Cubs nel baseball. Le scarpe le ha fatte davvero una marca sportiva, e i Cubs hanno vinto, ma nel 2016."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Diecimila modi",
+      "testo": "Edison e i suoi collaboratori provarono come filamento migliaia di materiali, dal platino ai capelli della barba di un collaboratore. Il filamento migliore, per anni, fu una sottile striscia di bambù giapponese."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "L'Inghilterra si aspetta che ognuno faccia il proprio dovere.",
+      "autore": "Horatio Nelson",
+      "fonte": "segnale alla flotta, Trafalgar"
+    },
+    {
+      "testo": "Acqua, acqua ovunque, e non una goccia da bere.",
+      "autore": "Samuel Taylor Coleridge",
+      "fonte": "La ballata del vecchio marinaio"
+    },
+    {
+      "testo": "Quo usque tandem abutere, Catilina, patientia nostra?",
+      "autore": "Marco Tullio Cicerone",
+      "fonte": "Prima Catilinaria"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Areto ô monte nce sta 'a scesa.",
+      "regione": "Campania",
+      "traduzione": "Dietro il monte c'è la discesa.",
+      "spiegazione": "Non bisogna scoraggiarsi davanti alle difficoltà: superata la salita, la strada diventa più facile.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Chera a fogu benit.",
+      "regione": "Sardegna",
+      "traduzione": "La cera va verso il fuoco.",
+      "spiegazione": "Prima o poi le colpe si pagano: come la cera che si avvicina alla fiamma, chi sbaglia finisce per scontare il suo errore.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

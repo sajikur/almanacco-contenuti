@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "11-08",
+  "santo": {
+    "nome": "Santi Quattro Coronati",
+    "nota": "La tradizione unisce in questa festa due gruppi di martiri: quattro soldati romani che non vollero sacrificare agli dei e cinque scultori della Pannonia che si rifiutarono di scolpire una statua del dio Esculapio per l'imperatore Diocleziano. Sono i patroni degli scalpellini e dei muratori, e a Roma, sul Celio, c'è la basilica a loro dedicata.",
+    "altri": [
+      "Beato Giovanni Duns Scoto",
+      "Sant'Adeodato I papa",
+      "San Severo di Cagliari"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-08-1895",
+      "anno": 1895,
+      "titolo": "I raggi misteriosi",
+      "testo": "Nel suo laboratorio di Würzburg il fisico tedesco Wilhelm Röntgen nota che, accendendo un tubo a raggi catodici coperto di cartone nero, uno schermo lontano si illumina: ha scoperto dei raggi invisibili che attraversano la materia. Non sapendo che cosa siano, li chiama raggi X.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Raggi X",
+      "tono": "leggero",
+      "indizio": "Domani: un fisico tedesco scopre dei raggi invisibili che attraversano la carta e la carne."
+    },
+    {
+      "id": "11-08-1934",
+      "anno": 1934,
+      "titolo": "Il Nobel a Pirandello",
+      "testo": "L'Accademia svedese assegna il premio Nobel per la letteratura a Luigi Pirandello, l'autore siciliano di Sei personaggi in cerca d'autore e del Fu Mattia Pascal, per aver rinnovato il teatro.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Luigi Pirandello",
+      "tono": "leggero",
+      "indizio": "Domani: uno scrittore siciliano vince il premio Nobel per la letteratura."
+    },
+    {
+      "id": "11-08-1977",
+      "anno": 1977,
+      "titolo": "La tomba di Filippo II",
+      "testo": "A Verghina, in Macedonia, l'archeologo greco Manolis Andronikos apre una tomba reale intatta, con un'urna d'oro decorata con la stella macedone: vi riposano probabilmente le ossa di Filippo II, il padre di Alessandro Magno.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Verghina",
+      "tono": "leggero",
+      "indizio": "Domani: in Grecia si apre la tomba intatta del padre di Alessandro Magno."
+    },
+    {
+      "id": "11-08-1519",
+      "anno": 1519,
+      "titolo": "Cortés e Moctezuma",
+      "testo": "Sulla strada rialzata che attraversa la laguna, Hernán Cortés incontra l'imperatore azteco Moctezuma ed entra a Tenochtitlán, la città costruita sull'acqua dove sorgerà Città del Messico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Hernán Cortés",
+      "tono": "storico",
+      "indizio": "Domani: un conquistatore spagnolo entra in una città azteca costruita sull'acqua."
+    },
+    {
+      "id": "11-08-1602",
+      "anno": 1602,
+      "titolo": "La biblioteca Bodleiana",
+      "testo": "A Oxford apre al pubblico la biblioteca voluta dal diplomatico Thomas Bodley, con circa duemila libri, molti incatenati agli scaffali. Oggi ne custodisce più di tredici milioni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Biblioteca Bodleiana",
+      "tono": "leggero",
+      "indizio": "Domani: a Oxford apre una biblioteca con i libri incatenati agli scaffali."
+    },
+    {
+      "id": "11-08-1987",
+      "anno": 1987,
+      "titolo": "Il referendum sul nucleare",
+      "testo": "Un anno e mezzo dopo il disastro di Černobyl', gli italiani votano tre referendum sull'energia nucleare: vince il sì, e l'Italia chiuderà le sue centrali.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Referendum abrogativi in Italia del 1987",
+      "tono": "storico",
+      "indizio": "Domani: dopo Černobyl' gli italiani votano sull'energia nucleare."
+    },
+    {
+      "id": "11-08-1793",
+      "anno": 1793,
+      "titolo": "Il Louvre per tutti",
+      "testo": "A Parigi il Museo centrale delle arti, nel palazzo del Louvre, apre le porte a tutti i cittadini: le collezioni dei re diventano del popolo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Museo del Louvre",
+      "tono": "leggero",
+      "indizio": "Domani: le collezioni dei re di Francia si aprono a tutti i cittadini."
+    },
+    {
+      "id": "11-08--63",
+      "anno": -63,
+      "titolo": "La prima Catilinaria",
+      "testo": "In senato Cicerone attacca Catilina con il discorso che comincia fino a quando, Catilina, abuserai della nostra pazienza?",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Catilinarie",
+      "tono": "storico",
+      "indizio": "Domani: Cicerone chiede a Catilina fino a quando abuserà della pazienza di Roma."
+    },
+    {
+      "id": "11-08-1926",
+      "anno": 1926,
+      "titolo": "L'arresto di Gramsci",
+      "testo": "A Roma, nonostante l'immunità di deputato, la polizia fascista arresta Antonio Gramsci: morirà dopo undici anni di prigionia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Antonio Gramsci",
+      "tono": "storico"
+    },
+    {
+      "id": "11-08-1973",
+      "anno": 1973,
+      "titolo": "Il Robin Hood della Disney",
+      "testo": "Esce il cartone animato Robin Hood della Disney, con la volpe Robin, l'orso Little John e il leone principe Giovanni che si succhia il pollice.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Robin Hood (film 1973)",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Edmond Halley",
+      "anno": 1656,
+      "chi": "astronomo della cometa",
+      "wiki": "Edmond Halley"
+    },
+    {
+      "nome": "Bram Stoker",
+      "anno": 1847,
+      "chi": "scrittore di Dracula",
+      "wiki": "Bram Stoker"
+    },
+    {
+      "nome": "Christiaan Barnard",
+      "anno": 1922,
+      "chi": "chirurgo del primo trapianto di cuore",
+      "wiki": "Christiaan Barnard"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "La mano di Bertha",
+      "testo": "Qualche settimana dopo la scoperta Röntgen fotografò con i suoi raggi la mano della moglie Bertha: nella lastra si vedevano le ossa e l'anello. Lei, spaventata, disse di aver visto la sua morte. Röntgen non brevettò mai la scoperta, perché voleva che servisse a tutti."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Gli scalpellini di Roma",
+      "testo": "Nella basilica dei Santi Quattro Coronati, a Roma, c'è un piccolo oratorio dedicato a san Silvestro con affreschi del Duecento che sembrano un fumetto, ancora oggi custodito dalle suore di clausura: per entrare si suona un campanello."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il fu Pirandello",
+      "testo": "Pirandello si considerava un figlio del caos, perché era nato in una contrada di Agrigento chiamata Càvusu, caos in dialetto. Chiese che le sue ceneri fossero messe in una roccia della sua campagna, sotto un pino."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ho visto la mia morte.",
+      "autore": "Bertha Röntgen",
+      "fonte": "1895"
+    },
+    {
+      "testo": "Così è, se vi pare.",
+      "autore": "Luigi Pirandello",
+      "fonte": "1917"
+    },
+    {
+      "testo": "Non ho pensato: ho indagato.",
+      "autore": "attribuita a Wilhelm Röntgen",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Amici, oro, e vin vecchio son buoni per tutto.",
+      "regione": "Toscana",
+      "traduzione": "Amici, oro e vino vecchio vanno bene per ogni cosa.",
+      "spiegazione": "Le cose che durano nel tempo, come l'amicizia, l'oro e il vino invecchiato, non tradiscono mai.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "November l'è Cain: ò se paga 'l fitt ò se fa Sòn Martin.",
+      "regione": "Lombardia",
+      "traduzione": "Novembre è Caino: o si paga l'affitto o si fa San Martino.",
+      "spiegazione": "A San Martino scadevano gli affitti dei contadini: chi non poteva pagare doveva traslocare, e fare San Martino vuol dire ancora oggi cambiare casa.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    }
+  ],
+  "prima_pagina": null
+}

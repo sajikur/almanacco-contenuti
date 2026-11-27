@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "giorno": "10-02",
+  "santo": {
+    "nome": "Santi Angeli custodi",
+    "nota": "Secondo la tradizione cristiana ogni persona ha accanto a sé, dalla nascita, un angelo che la protegge e la guida. La festa, nata in Spagna e in Francia, fu estesa a tutta la Chiesa nel Seicento. Generazioni di bambini italiani hanno imparato a pregare con l'Angelo di Dio, che tu sei il mio custode.",
+    "altri": [
+      "San Leodegario di Autun",
+      "Sant'Ursicino di Coira",
+      "San Modesto"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale della nonviolenza",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa dei nonni",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-02-1950",
+      "anno": 1950,
+      "titolo": "Arrivano i Peanuts",
+      "testo": "Su sette giornali americani compare la prima striscia dei Peanuts di Charles Schulz: Charlie Brown, il bambino con la testa tonda a cui va sempre tutto storto. Snoopy arriverà due giorni dopo. Schulz la disegnerà da solo per cinquant'anni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Peanuts",
+      "tono": "leggero",
+      "indizio": "Domani: su un giornale americano compare per la prima volta un bambino dalla testa tonda."
+    },
+    {
+      "id": "10-02-1925",
+      "anno": 1925,
+      "titolo": "Il primo volto in televisione",
+      "testo": "Nel suo laboratorio di Londra l'inventore scozzese John Logie Baird riesce a trasmettere l'immagine riconoscibile di un volto umano: è quello del fattorino William Taynton, che diventa la prima persona apparsa in televisione. Per sedersi davanti alle luci accecanti riceve mezza corona.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "John Logie Baird",
+      "tono": "leggero",
+      "indizio": "Domani: un fattorino londinese diventa la prima persona apparsa in televisione."
+    },
+    {
+      "id": "10-02-1836",
+      "anno": 1836,
+      "titolo": "Darwin torna a casa",
+      "testo": "Dopo quasi cinque anni intorno al mondo la nave Beagle getta l'ancora a Falmouth, in Cornovaglia. Il giovane Charles Darwin non lascerà più l'Inghilterra, e passerà il resto della vita a studiare quello che ha raccolto.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Secondo viaggio dell'HMS Beagle",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane naturalista torna in Inghilterra dopo cinque anni intorno al mondo."
+    },
+    {
+      "id": "10-02-1870",
+      "anno": 1870,
+      "titolo": "Il plebiscito di Roma",
+      "testo": "Dopo la presa di Porta Pia, i romani votano per l'annessione al Regno d'Italia: i sì sono più di quarantamila, i no qualche decina.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Plebiscito di Roma del 1870",
+      "tono": "storico",
+      "indizio": "Domani: i romani votano per entrare nel Regno d'Italia."
+    },
+    {
+      "id": "10-02-1959",
+      "anno": 1959,
+      "titolo": "Ai confini della realtà",
+      "testo": "Sulla rete americana CBS va in onda il primo episodio di Ai confini della realtà, la serie di Rod Serling con storie misteriose e finali a sorpresa.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Ai confini della realtà",
+      "tono": "leggero",
+      "indizio": "Domani: va in onda una serie televisiva di storie misteriose con il finale a sorpresa."
+    },
+    {
+      "id": "10-02-1535",
+      "anno": 1535,
+      "titolo": "Cartier a Montréal",
+      "testo": "L'esploratore francese Jacques Cartier risale il fiume San Lorenzo fino al villaggio irochese di Hochelaga e sale sul monte che chiamerà Mont Royal: lì sorgerà Montréal.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Jacques Cartier",
+      "tono": "storico",
+      "indizio": "Domani: un esploratore francese sale sul monte che darà il nome a una città canadese."
+    },
+    {
+      "id": "10-02-1187",
+      "anno": 1187,
+      "titolo": "Saladino a Gerusalemme",
+      "testo": "Dopo un breve assedio il sultano Saladino entra a Gerusalemme, lasciando partire gran parte degli abitanti cristiani dietro riscatto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assedio di Gerusalemme (1187)",
+      "tono": "storico",
+      "indizio": "Domani: un sultano entra a Gerusalemme dopo un breve assedio."
+    },
+    {
+      "id": "10-02-1955",
+      "anno": 1955,
+      "titolo": "Si spegne l'ENIAC",
+      "testo": "Dopo dieci anni di servizio viene spento l'ENIAC, uno dei primi calcolatori elettronici: pesava trenta tonnellate.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "ENIAC",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-02-1967",
+      "anno": 1967,
+      "titolo": "Thurgood Marshall",
+      "testo": "Thurgood Marshall diventa il primo giudice afroamericano della Corte suprema degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Thurgood Marshall",
+      "tono": "storico"
+    },
+    {
+      "id": "10-02-1944",
+      "anno": 1944,
+      "titolo": "La fine della rivolta di Varsavia",
+      "testo": "Dopo due mesi di combattimenti gli insorti di Varsavia si arrendono ai tedeschi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Insurrezione di Varsavia",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Mohandas Gandhi",
+      "anno": 1869,
+      "chi": "guida della nonviolenza indiana",
+      "wiki": "Mohandas Gandhi"
+    },
+    {
+      "nome": "Groucho Marx",
+      "anno": 1890,
+      "chi": "attore comico",
+      "wiki": "Groucho Marx"
+    },
+    {
+      "nome": "Graham Greene",
+      "anno": 1904,
+      "chi": "scrittore",
+      "wiki": "Graham Greene"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il nome che non voleva",
+      "testo": "Charles Schulz odiava il titolo Peanuts, noccioline, scelto dall'editore: lui avrebbe voluto chiamare la striscia Li'l Folks, piccola gente. Charlie Brown prese il nome da un collega di Schulz alla scuola d'arte per corrispondenza."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il nonno degli angeli",
+      "testo": "Il 2 ottobre, festa degli angeli custodi, in Italia è anche la festa dei nonni, istituita per legge nel 2005: i nonni sono, per tanti bambini, i loro angeli custodi."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il pupazzo Stooky Bill",
+      "testo": "Prima del fattorino, Baird aveva fatto le prove con la testa di un pupazzo da ventriloquo chiamato Stooky Bill, perché le lampade erano così calde che nessuno voleva stare davanti alla telecamera."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Angele Dei, qui custos es mei.",
+      "autore": "preghiera all'angelo custode",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Non vorrei mai far parte di un club che accettasse uno come me tra i suoi soci.",
+      "autore": "attribuita a Groucho Marx",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Non preoccuparti del mondo che finisce oggi: è già domani in Australia.",
+      "autore": "attribuita a Charles Schulz",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Ottobri coci l'ovu.",
+      "regione": "Calabria",
+      "traduzione": "Ottobre cuoce l'uovo.",
+      "spiegazione": "Al Sud ottobre conserva ancora il calore dell'estate: il sole è così caldo che potrebbe cuocere un uovo.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "Far e desfar xe tuto on laorar.",
+      "regione": "Veneto",
+      "traduzione": "Fare e disfare è tutto un lavorare.",
+      "spiegazione": "Anche il lavoro sprecato è lavoro: si dice, con un po' di ironia, di chi rifà sempre le stesse cose.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

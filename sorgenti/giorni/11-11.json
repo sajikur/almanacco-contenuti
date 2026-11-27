@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "giorno": "11-11",
+  "santo": {
+    "nome": "San Martino di Tours",
+    "nota": "Nato in Pannonia nel 316, figlio di un ufficiale romano, fece il soldato. Un giorno d'inverno, alle porte di Amiens, tagliò in due il suo mantello con la spada per darne metà a un povero intirizzito; la notte sognò Cristo vestito di quel pezzo di mantello. Lasciato l'esercito, fondò i primi monasteri della Gallia e fu vescovo di Tours. È uno dei santi più popolari d'Europa.",
+    "altri": [
+      "San Bartolomeo il Giovane",
+      "San Mena",
+      "San Teodoro Studita"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giorno dell'armistizio della prima guerra mondiale",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa di San Martino e del vino novello",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "11-11-1918",
+      "anno": 1918,
+      "titolo": "L'undicesima ora",
+      "testo": "Alle cinque del mattino, in un vagone ferroviario nella foresta di Compiègne, i tedeschi firmano l'armistizio con gli Alleati: alle undici, l'undicesima ora dell'undicesimo giorno dell'undicesimo mese, i cannoni tacciono sul fronte occidentale. La Grande guerra è finita.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Armistizio di Compiègne (1918)",
+      "tono": "storico",
+      "indizio": "Domani: in un vagone nella foresta si firma la fine della Grande guerra."
+    },
+    {
+      "id": "11-11-1417",
+      "anno": 1417,
+      "titolo": "Un papa solo",
+      "testo": "Al concilio di Costanza i cardinali eleggono papa il romano Oddone Colonna, che nel giorno di san Martino prende il nome di Martino V: dopo quarant'anni di scisma la Chiesa ha di nuovo un papa solo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Papa Martino V",
+      "tono": "storico",
+      "indizio": "Domani: dopo quarant'anni di scisma la Chiesa torna ad avere un solo papa."
+    },
+    {
+      "id": "11-11-1620",
+      "anno": 1620,
+      "titolo": "Il patto del Mayflower",
+      "testo": "Prima di sbarcare a Cape Cod, quarantuno passeggeri maschi del Mayflower firmano un patto in cui si impegnano a governarsi con leggi giuste scelte insieme: è uno dei primi documenti di autogoverno dell'America.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Patto del Mayflower",
+      "tono": "storico",
+      "indizio": "Domani: sulla nave dei Padri pellegrini si firma un patto per governarsi insieme."
+    },
+    {
+      "id": "11-11-1930",
+      "anno": 1930,
+      "titolo": "Il frigorifero di Einstein",
+      "testo": "Albert Einstein e il suo ex allievo Leó Szilárd ottengono il brevetto di un frigorifero senza parti in movimento. Einstein lo aveva pensato dopo aver letto di una famiglia di Berlino morta per una fuga di gas dal frigorifero.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Frigorifero Einstein",
+      "tono": "leggero",
+      "indizio": "Domani: due fisici famosi brevettano un frigorifero."
+    },
+    {
+      "id": "11-11-1971",
+      "anno": 1971,
+      "titolo": "Non al denaro non all'amore né al cielo",
+      "testo": "Esce l'album di Fabrizio De André ispirato all'Antologia di Spoon River di Edgar Lee Masters: le voci dei morti di un piccolo cimitero americano che raccontano la loro vita.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Non al denaro non all'amore né al cielo",
+      "tono": "leggero",
+      "indizio": "Domani: un cantautore genovese dà voce ai morti di un piccolo cimitero americano."
+    },
+    {
+      "id": "11-11-1940",
+      "anno": 1940,
+      "titolo": "La notte di Taranto",
+      "testo": "Aerei inglesi decollati da una portaerei colpiscono con i siluri le navi da battaglia italiane nel porto di Taranto: è il primo grande attacco di una portaerei nella storia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Notte di Taranto",
+      "tono": "storico",
+      "indizio": "Domani: aerei inglesi attaccano la flotta italiana nel porto di Taranto."
+    },
+    {
+      "id": "11-11-1966",
+      "anno": 1966,
+      "titolo": "Gemini 12",
+      "testo": "Con la Gemini 12 Buzz Aldrin compie la prima passeggiata spaziale davvero riuscita, restando fuori per più di cinque ore.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Gemini 12",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-11-1974",
+      "anno": 1974,
+      "titolo": "L'ultima Callas",
+      "testo": "A Sapporo, in Giappone, Maria Callas canta per l'ultima volta in pubblico, in un concerto con il tenore Giuseppe Di Stefano.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Maria Callas",
+      "tono": "storico"
+    },
+    {
+      "id": "11-11-1975",
+      "anno": 1975,
+      "titolo": "L'Angola indipendente",
+      "testo": "L'Angola diventa indipendente dal Portogallo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Angola",
+      "tono": "storico"
+    },
+    {
+      "id": "11-11-1961",
+      "anno": 1961,
+      "titolo": "Kindu",
+      "testo": "In Congo tredici aviatori italiani in missione per l'ONU vengono uccisi da soldati ribelli.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Eccidio di Kindu",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Fëdor Dostoevskij",
+      "anno": 1821,
+      "chi": "scrittore",
+      "wiki": "Fëdor Dostoevskij"
+    },
+    {
+      "nome": "Vittorio Emanuele III",
+      "anno": 1869,
+      "chi": "re d'Italia",
+      "wiki": "Vittorio Emanuele III"
+    },
+    {
+      "nome": "Kurt Vonnegut",
+      "anno": 1922,
+      "chi": "scrittore",
+      "wiki": "Kurt Vonnegut"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il mantello e la cappella",
+      "testo": "La metà del mantello di san Martino diventò una reliquia dei re franchi, che la portavano in battaglia. Il luogo dove era custodita si chiamava cappella, dalla cappa, il mantello, e il prete che la custodiva cappellano: da qui vengono le due parole."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "L'estate di San Martino",
+      "testo": "Intorno all'11 novembre arrivano spesso alcune giornate tiepide: è l'estate di San Martino, che secondo la leggenda Dio mandò per scaldare il povero dopo il gesto del santo. È il giorno del vino novello, delle castagne e, in molti paesi, della fine dei contratti agricoli."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il vagone di Compiègne",
+      "testo": "Nel 1940 Hitler volle che la Francia firmasse la resa nello stesso vagone e nello stesso punto della foresta di Compiègne, per vendicare il 1918. Il vagone fu poi portato in Germania e distrutto alla fine della guerra."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Bisogna amare la vita più del senso della vita.",
+      "autore": "Fëdor Dostoevskij",
+      "fonte": "I fratelli Karamazov"
+    },
+    {
+      "testo": "Questa non è una pace, è un armistizio per vent'anni.",
+      "autore": "attribuita a Ferdinand Foch",
+      "fonte": "1919"
+    },
+    {
+      "testo": "E così via.",
+      "autore": "Kurt Vonnegut",
+      "fonte": "Mattatoio n. 5"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A San Martino la sementa del poverino.",
+      "regione": "Toscana",
+      "traduzione": "A San Martino semina chi è povero.",
+      "spiegazione": "Il grano andrebbe seminato prima: chi lo semina l'11 novembre è il contadino povero, che non ha avuto mezzi per farlo in tempo.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "A San Martin mettite o feriôlin.",
+      "regione": "Liguria",
+      "traduzione": "A San Martino mettiti la mantellina.",
+      "spiegazione": "Con l'arrivo di novembre fa freddo anche in Liguria: è ora di coprirsi, come fece il santo con il povero.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    }
+  ],
+  "prima_pagina": null
+}

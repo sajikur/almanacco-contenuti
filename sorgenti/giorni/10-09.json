@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "giorno": "10-09",
+  "santo": {
+    "nome": "San Dionigi di Parigi",
+    "nota": "Mandato a evangelizzare la Gallia verso il 250, fu il primo vescovo di Parigi e fu decapitato sulla collina di Montmartre, il monte dei martiri, con i compagni Rustico ed Eleuterio. Secondo la leggenda raccolse la propria testa e camminò per chilometri fino al luogo dove volle essere sepolto: lì sorge la basilica di Saint-Denis, dove riposano i re di Francia.",
+    "altri": [
+      "San Giovanni Leonardi",
+      "San John Henry Newman",
+      "San Donnino di Fidenza"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale della posta",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Giornata in memoria delle vittime dei disastri ambientali e industriali",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-09-1604",
+      "anno": 1604,
+      "titolo": "La supernova di Keplero",
+      "testo": "Nel cielo d'autunno compare all'improvviso una stella nuova, luminosa come Giove: la osservano per primi alcuni astronomi in Italia, e l'astronomo tedesco Giovanni Keplero la studierà per un anno. È l'ultima supernova della nostra galassia vista a occhio nudo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "SN 1604",
+      "tono": "leggero",
+      "indizio": "Domani: nel cielo compare all'improvviso una stella nuova luminosa come Giove."
+    },
+    {
+      "id": "10-09-1874",
+      "anno": 1874,
+      "titolo": "L'Unione postale universale",
+      "testo": "A Berna ventidue paesi firmano il trattato che crea l'Unione postale universale: da ora una lettera può viaggiare da un paese all'altro con le stesse regole e lo stesso francobollo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Unione postale universale",
+      "tono": "leggero",
+      "indizio": "Domani: ventidue paesi si accordano perché le lettere viaggino in tutto il mondo."
+    },
+    {
+      "id": "10-09-1446",
+      "anno": 1446,
+      "titolo": "L'alfabeto coreano",
+      "testo": "In Corea il re Sejong il Grande pubblica l'hangul, un alfabeto nuovo e semplice inventato perché anche la gente comune potesse imparare a leggere: fino ad allora si scriveva solo con i difficili caratteri cinesi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Hangŭl",
+      "tono": "leggero",
+      "indizio": "Domani: un re coreano regala al suo popolo un alfabeto facile da imparare."
+    },
+    {
+      "id": "10-09-1986",
+      "anno": 1986,
+      "titolo": "Il fantasma dell'opera",
+      "testo": "A Londra debutta Il fantasma dell'opera di Andrew Lloyd Webber: diventerà il musical più replicato della storia di Broadway.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "The Phantom of the Opera (musical)",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra debutta un musical su un fantasma che vive sotto un teatro."
+    },
+    {
+      "id": "10-09-1992",
+      "anno": 1992,
+      "titolo": "Il meteorite sulla Chevrolet",
+      "testo": "A Peekskill, vicino a New York, un meteorite di dodici chili attraversa il bagagliaio della Chevrolet rossa di una ragazza di diciotto anni, parcheggiata davanti a casa. L'auto, che valeva poche centinaia di dollari, diventerà un pezzo da museo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Meteorite di Peekskill",
+      "tono": "leggero",
+      "indizio": "Domani: un meteorite cade sul bagagliaio di un'auto parcheggiata."
+    },
+    {
+      "id": "10-09-1000",
+      "anno": 1000,
+      "titolo": "Leif Erikson in America",
+      "testo": "Secondo le saghe islandesi, verso l'anno Mille il vichingo Leif Erikson arriva su una terra a ovest della Groenlandia, che chiama Vinland: cinquecento anni prima di Colombo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Leif Erikson",
+      "tono": "storico"
+    },
+    {
+      "id": "10-09-1888",
+      "anno": 1888,
+      "titolo": "Il monumento a Washington",
+      "testo": "Apre al pubblico l'obelisco dedicato a George Washington nella capitale americana: è la struttura di pietra più alta del mondo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Washington Monument",
+      "tono": "leggero",
+      "indizio": "Domani: apre al pubblico il grande obelisco della capitale americana."
+    },
+    {
+      "id": "10-09-1963",
+      "anno": 1963,
+      "titolo": "Il Vajont",
+      "testo": "Alle 22 e 39 una frana enorme si stacca dal monte Toc e cade nel lago della diga del Vajont: l'onda supera la diga e cancella Longarone e altri paesi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Disastro del Vajont",
+      "tono": "tragico"
+    },
+    {
+      "id": "10-09-1967",
+      "anno": 1967,
+      "titolo": "La morte del Che",
+      "testo": "In Bolivia viene ucciso Ernesto Che Guevara, catturato il giorno prima.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Che Guevara",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Camille Saint-Saëns",
+      "anno": 1835,
+      "chi": "compositore del Carnevale degli animali",
+      "wiki": "Camille Saint-Saëns"
+    },
+    {
+      "nome": "Jacques Tati",
+      "anno": 1907,
+      "chi": "regista di Mon Oncle",
+      "wiki": "Jacques Tati"
+    },
+    {
+      "nome": "John Lennon",
+      "anno": 1940,
+      "chi": "musicista dei Beatles",
+      "wiki": "John Lennon"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il vescovo senza testa",
+      "testo": "Nelle chiese di Francia san Dionigi è spesso scolpito mentre tiene in mano la propria testa. Per questo è invocato contro il mal di testa, e il suo nome è rimasto alla città di Saint-Denis, appena fuori Parigi, dove oggi c'è lo Stade de France."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il giorno dell'hangul",
+      "testo": "In Corea del Sud il 9 ottobre è festa nazionale, il giorno dell'hangul. Nella presentazione ufficiale dell'alfabeto si legge che una persona intelligente può impararlo in una mattina, e una meno sveglia in dieci giorni."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La stella di Keplero",
+      "testo": "La supernova del 1604 era visibile anche di giorno per alcune settimane. Fu una prova importante contro l'idea antica che il cielo delle stelle fosse immutabile, e Galileo ne parlò in tre lezioni pubbliche a Padova."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "La natura usa il meno possibile di ogni cosa.",
+      "autore": "Giovanni Keplero",
+      "fonte": "Harmonices Mundi"
+    },
+    {
+      "testo": "Guidami, luce gentile.",
+      "autore": "San John Henry Newman",
+      "fonte": "Lead, Kindly Light, 1833"
+    },
+    {
+      "testo": "Viaggiare è vivere.",
+      "autore": "attribuita a Hans Christian Andersen",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chello, che tu non bide 'n sciore, non l'aspettare manco 'n frutto.",
+      "regione": "Campania",
+      "traduzione": "Quello che non vedi in fiore, non aspettarlo neanche in frutto.",
+      "spiegazione": "Se un progetto non promette bene fin dall'inizio, è inutile sperare che dia buoni risultati.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "S'a ne ghe n'è a ne se 'n spenda.",
+      "regione": "Liguria",
+      "traduzione": "Se non ce n'è non se ne spende.",
+      "spiegazione": "Si dice, con ironia, dell'intelligenza: chi non ne ha non può certo sprecarla.",
+      "fonte": "Wikiquote, Proverbi spezzini"
+    }
+  ],
+  "prima_pagina": null
+}

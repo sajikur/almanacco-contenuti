@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "giorno": "10-24",
+  "santo": {
+    "nome": "San Luigi Guanella",
+    "nota": "Nato nel 1842 a Fraciscio, in Valchiavenna, in una famiglia numerosa di montanari, fu un prete di montagna instancabile e spesso in contrasto con le autorità. A Como fondò case per i disabili mentali, gli anziani soli e i poveri, che chiamava i buoni figli, da cui nacquero i Servi della carità e le Figlie di Santa Maria della Provvidenza. Morì nel 1915 ed è santo dal 2011.",
+    "altri": [
+      "Sant'Antonio Maria Claret",
+      "San Raffaele arcangelo",
+      "Beato Giuseppe Baldo"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata delle Nazioni Unite",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-24-1901",
+      "anno": 1901,
+      "titolo": "Nel barile sulle cascate",
+      "testo": "Nel giorno del suo sessantatreesimo compleanno, la maestra americana Annie Edson Taylor si fa chiudere in un barile di legno imbottito e si lascia cadere dalle cascate del Niagara: è la prima persona a sopravvivere. Lo aveva fatto per guadagnare dei soldi, ma morirà povera.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Annie Edson Taylor",
+      "tono": "leggero",
+      "indizio": "Domani: una maestra di sessantatré anni si butta dalle cascate del Niagara chiusa in un barile."
+    },
+    {
+      "id": "10-24-1946",
+      "anno": 1946,
+      "titolo": "La prima foto della Terra dallo spazio",
+      "testo": "Dal deserto del Nuovo Messico parte un razzo V-2 con una cinepresa a bordo: a più di cento chilometri d'altezza scatta la prima fotografia della Terra vista dallo spazio, in bianco e nero, con le nuvole sopra il deserto.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "V-2 n. 13",
+      "tono": "leggero",
+      "indizio": "Domani: un razzo con una cinepresa scatta la prima foto della Terra dallo spazio."
+    },
+    {
+      "id": "10-24-1387",
+      "anno": 1387,
+      "titolo": "Il marmo del Duomo",
+      "testo": "Gian Galeazzo Visconti concede alla Fabbrica del Duomo di Milano le cave di marmo di Candoglia, sul lago Maggiore. Il marmo rosa viaggia in barca sul Ticino e sui Navigli fino in città, senza pagare dazio: ancora oggi il Duomo si restaura con quel marmo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Duomo di Milano",
+      "tono": "leggero",
+      "indizio": "Domani: un duca regala al Duomo di Milano una cava di marmo rosa."
+    },
+    {
+      "id": "10-24-1945",
+      "anno": 1945,
+      "titolo": "Nascono le Nazioni Unite",
+      "testo": "Con la ratifica dei cinque membri permanenti del Consiglio di sicurezza e della maggioranza dei firmatari, entra in vigore lo Statuto delle Nazioni Unite.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Organizzazione delle Nazioni Unite",
+      "tono": "storico",
+      "indizio": "Domani: entra in vigore lo statuto di una nuova organizzazione mondiale per la pace."
+    },
+    {
+      "id": "10-24-1648",
+      "anno": 1648,
+      "titolo": "La pace di Vestfalia",
+      "testo": "Con i trattati firmati a Münster e Osnabrück finisce la guerra dei trent'anni, che ha devastato l'Europa centrale.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Pace di Vestfalia",
+      "tono": "storico",
+      "indizio": "Domani: due città tedesche mettono fine alla guerra dei trent'anni."
+    },
+    {
+      "id": "10-24-1857",
+      "anno": 1857,
+      "titolo": "Lo Sheffield FC",
+      "testo": "In Inghilterra nasce lo Sheffield Football Club: è la più antica squadra di calcio del mondo ancora in attività.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Sheffield F.C.",
+      "tono": "leggero",
+      "indizio": "Domani: nasce la squadra di calcio più antica del mondo."
+    },
+    {
+      "id": "10-24-1918",
+      "anno": 1918,
+      "titolo": "Vittorio Veneto",
+      "testo": "Un anno esatto dopo Caporetto, l'esercito italiano attacca sul monte Grappa e sul Piave: è l'ultima offensiva della Grande guerra, che finirà in pochi giorni con la vittoria.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Vittorio Veneto",
+      "tono": "storico",
+      "indizio": "Domani: un anno dopo una grande sconfitta l'esercito italiano attacca sul Grappa e sul Piave."
+    },
+    {
+      "id": "10-24-2003",
+      "anno": 2003,
+      "titolo": "L'ultimo Concorde",
+      "testo": "Il Concorde della British Airways atterra a Londra da New York nel suo ultimo volo di linea: finisce l'epoca dei voli passeggeri supersonici.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Concorde",
+      "tono": "storico",
+      "indizio": "Domani: l'aereo di linea supersonico fa il suo ultimo volo."
+    },
+    {
+      "id": "10-24-1929",
+      "anno": 1929,
+      "titolo": "Il giovedì nero",
+      "testo": "A Wall Street le vendite dilagano e le azioni crollano: è l'inizio della grande crisi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Crollo di Wall Street del 1929",
+      "tono": "storico",
+      "indizio": "Domani: a Wall Street le azioni crollano: comincia la grande crisi."
+    },
+    {
+      "id": "10-24-1917",
+      "anno": 1917,
+      "titolo": "Caporetto",
+      "testo": "Sull'alto Isonzo gli austriaci e i tedeschi sfondano il fronte italiano a Caporetto.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Caporetto",
+      "tono": "storico"
+    },
+    {
+      "id": "10-24-2001",
+      "anno": 2001,
+      "titolo": "Il rogo del San Gottardo",
+      "testo": "Due camion si scontrano nella galleria stradale del San Gottardo e scoppia un incendio.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Incendio della galleria del San Gottardo",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Antoni van Leeuwenhoek",
+      "anno": 1632,
+      "chi": "pioniere del microscopio",
+      "wiki": "Antoni van Leeuwenhoek"
+    },
+    {
+      "nome": "Luciano Berio",
+      "anno": 1925,
+      "chi": "compositore",
+      "wiki": "Luciano Berio"
+    },
+    {
+      "nome": "Kevin Kline",
+      "anno": 1947,
+      "chi": "attore",
+      "wiki": "Kevin Kline"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "A ufo",
+      "testo": "I blocchi di marmo di Candoglia diretti al Duomo portavano la sigla AUF, ad usum fabricae, per l'uso della fabbrica: così non pagavano il dazio. Secondo una spiegazione molto diffusa da lì viene l'espressione milanese e italiana a ufo, cioè gratis."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il gatto nel barile",
+      "testo": "Prima del suo salto Annie Taylor fece una prova mettendo nel barile il suo gatto, che uscì vivo dalle cascate con solo una piccola ferita alla testa. Lei arrivò in fondo con un taglio sulla fronte e disse che nessuno avrebbe mai dovuto rifarlo."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Gli animaletti",
+      "testo": "Antoni van Leeuwenhoek, nato oggi, era un mercante di stoffe olandese che costruiva da sé lenti minuscole. Guardando una goccia d'acqua e il tartaro dei denti vide per primo i batteri, che chiamò animaletti."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Nessuno dovrebbe mai provare a farlo.",
+      "autore": "Annie Edson Taylor",
+      "fonte": "1901"
+    },
+    {
+      "testo": "Noi, popoli delle Nazioni Unite, decisi a salvare le future generazioni dal flagello della guerra.",
+      "autore": "Statuto delle Nazioni Unite",
+      "fonte": "preambolo"
+    },
+    {
+      "testo": "Vidi con grande meraviglia moltissimi piccoli animaletti.",
+      "autore": "Antoni van Leeuwenhoek",
+      "fonte": "lettera alla Royal Society"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cu gente 'e muntagna e cravune 'e castagno nun ce fa negozio ca nun ce guadagne.",
+      "regione": "Campania",
+      "traduzione": "Con la gente di montagna e il carbone di castagno non fare affari, perché non ci guadagni.",
+      "spiegazione": "I montanari sono commercianti furbi, e il carbone di castagno brucia male: meglio quello di quercia.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Beati i ürtimi se i primi i han discression.",
+      "regione": "Liguria",
+      "traduzione": "Beati gli ultimi, se i primi sono discreti.",
+      "spiegazione": "Gli ultimi arrivati restano a bocca asciutta, a meno che chi li precede non lasci qualcosa anche per loro.",
+      "fonte": "Wikiquote, Proverbi spezzini"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "giorno": "10-01",
+  "santo": {
+    "nome": "Santa Teresa di Lisieux",
+    "nota": "Thérèse Martin, figlia di un orologiaio normanno, entrò a quindici anni nel Carmelo di Lisieux e vi morì di tubercolosi a ventiquattro, nel 1897. Nel suo diario, Storia di un'anima, racconta una piccola via verso la santità fatta di gesti semplici e di fiducia. Pur senza essere mai uscita dal convento è patrona delle missioni ed è dottore della Chiesa.",
+    "altri": [
+      "San Romano il Melode",
+      "San Bavone di Gand",
+      "Beato Luigi Maria Monti"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-01-1964",
+      "anno": 1964,
+      "titolo": "Il treno proiettile",
+      "testo": "Tra Tokyo e Osaka entra in servizio lo Shinkansen, il primo treno ad alta velocità del mondo: con il suo muso tondo corre a duecentodieci chilometri all'ora e porta i viaggiatori da una città all'altra in quattro ore. Nove giorni dopo cominciano le Olimpiadi di Tokyo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Shinkansen",
+      "tono": "leggero",
+      "indizio": "Domani: in Giappone entra in servizio il primo treno ad alta velocità del mondo."
+    },
+    {
+      "id": "10-01-1869",
+      "anno": 1869,
+      "titolo": "La prima cartolina",
+      "testo": "In Austria-Ungheria le poste mettono in vendita la prima cartolina postale: un cartoncino senza busta, con il francobollo già stampato, su cui scrivere poche righe. In un mese se ne vendono quasi tre milioni.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Cartolina",
+      "tono": "leggero",
+      "indizio": "Domani: le poste austriache vendono un cartoncino da spedire senza busta."
+    },
+    {
+      "id": "10-01-1890",
+      "anno": 1890,
+      "titolo": "Il parco di Yosemite",
+      "testo": "Il Congresso degli Stati Uniti istituisce il parco nazionale di Yosemite, in California, con le sue cascate e le sequoie giganti, dopo la campagna del naturalista John Muir.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Parco nazionale di Yosemite",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un parco nazionale californiano di cascate e sequoie giganti."
+    },
+    {
+      "id": "10-01-1958",
+      "anno": 1958,
+      "titolo": "Nasce la NASA",
+      "testo": "Comincia a lavorare la NASA, l'agenzia spaziale americana, creata per rispondere allo Sputnik sovietico. Undici anni dopo porterà l'uomo sulla Luna.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "NASA",
+      "tono": "leggero",
+      "indizio": "Domani: comincia a lavorare l'agenzia spaziale americana."
+    },
+    {
+      "id": "10-01-1969",
+      "anno": 1969,
+      "titolo": "Il Concorde supersonico",
+      "testo": "Il prototipo del Concorde, l'aereo di linea anglo-francese, supera per la prima volta il muro del suono durante un volo di prova sopra la Francia.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Concorde",
+      "tono": "leggero",
+      "indizio": "Domani: un aereo di linea supera per la prima volta il muro del suono."
+    },
+    {
+      "id": "10-01-1975",
+      "anno": 1975,
+      "titolo": "Il thrilla in Manila",
+      "testo": "Nelle Filippine Muhammad Ali e Joe Frazier si affrontano per la terza volta in un caldo soffocante: dopo quattordici riprese l'allenatore di Frazier, ormai quasi cieco per i colpi, ferma l'incontro. Ali dirà che è stata la cosa più vicina alla morte che abbia conosciuto.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "The Thrilla in Manila",
+      "tono": "storico",
+      "indizio": "Domani: due pugili si sfidano per la terza volta nel caldo di Manila."
+    },
+    {
+      "id": "10-01--331",
+      "anno": -331,
+      "titolo": "Gaugamela",
+      "testo": "Nella pianura di Gaugamela, nell'attuale Iraq, Alessandro Magno sconfigge il re persiano Dario III: l'impero persiano è suo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Gaugamela",
+      "tono": "storico",
+      "indizio": "Domani: Alessandro Magno sconfigge per l'ultima volta il re di Persia."
+    },
+    {
+      "id": "10-01-1971",
+      "anno": 1971,
+      "titolo": "Disney World",
+      "testo": "In Florida, vicino a Orlando, apre il Walt Disney World, il parco divertimenti più grande del mondo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Walt Disney World Resort",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-01-1774",
+      "anno": 1774,
+      "titolo": "Le truppe leggere",
+      "testo": "Il re di Sardegna Vittorio Amedeo III crea la Legione truppe leggere per sorvegliare i confini contro il contrabbando: è l'antenata della Guardia di Finanza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Guardia di Finanza",
+      "tono": "storico"
+    },
+    {
+      "id": "10-01-1532",
+      "anno": 1532,
+      "titolo": "L'ultimo Orlando",
+      "testo": "A Ferrara esce la terza e definitiva edizione dell'Orlando furioso di Ludovico Ariosto, con sei canti in più.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Orlando furioso",
+      "tono": "leggero",
+      "indizio": "Domani: esce l'edizione definitiva di un grande poema cavalleresco italiano."
+    },
+    {
+      "id": "10-01-1903",
+      "anno": 1903,
+      "titolo": "Le prime World Series",
+      "testo": "A Boston si gioca la prima partita delle World Series, la finale del baseball americano.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "World Series 1903",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-01-1943",
+      "anno": 1943,
+      "titolo": "Napoli liberata",
+      "testo": "Le truppe alleate entrano a Napoli, già liberata dai tedeschi con le quattro giornate.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Quattro giornate di Napoli",
+      "tono": "storico",
+      "indizio": "Domani: gli Alleati entrano in una grande città del Sud già liberata dai suoi abitanti."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Paul Dukas",
+      "anno": 1865,
+      "chi": "compositore dell'Apprendista stregone",
+      "wiki": "Paul Dukas"
+    },
+    {
+      "nome": "Vladimir Horowitz",
+      "anno": 1903,
+      "chi": "pianista",
+      "wiki": "Vladimir Horowitz"
+    },
+    {
+      "nome": "Julie Andrews",
+      "anno": 1935,
+      "chi": "attrice di Mary Poppins",
+      "wiki": "Julie Andrews"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "I remigini",
+      "testo": "Fino al 1976 in Italia la scuola cominciava il primo ottobre, giorno in cui un tempo si ricordava san Remigio: per questo i bambini di prima elementare si chiamavano remigini. La parola si usa ancora oggi, anche se la scuola comincia a settembre."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Nessuna vittima",
+      "testo": "In più di sessant'anni di servizio lo Shinkansen non ha mai avuto un passeggero morto per un deragliamento o uno scontro. In media i suoi treni arrivano con meno di un minuto di ritardo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La piccola via",
+      "testo": "Teresa di Lisieux voleva fare la missionaria in Vietnam, ma la malattia glielo impedì. Scrisse che avrebbe passato il suo cielo a fare del bene sulla terra, e per la promessa di una pioggia di rose è spesso dipinta con un mazzo di rose tra le braccia."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Voglio passare il mio cielo a fare del bene sulla terra.",
+      "autore": "Santa Teresa di Lisieux",
+      "fonte": "Ultimi colloqui"
+    },
+    {
+      "testo": "Impossibile non è un dato di fatto, è un'opinione.",
+      "autore": "attribuita a Muhammad Ali",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Le montagne chiamano e io devo andare.",
+      "autore": "John Muir",
+      "fonte": "lettera alla sorella, 1873"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "D'ottobre il vin nelle doghe.",
+      "regione": "Toscana",
+      "traduzione": "A ottobre il vino sta nelle botti.",
+      "spiegazione": "Il vino nuovo va lasciato riposare nelle botti: non bisogna avere fretta di berlo.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Ottober te se bell, se l'è fen l'è in cassina e'l vin in del vassell.",
+      "regione": "Lombardia",
+      "traduzione": "Ottobre, sei bello se il fieno è in cascina e il vino nella botte.",
+      "spiegazione": "Ottobre è un mese sereno per il contadino che ha già messo al sicuro il raccolto dell'anno.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    }
+  ],
+  "prima_pagina": null
+}

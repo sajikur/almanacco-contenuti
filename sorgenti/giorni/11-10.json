@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "giorno": "11-10",
+  "santo": {
+    "nome": "San Leone Magno",
+    "nota": "Papa dal 440 al 461, fu uno dei grandi pontefici dell'antichità. Nel 452 andò incontro ad Attila, re degli Unni, sul Mincio, vicino a Mantova, e lo convinse a non marciare su Roma; tre anni dopo trattò con i Vandali di Genserico perché, entrando in città, risparmiassero almeno la vita degli abitanti. È dottore della Chiesa.",
+    "altri": [
+      "Sant'Andrea Avellino",
+      "San Baudolino di Alessandria",
+      "San Trifone"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-10-1871",
+      "anno": 1871,
+      "titolo": "Il dottor Livingstone, suppongo",
+      "testo": "A Ujiji, sul lago Tanganica, il giornalista americano Henry Morton Stanley, mandato dal suo giornale a cercare l'esploratore scozzese David Livingstone, di cui non si avevano notizie da anni, lo trova malato e smagrito. Si toglie il cappello e gli dice: il dottor Livingstone, suppongo?",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Henry Morton Stanley",
+      "tono": "leggero",
+      "indizio": "Domani: in Africa un giornalista ritrova un esploratore scomparso da anni."
+    },
+    {
+      "id": "11-10-1969",
+      "anno": 1969,
+      "titolo": "Sesame Street",
+      "testo": "Negli Stati Uniti va in onda la prima puntata di Sesame Street, il programma per bambini con i pupazzi di Jim Henson, il grande uccello giallo e i mostri dei biscotti, per insegnare a leggere e a contare.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Sesame Street",
+      "tono": "leggero",
+      "indizio": "Domani: va in onda un programma per bambini con un grande uccello giallo."
+    },
+    {
+      "id": "11-10-1859",
+      "anno": 1859,
+      "titolo": "La Lombardia al Piemonte",
+      "testo": "Con la pace di Zurigo l'Austria cede la Lombardia alla Francia, che la consegna subito al Regno di Sardegna: è il primo passo concreto verso l'unità d'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Zurigo",
+      "tono": "storico",
+      "indizio": "Domani: una pace firmata in Svizzera porta la Lombardia al Regno di Sardegna."
+    },
+    {
+      "id": "11-10-1970",
+      "anno": 1970,
+      "titolo": "Il robot lunare",
+      "testo": "Parte la sonda sovietica Luna 17, che porterà sulla Luna il Lunochod 1, il primo robot telecomandato a muoversi su un altro mondo: un carrello a otto ruote guidato da Terra.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Lunochod 1",
+      "tono": "leggero",
+      "indizio": "Domani: parte una sonda che porterà sulla Luna un robot a otto ruote."
+    },
+    {
+      "id": "11-10-1951",
+      "anno": 1951,
+      "titolo": "La telefonata senza centralinista",
+      "testo": "Il sindaco di Englewood, nel New Jersey, compone da solo un numero e parla con il sindaco di Alameda, in California: è la prima telefonata da una costa all'altra degli Stati Uniti senza passare per una centralinista.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Composizione diretta a distanza",
+      "tono": "leggero",
+      "indizio": "Domani: un sindaco telefona all'altra costa americana senza passare per la centralinista."
+    },
+    {
+      "id": "11-10-1975",
+      "anno": 1975,
+      "titolo": "Il trattato di Osimo",
+      "testo": "Nelle Marche, a Osimo, Italia e Jugoslavia firmano il trattato che fissa definitivamente il confine orientale, con Trieste all'Italia e l'Istria alla Jugoslavia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Osimo",
+      "tono": "storico",
+      "indizio": "Domani: in una città delle Marche si fissa per sempre il confine orientale d'Italia."
+    },
+    {
+      "id": "11-10-1444",
+      "anno": 1444,
+      "titolo": "Varna",
+      "testo": "Sul mar Nero gli ottomani di Murad II sconfiggono i crociati del re di Polonia e d'Ungheria Ladislao, che muore in battaglia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Varna",
+      "tono": "storico",
+      "indizio": "Domani: sul mar Nero gli ottomani sconfiggono i crociati."
+    },
+    {
+      "id": "11-10-1928",
+      "anno": 1928,
+      "titolo": "Hirohito imperatore",
+      "testo": "A Kyoto Hirohito viene intronizzato come centoventiquattresimo imperatore del Giappone.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Hirohito",
+      "tono": "storico",
+      "indizio": "Domani: a Kyoto viene intronizzato un nuovo imperatore del Giappone."
+    },
+    {
+      "id": "11-10-1775",
+      "anno": 1775,
+      "titolo": "I marines",
+      "testo": "Il Congresso continentale crea due battaglioni di soldati del mare: è la nascita del corpo dei marines americani.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "United States Marine Corps",
+      "tono": "storico"
+    },
+    {
+      "id": "11-10-1982",
+      "anno": 1982,
+      "titolo": "Muore Brežnev",
+      "testo": "Muore il leader sovietico Leonid Brežnev, al potere da diciotto anni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Leonid Brežnev",
+      "tono": "storico",
+      "indizio": "Domani: muore il capo dell'Unione Sovietica, al potere da diciotto anni."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Martin Lutero",
+      "anno": 1483,
+      "chi": "riformatore",
+      "wiki": "Martin Lutero"
+    },
+    {
+      "nome": "William Hogarth",
+      "anno": 1697,
+      "chi": "pittore e incisore",
+      "wiki": "William Hogarth"
+    },
+    {
+      "nome": "Friedrich Schiller",
+      "anno": 1759,
+      "chi": "poeta dell'Inno alla gioia",
+      "wiki": "Friedrich Schiller"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "La pagina strappata",
+      "testo": "La frase di Stanley divenne famosissima, ma nel suo diario la pagina di quel giorno è strappata, e alcuni storici pensano che l'abbia inventata dopo. Livingstone non volle tornare in Europa: morì in Africa due anni dopo, e i suoi servitori portarono il corpo fino alla costa."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Leone e Attila",
+      "testo": "Raffaello dipinse in Vaticano l'incontro tra Leone e Attila, con i santi Pietro e Paolo che appaiono in cielo armati di spade per spaventare gli Unni. Al papa diede il volto di Leone X, il papa di allora."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il pupazzo dei biscotti",
+      "testo": "Il mostro dei biscotti di Sesame Street era nato anni prima come pupazzo per una pubblicità di snack mai andata in onda. In Italia molti lo conoscono come Cookie Monster, e la serie è stata trasmessa anche con il titolo Apriti Sesamo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Se sapessi che domani finisse il mondo, oggi pianterei un melo.",
+      "autore": "attribuita a Martin Lutero",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Contro la stupidità anche gli dei lottano invano.",
+      "autore": "Friedrich Schiller",
+      "fonte": "La pulzella d'Orléans"
+    },
+    {
+      "testo": "Riconosci, o cristiano, la tua dignità.",
+      "autore": "San Leone Magno",
+      "fonte": "Discorso per il Natale"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'ista' de San Martin dura tre zorni e un pochetin.",
+      "regione": "Veneto",
+      "traduzione": "L'estate di San Martino dura tre giorni e un pochino.",
+      "spiegazione": "Intorno all'11 novembre arrivano quasi sempre alcune giornate tiepide e serene, ma durano poco.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    },
+    {
+      "testo": "Erẓa mala, sorte bona, erẓa bona, sorte mala.",
+      "regione": "Sardegna",
+      "traduzione": "Lavoro cattivo, sorte buona; lavoro buono, sorte cattiva.",
+      "spiegazione": "Anche il lavoro più accurato può andare male se manca la fortuna, e a volte va bene quello fatto peggio.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

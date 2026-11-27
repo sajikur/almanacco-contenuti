@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "giorno": "10-04",
+  "santo": {
+    "nome": "San Francesco d'Assisi",
+    "nota": "Figlio di un ricco mercante di stoffe, giovane allegro e ambizioso, Francesco rinunciò a tutto davanti al vescovo di Assisi, spogliandosi anche dei vestiti, per vivere in povertà. Fondò i frati minori, predicò agli uccelli e al sultano d'Egitto e compose il Cantico delle creature, una delle prime poesie in italiano. Morì alla Porziuncola la sera del 3 ottobre 1226. È il patrono d'Italia.",
+    "altri": [
+      "San Petronio di Bologna",
+      "Sant'Aurea di Parigi",
+      "Beato Francesco Saverio Seelos"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di San Francesco, patrono d'Italia",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Festa di San Petronio a Bologna",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Giornata mondiale degli animali",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-04-1957",
+      "anno": 1957,
+      "titolo": "Bip bip dallo spazio",
+      "testo": "L'Unione Sovietica lancia lo Sputnik 1, una sfera di metallo grande come un pallone da spiaggia con quattro antenne: è il primo satellite artificiale. Per tre settimane i radioamatori di tutto il mondo ascoltano il suo bip bip mentre gira intorno alla Terra.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Sputnik 1",
+      "tono": "leggero",
+      "indizio": "Domani: una sfera con quattro antenne comincia a girare intorno alla Terra."
+    },
+    {
+      "id": "10-04-1582",
+      "anno": 1582,
+      "titolo": "Dieci giorni che non esistono",
+      "testo": "Nei paesi cattolici entra in vigore il calendario voluto da papa Gregorio XIII: dopo giovedì 4 ottobre viene venerdì 15 ottobre. In quella notte muore santa Teresa d'Avila, che sarà sepolta il giorno dopo, cioè dieci giorni dopo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Calendario gregoriano",
+      "tono": "leggero",
+      "indizio": "Domani: un papa fa sparire dieci giorni dal calendario."
+    },
+    {
+      "id": "10-04-1964",
+      "anno": 1964,
+      "titolo": "L'Autostrada del Sole",
+      "testo": "Il presidente del Consiglio Aldo Moro inaugura l'ultimo tratto dell'Autostrada del Sole: da Milano a Napoli ora si va senza incroci, in otto anni sono stati costruiti più di settecento chilometri, con centinaia di ponti e gallerie.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Autostrada del Sole",
+      "tono": "leggero",
+      "indizio": "Domani: si inaugura l'ultimo tratto dell'autostrada che unisce Milano a Napoli."
+    },
+    {
+      "id": "10-04-1883",
+      "anno": 1883,
+      "titolo": "L'Orient Express",
+      "testo": "Dalla stazione dell'Est di Parigi parte il primo Orient Express, il treno di lusso con vagoni letto e vagone ristorante diretto a Costantinopoli. I passeggeri fanno l'ultimo tratto in nave sul mar Nero.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Orient Express",
+      "tono": "leggero",
+      "indizio": "Domani: da Parigi parte un treno di lusso diretto a Costantinopoli."
+    },
+    {
+      "id": "10-04-1965",
+      "anno": 1965,
+      "titolo": "Mai più la guerra",
+      "testo": "Papa Paolo VI è il primo papa a volare in America: al Palazzo di Vetro di New York parla all'assemblea delle Nazioni Unite e grida in francese mai più la guerra.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Papa Paolo VI",
+      "tono": "storico",
+      "indizio": "Domani: un papa parla per la prima volta alle Nazioni Unite."
+    },
+    {
+      "id": "10-04-1992",
+      "anno": 1992,
+      "titolo": "La pace del Mozambico",
+      "testo": "A Roma, nella sede della Comunità di Sant'Egidio, il governo del Mozambico e i ribelli firmano la pace dopo sedici anni di guerra civile.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Accordo generale di pace di Roma",
+      "tono": "storico",
+      "indizio": "Domani: a Roma una comunità religiosa fa firmare la pace a un paese africano."
+    },
+    {
+      "id": "10-04-1927",
+      "anno": 1927,
+      "titolo": "Il Monte Rushmore",
+      "testo": "Nel Dakota del Sud lo scultore Gutzon Borglum comincia a scolpire nella roccia del Monte Rushmore i volti di quattro presidenti americani.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Monte Rushmore",
+      "tono": "leggero",
+      "indizio": "Domani: uno scultore comincia a scolpire in una montagna i volti di quattro presidenti."
+    },
+    {
+      "id": "10-04-2004",
+      "anno": 2004,
+      "titolo": "Il premio dello spazio",
+      "testo": "Lo SpaceShipOne, costruito da privati, raggiunge lo spazio per la seconda volta in pochi giorni e vince il premio Ansari X di dieci milioni di dollari.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "SpaceShipOne",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-04-1995",
+      "anno": 1995,
+      "titolo": "Evangelion",
+      "testo": "In Giappone va in onda il primo episodio di Neon Genesis Evangelion, l'anime dei ragazzi che pilotano robot giganti.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Neon Genesis Evangelion",
+      "tono": "leggero",
+      "indizio": "Domani: in Giappone comincia un cartone animato di ragazzi che pilotano robot giganti."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giovanni Battista Piranesi",
+      "anno": 1720,
+      "chi": "incisore delle vedute di Roma",
+      "wiki": "Giovanni Battista Piranesi"
+    },
+    {
+      "nome": "Jean-François Millet",
+      "anno": 1814,
+      "chi": "pittore dell'Angelus",
+      "wiki": "Jean-François Millet"
+    },
+    {
+      "nome": "Buster Keaton",
+      "anno": 1895,
+      "chi": "attore del cinema muto",
+      "wiki": "Buster Keaton"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "La prima poesia italiana",
+      "testo": "Il Cantico delle creature, o di frate Sole, fu scritto da Francesco nel 1225, quando era già malato e quasi cieco. È in volgare umbro, la lingua parlata, e loda Dio attraverso il sole, la luna, l'acqua, il fuoco e la morte, chiamati fratelli e sorelle."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il bip ascoltato da tutti",
+      "testo": "Lo Sputnik trasmetteva su frequenze scelte apposta perché tutti i radioamatori potessero sentirlo. Negli Stati Uniti la paura di restare indietro fu così grande che nacquero la NASA e nuove scuole di scienza."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il viaggio che durava una giornata",
+      "testo": "Prima dell'Autostrada del Sole un viaggio in auto da Milano a Napoli poteva durare più di un giorno, attraverso le strade statali e i passi dell'Appennino. La nuova autostrada accorciò il viaggio di molte ore."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Cominciate col fare ciò che è necessario, poi ciò che è possibile.",
+      "autore": "attribuita a San Francesco d'Assisi",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Mai più la guerra!",
+      "autore": "Paolo VI",
+      "fonte": "discorso alle Nazioni Unite, 1965"
+    },
+    {
+      "testo": "Pace e bene.",
+      "autore": "saluto francescano",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Də San Frangischə 'a setə 'nganistrə.",
+      "regione": "Puglia",
+      "traduzione": "Di San Francesco il melograno nel canestro.",
+      "spiegazione": "Ai primi di ottobre le melagrane sono mature e si raccolgono nei cesti.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Accuntent't' d'i brod' ca la carn' costa.",
+      "regione": "Lazio",
+      "traduzione": "Accontentati del brodo, che la carne costa.",
+      "spiegazione": "Chi non può permettersi tutto deve accontentarsi di quello che ha: un elogio della sobrietà.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

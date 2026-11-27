@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "10-19",
+  "santo": {
+    "nome": "San Paolo della Croce",
+    "nota": "Paolo Danei nacque a Ovada, in Piemonte, nel 1694, figlio di un commerciante. A ventisei anni si vestì di una tunica nera e si ritirò in preghiera; poi fondò i passionisti, religiosi che predicano la passione di Cristo, con il primo convento sul Monte Argentario, davanti all'isola del Giglio. Morì a Roma nel 1775.",
+    "altri": [
+      "San Pietro d'Alcántara",
+      "Santa Laura di Cordova",
+      "Beato Jerzy Popiełuszko"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-19--202",
+      "anno": -202,
+      "titolo": "Zama",
+      "testo": "Nella pianura di Zama, in Africa, Publio Cornelio Scipione sconfigge Annibale, richiamato in patria dopo quindici anni passati in Italia: finisce la seconda guerra punica, e Scipione sarà chiamato l'Africano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Zama",
+      "tono": "storico",
+      "indizio": "Domani: un generale romano sconfigge Annibale in Africa."
+    },
+    {
+      "id": "10-19-2007",
+      "anno": 2007,
+      "titolo": "La fontana rossa",
+      "testo": "A Roma un uomo versa del colorante nella vasca della fontana di Trevi, e l'acqua diventa rosso sangue davanti ai turisti stupiti. Era una provocazione dell'artista futurista Graziano Cecchini: in poche ore la fontana torna limpida.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Fontana di Trevi",
+      "tono": "leggero",
+      "indizio": "Domani: l'acqua di una famosa fontana romana diventa rossa."
+    },
+    {
+      "id": "10-19-1469",
+      "anno": 1469,
+      "titolo": "Isabella e Ferdinando",
+      "testo": "A Valladolid si sposano quasi in segreto la principessa Isabella di Castiglia e Ferdinando d'Aragona, che per arrivare si è travestito da servitore: dalla loro unione nascerà la Spagna.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Isabella di Castiglia",
+      "tono": "storico",
+      "indizio": "Domani: due giovani principi si sposano in segreto e uniscono la Spagna."
+    },
+    {
+      "id": "10-19-1781",
+      "anno": 1781,
+      "titolo": "La resa di Yorktown",
+      "testo": "A Yorktown, in Virginia, l'esercito inglese di Cornwallis si arrende agli americani di Washington e ai francesi: la guerra d'indipendenza è di fatto vinta. Secondo la tradizione la banda inglese suona il mondo alla rovescia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Assedio di Yorktown",
+      "tono": "storico",
+      "indizio": "Domani: un esercito inglese si arrende in Virginia agli americani e ai francesi."
+    },
+    {
+      "id": "10-19-1954",
+      "anno": 1954,
+      "titolo": "Il Cho Oyu",
+      "testo": "L'austriaco Herbert Tichy, Sepp Jöchler e lo sherpa Pasang Dawa Lama salgono per primi sul Cho Oyu, il sesto monte più alto della Terra, in una piccola spedizione senza ossigeno. Tichy ha le mani congelate.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Cho Oyu",
+      "tono": "leggero",
+      "indizio": "Domani: una piccola spedizione sale per prima su una delle montagne più alte della Terra."
+    },
+    {
+      "id": "10-19-1998",
+      "anno": 1998,
+      "titolo": "Believe",
+      "testo": "Esce Believe, la canzone di Cher in cui la voce è trasformata da un programma, l'Auto-Tune: quell'effetto metallico cambierà il suono della musica pop.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Believe (Cher)",
+      "tono": "leggero",
+      "indizio": "Domani: esce una canzone con una voce trasformata da un programma."
+    },
+    {
+      "id": "10-19-1434",
+      "anno": 1434,
+      "titolo": "L'università di Catania",
+      "testo": "Con un privilegio del re Alfonso d'Aragona nasce a Catania il primo studio universitario della Sicilia.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Università degli Studi di Catania",
+      "tono": "leggero",
+      "indizio": "Domani: nasce la prima università della Sicilia."
+    },
+    {
+      "id": "10-19-1873",
+      "anno": 1873,
+      "titolo": "Le regole del football",
+      "testo": "Le università di Yale, Princeton, Columbia e Rutgers si accordano sulle prime regole comuni del football americano.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Football americano",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-19-1812",
+      "anno": 1812,
+      "titolo": "Napoleone lascia Mosca",
+      "testo": "Dopo cinque settimane nella città bruciata, Napoleone ordina la ritirata da Mosca: comincia la marcia nel gelo russo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Campagna di Russia",
+      "tono": "storico"
+    },
+    {
+      "id": "10-19-1987",
+      "anno": 1987,
+      "titolo": "Il lunedì nero",
+      "testo": "Le borse di tutto il mondo crollano: a Wall Street l'indice Dow Jones perde in un giorno più di un quinto del suo valore.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Lunedì nero",
+      "tono": "storico",
+      "indizio": "Domani: le borse di tutto il mondo crollano in un solo giorno."
+    },
+    {
+      "id": "10-19-1944",
+      "anno": 1944,
+      "titolo": "La strage del pane",
+      "testo": "A Palermo i soldati sparano su una folla che protesta per la fame davanti alla prefettura.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage del pane",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Auguste Lumière",
+      "anno": 1862,
+      "chi": "pioniere del cinema",
+      "wiki": "Auguste Lumière"
+    },
+    {
+      "nome": "Umberto Boccioni",
+      "anno": 1882,
+      "chi": "pittore e scultore futurista",
+      "wiki": "Umberto Boccioni"
+    },
+    {
+      "nome": "John le Carré",
+      "anno": 1931,
+      "chi": "scrittore di spionaggio",
+      "wiki": "John le Carré"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Gli elefanti di Zama",
+      "testo": "A Zama Annibale schierò ottanta elefanti, ma i Romani aprirono dei corridoi tra le loro file e li lasciarono passare, spaventandoli con le trombe. Annibale fuggì e passò il resto della vita in esilio."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "La montagna della dea turchese",
+      "testo": "Cho Oyu in tibetano vuol dire dea turchese. Tichy, che lo salì nel 1954, era un giornalista e viaggiatore più che un alpinista professionista, e portò in cima pochissimi chili di equipaggiamento."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il futurista di Reggio",
+      "testo": "Umberto Boccioni, nato oggi a Reggio Calabria, fu il pittore e scultore più importante del futurismo: la sua statua Forme uniche della continuità nello spazio è sulla faccia italiana della moneta da venti centesimi."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ingrata patria, non avrai le mie ossa.",
+      "autore": "attribuita a Scipione l'Africano",
+      "fonte": "Valerio Massimo"
+    },
+    {
+      "testo": "La croce è la scala del paradiso.",
+      "autore": "attribuita a San Paolo della Croce",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Vincere sai, Annibale, ma non sai sfruttare la vittoria.",
+      "autore": "Maarbale, secondo Tito Livio",
+      "fonte": "Ab Urbe condita"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "San Luca, cava la rapa e metti la zucca.",
+      "regione": "Toscana",
+      "traduzione": "Per San Luca togli la rapa dall'orto e metti la zucca in casa.",
+      "spiegazione": "A metà ottobre si raccolgono le rape e si portano a casa le zucche, che si conservano per l'inverno.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "A lavà la cocce all'asin 'c sà 'rmette tempe e sapone.",
+      "regione": "Abruzzo",
+      "traduzione": "A lavare la testa all'asino ci si rimette tempo e sapone.",
+      "spiegazione": "È inutile sprecare fatica con chi non vuole capire.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}

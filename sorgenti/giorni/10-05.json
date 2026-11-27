@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "giorno": "10-05",
+  "santo": {
+    "nome": "San Bartolo Longo",
+    "nota": "Avvocato nato a Latiano, in Puglia, nel 1841, da giovane si avvicinò allo spiritismo e poi si convertì. Andato nella valle di Pompei per amministrare dei terreni, vi trovò contadini poverissimi e ignoranti: dedicò il resto della vita a costruire il santuario della Madonna del Rosario, scuole e orfanotrofi, e scrisse la Supplica. Morì il 5 ottobre 1926 ed è stato proclamato santo nel 2025.",
+    "altri": [
+      "Santa Faustina Kowalska",
+      "Beato Alberto Marvelli",
+      "San Placido"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-05-1962",
+      "anno": 1962,
+      "titolo": "Love Me Do e Dr. No",
+      "testo": "Nello stesso giorno escono in Inghilterra il primo disco dei Beatles, Love Me Do, e il primo film di James Bond, Agente 007 licenza di uccidere, con Sean Connery: due fenomeni britannici che conquisteranno il mondo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Love Me Do",
+      "tono": "leggero",
+      "indizio": "Domani: nello stesso giorno escono un disco di quattro ragazzi di Liverpool e un film di spionaggio."
+    },
+    {
+      "id": "10-05-1969",
+      "anno": 1969,
+      "titolo": "Monty Python",
+      "testo": "Sulla BBC va in onda la prima puntata del Monty Python's Flying Circus, il programma comico surreale di sei giovani autori e attori inglesi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Monty Python's Flying Circus",
+      "tono": "leggero",
+      "indizio": "Domani: sulla BBC debutta un programma comico surreale."
+    },
+    {
+      "id": "10-05-1789",
+      "anno": 1789,
+      "titolo": "La marcia su Versailles",
+      "testo": "Migliaia di donne di Parigi, arrabbiate per il prezzo del pane, marciano sotto la pioggia fino alla reggia di Versailles: il giorno dopo costringeranno il re e la regina a trasferirsi a Parigi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Marcia su Versailles",
+      "tono": "storico",
+      "indizio": "Domani: le donne di Parigi marciano fino alla reggia per il prezzo del pane."
+    },
+    {
+      "id": "10-05-2011",
+      "anno": 2011,
+      "titolo": "Muore Steve Jobs",
+      "testo": "A Palo Alto, in California, muore a cinquantasei anni Steve Jobs, il fondatore della Apple, che aveva cominciato in un garage e aveva lanciato il Macintosh, l'iPod e l'iPhone.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Steve Jobs",
+      "tono": "storico",
+      "indizio": "Domani: muore il fondatore di un'azienda di computer nata in un garage."
+    },
+    {
+      "id": "10-05-1690",
+      "anno": 1690,
+      "titolo": "L'Arcadia",
+      "testo": "A Roma, nel giardino di San Pietro in Montorio, un gruppo di letterati fonda l'Accademia dell'Arcadia: i soci prendono nomi da pastori greci e vogliono una poesia semplice e naturale.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Accademia dell'Arcadia",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma dei letterati fondano un'accademia in cui si chiamano come pastori."
+    },
+    {
+      "id": "10-05-1116",
+      "anno": 1116,
+      "titolo": "La basilica di Saccargia",
+      "testo": "In Sardegna, vicino a Codrongianos, viene consacrata la basilica della Santissima Trinità di Saccargia, a strisce di pietra bianca e nera.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Basilica della Santissima Trinità di Saccargia",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-05-1892",
+      "anno": 1892,
+      "titolo": "La banda Dalton",
+      "testo": "A Coffeyville, nel Kansas, la banda dei fratelli Dalton prova a rapinare due banche nello stesso momento: gli abitanti la riconoscono e la sgominano.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Banda Dalton",
+      "tono": "storico",
+      "indizio": "Domani: una banda di fratelli prova a rapinare due banche nello stesso momento."
+    },
+    {
+      "id": "10-05-2003",
+      "anno": 2003,
+      "titolo": "Annalena Tonelli",
+      "testo": "In Somaliland viene uccisa la volontaria forlivese Annalena Tonelli, che da trent'anni curava i malati di tubercolosi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Annalena Tonelli",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Denis Diderot",
+      "anno": 1713,
+      "chi": "filosofo dell'Enciclopedia",
+      "wiki": "Denis Diderot"
+    },
+    {
+      "nome": "Louis Lumière",
+      "anno": 1864,
+      "chi": "pioniere del cinema",
+      "wiki": "Louis Lumière"
+    },
+    {
+      "nome": "Václav Havel",
+      "anno": 1936,
+      "chi": "scrittore e presidente ceco",
+      "wiki": "Václav Havel"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La Madonna sul carro del letame",
+      "testo": "Il quadro della Madonna del Rosario di Pompei, Bartolo Longo lo ebbe in regalo da una suora di Napoli: era rovinato e brutto, e arrivò a Pompei su un carro che trasportava letame. Restaurato più volte, è oggi venerato da milioni di pellegrini."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Bond, James Bond",
+      "testo": "Ian Fleming, l'autore dei romanzi di 007, avrebbe voluto un altro attore: trovava Sean Connery troppo rozzo. Dopo il film cambiò idea e nei libri seguenti diede a Bond origini scozzesi, come Connery."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il gruppo di Liverpool",
+      "testo": "Nella registrazione di Love Me Do il batterista era Ringo Starr, appena entrato nel gruppo; in una seconda versione il produttore lo sostituì con un batterista di studio e Ringo suonò il tamburello."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Lo scetticismo è il primo passo verso la verità.",
+      "autore": "Denis Diderot",
+      "fonte": "Pensieri filosofici"
+    },
+    {
+      "testo": "Il design non è solo come appare, è come funziona.",
+      "autore": "Steve Jobs",
+      "fonte": "2003"
+    },
+    {
+      "testo": "Il mio nome è Bond, James Bond.",
+      "autore": "Agente 007 licenza di uccidere",
+      "fonte": "1962"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "La prima oliva è oro, la seconda argento, la terza non val niente.",
+      "regione": "Toscana",
+      "traduzione": "La prima oliva vale oro, la seconda argento, la terza niente.",
+      "spiegazione": "Le olive raccolte presto danno l'olio migliore: più si aspetta, più l'olio perde valore.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "'A lucerna senz'uoglie se stuta.",
+      "regione": "Campania",
+      "traduzione": "La lampada senza olio si spegne.",
+      "spiegazione": "Come la lucerna ha bisogno d'olio, così i sentimenti vanno alimentati continuamente.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

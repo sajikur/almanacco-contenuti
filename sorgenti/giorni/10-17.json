@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "10-17",
+  "santo": {
+    "nome": "Sant'Ignazio di Antiochia",
+    "nota": "Vescovo di Antiochia, in Siria, fu arrestato sotto l'imperatore Traiano e portato a Roma per essere dato in pasto alle belve nel Colosseo, verso il 107. Durante il lungo viaggio in catene scrisse sette lettere alle comunità cristiane: in una chiede di non essere salvato, perché vuole essere frumento di Dio. È il primo a chiamare la Chiesa cattolica, cioè universale.",
+    "altri": [
+      "San Catervo di Tolentino",
+      "Beato Contardo Ferrini",
+      "San Riccardo Gwyn"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-17-1797",
+      "anno": 1797,
+      "titolo": "Campoformio",
+      "testo": "Nella villa Manin di Passariano, in Friuli, Napoleone e l'Austria firmano la pace, datata a Campoformio: la Repubblica di Venezia, che esisteva da più di mille anni, viene ceduta all'Austria. Il giovane Ugo Foscolo si sente tradito.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Campoformio",
+      "tono": "storico",
+      "indizio": "Domani: un trattato firmato in Friuli cede Venezia all'Austria."
+    },
+    {
+      "id": "10-17-1956",
+      "anno": 1956,
+      "titolo": "La partita del secolo",
+      "testo": "A New York il tredicenne Bobby Fischer batte il forte maestro Donald Byrne con un sacrificio di donna così spettacolare che la partita verrà chiamata la partita del secolo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Partita del secolo (scacchi)",
+      "tono": "leggero",
+      "indizio": "Domani: un ragazzino di tredici anni vince a scacchi la partita del secolo."
+    },
+    {
+      "id": "10-17-1931",
+      "anno": 1931,
+      "titolo": "Capone condannato per le tasse",
+      "testo": "A Chicago il gangster Al Capone, che la polizia non era mai riuscita a incastrare per i suoi crimini, viene condannato a undici anni di carcere per evasione fiscale. Finirà ad Alcatraz.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Al Capone",
+      "tono": "storico",
+      "indizio": "Domani: un famoso gangster viene condannato per non aver pagato le tasse."
+    },
+    {
+      "id": "10-17-1849",
+      "anno": 1849,
+      "titolo": "Muore Chopin",
+      "testo": "A Parigi muore a trentanove anni Fryderyk Chopin, il compositore polacco del pianoforte. Il suo cuore sarà riportato di nascosto a Varsavia dalla sorella, in un vaso di cognac.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Fryderyk Chopin",
+      "tono": "storico",
+      "indizio": "Domani: muore a Parigi il poeta polacco del pianoforte."
+    },
+    {
+      "id": "10-17-1860",
+      "anno": 1860,
+      "titolo": "Il primo Open di golf",
+      "testo": "A Prestwick, in Scozia, otto professionisti giocano il primo Open Championship di golf: vince Willie Park.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "The Open Championship",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-17-1933",
+      "anno": 1933,
+      "titolo": "Einstein in America",
+      "testo": "Albert Einstein, lasciata la Germania di Hitler, arriva negli Stati Uniti: vivrà a Princeton fino alla morte.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Albert Einstein",
+      "tono": "storico",
+      "indizio": "Domani: il fisico più famoso del mondo arriva in America lasciando la Germania."
+    },
+    {
+      "id": "10-17-589",
+      "anno": 589,
+      "titolo": "La rotta della Cucca",
+      "testo": "Secondo Paolo Diacono, dopo piogge enormi, l'Adige rompe gli argini alla Cucca, vicino a Verona, e cambia il suo corso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Rotta della Cucca",
+      "tono": "storico",
+      "indizio": "Domani: dopo piogge enormi l'Adige cambia il suo corso."
+    },
+    {
+      "id": "10-17-1942",
+      "anno": 1942,
+      "titolo": "L'ultima carica",
+      "testo": "A Poloj, in Croazia, i cavalleggeri di Alessandria caricano a cavallo con le sciabole: è l'ultima carica della cavalleria italiana.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Carica di Poloj",
+      "tono": "storico",
+      "indizio": "Domani: dei cavalleggeri italiani caricano con le sciabole per l'ultima volta."
+    },
+    {
+      "id": "10-17-1990",
+      "anno": 1990,
+      "titolo": "Nasce IMDb",
+      "testo": "Lo studente inglese Col Needham pubblica in rete un elenco di film e attori che diventerà l'Internet Movie Database.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Internet Movie Database",
+      "tono": "leggero",
+      "indizio": "Domani: uno studente pubblica in rete un elenco di film che diventerà famosissimo."
+    },
+    {
+      "id": "10-17-1973",
+      "anno": 1973,
+      "titolo": "L'embargo del petrolio",
+      "testo": "I paesi arabi produttori di petrolio decidono di tagliare le forniture all'Occidente: comincia la crisi che in Italia porterà alle domeniche a piedi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Crisi energetica del 1973",
+      "tono": "storico"
+    },
+    {
+      "id": "10-17-1989",
+      "anno": 1989,
+      "titolo": "Il terremoto di Loma Prieta",
+      "testo": "Un terremoto colpisce San Francisco pochi minuti prima di una partita delle World Series.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto di Loma Prieta del 1989",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Arthur Miller",
+      "anno": 1915,
+      "chi": "drammaturgo",
+      "wiki": "Arthur Miller"
+    },
+    {
+      "nome": "Rita Hayworth",
+      "anno": 1918,
+      "chi": "attrice",
+      "wiki": "Rita Hayworth"
+    },
+    {
+      "nome": "Montgomery Clift",
+      "anno": 1920,
+      "chi": "attore",
+      "wiki": "Montgomery Clift"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Jacopo Ortis",
+      "testo": "La delusione di Campoformio ispirò a Foscolo Le ultime lettere di Jacopo Ortis, il romanzo di un giovane veneto disperato per la patria venduta e per un amore impossibile. Il libro comincia proprio con la frase sul sacrificio della patria."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il sacrificio di donna",
+      "testo": "Nella partita del secolo Fischer, con i neri, lasciò catturare la sua donna, il pezzo più forte, per scatenare un attacco irresistibile. Quindici anni dopo, nel 1972, diventerà campione del mondo battendo il sovietico Spasskij."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il vaso di cognac",
+      "testo": "Il cuore di Chopin, conservato in alcol, fu portato dalla sorella oltre il confine russo nascosto sotto le gonne e murato in un pilastro della chiesa di Santa Croce a Varsavia. Nel 2014 i medici lo hanno esaminato senza aprire il vaso."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Sono frumento di Dio, macinato dai denti delle belve.",
+      "autore": "Sant'Ignazio di Antiochia",
+      "fonte": "Lettera ai Romani"
+    },
+    {
+      "testo": "Il sacrificio della patria nostra è consumato.",
+      "autore": "Ugo Foscolo",
+      "fonte": "Ultime lettere di Jacopo Ortis"
+    },
+    {
+      "testo": "Gli uomini vanno a letto con Gilda e si svegliano con me.",
+      "autore": "attribuita a Rita Hayworth",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cu' fa ligna a mala banna, 'a sciri 'nconddu.",
+      "regione": "Sicilia",
+      "traduzione": "Chi fa la legna in un brutto posto deve portarla fuori a spalla.",
+      "spiegazione": "Chi si caccia in un'impresa difficile o in un posto sbagliato deve poi faticare il doppio per uscirne.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Pan fresco, legni verdi e parona zovena xe la rovina dela casa.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Pane fresco, legna verde e padrona giovane sono la rovina della casa.",
+      "spiegazione": "Il pane fresco si mangia troppo in fretta, la legna verde brucia male e fa fumo, e una padrona inesperta spreca: in casa ci vuole giudizio.",
+      "fonte": "Wikiquote, Proverbi bisiachi"
+    }
+  ],
+  "prima_pagina": null
+}

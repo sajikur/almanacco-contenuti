@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "giorno": "10-23",
+  "santo": {
+    "nome": "San Giovanni da Capestrano",
+    "nota": "Nato a Capestrano, in Abruzzo, nel 1386, fu un giurista brillante e governatore di Perugia, finché, dopo una prigionia, si fece frate francescano. Predicò in tutta Europa con folle enormi. A settant'anni, nel 1456, guidò i crociati che difesero Belgrado assediata dai turchi, e morì poco dopo di peste. È il patrono dei cappellani militari.",
+    "altri": [
+      "San Severino Boezio",
+      "Sant'Allucio di Campugliano",
+      "San Giovanni di Siracusa"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-23-1863",
+      "anno": 1863,
+      "titolo": "Nasce il CAI",
+      "testo": "Nel castello del Valentino, a Torino, il ministro Quintino Sella e un gruppo di appassionati fondano il Club alpino italiano, dopo che in agosto Sella è salito sul Monviso. Lo scopo è far conoscere le montagne italiane.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Club Alpino Italiano",
+      "tono": "leggero",
+      "indizio": "Domani: a Torino alcuni appassionati fondano un club per far conoscere le montagne."
+    },
+    {
+      "id": "10-23-2001",
+      "anno": 2001,
+      "titolo": "Mille canzoni in tasca",
+      "testo": "A Cupertino Steve Jobs presenta l'iPod, un lettore musicale bianco con una rotella che contiene mille canzoni e sta in una tasca. Cambierà il modo di ascoltare la musica.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "iPod",
+      "tono": "leggero",
+      "indizio": "Domani: viene presentato un lettore musicale bianco con mille canzoni in tasca."
+    },
+    {
+      "id": "10-23-1958",
+      "anno": 1958,
+      "titolo": "Arrivano i Puffi",
+      "testo": "Sul giornalino belga Spirou, in una storia del cavaliere Johan e del suo scudiero Pirlouit, compaiono per la prima volta i Puffi del disegnatore Peyo: ometti blu alti come tre mele, con il berretto bianco.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Puffi",
+      "tono": "leggero",
+      "indizio": "Domani: in un fumetto belga compaiono degli ometti blu alti come tre mele."
+    },
+    {
+      "id": "10-23-1956",
+      "anno": 1956,
+      "titolo": "La rivolta d'Ungheria",
+      "testo": "A Budapest una grande manifestazione di studenti contro il governo comunista diventa una rivolta: la folla abbatte la statua di Stalin. Dodici giorni dopo arriveranno i carri armati sovietici.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Rivoluzione ungherese del 1956",
+      "tono": "storico",
+      "indizio": "Domani: a Budapest la folla abbatte una statua di Stalin."
+    },
+    {
+      "id": "10-23-2007",
+      "anno": 2007,
+      "titolo": "Nespoli in orbita",
+      "testo": "Parte la missione dello shuttle Discovery verso la Stazione spaziale internazionale: a bordo c'è Paolo Nespoli, che porta in orbita il modulo Harmony costruito in Italia.",
+      "ambito": "italia",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Paolo Nespoli",
+      "tono": "leggero",
+      "indizio": "Domani: un astronauta italiano porta in orbita un modulo costruito in Italia."
+    },
+    {
+      "id": "10-23-1942",
+      "anno": 1942,
+      "titolo": "El Alamein",
+      "testo": "In Egitto l'ottava armata inglese di Montgomery attacca le truppe italiane e tedesche: comincia la seconda battaglia di El Alamein, dove combatterà la divisione Folgore.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Seconda battaglia di El Alamein",
+      "tono": "storico",
+      "indizio": "Domani: nel deserto egiziano comincia una grande battaglia."
+    },
+    {
+      "id": "10-23-1520",
+      "anno": 1520,
+      "titolo": "Carlo V imperatore",
+      "testo": "Ad Aquisgrana il ventenne Carlo d'Asburgo viene incoronato re di Germania: sul suo impero non tramonterà mai il sole.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Carlo V d'Asburgo",
+      "tono": "storico"
+    },
+    {
+      "id": "10-23-1915",
+      "anno": 1915,
+      "titolo": "Le donne in marcia",
+      "testo": "A New York decine di migliaia di donne sfilano lungo la Quinta Strada per chiedere il diritto di voto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Suffragio femminile negli Stati Uniti",
+      "tono": "storico"
+    },
+    {
+      "id": "10-23-1867",
+      "anno": 1867,
+      "titolo": "Villa Glori",
+      "testo": "Alle porte di Roma settanta volontari guidati dai fratelli Cairoli, venuti a portare armi per un'insurrezione, si scontrano con le truppe del papa: Enrico Cairoli muore.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Fatto d'armi di Villa Glori",
+      "tono": "storico"
+    },
+    {
+      "id": "10-23-1983",
+      "anno": 1983,
+      "titolo": "Beirut",
+      "testo": "Due camion bomba colpiscono le caserme dei soldati americani e francesi della forza multinazionale a Beirut.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Attentati di Beirut del 1983",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Pierre Larousse",
+      "anno": 1817,
+      "chi": "autore dell'enciclopedia",
+      "wiki": "Pierre Larousse"
+    },
+    {
+      "nome": "Pelé",
+      "anno": 1940,
+      "chi": "calciatore",
+      "wiki": "Pelé"
+    },
+    {
+      "nome": "Michael Crichton",
+      "anno": 1942,
+      "chi": "scrittore di Jurassic Park",
+      "wiki": "Michael Crichton"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il compleanno del mondo",
+      "testo": "Nel Seicento l'arcivescovo irlandese James Ussher, sommando le età dei personaggi della Bibbia, calcolò che il mondo era stato creato la sera prima del 23 ottobre dell'anno 4004 avanti Cristo. Per secoli molte Bibbie inglesi riportarono quella data a margine."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Puffare",
+      "testo": "I Puffi in francese si chiamano Schtroumpfs, una parola inventata da Peyo a tavola, quando chiese a un amico di passargli lo schtroumpf, cioè la saliera, perché non gli veniva il nome. Nella loro lingua quasi ogni parola diventa puffare."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "La salita di Sella",
+      "testo": "Quintino Sella, biellese, era ingegnere, geologo e ministro delle finanze. Salì sul Monviso il 12 agosto 1863 con il fratello e alcuni amici, e decise che anche gli italiani dovevano avere un club alpino, come gli inglesi."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Il più infelice genere di sventura è essere stato felice.",
+      "autore": "Severino Boezio",
+      "fonte": "La consolazione della filosofia"
+    },
+    {
+      "testo": "Mille canzoni in tasca.",
+      "autore": "Steve Jobs",
+      "fonte": "presentazione dell'iPod, 2001"
+    },
+    {
+      "testo": "Per aspera ad astra.",
+      "autore": "motto latino",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Fatt' nfinucchià e nint' fà 'ngastagnà.",
+      "regione": "Basilicata",
+      "traduzione": "Fatti infinocchiare e non farti incastagnare.",
+      "spiegazione": "Lo dice il vino: con il finocchio sembra più buono e inganna, con le castagne invece rivela tutti i suoi difetti.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "Nos, fije e castagne, la vesta a coata le magagne.",
+      "regione": "Piemonte",
+      "traduzione": "Noci, ragazze e castagne: il vestito copre le magagne.",
+      "spiegazione": "L'apparenza inganna: il guscio, come il vestito, nasconde i difetti.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

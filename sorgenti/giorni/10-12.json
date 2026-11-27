@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "giorno": "10-12",
+  "santo": {
+    "nome": "San Carlo Acutis",
+    "nota": "Nato a Londra nel 1991 da genitori italiani e cresciuto a Milano, era un ragazzo appassionato di computer, di videogiochi e di calcio, che andava a messa ogni giorno. Creò un sito internet sui miracoli eucaristici e aiutava i senzatetto del suo quartiere. Morì di leucemia a quindici anni, il 12 ottobre 2006, ed è sepolto ad Assisi. Nel 2025 è diventato il primo santo della generazione dei millennial.",
+    "altri": [
+      "San Serafino da Montegranaro",
+      "Sant'Edvino di Deira",
+      "San Massimiliano di Celeia"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata della scoperta dell'America",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-12-1492",
+      "anno": 1492,
+      "titolo": "Terra!",
+      "testo": "Alle due di notte il marinaio Rodrigo de Triana, di vedetta sulla Pinta, grida terra!: all'alba Cristoforo Colombo sbarca su un'isola delle Bahamas che gli abitanti chiamano Guanahani e lui battezza San Salvador. È convinto di essere arrivato in Asia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Scoperta dell'America",
+      "tono": "storico",
+      "indizio": "Domani: un marinaio di vedetta grida terra dopo settimane di oceano."
+    },
+    {
+      "id": "10-12-1810",
+      "anno": 1810,
+      "titolo": "Il primo Oktoberfest",
+      "testo": "A Monaco di Baviera si festeggiano le nozze del principe ereditario Ludovico con la principessa Teresa di Sassonia: la città fa festa per giorni, con una grande corsa di cavalli sul prato davanti alle mura. La festa piace tanto che si ripeterà ogni anno: è l'Oktoberfest, e il prato si chiama ancora Theresienwiese, il prato di Teresa.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Oktoberfest",
+      "tono": "leggero",
+      "indizio": "Domani: a Monaco si festeggiano delle nozze principesche con giorni di festa."
+    },
+    {
+      "id": "10-12-1946",
+      "anno": 1946,
+      "titolo": "Fratelli d'Italia",
+      "testo": "Il Consiglio dei ministri decide che alla cerimonia del 4 novembre si suonerà il Canto degli italiani di Goffredo Mameli e Michele Novaro come inno provvisorio della Repubblica. Resterà provvisorio per settantun anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Il Canto degli Italiani",
+      "tono": "storico",
+      "indizio": "Domani: il governo sceglie in via provvisoria l'inno della nuova Repubblica."
+    },
+    {
+      "id": "10-12-2019",
+      "anno": 2019,
+      "titolo": "Sotto le due ore",
+      "testo": "A Vienna, sul lungo viale alberato del Prater, il keniano Eliud Kipchoge corre la maratona in un'ora, cinquantanove minuti e quaranta secondi, aiutato da una squadra di lepri che si danno il cambio: è il primo uomo sotto le due ore. Non vale come record, ma fa il giro del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Eliud Kipchoge",
+      "tono": "leggero",
+      "indizio": "Domani: un maratoneta keniano corre per la prima volta la maratona in meno di due ore."
+    },
+    {
+      "id": "10-12-1960",
+      "anno": 1960,
+      "titolo": "La scarpa di Chruščëv",
+      "testo": "Durante una seduta delle Nazioni Unite il leader sovietico Nikita Chruščëv, infuriato per l'intervento di un delegato filippino, si toglie una scarpa e la batte sul banco. Almeno, così racconta la leggenda: nessuna foto lo mostra mentre la batte.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Nikita Chruščëv",
+      "tono": "leggero",
+      "indizio": "Domani: all'ONU un leader furioso si toglie una scarpa."
+    },
+    {
+      "id": "10-12-1928",
+      "anno": 1928,
+      "titolo": "Il polmone d'acciaio",
+      "testo": "In un ospedale di Boston si usa per la prima volta il polmone d'acciaio di Philip Drinker, un grande cilindro che fa respirare i malati di poliomielite: il primo paziente è una bambina di otto anni.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Polmone d'acciaio",
+      "tono": "storico",
+      "indizio": "Domani: un grande cilindro di metallo fa respirare un malato per la prima volta."
+    },
+    {
+      "id": "10-12-1847",
+      "anno": 1847,
+      "titolo": "Siemens",
+      "testo": "A Berlino Werner Siemens e il meccanico Johann Halske fondano una piccola officina per costruire telegrafi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Siemens",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-12-1968",
+      "anno": 1968,
+      "titolo": "Le Olimpiadi del Messico",
+      "testo": "Si aprono a Città del Messico le prime Olimpiadi in America Latina, a più di duemila metri di quota.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Giochi della XIX Olimpiade",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-12-1931",
+      "anno": 1931,
+      "titolo": "La luce del Redentore",
+      "testo": "A Rio de Janeiro si inaugura la statua del Cristo Redentore sul Corcovado. Guglielmo Marconi avrebbe dovuto accenderne le luci con un segnale radio da Roma, ma il cattivo tempo costrinse ad accenderle sul posto.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Cristo Redentore (Rio de Janeiro)",
+      "tono": "leggero",
+      "indizio": "Domani: si inaugura la grande statua di Cristo che domina Rio de Janeiro."
+    },
+    {
+      "id": "10-12-1915",
+      "anno": 1915,
+      "titolo": "Edith Cavell",
+      "testo": "A Bruxelles i tedeschi fucilano l'infermiera inglese Edith Cavell, che aveva aiutato soldati alleati a fuggire.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Edith Cavell",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Edoardo VI d'Inghilterra",
+      "anno": 1537,
+      "chi": "re bambino",
+      "wiki": "Edoardo VI d'Inghilterra"
+    },
+    {
+      "nome": "Ralph Vaughan Williams",
+      "anno": 1872,
+      "chi": "compositore",
+      "wiki": "Ralph Vaughan Williams"
+    },
+    {
+      "nome": "Luciano Pavarotti",
+      "anno": 1935,
+      "chi": "tenore",
+      "wiki": "Luciano Pavarotti"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "La ricompensa negata",
+      "testo": "I re di Spagna avevano promesso una rendita di diecimila maravedì al primo che avesse visto terra. Rodrigo de Triana la gridò per primo, ma Colombo disse di aver visto una luce la sera prima e tenne il premio per sé."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il santo con le scarpe da ginnastica",
+      "testo": "Nella tomba di Assisi Carlo Acutis è esposto con la tuta e le scarpe da ginnastica che indossava ogni giorno. Diceva che tutti nascono originali, ma molti muoiono come fotocopie."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il ragazzo di vent'anni",
+      "testo": "Goffredo Mameli scrisse le parole del Canto degli italiani nel 1847, a vent'anni, a Genova. Due anni dopo morì per una ferita ricevuta difendendo la Repubblica romana. L'inno è diventato ufficiale per legge solo nel 2017."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Questa è la terra più bella che occhi umani abbiano mai visto.",
+      "autore": "Cristoforo Colombo",
+      "fonte": "diario di bordo, 1492"
+    },
+    {
+      "testo": "Tutti nascono come originali, ma molti muoiono come fotocopie.",
+      "autore": "San Carlo Acutis",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Stringiamoci a coorte, siam pronti alla morte.",
+      "autore": "Goffredo Mameli",
+      "fonte": "Il Canto degli Italiani"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cu 'ndeppi focu campau, cu 'ndeppi pani moriu.",
+      "regione": "Calabria",
+      "traduzione": "Chi ebbe il fuoco visse, chi ebbe il pane morì.",
+      "spiegazione": "Nelle montagne d'inverno il freddo uccide più della fame: il fuoco è più prezioso del cibo.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "Se la dona la vuol, tuto la puol.",
+      "regione": "Veneto",
+      "traduzione": "Se la donna vuole, può tutto.",
+      "spiegazione": "Una donna decisa riesce a ottenere qualsiasi cosa.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

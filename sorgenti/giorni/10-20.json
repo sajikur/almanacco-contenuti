@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "giorno": "10-20",
+  "santo": {
+    "nome": "Santa Maria Bertilla Boscardin",
+    "nota": "Anna Francesca Boscardin nacque a Brendola, nel Vicentino, nel 1888, in una famiglia povera di contadini, e a scuola la chiamavano l'oca perché sembrava lenta. Entrata tra le suore Dorotee, fu infermiera all'ospedale di Treviso e durante la Grande guerra assistette i soldati feriti e i bambini malati sotto i bombardamenti. Morì a trentaquattro anni.",
+    "altri": [
+      "San Cornelio centurione",
+      "San Leopardo di Osimo",
+      "Sant'Irene del Portogallo"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-20-1973",
+      "anno": 1973,
+      "titolo": "L'opera di Sydney",
+      "testo": "La regina Elisabetta II inaugura a Sydney il teatro dell'opera, con i tetti a vele bianche sulla baia. Il progetto è del danese Jørn Utzon, che però, dopo un litigio con il governo, se n'era andato anni prima e non tornerà mai a vederlo finito.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Sydney Opera House",
+      "tono": "leggero",
+      "indizio": "Domani: a Sydney si inaugura un teatro con i tetti a forma di vele."
+    },
+    {
+      "id": "10-20-2004",
+      "anno": 2004,
+      "titolo": "Nasce Ubuntu",
+      "testo": "Esce la prima versione di Ubuntu, il sistema operativo libero basato su Linux pensato per essere facile da usare: si chiama Warty Warthog, il facocero verrucoso. Ubuntu, in lingua zulu, significa più o meno umanità verso gli altri.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ubuntu",
+      "tono": "leggero",
+      "indizio": "Domani: esce un sistema operativo libero con il nome di un facocero."
+    },
+    {
+      "id": "10-20-1968",
+      "anno": 1968,
+      "titolo": "Jackie e Onassis",
+      "testo": "Sull'isoletta greca di Skorpios Jacqueline Kennedy, vedova del presidente americano, sposa l'armatore greco Aristotele Onassis, uno degli uomini più ricchi del mondo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Aristotele Onassis",
+      "tono": "leggero",
+      "indizio": "Domani: su un'isola greca una ex first lady sposa un armatore miliardario."
+    },
+    {
+      "id": "10-20-1999",
+      "anno": 1999,
+      "titolo": "Le donne nell'esercito",
+      "testo": "Il Parlamento approva la legge che permette alle donne di entrare nelle forze armate italiane: le prime soldatesse arriveranno l'anno dopo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Servizio militare femminile",
+      "tono": "storico",
+      "indizio": "Domani: una legge apre alle donne le porte dell'esercito italiano."
+    },
+    {
+      "id": "10-20-1935",
+      "anno": 1935,
+      "titolo": "La fine della Lunga marcia",
+      "testo": "Dopo un anno e più di diecimila chilometri attraverso montagne e paludi, Mao Zedong e i comunisti cinesi arrivano nello Shaanxi. Dei circa ottantamila partiti ne restano poche migliaia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Lunga marcia",
+      "tono": "storico",
+      "indizio": "Domani: finisce una marcia di diecimila chilometri attraverso la Cina."
+    },
+    {
+      "id": "10-20-1827",
+      "anno": 1827,
+      "titolo": "Navarino",
+      "testo": "Nella baia di Navarino una flotta inglese, francese e russa distrugge quella turco-egiziana: la Grecia diventerà indipendente.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Navarino",
+      "tono": "storico",
+      "indizio": "Domani: in una baia greca tre flotte europee distruggono quella turco-egiziana."
+    },
+    {
+      "id": "10-20-1910",
+      "anno": 1910,
+      "titolo": "Il varo dell'Olympic",
+      "testo": "A Belfast si vara il transatlantico Olympic, gemello del Titanic.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "RMS Olympic",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-20-2000",
+      "anno": 2000,
+      "titolo": "La convenzione del paesaggio",
+      "testo": "A Firenze i paesi del Consiglio d'Europa firmano la Convenzione europea del paesaggio.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Convenzione europea del paesaggio",
+      "tono": "storico"
+    },
+    {
+      "id": "10-20-2002",
+      "anno": 2002,
+      "titolo": "Melandri campione",
+      "testo": "Il ravennate Marco Melandri diventa, a vent'anni, il più giovane campione del mondo della classe 250.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Marco Melandri",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-20-1944",
+      "anno": 1944,
+      "titolo": "La scuola di Gorla",
+      "testo": "A Milano un bombardamento alleato colpisce la scuola elementare di Gorla.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di Gorla",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Christopher Wren",
+      "anno": 1632,
+      "chi": "architetto della cattedrale di San Paolo",
+      "wiki": "Christopher Wren"
+    },
+    {
+      "nome": "Arthur Rimbaud",
+      "anno": 1854,
+      "chi": "poeta",
+      "wiki": "Arthur Rimbaud"
+    },
+    {
+      "nome": "Bela Lugosi",
+      "anno": 1882,
+      "chi": "attore di Dracula",
+      "wiki": "Bela Lugosi"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Gli spicchi d'arancia",
+      "testo": "Per costruire le vele dell'opera di Sydney gli ingegneri cercarono per anni una forma che si potesse realizzare. Utzon la trovò, secondo il racconto, sbucciando un'arancia: tutte le vele sono pezzi della stessa sfera, come spicchi."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Uno zoo di nomi",
+      "testo": "Ogni versione di Ubuntu ha il nome di un animale preceduto da un aggettivo con la stessa iniziale, in ordine alfabetico: dopo il facocero verrucoso vennero il riccio brizzolato e il tasso arioso."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "L'oca di Brendola",
+      "testo": "Maria Bertilla diceva di sé di essere una povera oca e di non saper fare niente. Nel 1940 la sua tomba a Vicenza era già meta di pellegrinaggi, e fu proclamata santa nel 1961, presenti alcuni dei soldati che aveva curato."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Io è un altro.",
+      "autore": "Arthur Rimbaud",
+      "fonte": "lettera a Paul Demeny, 1871"
+    },
+    {
+      "testo": "Lector, si monumentum requiris, circumspice.",
+      "autore": "epitaffio di Christopher Wren",
+      "fonte": "cattedrale di San Paolo"
+    },
+    {
+      "testo": "Io sono perché noi siamo.",
+      "autore": "filosofia ubuntu",
+      "fonte": "tradizione africana"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Uegghiə d'aliə, ognə malə pigghiə viə.",
+      "regione": "Puglia",
+      "traduzione": "Olio d'oliva, ogni male va via.",
+      "spiegazione": "Un detto di medicina popolare: l'olio d'oliva fa bene a tutto, a tavola e anche sulla pelle.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Comm'è la lignama esci gli strumm'l'.",
+      "regione": "Lazio",
+      "traduzione": "Com'è il legno, così viene la trottola.",
+      "spiegazione": "Dalla materia prima dipende la qualità del risultato: come il figlio somiglia ai genitori.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

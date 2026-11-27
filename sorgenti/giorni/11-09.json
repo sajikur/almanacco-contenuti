@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "11-09",
+  "santo": {
+    "nome": "Dedicazione della Basilica Lateranense",
+    "nota": "Si ricorda la consacrazione della basilica di San Giovanni in Laterano, a Roma, la prima costruita dall'imperatore Costantino all'inizio del IV secolo sul terreno di un palazzo della famiglia dei Laterani. È la cattedrale del papa come vescovo di Roma e, come dice un'iscrizione sulla facciata, la madre e il capo di tutte le chiese della città e del mondo.",
+    "altri": [
+      "Sant'Elisabetta della Trinità",
+      "Sant'Agrippino di Napoli",
+      "Beata Giovanna da Signa"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-09-1989",
+      "anno": 1989,
+      "titolo": "Cade il muro",
+      "testo": "In una conferenza stampa trasmessa in televisione il portavoce del governo della Germania Est, Günter Schabowski, legge confuso un foglio e annuncia che da subito si potrà passare a Berlino Ovest. Nella notte migliaia di berlinesi si ammassano ai varchi, le guardie aprono le sbarre e la gente sale sul muro a ballare e a colpirlo con i martelli.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Caduta del muro di Berlino",
+      "tono": "storico",
+      "indizio": "Domani: in una sera di novembre i berlinesi salgono sul muro che divide la loro città."
+    },
+    {
+      "id": "11-09-1494",
+      "anno": 1494,
+      "titolo": "I Medici cacciati",
+      "testo": "Dopo che Piero de' Medici ha consegnato le fortezze toscane al re di Francia senza combattere, i fiorentini insorgono e cacciano i Medici da Firenze. Il frate Girolamo Savonarola diventa l'uomo più ascoltato della città.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Cacciata dei Medici del 1494",
+      "tono": "storico",
+      "indizio": "Domani: i fiorentini insorgono e cacciano la famiglia che governa la città."
+    },
+    {
+      "id": "11-09-1799",
+      "anno": 1799,
+      "titolo": "Il 18 brumaio",
+      "testo": "Con un colpo di Stato Napoleone Bonaparte prende il potere in Francia e diventa primo console: il 18 brumaio del calendario rivoluzionario.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Colpo di Stato del 18 brumaio",
+      "tono": "storico",
+      "indizio": "Domani: un giovane generale prende il potere in Francia con un colpo di Stato."
+    },
+    {
+      "id": "11-09-1917",
+      "anno": 1917,
+      "titolo": "Diaz al posto di Cadorna",
+      "testo": "Dopo la sconfitta di Caporetto il re sostituisce il generale Luigi Cadorna con il napoletano Armando Diaz al comando dell'esercito italiano, che si attesta sul Piave.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Armando Diaz",
+      "tono": "storico",
+      "indizio": "Domani: dopo Caporetto il comando dell'esercito italiano passa a un nuovo generale."
+    },
+    {
+      "id": "11-09-1965",
+      "anno": 1965,
+      "titolo": "Il grande blackout",
+      "testo": "Poco dopo le cinque del pomeriggio un guasto a un relè in Canada lascia al buio per una notte intera New York e gran parte del nord-est americano: trenta milioni di persone. La leggenda dirà che nove mesi dopo nacquero molti più bambini, ma non è vero.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Blackout nel nord-est americano del 1965",
+      "tono": "leggero",
+      "indizio": "Domani: un guasto lascia al buio per una notte New York e mezzo nord-est americano."
+    },
+    {
+      "id": "11-09-1967",
+      "anno": 1967,
+      "titolo": "Il primo Saturn V",
+      "testo": "Da Cape Canaveral parte per la prima volta il gigantesco razzo Saturn V, alto centoundici metri, con la capsula Apollo 4 senza astronauti: il rombo fa tremare i vetri della sala stampa a cinque chilometri di distanza.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Apollo 4",
+      "tono": "leggero",
+      "indizio": "Domani: parte per la prima volta il razzo che porterà l'uomo sulla Luna."
+    },
+    {
+      "id": "11-09-2004",
+      "anno": 2004,
+      "titolo": "Firefox 1.0",
+      "testo": "Esce la versione 1.0 del browser libero Firefox: in pochi anni toglierà a Internet Explorer gran parte dei suoi utenti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Mozilla Firefox",
+      "tono": "leggero",
+      "indizio": "Domani: esce la prima versione ufficiale di un browser libero con una volpe nel simbolo."
+    },
+    {
+      "id": "11-09-1697",
+      "anno": 1697,
+      "titolo": "La nuova Cervia",
+      "testo": "Papa Innocenzo XII fonda la nuova Cervia, ricostruita più vicino al mare perché la vecchia città in mezzo alle saline era diventata malsana.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Cervia",
+      "tono": "storico"
+    },
+    {
+      "id": "11-09-1991",
+      "anno": 1991,
+      "titolo": "La prima fusione controllata",
+      "testo": "Nel laboratorio JET di Culham, in Inghilterra, si ottiene per la prima volta energia dalla fusione controllata di atomi di trizio e deuterio: circa due megawatt per un paio di secondi.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Joint European Torus",
+      "tono": "leggero",
+      "indizio": "Domani: si ottiene per la prima volta energia dalla fusione controllata."
+    },
+    {
+      "id": "11-09-1906",
+      "anno": 1906,
+      "titolo": "Il presidente all'estero",
+      "testo": "Theodore Roosevelt parte per Panama, dove si scava il canale: è il primo presidente americano in carica a viaggiare fuori dagli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Theodore Roosevelt",
+      "tono": "storico"
+    },
+    {
+      "id": "11-09-1938",
+      "anno": 1938,
+      "titolo": "La notte dei cristalli",
+      "testo": "In Germania i nazisti distruggono sinagoghe, case e negozi degli ebrei.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Notte dei cristalli",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Ivan Turgenev",
+      "anno": 1818,
+      "chi": "scrittore di Padri e figli",
+      "wiki": "Ivan Turgenev"
+    },
+    {
+      "nome": "Hedy Lamarr",
+      "anno": 1914,
+      "chi": "attrice e inventrice",
+      "wiki": "Hedy Lamarr"
+    },
+    {
+      "nome": "Carl Sagan",
+      "anno": 1934,
+      "chi": "astronomo e divulgatore",
+      "wiki": "Carl Sagan"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Da subito",
+      "testo": "Schabowski non aveva letto bene le nuove regole sui viaggi, che dovevano entrare in vigore il giorno dopo. A un giornalista che gli chiedeva da quando valessero, sfogliò i fogli e rispose che, per quanto ne sapeva, valevano da subito, senza indugio."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "L'attrice inventrice",
+      "testo": "Hedy Lamarr, nata oggi a Vienna, era una star di Hollywood che di notte inventava. Durante la guerra brevettò con il musicista George Antheil un sistema per guidare i siluri saltando da una frequenza all'altra: le sue idee sono alla base del wifi e del bluetooth."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La madre di tutte le chiese",
+      "testo": "Il Laterano fu la residenza dei papi per mille anni, prima del Vaticano. Nel palazzo accanto alla basilica furono firmati nel 1929 i Patti lateranensi tra l'Italia e la Santa Sede."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Per quanto ne so, da subito, senza indugio.",
+      "autore": "Günter Schabowski",
+      "fonte": "conferenza stampa, 1989"
+    },
+    {
+      "testo": "Siamo fatti di materia stellare.",
+      "autore": "Carl Sagan",
+      "fonte": "Cosmos"
+    },
+    {
+      "testo": "Omnium urbis et orbis ecclesiarum mater et caput.",
+      "autore": "iscrizione della basilica di San Giovanni in Laterano",
+      "fonte": "Roma"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A san Martì stópa 'l tò 'i, e a Nedàl conmensa a tastàl.",
+      "regione": "Lombardia",
+      "traduzione": "A San Martino tappa il tuo vino, e a Natale comincia ad assaggiarlo.",
+      "spiegazione": "Il vino nuovo si chiude nelle botti a San Martino e si può cominciare a berlo solo a Natale.",
+      "fonte": "Wikiquote, Proverbi bergamaschi"
+    },
+    {
+      "testo": "Chi fa i sacc' s' gli incolla.",
+      "regione": "Lazio",
+      "traduzione": "Chi fa il sacco se lo porta.",
+      "spiegazione": "Chi combina un pasticcio deve poi pagarne le conseguenze.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

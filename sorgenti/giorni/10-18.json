@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "giorno": "10-18",
+  "santo": {
+    "nome": "San Luca evangelista",
+    "nota": "Medico greco di Antiochia, compagno di viaggio di san Paolo, scrisse il terzo Vangelo e gli Atti degli apostoli. È il Vangelo della misericordia e dell'infanzia di Gesù, con l'annunciazione e la nascita a Betlemme. Una tradizione lo vuole anche pittore: gli sono attribuite molte immagini della Madonna, come quella venerata sul colle della Guardia a Bologna. Il suo corpo è conservato a Padova, nella basilica di Santa Giustina.",
+    "altri": [
+      "San Giusto di Beauvais",
+      "Sant'Isacco Jogues",
+      "Santi Procolo, Eutiche e Acuzio"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-18-1968",
+      "anno": 1968,
+      "titolo": "Il salto di Beamon",
+      "testo": "Nell'aria sottile di Città del Messico l'americano Bob Beamon salta in lungo otto metri e novanta: cinquantacinque centimetri più del record precedente. Il misuratore ottico non arriva così lontano e i giudici devono misurare con il metro. Beamon, quando capisce, cade in ginocchio.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Bob Beamon",
+      "tono": "leggero",
+      "indizio": "Domani: un saltatore americano atterra così lontano che i giudici devono prendere il metro."
+    },
+    {
+      "id": "10-18-1922",
+      "anno": 1922,
+      "titolo": "Nasce la BBC",
+      "testo": "A Londra un gruppo di aziende che costruiscono radio fonda la British Broadcasting Company, la BBC. Il suo primo direttore, John Reith, le darà un motto: informare, educare, intrattenere.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "BBC",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra nasce una radio che diventerà la più famosa del mondo."
+    },
+    {
+      "id": "10-18-1954",
+      "anno": 1954,
+      "titolo": "La radiolina a transistor",
+      "testo": "Negli Stati Uniti viene annunciata la Regency TR-1, la prima radio a transistor in vendita: sta in una tasca e funziona con una pila. È l'inizio della musica portatile.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Regency TR-1",
+      "tono": "leggero",
+      "indizio": "Domani: esce la prima radio così piccola da stare in tasca."
+    },
+    {
+      "id": "10-18-1867",
+      "anno": 1867,
+      "titolo": "L'Alaska diventa americana",
+      "testo": "A Sitka la bandiera russa viene ammainata e sale quella americana: gli Stati Uniti hanno comprato l'Alaska dalla Russia per sette milioni e duecentomila dollari, meno di cinque centesimi l'ettaro. I giornali la chiamano la ghiacciaia di Seward.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Acquisto dell'Alaska",
+      "tono": "storico",
+      "indizio": "Domani: una bandiera russa scende e sale quella americana su una terra ghiacciata."
+    },
+    {
+      "id": "10-18-1810",
+      "anno": 1810,
+      "titolo": "La Normale di Pisa",
+      "testo": "Un decreto di Napoleone fonda a Pisa la Scuola normale, gemella di quella di Parigi, per formare i professori: diventerà una delle scuole universitarie più prestigiose d'Italia.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Scuola Normale Superiore",
+      "tono": "leggero",
+      "indizio": "Domani: un decreto di Napoleone fonda a Pisa una scuola per i futuri professori."
+    },
+    {
+      "id": "10-18-1969",
+      "anno": 1969,
+      "titolo": "Il Caravaggio rubato",
+      "testo": "Nella notte, a Palermo, i ladri entrano nell'oratorio di San Lorenzo e tagliano dalla cornice la Natività di Caravaggio: il quadro non è mai stato ritrovato ed è tra le opere d'arte rubate più cercate del mondo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Natività con i santi Lorenzo e Francesco d'Assisi",
+      "tono": "storico",
+      "indizio": "Domani: dei ladri tagliano dalla cornice un grande quadro di Caravaggio a Palermo."
+    },
+    {
+      "id": "10-18-1967",
+      "anno": 1967,
+      "titolo": "Il libro della giungla",
+      "testo": "Esce negli Stati Uniti Il libro della giungla, l'ultimo cartone animato seguito da Walt Disney, morto l'anno prima: Mowgli, l'orso Baloo e la pantera Bagheera.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Il libro della giungla (film 1967)",
+      "tono": "leggero",
+      "indizio": "Domani: esce un cartone animato su un bambino cresciuto dai lupi."
+    },
+    {
+      "id": "10-18-1967b",
+      "anno": 1967,
+      "titolo": "Venera 4",
+      "testo": "La sonda sovietica Venera 4 entra nell'atmosfera di Venere e manda i primi dati da un altro pianeta.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Venera 4",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-18-1931",
+      "anno": 1931,
+      "titolo": "La Gardesana",
+      "testo": "Si inaugura la strada Gardesana occidentale, scavata nella roccia a picco sul lago di Garda, con decine di gallerie.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Strada statale 45 bis Gardesana Occidentale",
+      "tono": "leggero",
+      "indizio": "Domani: si inaugura una strada scavata nella roccia a picco sul lago di Garda."
+    },
+    {
+      "id": "10-18-1685",
+      "anno": 1685,
+      "titolo": "L'editto di Fontainebleau",
+      "testo": "Luigi XIV revoca l'editto di Nantes: i protestanti francesi perdono la libertà di culto e molti fuggono all'estero.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Editto di Fontainebleau",
+      "tono": "storico",
+      "indizio": "Domani: un re di Francia toglie ai protestanti la libertà di culto."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Henri Bergson",
+      "anno": 1859,
+      "chi": "filosofo, premio Nobel",
+      "wiki": "Henri Bergson"
+    },
+    {
+      "nome": "Chuck Berry",
+      "anno": 1926,
+      "chi": "pioniere del rock and roll",
+      "wiki": "Chuck Berry"
+    },
+    {
+      "nome": "Martina Navrátilová",
+      "anno": 1956,
+      "chi": "tennista",
+      "wiki": "Martina Navrátilová"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Beamonesco",
+      "testo": "Il salto di Beamon rimase record del mondo per quasi ventitré anni, fino al 1991. In inglese è nato perfino un aggettivo, beamonesque, per indicare un'impresa così grande da sembrare impossibile."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il portico più lungo",
+      "testo": "Per salire al santuario della Madonna di San Luca, sul colle della Guardia, a Bologna, si cammina sotto un portico di 666 archi, lungo quasi quattro chilometri: è il portico più lungo del mondo. L'immagine della Madonna, secondo la leggenda, fu dipinta da san Luca."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La ghiacciaia di Seward",
+      "testo": "Molti americani pensarono che il segretario di stato William Seward avesse fatto un pessimo affare comprando una distesa di ghiaccio. Trent'anni dopo in Alaska si trovò l'oro, e più tardi il petrolio."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Bisogna agire da uomo di pensiero e pensare da uomo d'azione.",
+      "autore": "Henri Bergson",
+      "fonte": "1937"
+    },
+    {
+      "testo": "Informare, educare, intrattenere.",
+      "autore": "John Reith",
+      "fonte": "motto della BBC"
+    },
+    {
+      "testo": "Medico, cura te stesso.",
+      "autore": "Vangelo di Luca",
+      "fonte": "capitolo 4"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "O molle o asciutto, per San Luca semina.",
+      "regione": "Toscana",
+      "traduzione": "Che sia bagnato o asciutto, per San Luca semina.",
+      "spiegazione": "Il 18 ottobre è il giorno giusto per la semina del grano, qualunque tempo faccia.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Per san Luch ël tord a tramuda.",
+      "regione": "Piemonte",
+      "traduzione": "Per San Luca il tordo cambia casa.",
+      "spiegazione": "A metà ottobre i tordi migrano verso sud: lo sapevano bene i cacciatori delle colline piemontesi.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

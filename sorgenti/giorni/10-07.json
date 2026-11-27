@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "giorno": "10-07",
+  "santo": {
+    "nome": "Beata Vergine del Rosario",
+    "nota": "La festa fu istituita da papa Pio V per ringraziare della vittoria di Lepanto del 7 ottobre 1571, che i cristiani attribuirono alla preghiera del rosario. Il rosario, una corona di grani su cui si recitano le Ave Maria, era diffuso soprattutto dai domenicani. In Italia la Madonna del Rosario è festeggiata in moltissimi paesi, e a Pompei con la Supplica.",
+    "altri": [
+      "Santa Giustina di Padova",
+      "San Marco papa",
+      "Beato Giuseppe Toniolo"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-07-1571",
+      "anno": 1571,
+      "titolo": "Lepanto",
+      "testo": "Davanti al golfo di Lepanto, in Grecia, la flotta della Lega santa, con le galee di Venezia, della Spagna e del papa guidate da don Giovanni d'Austria, distrugge la flotta turca in poche ore. Tra i soldati cristiani c'è il giovane Miguel de Cervantes, che perderà l'uso della mano sinistra.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Battaglia di Lepanto",
+      "tono": "storico",
+      "indizio": "Domani: una grande flotta cristiana affronta i turchi davanti a un golfo greco."
+    },
+    {
+      "id": "10-07-1959",
+      "anno": 1959,
+      "titolo": "L'altra faccia della Luna",
+      "testo": "La sonda sovietica Luna 3 fotografa per la prima volta la faccia della Luna che dalla Terra non si vede mai: le foto, sfocate, mostrano pochissimi mari e moltissimi crateri.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Luna 3",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda fotografa per la prima volta la faccia nascosta della Luna."
+    },
+    {
+      "id": "10-07-1913",
+      "anno": 1913,
+      "titolo": "La catena di montaggio",
+      "testo": "Nella fabbrica Ford di Highland Park, a Detroit, entra in funzione la prima catena di montaggio in movimento: i telai delle automobili scorrono davanti agli operai, e per montare una Ford T non servono più dodici ore ma meno di tre.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Catena di montaggio",
+      "tono": "storico",
+      "indizio": "Domani: in una fabbrica di Detroit le automobili cominciano a scorrere davanti agli operai."
+    },
+    {
+      "id": "10-07-1948",
+      "anno": 1948,
+      "titolo": "La 2CV",
+      "testo": "Al Salone dell'automobile di Parigi la Citroën presenta la 2CV, l'utilitaria con il tetto di tela pensata per i contadini francesi. I giornalisti la prendono in giro, ma ne saranno costruite quasi quattro milioni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Citroën 2CV",
+      "tono": "leggero",
+      "indizio": "Domani: a Parigi si presenta una piccola auto con il tetto di tela."
+    },
+    {
+      "id": "10-07-1993",
+      "anno": 1993,
+      "titolo": "L'uomo di Altamura",
+      "testo": "Esplorando la grotta di Lamalunga, vicino ad Altamura, un gruppo di speleologi trova lo scheletro di un uomo di Neanderthal vissuto più di centomila anni fa, quasi completo e ricoperto di concrezioni di calcare. È ancora lì, imprigionato nella roccia.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Uomo di Altamura",
+      "tono": "leggero",
+      "indizio": "Domani: in una grotta pugliese degli speleologi trovano un uomo preistorico intrappolato nella roccia."
+    },
+    {
+      "id": "10-07-1919",
+      "anno": 1919,
+      "titolo": "Nasce la KLM",
+      "testo": "All'Aia nasce la KLM, la compagnia aerea olandese: è la più antica del mondo ancora in attività con il nome originale.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "KLM",
+      "tono": "leggero",
+      "indizio": "Domani: nasce la compagnia aerea più antica ancora in volo con il suo nome."
+    },
+    {
+      "id": "10-07-2008",
+      "anno": 2008,
+      "titolo": "L'asteroide annunciato",
+      "testo": "Per la prima volta un asteroide viene scoperto prima di colpire la Terra: è grande pochi metri e si disintegra nel cielo del Sudan, esattamente all'ora prevista. Gli studenti di un'università sudanese ne ritrovano centinaia di frammenti nel deserto.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "2008 TC3",
+      "tono": "leggero",
+      "indizio": "Domani: un piccolo asteroide cade sulla Terra all'ora esatta prevista dagli astronomi."
+    },
+    {
+      "id": "10-07-1849",
+      "anno": 1849,
+      "titolo": "Muore Poe",
+      "testo": "A Baltimora muore Edgar Allan Poe, trovato pochi giorni prima per strada confuso e con vestiti non suoi. La causa della morte è ancora un mistero.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Edgar Allan Poe",
+      "tono": "storico"
+    },
+    {
+      "id": "10-07-1982",
+      "anno": 1982,
+      "titolo": "Cats",
+      "testo": "A Broadway debutta il musical Cats di Andrew Lloyd Webber: resterà in scena per diciotto anni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Cats (musical)",
+      "tono": "leggero",
+      "indizio": "Domani: a Broadway debutta un musical in cui tutti i personaggi sono gatti."
+    },
+    {
+      "id": "10-07-1886",
+      "anno": 1886,
+      "titolo": "Cuba senza schiavi",
+      "testo": "La Spagna abolisce la schiavitù a Cuba.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Schiavitù a Cuba",
+      "tono": "storico",
+      "indizio": "Domani: la schiavitù viene abolita in un'isola dei Caraibi."
+    },
+    {
+      "id": "10-07-1985",
+      "anno": 1985,
+      "titolo": "L'Achille Lauro",
+      "testo": "Un commando palestinese dirotta la nave da crociera italiana Achille Lauro al largo dell'Egitto.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Dirottamento dell'Achille Lauro",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Niels Bohr",
+      "anno": 1885,
+      "chi": "fisico, premio Nobel",
+      "wiki": "Niels Bohr"
+    },
+    {
+      "nome": "Desmond Tutu",
+      "anno": 1931,
+      "chi": "arcivescovo, premio Nobel per la pace",
+      "wiki": "Desmond Tutu"
+    },
+    {
+      "nome": "Yo-Yo Ma",
+      "anno": 1955,
+      "chi": "violoncellista",
+      "wiki": "Yo-Yo Ma"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il monco di Lepanto",
+      "testo": "Cervantes combatté a Lepanto con la febbre, a bordo della galea Marquesa, e fu ferito al petto e alla mano sinistra, che non poté più usare. Ne fu sempre orgoglioso: chiamò la battaglia la più alta occasione mai vista dai secoli."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le uova nel campo arato",
+      "testo": "Il progetto della 2CV chiedeva un'auto capace di portare due contadini e cinquanta chili di patate, e di attraversare un campo arato senza rompere un cesto di uova. I francesi la chiamavano la deudeuche, e gli italiani la due cavalli."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il Neanderthal di calcare",
+      "testo": "L'uomo di Altamura è così incastrato nelle concrezioni della grotta che gli studiosi hanno deciso di non estrarlo, per non distruggerlo. Lo si può vedere solo attraverso le telecamere, e da un frammento di osso è stato ricavato il suo DNA."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "La più alta occasione che videro i secoli passati.",
+      "autore": "Miguel de Cervantes",
+      "fonte": "Don Chisciotte, prologo della seconda parte"
+    },
+    {
+      "testo": "Fare previsioni è molto difficile, soprattutto sul futuro.",
+      "autore": "attribuita a Niels Bohr",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Coloro che sognano di giorno sanno molte cose che sfuggono a chi sogna solo di notte.",
+      "autore": "Edgar Allan Poe",
+      "fonte": "Eleonora"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'aliə so' cambaneddərə d'orə.",
+      "regione": "Puglia",
+      "traduzione": "Le olive sono campanelli d'oro.",
+      "spiegazione": "Le olive che pendono dai rami sono preziose come l'oro: da loro viene la ricchezza della Puglia.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Al val tant un sōld in sorēli che in ombrene.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Vale tanto un soldo al sole quanto all'ombra.",
+      "spiegazione": "Un guadagno vale lo stesso, che si lavori al sole dei campi o all'ombra di una bottega.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

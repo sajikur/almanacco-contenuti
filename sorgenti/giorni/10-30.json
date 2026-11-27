@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "giorno": "10-30",
+  "santo": {
+    "nome": "Sant'Angelo d'Acri",
+    "nota": "Luca Antonio Falcone nacque ad Acri, in Calabria, nel 1669. Due volte lasciò il noviziato dei cappuccini, finché la terza volta resistette. Diventò un predicatore amatissimo in tutta la Calabria, parlava in modo semplice perché tutti capissero, e passò la vita a girare i paesi a piedi. È santo dal 2017.",
+    "altri": [
+      "San Saturnino di Cagliari",
+      "Sant'Alfonso Rodríguez",
+      "Beata Benvenuta Boiani"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-30-1938",
+      "anno": 1938,
+      "titolo": "La guerra dei mondi",
+      "testo": "La sera prima di Halloween, alla radio CBS, il giovane Orson Welles legge La guerra dei mondi di H. G. Wells come se fosse un notiziario in diretta: i marziani sono sbarcati nel New Jersey. Alcuni ascoltatori ci credono davvero, e il giorno dopo i giornali parlano di panico in tutta l'America.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "La guerra dei mondi (radiodramma)",
+      "tono": "leggero",
+      "indizio": "Domani: alla radio americana un giovane attore annuncia lo sbarco dei marziani."
+    },
+    {
+      "id": "10-30-1974",
+      "anno": 1974,
+      "titolo": "Rumble in the Jungle",
+      "testo": "A Kinshasa, nello Zaire, alle quattro del mattino per la televisione americana, Muhammad Ali lascia sfogare il campione George Foreman appoggiato alle corde e lo mette al tappeto all'ottava ripresa. Il pubblico grida Ali, bomaye!",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "The Rumble in the Jungle",
+      "tono": "leggero",
+      "indizio": "Domani: a Kinshasa un pugile si appoggia alle corde e riconquista il titolo."
+    },
+    {
+      "id": "10-30-1888",
+      "anno": 1888,
+      "titolo": "La prima penna a sfera",
+      "testo": "L'americano John Loud ottiene il brevetto di una penna con una pallina d'acciaio sulla punta, pensata per scrivere sul cuoio: è la prima penna a sfera, ma scrive troppo grosso per la carta e il brevetto scade senza che nessuno la produca.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Penna a sfera",
+      "tono": "leggero",
+      "indizio": "Domani: un inventore americano brevetta una penna con una pallina sulla punta."
+    },
+    {
+      "id": "10-30-1918",
+      "anno": 1918,
+      "titolo": "Trieste italiana",
+      "testo": "Mentre l'esercito austriaco si ritira, a Trieste il Comitato di salute pubblica dichiara finito il dominio austriaco; quattro giorni dopo arriveranno le navi italiane.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Storia di Trieste",
+      "tono": "storico"
+    },
+    {
+      "id": "10-30-1912",
+      "anno": 1912,
+      "titolo": "Il matrimonio di Baden-Powell",
+      "testo": "Il fondatore degli scout, Robert Baden-Powell, sposa Olave Soames, che diventerà la capa delle guide di tutto il mondo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Olave Baden-Powell",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-30-1905",
+      "anno": 1905,
+      "titolo": "Il manifesto d'ottobre",
+      "testo": "Dopo mesi di scioperi e rivolte, lo zar Nicola II promette ai russi una costituzione e un parlamento.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Manifesto di ottobre",
+      "tono": "storico"
+    },
+    {
+      "id": "10-30-1995",
+      "anno": 1995,
+      "titolo": "Il Québec resta",
+      "testo": "Con un referendum il Québec sceglie per pochissimo, il 50,6 per cento, di restare nel Canada.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Referendum in Québec del 1995",
+      "tono": "storico",
+      "indizio": "Domani: una provincia canadese decide per pochissimo di restare nel Canada."
+    },
+    {
+      "id": "10-30-1977",
+      "anno": 1977,
+      "titolo": "Renato Curi",
+      "testo": "Durante la partita tra Perugia e Juventus il centrocampista Renato Curi si accascia in campo e muore.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 2,
+      "wiki": "Renato Curi",
+      "tono": "tragico"
+    },
+    {
+      "id": "10-30-2016",
+      "anno": 2016,
+      "titolo": "Il terremoto di Norcia",
+      "testo": "Un forte terremoto colpisce l'Italia centrale: a Norcia crolla la basilica di San Benedetto.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto del Centro Italia del 2016 e del 2017",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Paul Valéry",
+      "anno": 1871,
+      "chi": "poeta",
+      "wiki": "Paul Valéry"
+    },
+    {
+      "nome": "Ezra Pound",
+      "anno": 1885,
+      "chi": "poeta",
+      "wiki": "Ezra Pound"
+    },
+    {
+      "nome": "Diego Armando Maradona",
+      "anno": 1960,
+      "chi": "calciatore",
+      "wiki": "Diego Armando Maradona"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il panico che non ci fu",
+      "testo": "Studi recenti dicono che il panico per La guerra dei mondi fu molto ingrandito dai giornali, che volevano mostrare quanto fosse pericolosa la radio, loro nuova concorrente. In realtà pochissimi americani ascoltavano quel programma."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "L'appoggio alle corde",
+      "testo": "Ali chiamò la sua tattica rope-a-dope: stava sulle corde lasciando che Foreman si stancasse a colpirlo. In Zaire il pubblico era tutto per lui, e il suo grido, Ali uccidilo, è rimasto nella storia della boxe."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il santo dei paesi",
+      "testo": "Per raggiungere i paesi più isolati della Calabria, sant'Angelo d'Acri camminava per giorni sulle mulattiere della Sila. Ad Acri si conserva il suo corpo, e la sua festa richiama pellegrini da tutto il Cosentino."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Signore e signori, interrompiamo il nostro programma.",
+      "autore": "Orson Welles",
+      "fonte": "La guerra dei mondi, 1938"
+    },
+    {
+      "testo": "Il vento si alza! Bisogna tentare di vivere!",
+      "autore": "Paul Valéry",
+      "fonte": "Il cimitero marino"
+    },
+    {
+      "testo": "Ali, bomaye!",
+      "autore": "grido del pubblico di Kinshasa",
+      "fonte": "1974"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Friddo e famme svacantano 'e lupare.",
+      "regione": "Campania",
+      "traduzione": "Freddo e fame svuotano le tane dei lupi.",
+      "spiegazione": "Quando la necessità si fa sentire anche il più prudente deve uscire allo scoperto.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "A riu buluzadu, balanzu de piscadore.",
+      "regione": "Sardegna",
+      "traduzione": "A fiume torbido, guadagno del pescatore.",
+      "spiegazione": "Chi sa approfittare della confusione degli altri ne ricava un vantaggio.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "giorno": "11-01",
+  "santo": {
+    "nome": "Tutti i Santi",
+    "nota": "La festa ricorda tutti i santi, anche quelli sconosciuti che nessun calendario nomina. Nacque a Roma quando nel 609 il Pantheon, il tempio di tutti gli dei, fu trasformato in chiesa dedicata a Maria e ai martiri; nell'835 la festa fu fissata per tutta la Chiesa al primo novembre. In Italia è giorno festivo, e la vigilia di un giorno dedicato ai defunti.",
+    "altri": [
+      "San Severino di Tivoli",
+      "San Cesario di Terracina",
+      "San Nuno Álvares Pereira"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Solennità di Ognissanti",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "11-01-1897",
+      "anno": 1897,
+      "titolo": "Nasce la Juventus",
+      "testo": "Su una panchina di corso Re Umberto, a Torino, un gruppo di studenti del liceo D'Azeglio, quasi tutti sotto i diciotto anni, fonda lo Sport Club Juventus: in latino, giovinezza. All'inizio la maglia è rosa con la cravatta nera.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Juventus Football Club",
+      "tono": "leggero",
+      "indizio": "Domani: su una panchina torinese degli studenti fondano una squadra di calcio."
+    },
+    {
+      "id": "11-01-1964",
+      "anno": 1964,
+      "titolo": "La metropolitana di Milano",
+      "testo": "Si inaugura la prima linea della metropolitana di Milano, la linea rossa, da Lotto a Sesto Marelli: il primo giorno la provano migliaia di milanesi curiosi. Le stazioni sono disegnate dall'architetto Franco Albini con il grafico Bob Noorda.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Linea M1 della metropolitana di Milano",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano parte il primo treno della metropolitana rossa."
+    },
+    {
+      "id": "11-01-1611",
+      "anno": 1611,
+      "titolo": "La tempesta",
+      "testo": "Nel palazzo di Whitehall, a Londra, i comici del re recitano per la prima volta La tempesta di Shakespeare: il mago Prospero, l'isola incantata, lo spirito Ariel. Sarà una delle ultime commedie scritte dal poeta.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "La tempesta",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra si recita per la prima volta la storia di un mago su un'isola incantata."
+    },
+    {
+      "id": "11-01-1800",
+      "anno": 1800,
+      "titolo": "Il primo presidente alla Casa Bianca",
+      "testo": "Il presidente John Adams entra a vivere nella casa del presidente a Washington, ancora umida e con i muri da finire: è il primo abitante della Casa Bianca. La moglie Abigail stenderà il bucato nella grande sala delle feste.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Casa Bianca",
+      "tono": "leggero",
+      "indizio": "Domani: un presidente americano va ad abitare in una casa nuova ancora da finire."
+    },
+    {
+      "id": "11-01-1993",
+      "anno": 1993,
+      "titolo": "Nasce l'Unione europea",
+      "testo": "Entra in vigore il trattato di Maastricht: la Comunità europea diventa l'Unione europea, con una cittadinanza comune e la strada aperta verso l'euro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Maastricht",
+      "tono": "storico",
+      "indizio": "Domani: entra in vigore il trattato che fa nascere l'Unione europea."
+    },
+    {
+      "id": "11-01-1503",
+      "anno": 1503,
+      "titolo": "Giulio II",
+      "testo": "Il cardinale Giuliano della Rovere viene eletto papa con il nome di Giulio II: sarà il papa guerriero che chiamerà Michelangelo e Raffaello a Roma.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Giulio II",
+      "tono": "storico"
+    },
+    {
+      "id": "11-01-1918",
+      "anno": 1918,
+      "titolo": "L'impresa di Pola",
+      "testo": "Nella notte due ufficiali italiani, Raffaele Rossetti e Raffaele Paolucci, entrano nel porto di Pola con un piccolo siluro guidato e affondano la corazzata austriaca Viribus Unitis.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Impresa di Pola",
+      "tono": "storico"
+    },
+    {
+      "id": "11-01-1900",
+      "anno": 1900,
+      "titolo": "Nasce il Palermo",
+      "testo": "Il commerciante inglese Ignatius Majo Pagano fonda a Palermo l'Anglo Palermitan Athletic and Football Club, antenato del Palermo calcio.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Palermo Football Club",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-01-1848",
+      "anno": 1848,
+      "titolo": "Medicina per le donne",
+      "testo": "A Boston apre la prima scuola di medicina per donne degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "New England Female Medical College",
+      "tono": "storico"
+    },
+    {
+      "id": "11-01-1911",
+      "anno": 1911,
+      "titolo": "Il primo bombardamento aereo",
+      "testo": "In Libia il tenente Giulio Gavotti lancia a mano quattro piccole bombe dal suo aereo su un accampamento turco: è il primo bombardamento aereo della storia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Giulio Gavotti",
+      "tono": "storico"
+    },
+    {
+      "id": "11-01-1755",
+      "anno": 1755,
+      "titolo": "Il terremoto di Lisbona",
+      "testo": "Il giorno di Ognissanti un terremoto, un maremoto e gli incendi distruggono Lisbona.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto di Lisbona del 1755",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Antonio Canova",
+      "anno": 1757,
+      "chi": "scultore",
+      "wiki": "Antonio Canova"
+    },
+    {
+      "nome": "Stephen Crane",
+      "anno": 1871,
+      "chi": "scrittore",
+      "wiki": "Stephen Crane"
+    },
+    {
+      "nome": "Gary Player",
+      "anno": 1935,
+      "chi": "golfista",
+      "wiki": "Gary Player"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "La maglia rosa",
+      "testo": "La Juventus giocò i primi anni con maglie rosa, che sbiadivano a ogni lavaggio. Nel 1903 un socio inglese, John Savage, ne fece arrivare un nuovo set da Nottingham: erano a strisce bianche e nere come quelle del Notts County, e la squadra non le cambiò più."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "La linea rossa",
+      "testo": "Le stazioni della prima metropolitana di Milano hanno lungo le pareti una fascia rossa all'altezza delle mani, con i nomi delle fermate ripetuti spesso, perché si leggano dal treno in corsa. Il progetto vinse il Compasso d'oro, il premio italiano del design."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Dal tempio di tutti gli dei",
+      "testo": "Il Pantheon, costruito da Adriano, era il tempio dedicato a tutti gli dei di Roma. Quando l'imperatore Foca lo regalò a papa Bonifacio IV, il papa lo dedicò a Maria e a tutti i martiri: si racconta che vi fece portare ventotto carri di ossa dalle catacombe."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Noi siamo fatti della stessa sostanza dei sogni.",
+      "autore": "William Shakespeare",
+      "fonte": "La tempesta"
+    },
+    {
+      "testo": "Possano solo uomini onesti e saggi governare sotto questo tetto.",
+      "autore": "John Adams",
+      "fonte": "lettera alla moglie, 1800"
+    },
+    {
+      "testo": "Vidi una moltitudine immensa, che nessuno poteva contare.",
+      "autore": "Apocalisse",
+      "fonte": "capitolo 7"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "D'Ognəssandə ognə zippərə chiandə.",
+      "regione": "Puglia",
+      "traduzione": "Per Ognissanti pianta ogni ramoscello.",
+      "spiegazione": "All'inizio di novembre è il momento giusto per piantare alberi e talee, che metteranno radici durante l'inverno.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "A-i Santi se veste i fantin, a San Martin grandi e piccin.",
+      "regione": "Liguria",
+      "traduzione": "Per Ognissanti si vestono i bambini, a San Martino grandi e piccini.",
+      "spiegazione": "Con l'arrivo del freddo si tirano fuori i vestiti pesanti: prima per i bambini, a novembre inoltrato per tutti.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    }
+  ],
+  "prima_pagina": null
+}

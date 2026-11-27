@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "giorno": "11-04",
+  "santo": {
+    "nome": "San Carlo Borromeo",
+    "nota": "Nato ad Arona nel 1538 in una famiglia ricchissima, nipote di papa Pio IV, fu fatto cardinale a ventun anni. Arcivescovo di Milano, applicò con energia le riforme del concilio di Trento, fondò seminari e visitò a piedi le valli più lontane della diocesi. Durante la peste del 1576 restò in città a curare i malati. Sopra Arona c'è il San Carlone, la sua statua gigante di rame.",
+    "altri": [
+      "Santi Vitale e Agricola",
+      "San Felice di Valois",
+      "Sant'Emerico d'Ungheria"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giorno dell'Unità nazionale e Giornata delle forze armate",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "11-04-1918",
+      "anno": 1918,
+      "titolo": "La fine della Grande guerra",
+      "testo": "Alle tre del pomeriggio entra in vigore l'armistizio di Villa Giusti: per l'Italia la Grande guerra è finita. Il generale Armando Diaz firma il bollettino della vittoria, che sarà inciso su lapidi in tutti i comuni d'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Bollettino della Vittoria",
+      "tono": "storico",
+      "indizio": "Domani: alle tre del pomeriggio per l'Italia finisce la Grande guerra."
+    },
+    {
+      "id": "11-04-1922",
+      "anno": 1922,
+      "titolo": "Il gradino di Tutankhamon",
+      "testo": "Nella Valle dei Re gli operai dell'archeologo Howard Carter scoprono un gradino di pietra scavato nella roccia: è l'inizio della scala che porta alla tomba di Tutankhamon, l'unica tomba di un faraone trovata quasi intatta.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Tomba di Tutankhamon",
+      "tono": "leggero",
+      "indizio": "Domani: in Egitto degli operai trovano un gradino scavato nella roccia."
+    },
+    {
+      "id": "11-04-1737",
+      "anno": 1737,
+      "titolo": "Il teatro San Carlo",
+      "testo": "A Napoli, nel giorno dell'onomastico del re Carlo di Borbone, si inaugura il teatro di San Carlo, costruito in otto mesi accanto al palazzo reale: è il più antico teatro d'opera d'Europa ancora attivo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Teatro di San Carlo",
+      "tono": "leggero",
+      "indizio": "Domani: a Napoli si inaugura il più antico teatro d'opera ancora attivo in Europa."
+    },
+    {
+      "id": "11-04-1921",
+      "anno": 1921,
+      "titolo": "Il Milite ignoto",
+      "testo": "Dopo un viaggio in treno da Aquileia tra folle commosse, la salma di un soldato sconosciuto morto nella Grande guerra viene sepolta all'Altare della patria, a Roma, sotto la statua della dea Roma.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Milite Ignoto (Italia)",
+      "tono": "storico",
+      "indizio": "Domani: un soldato senza nome viene sepolto al centro di Roma."
+    },
+    {
+      "id": "11-04-1869",
+      "anno": 1869,
+      "titolo": "Nasce Nature",
+      "testo": "A Londra esce il primo numero di Nature, una rivista settimanale di scienza per tutti: diventerà la rivista scientifica più famosa del mondo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Nature",
+      "tono": "leggero",
+      "indizio": "Domani: esce a Londra il primo numero di una rivista di scienza."
+    },
+    {
+      "id": "11-04-1879",
+      "anno": 1879,
+      "titolo": "Il cassiere incorruttibile",
+      "testo": "Il gestore di un saloon di Dayton, James Ritty, brevetta il registratore di cassa, che chiama il cassiere incorruttibile: lo ha inventato per impedire ai suoi baristi di rubare dalla cassa.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Registratore di cassa",
+      "tono": "leggero",
+      "indizio": "Domani: il padrone di un saloon brevetta una macchina che impedisce di rubare dalla cassa."
+    },
+    {
+      "id": "11-04-1961",
+      "anno": 1961,
+      "titolo": "Il secondo canale",
+      "testo": "Comincia a trasmettere il Secondo programma della RAI, il secondo canale televisivo italiano: finalmente si può scegliere che cosa guardare.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Rai 2",
+      "tono": "leggero",
+      "indizio": "Domani: la televisione italiana accende un secondo canale."
+    },
+    {
+      "id": "11-04-1812",
+      "anno": 1812,
+      "titolo": "L'osservatorio di Capodimonte",
+      "testo": "A Napoli si posa la prima pietra dell'osservatorio astronomico sulla collina di Miradois, a Capodimonte.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Osservatorio astronomico di Capodimonte",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-04-1852",
+      "anno": 1852,
+      "titolo": "Cavour al governo",
+      "testo": "Camillo Benso di Cavour diventa per la prima volta presidente del Consiglio del Regno di Sardegna.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Camillo Benso, conte di Cavour",
+      "tono": "storico"
+    },
+    {
+      "id": "11-04-1924",
+      "anno": 1924,
+      "titolo": "La prima governatrice",
+      "testo": "Nel Wyoming Nellie Tayloe Ross è la prima donna eletta governatore di uno stato americano.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Nellie Tayloe Ross",
+      "tono": "storico"
+    },
+    {
+      "id": "11-04-1966",
+      "anno": 1966,
+      "titolo": "L'alluvione di Firenze",
+      "testo": "L'Arno esce dagli argini e invade Firenze; acqua alta eccezionale anche a Venezia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Alluvione di Firenze del 4 novembre 1966",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Will Rogers",
+      "anno": 1879,
+      "chi": "attore e umorista",
+      "wiki": "Will Rogers"
+    },
+    {
+      "nome": "Walter Cronkite",
+      "anno": 1916,
+      "chi": "giornalista televisivo",
+      "wiki": "Walter Cronkite"
+    },
+    {
+      "nome": "Robert Mapplethorpe",
+      "anno": 1946,
+      "chi": "fotografo",
+      "wiki": "Robert Mapplethorpe"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Dentro il San Carlone",
+      "testo": "La statua di San Carlo sopra Arona, alta più di ventitré metri, è fatta di lastre di rame battute a mano su un'armatura di ferro. Si può salire al suo interno con delle scale ripide e guardare il lago Maggiore dagli occhi e dalle orecchie del santo."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La madre che scelse",
+      "testo": "La salma del Milite ignoto fu scelta ad Aquileia tra undici bare di soldati sconosciuti da Maria Bergamas, una madre triestina il cui figlio era morto in guerra senza essere ritrovato. Le altre dieci sono sepolte nel cimitero dietro la basilica di Aquileia."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Cose meravigliose",
+      "testo": "Ci vollero altre tre settimane per arrivare alla porta sigillata. Quando Carter ci fece un piccolo foro e guardò dentro con una candela, il suo finanziatore Lord Carnarvon gli chiese se vedeva qualcosa. Carter rispose: sì, cose meravigliose."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "I resti di quello che fu uno dei più potenti eserciti del mondo risalgono in disordine e senza speranza le valli che avevano disceso con orgogliosa sicurezza.",
+      "autore": "Armando Diaz",
+      "fonte": "Bollettino della vittoria"
+    },
+    {
+      "testo": "Parlare dei morti è farli rivivere.",
+      "autore": "detto dell'antico Egitto",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Le anime si conquistano in ginocchio.",
+      "autore": "attribuita a San Carlo Borromeo",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Da Ognissanti a Natale i fornai perdono il capitale.",
+      "regione": "Toscana",
+      "traduzione": "Da Ognissanti a Natale i fornai perdono il loro capitale.",
+      "spiegazione": "Tra novembre e dicembre si fanno in casa molti dolci e pani di festa, e i fornai vendono poco.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Ogni fruttu voli la so staggiuni.",
+      "regione": "Sicilia",
+      "traduzione": "Ogni frutto vuole la sua stagione.",
+      "spiegazione": "Ogni cosa ha il suo momento: inutile forzare i tempi.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    }
+  ],
+  "prima_pagina": null
+}

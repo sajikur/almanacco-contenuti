@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "giorno": "11-02",
+  "santo": {
+    "nome": "Commemorazione dei defunti",
+    "nota": "Il giorno dopo Ognissanti la Chiesa ricorda tutti i morti. La ricorrenza fu introdotta nel 998 dall'abate Odilone nei monasteri di Cluny e si diffuse in tutta l'Europa. In Italia è il giorno delle visite ai cimiteri e dei fiori sulle tombe, e in molte regioni dei dolci tradizionali come le fave dei morti, le ossa dei morti e il pane dei morti.",
+    "altri": [
+      "San Giusto di Trieste",
+      "San Malachia di Armagh",
+      "San Vittorino di Petovio"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-02-2000",
+      "anno": 2000,
+      "titolo": "Si comincia ad abitare lo spazio",
+      "testo": "L'astronauta americano William Shepherd e i cosmonauti russi Jurij Gidzenko e Sergej Krikalëv entrano nella Stazione spaziale internazionale: da quel giorno nello spazio c'è sempre stato almeno un essere umano.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Expedition 1",
+      "tono": "leggero",
+      "indizio": "Domani: tre uomini entrano in una stazione spaziale, e da quel giorno lo spazio non resterà più vuoto."
+    },
+    {
+      "id": "11-02-1936",
+      "anno": 1936,
+      "titolo": "La televisione della BBC",
+      "testo": "Dal palazzo di Alexandra Palace, a Londra, la BBC comincia le prime trasmissioni televisive regolari ad alta definizione del mondo: pochi minuti al giorno, visti da qualche centinaio di apparecchi.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "BBC Television",
+      "tono": "leggero",
+      "indizio": "Domani: da un palazzo londinese partono le prime trasmissioni televisive regolari."
+    },
+    {
+      "id": "11-02-1947",
+      "anno": 1947,
+      "titolo": "L'oca di abete",
+      "testo": "Nel porto di Long Beach, in California, il miliardario Howard Hughes porta in volo per un minuto, a venti metri dall'acqua, il suo gigantesco idrovolante di legno H-4 Hercules, chiamato per scherno l'oca di abete: è l'aereo con l'apertura alare più grande mai costruita fino ad allora. Non volerà mai più.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Hughes H-4 Hercules",
+      "tono": "leggero",
+      "indizio": "Domani: un idrovolante di legno gigantesco vola per un minuto e mai più."
+    },
+    {
+      "id": "11-02-1948",
+      "anno": 1948,
+      "titolo": "Dewey batte Truman",
+      "testo": "Si vota per il presidente degli Stati Uniti. Tutti i sondaggi danno per vincente il repubblicano Thomas Dewey, e il Chicago Tribune stampa in anticipo il titolo Dewey batte Truman. Vince invece Harry Truman, che il giorno dopo si fa fotografare sorridente con il giornale in mano.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Elezioni presidenziali negli Stati Uniti d'America del 1948",
+      "tono": "leggero",
+      "indizio": "Domani: un giornale americano annuncia il vincitore sbagliato delle elezioni."
+    },
+    {
+      "id": "11-02-1960",
+      "anno": 1960,
+      "titolo": "Lady Chatterley assolta",
+      "testo": "A Londra una giuria assolve l'editore Penguin, processato per oscenità per aver pubblicato L'amante di Lady Chatterley di D. H. Lawrence. In pochi mesi il libro vende tre milioni di copie.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "L'amante di Lady Chatterley",
+      "tono": "leggero",
+      "indizio": "Domani: a Londra un processo per un romanzo finisce con l'assoluzione dell'editore."
+    },
+    {
+      "id": "11-02-1930",
+      "anno": 1930,
+      "titolo": "L'imperatore d'Etiopia",
+      "testo": "Ad Addis Abeba il ras Tafari Makonnen viene incoronato imperatore d'Etiopia con il nome di Hailé Selassié.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Hailé Selassié",
+      "tono": "storico",
+      "indizio": "Domani: un ras viene incoronato imperatore d'Etiopia."
+    },
+    {
+      "id": "11-02-1917",
+      "anno": 1917,
+      "titolo": "La dichiarazione Balfour",
+      "testo": "Il ministro degli esteri inglese Arthur Balfour scrive che il governo vede con favore la creazione di una sede nazionale per il popolo ebraico in Palestina.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Dichiarazione Balfour",
+      "tono": "storico"
+    },
+    {
+      "id": "11-02-1983",
+      "anno": 1983,
+      "titolo": "Il giorno di Martin Luther King",
+      "testo": "Il presidente Reagan firma la legge che fa del terzo lunedì di gennaio una festa nazionale in onore di Martin Luther King.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Martin Luther King Day",
+      "tono": "storico",
+      "indizio": "Domani: l'America dedica una festa nazionale a Martin Luther King."
+    },
+    {
+      "id": "11-02-2001",
+      "anno": 2001,
+      "titolo": "Monsters & Co.",
+      "testo": "Esce Monsters & Co. della Pixar, la storia dei mostri che di notte spaventano i bambini per produrre energia con le loro urla.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Monsters & Co.",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-02-1975",
+      "anno": 1975,
+      "titolo": "Pier Paolo Pasolini",
+      "testo": "All'idroscalo di Ostia viene trovato il corpo dello scrittore e regista Pier Paolo Pasolini.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 2,
+      "wiki": "Pier Paolo Pasolini",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Maria Antonietta",
+      "anno": 1755,
+      "chi": "regina di Francia",
+      "wiki": "Maria Antonietta"
+    },
+    {
+      "nome": "Luchino Visconti",
+      "anno": 1906,
+      "chi": "regista del Gattopardo",
+      "wiki": "Luchino Visconti"
+    },
+    {
+      "nome": "Burt Lancaster",
+      "anno": 1913,
+      "chi": "attore",
+      "wiki": "Burt Lancaster"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "I dolci dei morti",
+      "testo": "In Sicilia, la notte tra l'1 e il 2 novembre, i morti portano ai bambini giocattoli e dolci, come la frutta di martorana fatta di pasta di mandorle. In Lombardia si mangia il pan dei morti, in Toscana e nel Lazio le fave dei morti, in Piemonte le ossa dei morti."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Due sistemi a settimane alterne",
+      "testo": "All'inizio la BBC usava due sistemi televisivi diversi, quello meccanico dell'inventore John Logie Baird e quello elettronico della Marconi-EMI, che si alternavano ogni settimana. Dopo tre mesi vinse quello elettronico."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "San Giusto",
+      "testo": "San Giusto, ricordato oggi, è il patrono di Trieste: secondo la tradizione fu un cristiano annegato nel golfo con dei pesi legati al corpo, nel 303. La cattedrale sul colle che domina la città porta il suo nome."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "A egregie cose il forte animo accendono l'urne de' forti.",
+      "autore": "Ugo Foscolo",
+      "fonte": "Dei sepolcri"
+    },
+    {
+      "testo": "'A morte 'o ssaje ched'è? È una livella.",
+      "autore": "Totò",
+      "fonte": "'A livella"
+    },
+    {
+      "testo": "Dewey batte Truman.",
+      "autore": "Chicago Tribune",
+      "fonte": "titolo del 3 novembre 1948"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A li Morti a niva a li porti, a li Santi a niva a li canti.",
+      "regione": "Calabria",
+      "traduzione": "Ai Morti la neve alle porte, ai Santi la neve agli angoli.",
+      "spiegazione": "Tra Ognissanti e i Morti, in Calabria, l'inverno bussa già alle porte.",
+      "fonte": "Wikiquote, Proverbi catanzaresi"
+    },
+    {
+      "testo": "A-i morti, bacilli e stocchefisce no gh'è casa che no i condisce.",
+      "regione": "Liguria",
+      "traduzione": "Per i Morti, fave secche e stoccafisso: non c'è casa che non li cucini.",
+      "spiegazione": "A Genova il giorno dei Morti si mangiavano fave secche e stoccafisso, un piatto povero che si trovava in ogni casa.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    }
+  ],
+  "prima_pagina": null
+}

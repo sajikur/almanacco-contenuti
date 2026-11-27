@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "giorno": "11-03",
+  "santo": {
+    "nome": "San Martino de Porres",
+    "nota": "Nato a Lima nel 1579, figlio di un nobile spagnolo e di una schiava liberata di origine africana, fu disprezzato da ragazzo per il colore della pelle. Entrò tra i domenicani come servitore e vi rimase da fratello laico: curava i malati, i poveri e perfino gli animali. Si racconta che facesse mangiare dallo stesso piatto un cane, un gatto e un topo.",
+    "altri": [
+      "San Berardo dei Marsi",
+      "San Libertino di Agrigento",
+      "San Pirmino"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "11-03-1918",
+      "anno": 1918,
+      "titolo": "L'armistizio di Villa Giusti",
+      "testo": "A Villa Giusti, vicino a Padova, i rappresentanti dell'Austria-Ungheria firmano l'armistizio con l'Italia, che entrerà in vigore il giorno dopo alle tre del pomeriggio. Lo stesso giorno il cacciatorpediniere Audace attracca a Trieste, accolto da una folla in festa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Armistizio di Villa Giusti",
+      "tono": "storico",
+      "indizio": "Domani: in una villa veneta l'Austria firma la fine della guerra con l'Italia."
+    },
+    {
+      "id": "11-03-1957",
+      "anno": 1957,
+      "titolo": "Laika in orbita",
+      "testo": "L'Unione Sovietica lancia lo Sputnik 2 con a bordo Laika, una cagnolina randagia trovata per le strade di Mosca: è il primo essere vivente a girare intorno alla Terra. Non era previsto di riportarla indietro, e morì poche ore dopo il lancio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Laika",
+      "tono": "storico",
+      "indizio": "Domani: una cagnolina randagia di Mosca è il primo essere vivente in orbita."
+    },
+    {
+      "id": "11-03-1810",
+      "anno": 1810,
+      "titolo": "Il debutto di Rossini",
+      "testo": "Al teatro San Moisè di Venezia va in scena La cambiale di matrimonio, la prima opera rappresentata del diciottenne Gioachino Rossini: una farsa comica in un atto, che piace molto.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "La cambiale di matrimonio",
+      "tono": "leggero",
+      "indizio": "Domani: a Venezia debutta l'opera di un compositore di diciotto anni."
+    },
+    {
+      "id": "11-03-1903",
+      "anno": 1903,
+      "titolo": "Panama indipendente",
+      "testo": "Con l'aiuto degli Stati Uniti, che vogliono scavare il canale, Panama si dichiara indipendente dalla Colombia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Separazione di Panama dalla Colombia",
+      "tono": "storico"
+    },
+    {
+      "id": "11-03-1867",
+      "anno": 1867,
+      "titolo": "Mentana",
+      "testo": "A Mentana le camicie rosse di Garibaldi, che marciano su Roma, sono sconfitte dalle truppe del papa e dai francesi con i nuovi fucili chassepot.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Mentana",
+      "tono": "storico"
+    },
+    {
+      "id": "11-03-1911",
+      "anno": 1911,
+      "titolo": "La Chevrolet",
+      "testo": "A Detroit il pilota svizzero Louis Chevrolet e William Durant fondano la casa automobilistica Chevrolet.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Chevrolet",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-03-1971",
+      "anno": 1971,
+      "titolo": "Il manuale di Unix",
+      "testo": "Ai laboratori Bell Ken Thompson e Dennis Ritchie pubblicano la prima edizione del manuale del sistema operativo Unix.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Unix",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-03-1973",
+      "anno": 1973,
+      "titolo": "Mariner 10",
+      "testo": "Parte la sonda americana Mariner 10: sarà la prima a visitare Mercurio, usando la spinta di Venere.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mariner 10",
+      "tono": "leggero"
+    },
+    {
+      "id": "11-03-1838",
+      "anno": 1838,
+      "titolo": "Il Times of India",
+      "testo": "A Bombay esce il primo numero del giornale che diventerà il Times of India.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "The Times of India",
+      "tono": "leggero",
+      "indizio": "Domani: a Bombay esce il primo numero di un grande giornale indiano."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Benvenuto Cellini",
+      "anno": 1500,
+      "chi": "orafo e scultore del Perseo",
+      "wiki": "Benvenuto Cellini"
+    },
+    {
+      "nome": "Karl Baedeker",
+      "anno": 1801,
+      "chi": "editore delle guide di viaggio",
+      "wiki": "Karl Baedeker"
+    },
+    {
+      "nome": "Vincenzo Bellini",
+      "anno": 1801,
+      "chi": "compositore della Norma",
+      "wiki": "Vincenzo Bellini"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La cagnolina di strada",
+      "testo": "I sovietici scelsero cani randagi perché erano abituati al freddo e alla fame. Laika, che in russo vuol dire abbaiatrice, aveva circa tre anni e pesava sei chili. A Mosca c'è un monumento in suo onore, una cagnolina in piedi su un razzo."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Due nati lo stesso giorno",
+      "testo": "Vincenzo Bellini e Karl Baedeker nacquero lo stesso giorno, nel 1801: uno a Catania, l'altro a Essen. Il primo scrisse la Norma e la Sonnambula, il secondo inventò le guide di viaggio rosse che i turisti dell'Ottocento portavano sempre in tasca."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Ventiquattro ore",
+      "testo": "A Villa Giusti l'armistizio fissava la fine dei combattimenti per le tre del pomeriggio del giorno dopo. Nelle ventiquattro ore di differenza, mentre molti reparti austriaci credevano che la guerra fosse già finita, l'esercito italiano continuò ad avanzare fino a Trento e a Udine e catturò moltissimi prigionieri."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Ah! non credea mirarti sì presto estinto, o fiore.",
+      "autore": "Felice Romani",
+      "fonte": "La sonnambula"
+    },
+    {
+      "testo": "Tutti gli uomini d'ogni sorte doverieno di lor propria mano descrivere la loro vita.",
+      "autore": "Benvenuto Cellini",
+      "fonte": "Vita"
+    },
+    {
+      "testo": "Portate i pesi gli uni degli altri.",
+      "autore": "San Paolo",
+      "fonte": "Lettera ai Galati"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quànd la mòrt la vîn, an gh'è brisa ùss c'al tîn.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Quando arriva la morte, non c'è porta che tenga.",
+      "spiegazione": "Davanti alla morte nessuno può chiudersi in casa: è uguale per tutti.",
+      "fonte": "Wikiquote, Proverbi modenesi"
+    },
+    {
+      "testo": "Tutta la ruggia ne porta la mola.",
+      "regione": "Campania",
+      "traduzione": "La mola porta via tutta la ruggine.",
+      "spiegazione": "Con il tempo e la pazienza ogni difetto si corregge, come la pietra della mola toglie la ruggine dal coltello.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

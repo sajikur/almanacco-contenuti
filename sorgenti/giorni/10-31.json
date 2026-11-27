@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "giorno": "10-31",
+  "santo": {
+    "nome": "San Volfango",
+    "nota": "Monaco benedettino di origine sveva, fu maestro a Einsiedeln e missionario tra gli Ungari, poi vescovo di Ratisbona dal 972. Fu precettore del futuro imperatore Enrico II. Secondo la leggenda si ritirò per un periodo a vivere da eremita sulle rive di un lago austriaco, che ancora oggi si chiama Wolfgangsee, il lago di Volfango.",
+    "altri": [
+      "Sant'Antonino di Milano",
+      "Beata Irene Stefani",
+      "Beato Tommaso Bellacci"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata mondiale del risparmio",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Vigilia di Ognissanti, Halloween",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa della Riforma",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "10-31-1517",
+      "anno": 1517,
+      "titolo": "Le novantacinque tesi",
+      "testo": "Secondo la tradizione il frate agostiniano Martin Lutero affigge sulla porta della chiesa del castello di Wittenberg novantacinque tesi contro la vendita delle indulgenze. È l'inizio della Riforma protestante, che dividerà la Chiesa d'Occidente.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "95 tesi",
+      "tono": "storico",
+      "indizio": "Domani: un frate tedesco affigge le sue tesi sulla porta di una chiesa."
+    },
+    {
+      "id": "10-31-1512",
+      "anno": 1512,
+      "titolo": "La volta della Sistina",
+      "testo": "Alla vigilia di Ognissanti papa Giulio II celebra i vespri nella Cappella Sistina e mostra al mondo la volta affrescata da Michelangelo in quattro anni di lavoro, in piedi su un ponteggio, con la testa all'indietro: i profeti, le sibille e la creazione di Adamo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Volta della Cappella Sistina",
+      "tono": "leggero",
+      "indizio": "Domani: un papa mostra al mondo un soffitto dipinto in quattro anni da uno scultore."
+    },
+    {
+      "id": "10-31-1284",
+      "anno": 1284,
+      "titolo": "Il ducato d'oro",
+      "testo": "Il Maggior consiglio di Venezia decide di coniare il ducato, una moneta d'oro puro che diventerà, con il nome di zecchino, la moneta più stimata del Mediterraneo per cinquecento anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Ducato veneziano",
+      "tono": "storico",
+      "indizio": "Domani: Venezia decide di coniare una moneta d'oro che durerà cinquecento anni."
+    },
+    {
+      "id": "10-31-1893",
+      "anno": 1893,
+      "titolo": "L'Italia sincronizza gli orologi",
+      "testo": "A mezzanotte l'Italia adotta l'ora dell'Europa centrale: da quel momento tutti gli orologi del paese, da Torino a Palermo, segnano la stessa ora, mentre prima ogni città aveva la sua ora del sole.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Fuso orario",
+      "tono": "leggero",
+      "indizio": "Domani: a mezzanotte tutti gli orologi d'Italia cominciano a segnare la stessa ora."
+    },
+    {
+      "id": "10-31-1992",
+      "anno": 1992,
+      "titolo": "La riabilitazione di Galileo",
+      "testo": "Davanti alla Pontificia accademia delle scienze Giovanni Paolo II riconosce gli errori commessi dai teologi che condannarono Galileo Galilei più di trecentocinquant'anni prima.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Galileo Galilei",
+      "tono": "storico",
+      "indizio": "Domani: un papa riconosce gli errori di chi condannò Galileo."
+    },
+    {
+      "id": "10-31-1926",
+      "anno": 1926,
+      "titolo": "Muore Houdini",
+      "testo": "A Detroit, nel giorno di Halloween, muore il grande illusionista Harry Houdini, il re delle evasioni. Per anni la moglie terrà sedute spiritiche ogni 31 ottobre aspettando un suo messaggio, che non arriverà mai.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Harry Houdini",
+      "tono": "storico",
+      "indizio": "Domani: nel giorno di Halloween muore il re delle evasioni."
+    },
+    {
+      "id": "10-31-1975",
+      "anno": 1975,
+      "titolo": "Bohemian Rhapsody",
+      "testo": "I Queen pubblicano come singolo Bohemian Rhapsody, sei minuti di ballata, opera e rock: la casa discografica la trovava troppo lunga per la radio. Sarà in cima alle classifiche inglesi per nove settimane.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Bohemian Rhapsody",
+      "tono": "leggero",
+      "indizio": "Domani: esce una canzone di sei minuti che la casa discografica trovava troppo lunga."
+    },
+    {
+      "id": "10-31-1941",
+      "anno": 1941,
+      "titolo": "Il Monte Rushmore finito",
+      "testo": "Dopo quattordici anni di lavori si chiude il cantiere del Monte Rushmore: i volti dei quattro presidenti sono finiti.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Monte Rushmore",
+      "tono": "leggero",
+      "indizio": "Domani: sono finiti i quattro volti di presidenti scolpiti nella montagna."
+    },
+    {
+      "id": "10-31-1961",
+      "anno": 1961,
+      "titolo": "Stalin fuori dal mausoleo",
+      "testo": "Di notte il corpo imbalsamato di Stalin viene tolto dal mausoleo di Lenin, sulla Piazza Rossa, e sepolto lì accanto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Iosif Stalin",
+      "tono": "storico"
+    },
+    {
+      "id": "10-31-2011",
+      "anno": 2011,
+      "titolo": "Sette miliardi",
+      "testo": "Secondo le Nazioni Unite la popolazione del mondo raggiunge i sette miliardi di persone.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Popolazione mondiale",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-31-2002",
+      "anno": 2002,
+      "titolo": "San Giuliano di Puglia",
+      "testo": "Un terremoto in Molise fa crollare la scuola elementare di San Giuliano di Puglia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto del Molise del 2002",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jan Vermeer",
+      "anno": 1632,
+      "chi": "pittore della Ragazza con l'orecchino di perla",
+      "wiki": "Jan Vermeer"
+    },
+    {
+      "nome": "John Keats",
+      "anno": 1795,
+      "chi": "poeta",
+      "wiki": "John Keats"
+    },
+    {
+      "nome": "Peter Jackson",
+      "anno": 1961,
+      "chi": "regista del Signore degli anelli",
+      "wiki": "Peter Jackson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La notte di tutti i santi",
+      "testo": "Halloween viene da All Hallows' Eve, la vigilia di Ognissanti. Si è sovrapposta a un'antica festa celtica, Samhain, che segnava l'inizio dell'inverno. In molti paesi italiani esistevano usanze simili, come le zucche intagliate con un lume dentro e i dolci per i morti."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "In piedi, non sdraiato",
+      "testo": "Contrariamente a quanto si crede, Michelangelo non dipinse la volta della Sistina sdraiato, ma in piedi, con il collo piegato all'indietro e la pittura che gli colava sul viso. In un sonetto scherzoso scrisse che gli era venuto il gozzo per la fatica."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La giornata del risparmio",
+      "testo": "La giornata mondiale del risparmio nacque a Milano il 31 ottobre 1924, alla fine del primo congresso internazionale delle casse di risparmio. In Italia per decenni le scuole regalavano ai bambini un salvadanaio."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Qui sto. Non posso fare altrimenti.",
+      "autore": "attribuita a Martin Lutero",
+      "fonte": "dieta di Worms, 1521"
+    },
+    {
+      "testo": "I' ho già fatto un gozzo in questo stento.",
+      "autore": "Michelangelo Buonarroti",
+      "fonte": "Rime"
+    },
+    {
+      "testo": "Una cosa bella è una gioia per sempre.",
+      "autore": "John Keats",
+      "fonte": "Endimione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi non ha orto e non ammazza porco, tutto l'anno sta a muso torto.",
+      "regione": "Toscana",
+      "traduzione": "Chi non ha l'orto e non ammazza il maiale sta di malumore tutto l'anno.",
+      "spiegazione": "L'orto e il maiale ammazzato d'inverno erano la sicurezza della famiglia contadina: senza, l'anno era magro.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Ël basin a l'è na fruta ch'as cheuj mac an sla pianta.",
+      "regione": "Piemonte",
+      "traduzione": "Il bacio è un frutto che si coglie solo sulla pianta.",
+      "spiegazione": "Un bacio non si conserva e non si compra: va colto al momento giusto, come un frutto maturo.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

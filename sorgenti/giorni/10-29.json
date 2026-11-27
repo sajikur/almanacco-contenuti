@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "giorno": "10-29",
+  "santo": {
+    "nome": "San Gaetano Errico",
+    "nota": "Nato a Secondigliano, vicino a Napoli, nel 1791, figlio di un fabbricante di pasta, fu per tutta la vita prete nel suo paese. Fondò i Missionari dei Sacri Cuori di Gesù e di Maria, che predicavano nelle campagne del Regno di Napoli, e passava ore a confessare. È santo dal 2008.",
+    "altri": [
+      "Beata Chiara Badano",
+      "Sant'Onorato di Vercelli",
+      "San Narciso di Gerusalemme"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "10-29-1969",
+      "anno": 1969,
+      "titolo": "LO, il primo messaggio",
+      "testo": "Alle dieci e mezza di sera uno studente dell'università di Los Angeles prova a scrivere la parola login a un computer dell'istituto di ricerca di Stanford, a cinquecento chilometri di distanza, attraverso la rete ARPANET. Dopo due lettere, L e O, il sistema si blocca: è il primo messaggio della storia di Internet.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "ARPANET",
+      "tono": "leggero",
+      "indizio": "Domani: due computer lontani si scambiano due lettere prima di bloccarsi."
+    },
+    {
+      "id": "10-29-1787",
+      "anno": 1787,
+      "titolo": "Don Giovanni",
+      "testo": "Al teatro degli Stati di Praga va in scena il Don Giovanni di Mozart, su libretto del veneto Lorenzo Da Ponte: la storia del seduttore che finisce all'inferno trascinato dalla statua del Commendatore. Mozart dirige, e l'ouverture l'ha scritta, si racconta, la notte prima.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Don Giovanni (opera)",
+      "tono": "leggero",
+      "indizio": "Domani: a Praga va in scena un'opera su un seduttore trascinato all'inferno da una statua."
+    },
+    {
+      "id": "10-29-1959",
+      "anno": 1959,
+      "titolo": "Arriva Asterix",
+      "testo": "Sul primo numero del settimanale francese Pilote comincia la prima storia di Asterix, il piccolo gallo baffuto di René Goscinny e Albert Uderzo, che con il suo amico Obelix resiste ai Romani grazie a una pozione magica.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Asterix",
+      "tono": "leggero",
+      "indizio": "Domani: in Francia comincia la storia di un piccolo gallo che resiste ai Romani."
+    },
+    {
+      "id": "10-29-1675",
+      "anno": 1675,
+      "titolo": "Il segno dell'integrale",
+      "testo": "Nei suoi appunti il filosofo tedesco Gottfried Leibniz usa per la prima volta una S lunga per indicare la somma infinita di parti piccolissime: è il simbolo dell'integrale, che i matematici usano ancora oggi.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Integrale",
+      "tono": "leggero",
+      "indizio": "Domani: un filosofo disegna per la prima volta una S lunga che diventerà un simbolo della matematica."
+    },
+    {
+      "id": "10-29-1863",
+      "anno": 1863,
+      "titolo": "La Croce Rossa",
+      "testo": "A Ginevra i rappresentanti di sedici paesi, riuniti su proposta dello svizzero Henry Dunant, approvano le risoluzioni che fanno nascere la Croce Rossa: soccorrere i feriti di guerra senza distinzione di bandiera.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Croce Rossa",
+      "tono": "storico",
+      "indizio": "Domani: a Ginevra sedici paesi decidono di soccorrere i feriti di tutti gli eserciti."
+    },
+    {
+      "id": "10-29-1945",
+      "anno": 1945,
+      "titolo": "La penna a sfera",
+      "testo": "Ai grandi magazzini Gimbels di New York si mette in vendita la prima penna a sfera, a dodici dollari e mezzo: il primo giorno se ne vendono diecimila, con la polizia a tenere la folla.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Penna a sfera",
+      "tono": "leggero",
+      "indizio": "Domani: a New York la folla prende d'assalto un grande magazzino per una penna nuova."
+    },
+    {
+      "id": "10-29-1964",
+      "anno": 1964,
+      "titolo": "Il furto della Stella dell'India",
+      "testo": "Di notte tre ladri entrano da una finestra del Museo di storia naturale di New York e rubano la Stella dell'India, uno zaffiro grande come una pallina da golf. Verrà ritrovata in una cassetta di una stazione degli autobus di Miami.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Stella dell'India",
+      "tono": "leggero",
+      "indizio": "Domani: tre ladri rubano da un museo di New York uno zaffiro grande come una pallina da golf."
+    },
+    {
+      "id": "10-29-1998",
+      "anno": 1998,
+      "titolo": "Glenn torna nello spazio",
+      "testo": "A settantasette anni l'astronauta e senatore John Glenn, il primo americano in orbita nel 1962, torna nello spazio con lo shuttle Discovery: è l'uomo più anziano mai andato in orbita.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "John Glenn",
+      "tono": "leggero",
+      "indizio": "Domani: un astronauta torna nello spazio a settantasette anni."
+    },
+    {
+      "id": "10-29-1923",
+      "anno": 1923,
+      "titolo": "La repubblica turca",
+      "testo": "Ad Ankara viene proclamata la Repubblica di Turchia, con presidente Mustafa Kemal, che il paese chiamerà Atatürk.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Turchia",
+      "tono": "storico"
+    },
+    {
+      "id": "10-29-1960",
+      "anno": 1960,
+      "titolo": "Il primo incontro di Clay",
+      "testo": "A Louisville il diciottenne Cassius Clay, che diventerà Muhammad Ali, vince il suo primo incontro da professionista.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Muhammad Ali",
+      "tono": "leggero"
+    },
+    {
+      "id": "10-29-2004",
+      "anno": 2004,
+      "titolo": "La Costituzione europea",
+      "testo": "In Campidoglio, a Roma, i capi di governo dei venticinque paesi dell'Unione firmano il trattato per una Costituzione europea, che non entrerà mai in vigore.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Trattato che adotta una Costituzione per l'Europa",
+      "tono": "storico"
+    },
+    {
+      "id": "10-29-1268",
+      "anno": 1268,
+      "titolo": "Corradino",
+      "testo": "A Napoli, in piazza del Mercato, viene decapitato il sedicenne Corradino di Svevia, l'ultimo degli Hohenstaufen.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Corradino di Svevia",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "James Boswell",
+      "anno": 1740,
+      "chi": "biografo di Samuel Johnson",
+      "wiki": "James Boswell"
+    },
+    {
+      "nome": "Fanny Brice",
+      "anno": 1891,
+      "chi": "attrice comica",
+      "wiki": "Fanny Brice"
+    },
+    {
+      "nome": "Winona Ryder",
+      "anno": 1971,
+      "chi": "attrice",
+      "wiki": "Winona Ryder"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il nome dei Galli",
+      "testo": "In italiano i nomi dei personaggi di Asterix sono quasi tutti rimasti quelli francesi, con giochi di parole: il cane di Obelix si chiama Idefix, da idée fixe, idea fissa, e il druido Panoramix. La frase più famosa di Obelix è sono pazzi questi Romani."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il catalogo di Leporello",
+      "testo": "Nell'aria del catalogo, il servo Leporello elenca a una dama abbandonata le conquiste del suo padrone: in Spagna son già mille e tre. Lorenzo Da Ponte, nato a Ceneda, oggi Vittorio Veneto, finì la vita a New York, dove insegnò l'italiano alla Columbia."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Chiara Luce",
+      "testo": "La beata Chiara Badano, ricordata oggi, era una ragazza di Sassello, in Liguria, morta nel 1990 a diciotto anni per un tumore. Nei focolarini la chiamavano Chiara Luce. Aveva chiesto di essere vestita da sposa per il funerale."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Madamina, il catalogo è questo.",
+      "autore": "Lorenzo Da Ponte",
+      "fonte": "Don Giovanni"
+    },
+    {
+      "testo": "Sono pazzi questi Romani!",
+      "autore": "Obelix",
+      "fonte": "Asterix"
+    },
+    {
+      "testo": "Se lo vuoi tu, Gesù, lo voglio anch'io.",
+      "autore": "Beata Chiara Badano",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Panə, vinə e ffuechə ardendə, friddə e nevə no sə sendə.",
+      "regione": "Puglia",
+      "traduzione": "Con pane, vino e fuoco acceso, freddo e neve non si sentono.",
+      "spiegazione": "Quando arriva il freddo bastano poche cose semplici per stare bene: da mangiare, da bere e un camino acceso.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Quand al sol la nef indòra, nef e nef e nef ancora.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Quando il sole indora la neve, neve e neve e ancora neve.",
+      "spiegazione": "Se dopo una nevicata il sole illumina la neve senza scioglierla, ne arriverà presto dell'altra.",
+      "fonte": "Wikiquote, Proverbi ferraresi"
+    }
+  ],
+  "prima_pagina": null
+}
