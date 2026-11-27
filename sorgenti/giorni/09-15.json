@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "giorno": "09-15",
+  "santo": {
+    "nome": "Beata Vergine Maria Addolorata",
+    "nota": "Il giorno dopo l'Esaltazione della Croce la Chiesa ricorda i dolori di Maria, a cominciare dalla profezia di Simeone fino alla morte di Gesù sotto i suoi occhi. La devozione dei sette dolori fu diffusa dai Servi di Maria, nati a Firenze nel Duecento, e ispirò lo Stabat Mater attribuito a Jacopone da Todi.",
+    "altri": [
+      "Santa Caterina da Genova",
+      "San Nicomede",
+      "Beato Paolo Manna"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-15-1835",
+      "anno": 1835,
+      "titolo": "Darwin alle Galápagos",
+      "testo": "La nave inglese Beagle arriva alle isole Galápagos, nel Pacifico. Il giovane naturalista Charles Darwin vi resta cinque settimane, raccogliendo uccelli e osservando le tartarughe giganti: anni dopo quelle osservazioni lo porteranno alla teoria dell'evoluzione.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Charles Darwin",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane naturalista sbarca su isole piene di tartarughe giganti."
+    },
+    {
+      "id": "09-15-1830",
+      "anno": 1830,
+      "titolo": "La prima ferrovia moderna",
+      "testo": "Si inaugura la ferrovia tra Liverpool e Manchester, la prima con treni a vapore per passeggeri e merci a orario fisso, trainati dalla locomotiva Rocket di George Stephenson. Il giorno è funestato dalla morte del deputato William Huskisson, travolto da un treno.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ferrovia Liverpool-Manchester",
+      "tono": "storico",
+      "indizio": "Domani: due città inglesi vengono collegate dalla prima ferrovia moderna."
+    },
+    {
+      "id": "09-15-1867",
+      "anno": 1867,
+      "titolo": "La Galleria di Milano",
+      "testo": "Alla presenza del re si inaugura a Milano la Galleria Vittorio Emanuele II, la grande strada coperta di vetro e ferro tra piazza del Duomo e piazza della Scala: i milanesi la chiameranno il salotto della città.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Galleria Vittorio Emanuele II",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano si apre una strada coperta da una cupola di vetro."
+    },
+    {
+      "id": "09-15-1578",
+      "anno": 1578,
+      "titolo": "La Sindone a Torino",
+      "testo": "Il duca Emanuele Filiberto fa portare la Sindone da Chambéry a Torino, anche per risparmiare la traversata delle Alpi al cardinale Carlo Borromeo, che ha promesso di andare a venerarla a piedi da Milano. Da allora è custodita a Torino.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sindone di Torino",
+      "tono": "storico",
+      "indizio": "Domani: un lenzuolo famoso attraversa le Alpi e arriva a Torino."
+    },
+    {
+      "id": "09-15-1864",
+      "anno": 1864,
+      "titolo": "La Convenzione di settembre",
+      "testo": "L'Italia e la Francia firmano un accordo: le truppe francesi lasceranno Roma e la capitale d'Italia si trasferirà da Torino a Firenze. A Torino scoppiano violente proteste.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Convenzione di settembre",
+      "tono": "storico",
+      "indizio": "Domani: un accordo con la Francia porta via la capitale da Torino."
+    },
+    {
+      "id": "09-15-2017",
+      "anno": 2017,
+      "titolo": "Il tuffo di Cassini",
+      "testo": "Dopo tredici anni intorno a Saturno, la sonda Cassini si tuffa di proposito nell'atmosfera del pianeta, mandando dati fino all'ultimo secondo: così non rischierà di contaminare le sue lune, dove potrebbe esserci vita.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Cassini-Huygens",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda si tuffa nel pianeta che studia da tredici anni."
+    },
+    {
+      "id": "09-15-1902",
+      "anno": 1902,
+      "titolo": "Torna a Surriento",
+      "testo": "Secondo la tradizione, i fratelli De Curtis scrivono a Sorrento Torna a Surriento per ottenere un ufficio postale dal presidente del Consiglio Zanardelli, ospite dell'albergo Tramontano.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Torna a Surriento",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-15-1682",
+      "anno": 1682,
+      "titolo": "La cometa di Halley",
+      "testo": "La cometa che Edmond Halley sta osservando arriva al punto più vicino al Sole: anni dopo Halley capirà che è la stessa cometa che torna ogni settantasei anni.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Cometa di Halley",
+      "tono": "leggero",
+      "indizio": "Domani: una cometa arriva vicino al Sole sotto gli occhi di un astronomo inglese."
+    },
+    {
+      "id": "09-15-1959",
+      "anno": 1959,
+      "titolo": "Chruščëv in America",
+      "testo": "Il leader sovietico Nikita Chruščëv arriva negli Stati Uniti per la prima visita ufficiale. Si lamenterà di non aver potuto visitare Disneyland.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Nikita Chruščëv",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-15-1916",
+      "anno": 1916,
+      "titolo": "I primi carri armati",
+      "testo": "Sulla Somme gli inglesi mandano per la prima volta in battaglia i carri armati.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Flers-Courcelette",
+      "tono": "storico"
+    },
+    {
+      "id": "09-15-2008",
+      "anno": 2008,
+      "titolo": "Il fallimento di Lehman",
+      "testo": "A New York fallisce la banca d'affari Lehman Brothers: comincia la grande crisi finanziaria.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Lehman Brothers",
+      "tono": "storico"
+    },
+    {
+      "id": "09-15-1993",
+      "anno": 1993,
+      "titolo": "Don Pino Puglisi",
+      "testo": "A Palermo la mafia uccide don Pino Puglisi, il parroco di Brancaccio, nel giorno del suo compleanno.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Pino Puglisi",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "James Fenimore Cooper",
+      "anno": 1789,
+      "chi": "scrittore dell'Ultimo dei Mohicani",
+      "wiki": "James Fenimore Cooper"
+    },
+    {
+      "nome": "Agatha Christie",
+      "anno": 1890,
+      "chi": "scrittrice di gialli",
+      "wiki": "Agatha Christie"
+    },
+    {
+      "nome": "Umberto II di Savoia",
+      "anno": 1904,
+      "chi": "ultimo re d'Italia",
+      "wiki": "Umberto II di Savoia"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "I fringuelli senza etichetta",
+      "testo": "Alle Galápagos Darwin raccolse molti fringuelli, ma non segnò su quale isola li aveva presi: non immaginava che fossero così importanti. Il vicegovernatore gli disse che sapeva riconoscere da quale isola venisse una tartaruga guardando il guscio."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il toro della Galleria",
+      "testo": "Sul pavimento della Galleria di Milano c'è il mosaico di un toro, lo stemma di Torino. La tradizione vuole che si giri tre volte su se stessi con il tallone sui suoi attributi, per avere fortuna: il punto è ormai diventato un buco."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Caterina e i malati",
+      "testo": "Santa Caterina da Genova, ricordata oggi, era una nobile della famiglia Fieschi sposata contro voglia. Dopo la conversione passò la vita a curare i malati nell'ospedale di Pammatone, a Genova, che arrivò a dirigere, anche durante la peste."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Stabat Mater dolorosa iuxta crucem lacrimosa.",
+      "autore": "attribuita a Jacopone da Todi",
+      "fonte": "Stabat Mater"
+    },
+    {
+      "testo": "L'ignoranza genera fiducia più spesso della conoscenza.",
+      "autore": "Charles Darwin",
+      "fonte": "L'origine dell'uomo"
+    },
+    {
+      "testo": "Natura non facit saltus.",
+      "autore": "Carlo Linneo",
+      "fonte": "Philosophia botanica"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Luna səttəbrinə settə misə sə strascinə.",
+      "regione": "Puglia",
+      "traduzione": "La luna settembrina si trascina per sette mesi.",
+      "spiegazione": "Il tempo che fa con la luna di settembre, secondo i contadini, condiziona i mesi che seguono.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Cchiù pagl' t' fai', cchiù vint' t' vott'.",
+      "regione": "Basilicata",
+      "traduzione": "Più diventi paglia, più il vento ti trascina.",
+      "spiegazione": "Chi si fa debole e leggero si lascia portare da chiunque: bisogna avere carattere.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    }
+  ],
+  "prima_pagina": null
+}

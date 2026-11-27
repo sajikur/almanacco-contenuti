@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "09-06",
+  "santo": {
+    "nome": "Beato Olinto Marella",
+    "nota": "Nato a Pellestrina, nella laguna di Venezia, nel 1882, fu un prete colto e un insegnante di filosofia a Bologna. Dedicò la vita ai poveri e ai ragazzi di strada: anziano, stava agli angoli delle vie con il cappello in mano a chiedere l'elemosina per la sua Città dei ragazzi. Morì il 6 settembre 1969 ed è stato proclamato beato nel 2020.",
+    "altri": [
+      "San Zaccaria profeta",
+      "San Magno di Füssen",
+      "Santa Consolata di Reggio Emilia"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-06-1522",
+      "anno": 1522,
+      "titolo": "Il primo giro del mondo",
+      "testo": "Nel porto spagnolo di Sanlúcar de Barrameda arriva la Victoria, l'unica superstite delle cinque navi partite tre anni prima con Magellano: è la prima nave ad aver fatto il giro del mondo. A bordo ci sono diciotto uomini, tra cui il vicentino Antonio Pigafetta, che ha tenuto il diario del viaggio.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Spedizione di Magellano",
+      "tono": "storico",
+      "indizio": "Domani: una nave sola torna in Spagna dopo aver fatto il giro del mondo."
+    },
+    {
+      "id": "09-06-1847",
+      "anno": 1847,
+      "titolo": "Thoreau lascia il bosco",
+      "testo": "Dopo due anni, due mesi e due giorni Henry David Thoreau lascia la capanna che si era costruito da solo sulla riva del lago di Walden, nel Massachusetts. Da quell'esperienza nascerà il libro Walden, ovvero la vita nei boschi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Walden",
+      "tono": "leggero",
+      "indizio": "Domani: uno scrittore americano lascia la capanna in cui ha vissuto da solo nel bosco."
+    },
+    {
+      "id": "09-06-1870",
+      "anno": 1870,
+      "titolo": "La prima donna al voto",
+      "testo": "A Laramie, nel Wyoming, Louisa Swain, quasi settantenne, va a votare la mattina presto con il suo grembiule: è la prima donna a votare in un'elezione generale negli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Louisa Ann Swain",
+      "tono": "leggero",
+      "indizio": "Domani: una signora americana in grembiule va a votare per prima."
+    },
+    {
+      "id": "09-06-1620",
+      "anno": 1620,
+      "titolo": "Parte il Mayflower",
+      "testo": "Dal porto inglese di Plymouth salpa il Mayflower con poco più di cento passeggeri: sono i Padri pellegrini, che fonderanno una colonia nel Nord America.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Mayflower",
+      "tono": "storico",
+      "indizio": "Domani: una nave parte dall'Inghilterra con i futuri coloni del Nord America."
+    },
+    {
+      "id": "09-06-2007",
+      "anno": 2007,
+      "titolo": "Muore Pavarotti",
+      "testo": "A Modena muore Luciano Pavarotti, il tenore più famoso del mondo, figlio di un fornaio. Ai funerali, nel duomo della sua città, passano decine di migliaia di persone.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Luciano Pavarotti",
+      "tono": "storico",
+      "indizio": "Domani: muore a Modena il tenore più famoso del mondo."
+    },
+    {
+      "id": "09-06-1976",
+      "anno": 1976,
+      "titolo": "Il MiG di Hakodate",
+      "testo": "Il pilota sovietico Viktor Belenko atterra con il suo caccia MiG-25, il più segreto dell'URSS, all'aeroporto giapponese di Hakodate e chiede asilo agli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Viktor Belenko",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-06-1492",
+      "anno": 1492,
+      "titolo": "Colombo lascia La Gomera",
+      "testo": "Dopo la sosta alle isole Canarie, le tre caravelle di Colombo lasciano l'isola di La Gomera e si dirigono verso l'oceano aperto.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Primo viaggio di Cristoforo Colombo",
+      "tono": "storico",
+      "indizio": "Domani: tre caravelle lasciano le Canarie verso l'oceano aperto."
+    },
+    {
+      "id": "09-06-1991",
+      "anno": 1991,
+      "titolo": "Torna San Pietroburgo",
+      "testo": "Leningrado riprende il suo antico nome di San Pietroburgo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "San Pietroburgo",
+      "tono": "leggero",
+      "indizio": "Domani: una grande città russa riprende il suo antico nome."
+    },
+    {
+      "id": "09-06-394",
+      "anno": 394,
+      "titolo": "La battaglia del Frigido",
+      "testo": "Nella valle del Vipacco, oggi in Slovenia, l'imperatore Teodosio sconfigge l'usurpatore Eugenio, l'ultimo a sostenere gli dei pagani.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia del Frigido",
+      "tono": "storico",
+      "indizio": "Domani: un imperatore sconfigge l'ultimo difensore degli dei pagani."
+    },
+    {
+      "id": "09-06-1901",
+      "anno": 1901,
+      "titolo": "L'attentato a McKinley",
+      "testo": "A Buffalo un anarchico spara al presidente americano William McKinley, che morirà otto giorni dopo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Assassinio di William McKinley",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Gilbert du Motier de La Fayette",
+      "anno": 1757,
+      "chi": "generale della rivoluzione americana e francese",
+      "wiki": "Gilbert du Motier de La Fayette"
+    },
+    {
+      "nome": "John Dalton",
+      "anno": 1766,
+      "chi": "chimico della teoria atomica",
+      "wiki": "John Dalton"
+    },
+    {
+      "nome": "Jane Addams",
+      "anno": 1860,
+      "chi": "premio Nobel per la pace",
+      "wiki": "Jane Addams"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il giorno perduto",
+      "testo": "Quando la Victoria fece scalo alle isole di Capo Verde, Pigafetta si accorse che per l'equipaggio era mercoledì, mentre a terra era giovedì: navigando sempre verso ovest avevano perso un giorno intero. Fu la prima prova che esiste la linea del cambiamento di data."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il daltonismo",
+      "testo": "John Dalton, nato oggi, non distingueva bene il rosso dal verde e fu il primo a studiare scientificamente questo difetto della vista, che dal suo nome si chiama daltonismo. Chiese che dopo la morte gli esaminassero gli occhi."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il re del do di petto",
+      "testo": "Pavarotti non sapeva leggere bene la musica e imparava le parti ascoltandole. Il suo Nessun dorma cantato ai Mondiali di calcio del 1990 portò la lirica in classifica accanto alle canzoni pop."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Andai nei boschi perché desideravo vivere con saggezza.",
+      "autore": "Henry David Thoreau",
+      "fonte": "Walden"
+    },
+    {
+      "testo": "Non c'è vento favorevole per il marinaio che non sa dove andare.",
+      "autore": "Seneca",
+      "fonte": "Lettere a Lucilio"
+    },
+    {
+      "testo": "L'uomo nasce libero, ma ovunque è in catene.",
+      "autore": "Jean-Jacques Rousseau",
+      "fonte": "Il contratto sociale"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi lavora di settembre, fa bel solco e poco rende.",
+      "regione": "Toscana",
+      "traduzione": "Chi ara a settembre fa un bel solco ma rende poco.",
+      "spiegazione": "Arare quando la terra è ancora secca dà un solco bello a vedersi ma una semina che rende poco: meglio aspettare le prime piogge.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Bocca serada no ciapa mussati.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Bocca chiusa non prende zanzare.",
+      "spiegazione": "Meglio non immischiarsi negli affari degli altri, per evitare guai.",
+      "fonte": "Wikiquote, Proverbi bisiachi"
+    }
+  ],
+  "prima_pagina": null
+}

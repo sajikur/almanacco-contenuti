@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "giorno": "09-30",
+  "santo": {
+    "nome": "San Girolamo",
+    "nota": "Nato verso il 347 a Stridone, in Dalmazia, studiò a Roma e diventò un grande studioso di lingue. Papa Damaso gli chiese di rivedere la traduzione latina della Bibbia: Girolamo passò gli ultimi trent'anni della sua vita a Betlemme a tradurla dall'ebraico e dal greco. La sua Vulgata è stata la Bibbia della Chiesa per più di mille anni, ed è il patrono dei traduttori.",
+    "altri": [
+      "Sant'Antonino di Piacenza",
+      "San Francesco Borgia",
+      "Santi Urso e Vittore"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale della traduzione",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-30-1791",
+      "anno": 1791,
+      "titolo": "Il flauto magico",
+      "testo": "Al Theater auf der Wieden, un teatro popolare alla periferia di Vienna, va in scena Il flauto magico di Mozart: Papageno, l'uccellatore vestito di piume, lo interpreta Emanuel Schikaneder, che ha scritto il libretto. Mozart dirige; morirà due mesi dopo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Il flauto magico",
+      "tono": "leggero",
+      "indizio": "Domani: a Vienna va in scena un'opera con un uccellatore vestito di piume."
+    },
+    {
+      "id": "09-30-1948",
+      "anno": 1948,
+      "titolo": "Nasce Tex",
+      "testo": "Esce in edicola Il totem misterioso, il primo albo di Tex Willer, il ranger del Texas creato da Gian Luigi Bonelli e disegnato da Aurelio Galleppini. È il fumetto italiano più longevo e venduto di sempre.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Tex (fumetto)",
+      "tono": "leggero",
+      "indizio": "Domani: in edicola arriva un ranger del Texas che parlerà italiano per generazioni."
+    },
+    {
+      "id": "09-30-1935",
+      "anno": 1935,
+      "titolo": "La diga Hoover",
+      "testo": "Il presidente Franklin Roosevelt inaugura la diga Hoover sul fiume Colorado, tra il Nevada e l'Arizona: con i suoi duecentoventi metri è la diga più alta del mondo e forma il lago Mead.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Diga di Hoover",
+      "tono": "leggero",
+      "indizio": "Domani: sul fiume Colorado si inaugura la diga più alta del mondo."
+    },
+    {
+      "id": "09-30-1882",
+      "anno": 1882,
+      "titolo": "La prima centrale idroelettrica",
+      "testo": "Ad Appleton, nel Wisconsin, entra in funzione sul fiume Fox la prima centrale idroelettrica che porta la luce alle case: illumina due cartiere e l'abitazione del proprietario.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Energia idroelettrica",
+      "tono": "leggero",
+      "indizio": "Domani: l'acqua di un fiume americano accende per la prima volta le lampadine di una casa."
+    },
+    {
+      "id": "09-30-1382",
+      "anno": 1382,
+      "titolo": "Trieste agli Asburgo",
+      "testo": "Stretta tra Venezia e i patriarchi di Aquileia, Trieste si dà spontaneamente al duca d'Austria Leopoldo III: resterà con gli Asburgo per più di cinquecento anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Storia di Trieste",
+      "tono": "storico",
+      "indizio": "Domani: una città dell'Adriatico si mette sotto la protezione del duca d'Austria."
+    },
+    {
+      "id": "09-30-2016",
+      "anno": 2016,
+      "titolo": "Rosetta sulla cometa",
+      "testo": "Dopo dodici anni di viaggio e due intorno alla cometa Churyumov-Gerasimenko, la sonda europea Rosetta si posa dolcemente sulla sua superficie e termina la missione.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Rosetta (sonda spaziale)",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda europea si posa sulla cometa che accompagna da due anni."
+    },
+    {
+      "id": "09-30-1509",
+      "anno": 1509,
+      "titolo": "Padova resiste",
+      "testo": "L'imperatore Massimiliano rinuncia all'assedio di Padova, difesa dai veneziani: Venezia si salva dalla lega di Cambrai.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Assedio di Padova (1509)",
+      "tono": "storico"
+    },
+    {
+      "id": "09-30-1938",
+      "anno": 1938,
+      "titolo": "La pace di Monaco",
+      "testo": "A Monaco Francia e Inghilterra accettano che la Germania occupi i Sudeti. Chamberlain, tornato a Londra, parla di pace per il nostro tempo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Accordi di Monaco",
+      "tono": "storico",
+      "indizio": "Domani: a Monaco si firma un accordo che promette la pace."
+    },
+    {
+      "id": "09-30-1949",
+      "anno": 1949,
+      "titolo": "Finisce il ponte aereo",
+      "testo": "Dopo più di un anno e oltre duecentomila voli termina il ponte aereo con cui gli Alleati hanno rifornito Berlino Ovest.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Ponte aereo di Berlino",
+      "tono": "storico"
+    },
+    {
+      "id": "09-30-1980",
+      "anno": 1980,
+      "titolo": "Le regole di Ethernet",
+      "testo": "Tre aziende americane pubblicano le specifiche di Ethernet, il sistema che ancora oggi collega i computer nelle reti locali.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Ethernet",
+      "tono": "leggero",
+      "indizio": "Domani: vengono pubblicate le regole per collegare i computer in rete."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Gialal al-Din Rumi",
+      "anno": 1207,
+      "chi": "poeta persiano",
+      "wiki": "Gialal al-Din Rumi"
+    },
+    {
+      "nome": "Hans Geiger",
+      "anno": 1882,
+      "chi": "fisico del contatore Geiger",
+      "wiki": "Hans Geiger"
+    },
+    {
+      "nome": "Truman Capote",
+      "anno": 1924,
+      "chi": "scrittore",
+      "wiki": "Truman Capote"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il leone di Girolamo",
+      "testo": "Secondo la leggenda Girolamo tolse una spina dalla zampa di un leone, che da allora lo seguì come un cagnolino. Per questo i pittori lo dipingono nel suo studio con un leone accucciato ai piedi, spesso con un cappello rosso da cardinale, anche se non lo fu mai."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Aquila della notte",
+      "testo": "Tex ha un amico navajo, Tiger Jack, un figlio, Kit, e un pard, Kit Carson. I navajo lo chiamano Aquila della notte, e lui è il loro capo bianco. Il primo albo era una striscia, un libretto lungo e stretto che si vendeva per pochi soldi."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il teatro di periferia",
+      "testo": "Il flauto magico non debuttò in un grande teatro di corte, ma in un teatro popolare frequentato da gente comune, che rideva alle battute di Papageno. Fu un successo subito: in poco più di un anno superò le cento repliche."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "L'ignoranza delle Scritture è ignoranza di Cristo.",
+      "autore": "San Girolamo",
+      "fonte": "Commento a Isaia"
+    },
+    {
+      "testo": "Pace per il nostro tempo.",
+      "autore": "Neville Chamberlain",
+      "fonte": "Londra, 1938"
+    },
+    {
+      "testo": "Tradurre è tradire.",
+      "autore": "Proverbio",
+      "fonte": "proverbio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cui mori pri li funci, nun c'è nuddu chi lu chianci.",
+      "regione": "Sicilia",
+      "traduzione": "Chi muore per i funghi non ha nessuno che lo pianga.",
+      "spiegazione": "Chi si espone di proposito a un pericolo noto, come chi mangia funghi che non conosce, non merita compassione: un avvertimento per la stagione dei funghi.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "Cu la umiltāt si romp la glāce.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Con l'umiltà si rompe il ghiaccio.",
+      "spiegazione": "Gioco di parole friulano: umiltāt vuol dire sia umiltà sia umidità. Come l'umidità scioglie il ghiaccio, l'umiltà scioglie le freddezze tra le persone.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

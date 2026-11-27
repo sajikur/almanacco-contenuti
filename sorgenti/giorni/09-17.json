@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "giorno": "09-17",
+  "santo": {
+    "nome": "San Roberto Bellarmino",
+    "nota": "Nato a Montepulciano nel 1542, nipote di papa Marcello II, fu gesuita, professore al Collegio Romano e cardinale. Fu il grande teologo della Controriforma e scrisse un catechismo usato per secoli. Ebbe un ruolo nei processi a Giordano Bruno e nel primo ammonimento a Galileo. È dottore della Chiesa.",
+    "altri": [
+      "Santa Ildegarda di Bingen",
+      "San Satiro di Milano",
+      "San Lamberto di Maastricht"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa delle stimmate di san Francesco",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-17-1859",
+      "anno": 1859,
+      "titolo": "L'imperatore Norton",
+      "testo": "Joshua Norton, un commerciante inglese di San Francisco rovinato dalla speculazione sul riso, manda una lettera al giornale e si proclama Norton I, imperatore degli Stati Uniti. La città lo prenderà in simpatia: per vent'anni passeggerà in uniforme, stamperà la sua moneta e ordinerà di costruire un ponte sulla baia.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Joshua Norton",
+      "tono": "leggero",
+      "indizio": "Domani: un commerciante rovinato si proclama imperatore degli Stati Uniti."
+    },
+    {
+      "id": "09-17-1991",
+      "anno": 1991,
+      "titolo": "Nasce Linux",
+      "testo": "Lo studente finlandese Linus Torvalds mette su un server dell'università di Helsinki la prima versione di un sistema operativo scritto per hobby: Linux. Oggi gira su quasi tutti i server del mondo e sui telefoni Android.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Linux (kernel)",
+      "tono": "leggero",
+      "indizio": "Domani: uno studente finlandese pubblica per hobby un sistema operativo."
+    },
+    {
+      "id": "09-17-1787",
+      "anno": 1787,
+      "titolo": "La Costituzione americana",
+      "testo": "A Filadelfia trentanove delegati firmano la Costituzione degli Stati Uniti, la più antica costituzione scritta ancora in vigore.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Costituzione degli Stati Uniti d'America",
+      "tono": "storico",
+      "indizio": "Domani: a Filadelfia si firma la più antica costituzione ancora in vigore."
+    },
+    {
+      "id": "09-17-1920",
+      "anno": 1920,
+      "titolo": "Nasce il football professionistico",
+      "testo": "In un salone di automobili di Canton, nell'Ohio, seduti sui predellini delle macchine, i rappresentanti di una decina di squadre fondano la lega che diventerà la NFL, il campionato di football americano.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "National Football League",
+      "tono": "leggero",
+      "indizio": "Domani: in un salone di automobili nasce un campionato di football."
+    },
+    {
+      "id": "09-17-1976",
+      "anno": 1976,
+      "titolo": "L'Enterprise",
+      "testo": "In California viene presentato il primo Space Shuttle. Doveva chiamarsi Constitution, ma dopo centinaia di migliaia di lettere dei fan di Star Trek si chiama Enterprise, come l'astronave della serie, e alla cerimonia ci sono gli attori.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Space Shuttle Enterprise",
+      "tono": "leggero",
+      "indizio": "Domani: il primo Space Shuttle prende il nome da un'astronave della televisione."
+    },
+    {
+      "id": "09-17-2020",
+      "anno": 2020,
+      "titolo": "Duplantis a Roma",
+      "testo": "Al Golden Gala dello stadio Olimpico il ventenne svedese Armand Duplantis salta 6,15 metri con l'asta: è il miglior salto all'aperto di sempre e batte un record di Sergej Bubka che resisteva da ventisei anni.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Armand Duplantis",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma un giovane svedese batte un record di salto con l'asta vecchio di ventisei anni."
+    },
+    {
+      "id": "09-17-1630",
+      "anno": 1630,
+      "titolo": "Nasce Boston",
+      "testo": "I coloni puritani guidati da John Winthrop danno il nome di Boston al loro insediamento sulla penisola di Shawmut.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Boston",
+      "tono": "storico",
+      "indizio": "Domani: dei coloni puritani danno il nome a una città americana."
+    },
+    {
+      "id": "09-17-1907",
+      "anno": 1907,
+      "titolo": "Harley-Davidson",
+      "testo": "A Milwaukee William Harley e i fratelli Davidson, che costruivano motociclette in un capanno, fondano ufficialmente la loro società.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Harley-Davidson",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-17-1943",
+      "anno": 1943,
+      "titolo": "La Sardegna libera",
+      "testo": "Le ultime truppe tedesche lasciano la Sardegna: sull'isola la guerra è finita.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Sardegna",
+      "tono": "storico",
+      "indizio": "Domani: le ultime truppe tedesche lasciano la Sardegna."
+    },
+    {
+      "id": "09-17-1980",
+      "anno": 1980,
+      "titolo": "Solidarność",
+      "testo": "A Danzica i delegati dei comitati di sciopero fondano Solidarność, il primo sindacato libero del blocco sovietico, guidato da Lech Wałęsa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Solidarność",
+      "tono": "storico",
+      "indizio": "Domani: a Danzica nasce il primo sindacato libero del blocco sovietico."
+    },
+    {
+      "id": "09-17-2013",
+      "anno": 2013,
+      "titolo": "La Concordia raddrizzata",
+      "testo": "All'isola del Giglio, dopo diciannove ore di lavoro, la nave Costa Concordia viene rimessa in piedi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Naufragio della Costa Concordia",
+      "tono": "storico"
+    },
+    {
+      "id": "09-17-1908",
+      "anno": 1908,
+      "titolo": "La prima vittima del volo",
+      "testo": "In una dimostrazione per l'esercito americano, l'aereo pilotato da Orville Wright precipita: muore il tenente Thomas Selfridge.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Thomas Selfridge",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Nicolas de Condorcet",
+      "anno": 1743,
+      "chi": "matematico e filosofo",
+      "wiki": "Nicolas de Condorcet"
+    },
+    {
+      "nome": "Hank Williams",
+      "anno": 1923,
+      "chi": "cantante country",
+      "wiki": "Hank Williams"
+    },
+    {
+      "nome": "Anne Bancroft",
+      "anno": 1931,
+      "chi": "attrice",
+      "wiki": "Anne Bancroft"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "La moneta dell'imperatore",
+      "testo": "I negozi di San Francisco accettavano le banconote stampate da Norton I. Quando un poliziotto lo arrestò per farlo internare, la città protestò e il capo della polizia lo liberò. Al suo funerale, nel 1880, parteciparono trentamila persone."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Doveva chiamarsi Freax",
+      "testo": "Torvalds voleva chiamare il suo sistema Freax, da free, freak e x. L'amministratore del server, Ari Lemmke, non era d'accordo e chiamò la cartella Linux, cioè il Unix di Linus. Il nome rimase, e il simbolo è un pinguino."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il guaio con Galileo",
+      "testo": "Nel 1616 fu proprio il cardinale Bellarmino ad ammonire Galileo di non sostenere che la Terra gira intorno al Sole. Lo fece con garbo, e gli rilasciò una lettera per difenderlo dalle voci di una condanna."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Parlare è facile, fammi vedere il codice.",
+      "autore": "Linus Torvalds",
+      "fonte": "2000"
+    },
+    {
+      "testo": "L'intenzione dello Spirito Santo essere d'insegnarci come si vadia al cielo, e non come vadia il cielo.",
+      "autore": "Galileo Galilei",
+      "fonte": "Lettera a Cristina di Lorena"
+    },
+    {
+      "testo": "Noi, il popolo degli Stati Uniti.",
+      "autore": "Costituzione degli Stati Uniti",
+      "fonte": "preambolo, 1787"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi vòlǝ fà buónǝ vinǝ, zappǝ e pótǝ a Sandǝ Martínǝ.",
+      "regione": "Basilicata",
+      "traduzione": "Chi vuole fare buon vino zappi e poti a San Martino.",
+      "spiegazione": "Il buon vino si prepara molto prima della vendemmia: la vigna va lavorata già a novembre, dopo il raccolto.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "«Brutta m' la ued'» diss' gli rosp' quann' uidì i uillan' ch'appuzz'taua gli zipp'.",
+      "regione": "Lazio",
+      "traduzione": "«Brutta me la vedo», disse il rospo quando vide il contadino affilare il bastone.",
+      "spiegazione": "Si dice quando si capisce che sta per arrivare un guaio e non c'è modo di evitarlo.",
+      "fonte": "Wikiquote, Proverbi alatrensi"
+    }
+  ],
+  "prima_pagina": null
+}

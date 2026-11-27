@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "giorno": "09-08",
+  "santo": {
+    "nome": "Natività della Beata Vergine Maria",
+    "nota": "La Chiesa festeggia la nascita di Maria, che secondo la tradizione nacque a Gerusalemme da Gioacchino e Anna. La festa, venuta dall'Oriente, si celebra a Roma dal VII secolo, ed è stata fissata nove mesi dopo l'Immacolata Concezione dell'8 dicembre. In Italia la Madonna si festeggia oggi in moltissimi santuari, da Piedigrotta a Napoli a quelli di montagna.",
+    "altri": [
+      "Santi Adriano e Natalia",
+      "San Sergio I papa",
+      "Beato Federico Ozanam"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di Piedigrotta a Napoli",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Giornata internazionale dell'alfabetizzazione",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa della Vittoria a Malta",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-08-1504",
+      "anno": 1504,
+      "titolo": "Il David in piazza",
+      "testo": "Portato a maggio dal cantiere del Duomo con quattro giorni di viaggio su travi unte di sego, il David di Michelangelo viene finalmente scoperto davanti a Palazzo Vecchio, a Firenze. Lo scultore lo ha tirato fuori in tre anni da un blocco di marmo che nessuno voleva più.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "David (Michelangelo)",
+      "tono": "leggero",
+      "indizio": "Domani: a Firenze si scopre davanti a Palazzo Vecchio un gigante di marmo."
+    },
+    {
+      "id": "09-08-1966",
+      "anno": 1966,
+      "titolo": "Comincia Star Trek",
+      "testo": "Sulla rete americana NBC va in onda il primo episodio di Star Trek: il capitano Kirk, il signor Spock e l'equipaggio dell'astronave Enterprise partono per esplorare strani nuovi mondi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Star Trek",
+      "tono": "leggero",
+      "indizio": "Domani: va in onda la prima puntata di un viaggio televisivo nello spazio."
+    },
+    {
+      "id": "09-08-1298",
+      "anno": 1298,
+      "titolo": "Marco Polo prigioniero",
+      "testo": "Davanti all'isola di Curzola, in Dalmazia, la flotta di Genova sconfigge quella di Venezia. Secondo la tradizione tra i veneziani catturati c'è Marco Polo, che in un carcere di Genova detterà il racconto dei suoi viaggi, il Milione.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Curzola",
+      "tono": "storico",
+      "indizio": "Domani: una battaglia navale porta in carcere un famoso viaggiatore veneziano."
+    },
+    {
+      "id": "09-08-1930",
+      "anno": 1930,
+      "titolo": "Il nastro adesivo trasparente",
+      "testo": "L'azienda americana 3M mette in vendita il nastro adesivo trasparente di cellophane inventato dal suo ingegnere Richard Drew: lo chiamerà scotch.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Nastro adesivo",
+      "tono": "leggero",
+      "indizio": "Domani: si mette in vendita un nastro trasparente che si appiccica."
+    },
+    {
+      "id": "09-08-1565",
+      "anno": 1565,
+      "titolo": "La fine del grande assedio",
+      "testo": "Dopo quasi quattro mesi i turchi rinunciano all'assedio di Malta, difesa dai cavalieri di San Giovanni del gran maestro Jean de la Valette.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Grande assedio di Malta",
+      "tono": "storico",
+      "indizio": "Domani: i cavalieri di un'isola del Mediterraneo resistono all'assedio dei turchi."
+    },
+    {
+      "id": "09-08-1888",
+      "anno": 1888,
+      "titolo": "Il primo campionato di calcio",
+      "testo": "In Inghilterra si giocano le prime sei partite della Football League, il primo campionato di calcio del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "English Football League",
+      "tono": "leggero",
+      "indizio": "Domani: in Inghilterra si gioca la prima giornata del primo campionato di calcio."
+    },
+    {
+      "id": "09-08-1943",
+      "anno": 1943,
+      "titolo": "L'armistizio",
+      "testo": "Alle 19 e 42 il maresciallo Badoglio annuncia alla radio l'armistizio con gli Alleati. Senza ordini chiari, l'esercito italiano si sbanda: per molti soldati è il tutti a casa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Proclama Badoglio dell'8 settembre 1943",
+      "tono": "storico",
+      "indizio": "Domani: una voce alla radio annuncia la fine della guerra con gli Alleati."
+    },
+    {
+      "id": "09-08-1380",
+      "anno": 1380,
+      "titolo": "Kulikovo",
+      "testo": "Sul campo di Kulikovo il principe di Mosca Dmitrij Donskoj sconfigge l'esercito dei tatari dell'Orda d'oro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Kulikovo",
+      "tono": "storico",
+      "indizio": "Domani: un principe di Mosca sconfigge l'Orda d'oro."
+    },
+    {
+      "id": "09-08-1944",
+      "anno": 1944,
+      "titolo": "La fine del Rex",
+      "testo": "Nel golfo di Capodistria il transatlantico Rex, il più famoso d'Italia, viene colpito dagli aerei inglesi e affonda.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Rex (transatlantico)",
+      "tono": "storico",
+      "indizio": "Domani: affonda il transatlantico più famoso d'Italia."
+    },
+    {
+      "id": "09-08-1974",
+      "anno": 1974,
+      "titolo": "Il perdono a Nixon",
+      "testo": "Il presidente americano Gerald Ford concede il perdono a Richard Nixon, dimessosi per lo scandalo Watergate.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Gerald Ford",
+      "tono": "storico"
+    },
+    {
+      "id": "09-08-1905",
+      "anno": 1905,
+      "titolo": "Il terremoto di Calabria",
+      "testo": "Un forte terremoto colpisce la Calabria centrale.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto della Calabria del 1905",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Riccardo Cuor di Leone",
+      "anno": 1157,
+      "chi": "re d'Inghilterra",
+      "wiki": "Riccardo Cuor di Leone"
+    },
+    {
+      "nome": "Ludovico Ariosto",
+      "anno": 1474,
+      "chi": "poeta dell'Orlando furioso",
+      "wiki": "Ludovico Ariosto"
+    },
+    {
+      "nome": "Antonín Dvořák",
+      "anno": 1841,
+      "chi": "compositore",
+      "wiki": "Antonín Dvořák"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il Gigante",
+      "testo": "Il blocco di marmo del David era stato sbozzato quarant'anni prima da Agostino di Duccio e poi abbandonato nel cortile dell'Opera del Duomo: i fiorentini lo chiamavano il Gigante. Michelangelo lo prese a ventisei anni e ci lavorò chiuso in una baracca, senza farlo vedere a nessuno."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Scozzese, cioè tirchio",
+      "testo": "Il nome scotch nacque qualche anno prima, con un nastro di carta per i verniciatori di automobili: un cliente, scontento perché aveva poca colla, disse di riportarlo ai loro padroni scozzesi, cioè taccagni. Il nome restò."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Le canzoni di Piedigrotta",
+      "testo": "Per più di un secolo la festa di Piedigrotta, a Napoli, fu il momento in cui si presentavano le nuove canzoni napoletane: gli editori facevano gareggiare autori e cantanti e il popolo decideva quale avrebbe cantato tutto l'anno."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Natura il fece, e poi ruppe la stampa.",
+      "autore": "Ludovico Ariosto",
+      "fonte": "Orlando furioso"
+    },
+    {
+      "testo": "Spazio, ultima frontiera.",
+      "autore": "Star Trek",
+      "fonte": "sigla di apertura, 1966"
+    },
+    {
+      "testo": "Ho visto l'angelo nel marmo e ho scolpito fino a liberarlo.",
+      "autore": "attribuita a Michelangelo Buonarroti",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Alla Madonna di marzo le lucerne si scopano, e alla Madonna di settembre si trovano.",
+      "regione": "Toscana",
+      "traduzione": "Alla Madonna di marzo le lucerne si mettono via, alla Madonna di settembre si ritirano fuori.",
+      "spiegazione": "Con l'Annunciata del 25 marzo le giornate sono lunghe e le lampade si ripongono; con la festa della Madonna dell'8 settembre il buio torna presto e servono di nuovo.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Chi se rinnova lu giornu de Maria, è libiru da ogni maladia.",
+      "regione": "Umbria",
+      "traduzione": "Chi si veste di nuovo nel giorno di Maria è libero da ogni malattia.",
+      "spiegazione": "A Terni si diceva che indossare un abito nuovo in una festa della Madonna portasse salute.",
+      "fonte": "Wikiquote, Proverbi umbri"
+    }
+  ],
+  "prima_pagina": null
+}

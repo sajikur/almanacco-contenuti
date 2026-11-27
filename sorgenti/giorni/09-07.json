@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "giorno": "09-07",
+  "santo": {
+    "nome": "San Grato di Aosta",
+    "nota": "Vescovo di Aosta nel V secolo, è il patrono della città e della Valle d'Aosta. Secondo una leggenda andò fino in Terrasanta e ritrovò la testa di san Giovanni Battista. I contadini delle montagne lo invocano contro la grandine, i temporali e gli insetti che rovinano i raccolti.",
+    "altri": [
+      "San Giovanni da Lodi",
+      "San Paragorio di Noli",
+      "Beato Guido d'Arezzo"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'indipendenza del Brasile",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-07-1706",
+      "anno": 1706,
+      "titolo": "La battaglia di Torino",
+      "testo": "Dopo quattro mesi di assedio, l'esercito del principe Eugenio di Savoia e del duca Vittorio Amedeo II attacca e mette in fuga i francesi che circondano Torino. Il duca aveva promesso di costruire una basilica sul colle di Superga in caso di vittoria.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Assedio di Torino (1706)",
+      "tono": "storico",
+      "indizio": "Domani: Torino si libera dopo quattro mesi di assedio."
+    },
+    {
+      "id": "09-07-1860",
+      "anno": 1860,
+      "titolo": "Garibaldi arriva a Napoli",
+      "testo": "Il re Francesco II è partito il giorno prima per Gaeta, e Giuseppe Garibaldi arriva a Napoli in treno da Salerno con pochi compagni, mentre i soldati borbonici sono ancora nei castelli della città. La folla lo accoglie in festa.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Spedizione dei Mille",
+      "tono": "storico",
+      "indizio": "Domani: un generale con la camicia rossa entra in una capitale arrivando in treno."
+    },
+    {
+      "id": "09-07-1893",
+      "anno": 1893,
+      "titolo": "Nasce il Genoa",
+      "testo": "Alcuni inglesi che vivono a Genova fondano il Genoa Cricket and Athletic Club: all'inizio si gioca a cricket e si fa atletica, il calcio arriverà qualche anno dopo. È la più antica squadra di calcio italiana ancora in attività.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Genoa Cricket and Football Club",
+      "tono": "leggero",
+      "indizio": "Domani: a Genova alcuni inglesi fondano un club di cricket."
+    },
+    {
+      "id": "09-07-1303",
+      "anno": 1303,
+      "titolo": "Lo schiaffo di Anagni",
+      "testo": "Ad Anagni gli uomini del re di Francia e di Sciarra Colonna fanno irruzione nel palazzo di papa Bonifacio VIII e lo tengono prigioniero. La tradizione racconta che Sciarra lo schiaffeggiò con il guanto di ferro.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Schiaffo di Anagni",
+      "tono": "storico",
+      "indizio": "Domani: un papa viene preso prigioniero nel suo palazzo in Ciociaria."
+    },
+    {
+      "id": "09-07-1776",
+      "anno": 1776,
+      "titolo": "Il primo sottomarino in guerra",
+      "testo": "Nel porto di New York il soldato americano Ezra Lee, chiuso in un piccolo sottomarino di legno a forma di uovo chiamato Turtle e mosso a manovella, prova ad attaccare una nave inglese per fissarle sotto una mina. Non ci riesce, ma è il primo attacco sottomarino della storia.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Turtle (sommergibile)",
+      "tono": "leggero",
+      "indizio": "Domani: un sottomarino di legno a forma di uovo prova ad attaccare una nave inglese."
+    },
+    {
+      "id": "09-07-1822",
+      "anno": 1822,
+      "titolo": "Indipendenza o morte",
+      "testo": "Sulle rive del ruscello Ipiranga, vicino a San Paolo, il principe Pietro di Braganza proclama l'indipendenza del Brasile dal Portogallo con il grido indipendenza o morte. Diventerà il primo imperatore del Brasile.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Indipendenza del Brasile",
+      "tono": "storico",
+      "indizio": "Domani: un principe portoghese proclama l'indipendenza del Brasile."
+    },
+    {
+      "id": "09-07-1812",
+      "anno": 1812,
+      "titolo": "Borodino",
+      "testo": "A Borodino, a cento chilometri da Mosca, Napoleone e i russi di Kutuzov combattono la battaglia più sanguinosa della campagna di Russia. Una settimana dopo Napoleone entrerà a Mosca.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Borodino",
+      "tono": "storico"
+    },
+    {
+      "id": "09-07-1911",
+      "anno": 1911,
+      "titolo": "Apollinaire arrestato",
+      "testo": "Il poeta Guillaume Apollinaire viene arrestato a Parigi con l'accusa di aver aiutato a rubare la Gioconda. È innocente e verrà rilasciato dopo pochi giorni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Guillaume Apollinaire",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-07-1923",
+      "anno": 1923,
+      "titolo": "Nasce l'Interpol",
+      "testo": "A Vienna i capi di polizia di venti paesi fondano la Commissione internazionale di polizia criminale, l'antenata dell'Interpol.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Interpol",
+      "tono": "storico"
+    },
+    {
+      "id": "09-07-1936",
+      "anno": 1936,
+      "titolo": "L'ultima tigre della Tasmania",
+      "testo": "Allo zoo di Hobart muore Benjamin, l'ultimo tilacino, il lupo marsupiale chiamato tigre della Tasmania.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "Thylacinus cynocephalus",
+      "tono": "storico",
+      "indizio": "Domani: in uno zoo australiano muore l'ultima tigre della Tasmania."
+    },
+    {
+      "id": "09-07-1940",
+      "anno": 1940,
+      "titolo": "Il Blitz",
+      "testo": "Gli aerei tedeschi cominciano a bombardare Londra ogni notte.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "The Blitz",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Elisabetta I d'Inghilterra",
+      "anno": 1533,
+      "chi": "regina",
+      "wiki": "Elisabetta I d'Inghilterra"
+    },
+    {
+      "nome": "Georges-Louis Leclerc de Buffon",
+      "anno": 1707,
+      "chi": "naturalista",
+      "wiki": "Georges-Louis Leclerc de Buffon"
+    },
+    {
+      "nome": "Buddy Holly",
+      "anno": 1936,
+      "chi": "musicista rock",
+      "wiki": "Buddy Holly"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Ut, re, mi",
+      "testo": "Il beato Guido d'Arezzo, monaco dell'XI secolo festeggiato oggi, inventò il modo di scrivere le note sulle righe e diede loro i nomi prendendo le prime sillabe di un inno a san Giovanni Battista: ut, re, mi, fa, sol, la. L'ut diventò poi do."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La promessa di Superga",
+      "testo": "Prima della battaglia, il duca Vittorio Amedeo II salì con il principe Eugenio sul colle di Superga a guardare il campo nemico e promise una basilica alla Madonna. La costruì l'architetto Filippo Juvarra."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Un campionato in un giorno",
+      "testo": "Il Genoa vinse il primo campionato italiano di calcio, nel 1898, in un solo giorno, a Torino. Le squadre erano quattro e le partite si giocarono tutte l'8 maggio."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Video et taceo.",
+      "autore": "Elisabetta I d'Inghilterra",
+      "fonte": "motto personale"
+    },
+    {
+      "testo": "Lo stile è l'uomo stesso.",
+      "autore": "Georges-Louis Leclerc de Buffon",
+      "fonte": "Discorso sullo stile"
+    },
+    {
+      "testo": "So di avere il corpo di una donna debole, ma ho il cuore di un re.",
+      "autore": "Elisabetta I d'Inghilterra",
+      "fonte": "discorso di Tilbury, 1588"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Vendembia temporida de spess la va fallida.",
+      "regione": "Lombardia",
+      "traduzione": "La vendemmia in anticipo spesso fallisce.",
+      "spiegazione": "Chi raccoglie l'uva prima che sia matura per paura del maltempo ottiene un vino scadente.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    },
+    {
+      "testo": "Nun se po' vennegnare e ppiglià le ffescene.",
+      "regione": "Campania",
+      "traduzione": "Non si può prima vendemmiare e poi prendere i cesti.",
+      "spiegazione": "Le cose vanno fatte nell'ordine giusto: è assurdo cominciare un lavoro senza aver preparato gli attrezzi.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    }
+  ],
+  "prima_pagina": null
+}

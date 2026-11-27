@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "giorno": "09-25",
+  "santo": {
+    "nome": "San Nicola di Flüe",
+    "nota": "Contadino svizzero, giudice e padre di dieci figli, a cinquant'anni, nel 1467, con il consenso della moglie lasciò la famiglia per vivere da eremita in una gola vicino a casa, nel Ranft. Si racconta che per diciannove anni non mangiò altro che l'eucaristia. Nel 1481, con un suo consiglio, evitò la guerra civile tra i cantoni svizzeri: è il patrono della Svizzera, dove lo chiamano fratello Klaus.",
+    "altri": [
+      "San Sergio di Radonež",
+      "San Cleofa",
+      "San Firmino di Amiens"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-25-1513",
+      "anno": 1513,
+      "titolo": "Il Pacifico",
+      "testo": "Dopo settimane di cammino nella giungla dell'istmo di Panama, lo spagnolo Vasco Núñez de Balboa sale da solo sulla cima di un monte e vede davanti a sé un oceano sconosciuto: è il primo europeo a vedere il Pacifico dalle Americhe. Qualche giorno dopo entrerà in acqua con la spada e la bandiera e ne prenderà possesso per il re di Spagna.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Vasco Núñez de Balboa",
+      "tono": "storico",
+      "indizio": "Domani: un esploratore spagnolo sale su un monte e vede un oceano sconosciuto."
+    },
+    {
+      "id": "09-25-1956",
+      "anno": 1956,
+      "titolo": "Il primo cavo telefonico sotto l'Atlantico",
+      "testo": "Si inaugura TAT-1, il primo cavo telefonico sottomarino tra l'Europa e l'America, dalla Scozia a Terranova: il primo giorno si fanno più di cinquecento telefonate. Fino ad allora si parlava solo via radio, con molte interferenze.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "TAT-1",
+      "tono": "leggero",
+      "indizio": "Domani: un cavo sul fondo dell'oceano porta per la prima volta le telefonate dall'Europa all'America."
+    },
+    {
+      "id": "09-25-1066",
+      "anno": 1066,
+      "titolo": "Stamford Bridge",
+      "testo": "In Inghilterra il re Aroldo sconfigge a Stamford Bridge l'esercito del re norvegese Harald Hardrada: è la fine dell'epoca dei vichinghi. Tre giorni dopo, però, sbarcherà a sud Guglielmo di Normandia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Stamford Bridge",
+      "tono": "storico",
+      "indizio": "Domani: un re inglese sconfigge gli ultimi vichinghi, ma dal mare arriva un altro nemico."
+    },
+    {
+      "id": "09-25-1555",
+      "anno": 1555,
+      "titolo": "La pace di Augusta",
+      "testo": "Nella città tedesca di Augusta si firma la pace tra cattolici e luterani: ogni principe sceglierà la religione dei suoi sudditi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Pace di Augusta",
+      "tono": "storico"
+    },
+    {
+      "id": "09-25-1690",
+      "anno": 1690,
+      "titolo": "Il primo giornale d'America",
+      "testo": "A Boston esce Publick Occurrences, il primo giornale delle colonie americane. Il governatore lo fa chiudere dopo il primo numero.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Publick Occurrences Both Forreign and Domestick",
+      "tono": "leggero",
+      "indizio": "Domani: a Boston esce il primo giornale d'America."
+    },
+    {
+      "id": "09-25-1789",
+      "anno": 1789,
+      "titolo": "La Carta dei diritti",
+      "testo": "Il Congresso degli Stati Uniti approva gli emendamenti che diventeranno la Carta dei diritti, tra cui la libertà di parola e di stampa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Carta dei diritti degli Stati Uniti d'America",
+      "tono": "storico",
+      "indizio": "Domani: il Congresso americano approva la Carta dei diritti."
+    },
+    {
+      "id": "09-25-1992",
+      "anno": 1992,
+      "titolo": "Critical Mass",
+      "testo": "A San Francisco qualche decina di ciclisti pedala insieme nel traffico dell'ora di punta: è la prima Critical Mass, la pedalata che si ripeterà ogni ultimo venerdì del mese in centinaia di città del mondo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Critical Mass",
+      "tono": "leggero",
+      "indizio": "Domani: a San Francisco i ciclisti pedalano insieme nel traffico."
+    },
+    {
+      "id": "09-25-2008",
+      "anno": 2008,
+      "titolo": "La prima passeggiata cinese",
+      "testo": "Parte la missione cinese Shenzhou 7: due giorni dopo l'astronauta Zhai Zhigang uscirà nello spazio sventolando una bandiera.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Shenzhou 7",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-25-1979",
+      "anno": 1979,
+      "titolo": "Cesare Terranova",
+      "testo": "A Palermo la mafia uccide il giudice Cesare Terranova e il maresciallo Lenin Mancuso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Cesare Terranova",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Sandro Pertini",
+      "anno": 1896,
+      "chi": "presidente della Repubblica",
+      "wiki": "Sandro Pertini"
+    },
+    {
+      "nome": "William Faulkner",
+      "anno": 1897,
+      "chi": "scrittore, premio Nobel",
+      "wiki": "William Faulkner"
+    },
+    {
+      "nome": "Dmitrij Šostakovič",
+      "anno": 1906,
+      "chi": "compositore",
+      "wiki": "Dmitrij Šostakovič"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il presidente con la pipa",
+      "testo": "Sandro Pertini, nato oggi a Stella, in Liguria, fu il presidente più amato dagli italiani. Nel 1982, a Madrid, saltò in piedi in tribuna a ogni gol della finale dei Mondiali, e sull'aereo del ritorno giocò a carte con i calciatori, con la coppa sul tavolo."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La spada nell'oceano",
+      "testo": "Il 29 settembre Balboa arrivò sulla spiaggia, entrò in mare fino alle ginocchia con la spada sguainata e lo stendardo della Castiglia e chiamò quell'oceano Mare del Sud. Il nome Pacifico glielo darà Magellano sette anni dopo, perché lo trovò calmo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Fratello Klaus",
+      "testo": "Nella sua gola del Ranft Nicola di Flüe riceveva visitatori da tutta Europa, compresi gli ambasciatori. Ancora oggi l'eremo e la cappella si visitano in mezzo ai boschi, sopra Sachseln, nel canton Obvaldo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "I giovani non hanno bisogno di sermoni, ma di esempi.",
+      "autore": "attribuita a Sandro Pertini",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Il passato non è mai morto. Non è nemmeno passato.",
+      "autore": "William Faulkner",
+      "fonte": "Requiem per una monaca"
+    },
+    {
+      "testo": "Cuius regio, eius religio.",
+      "autore": "principio della pace di Augusta",
+      "fonte": "1555"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Nell'uva, son tre vinaccioli; uno di sanità, uno di letizia, e uno di ubriachezza.",
+      "regione": "Toscana",
+      "traduzione": "Nell'acino d'uva ci sono tre semi: uno di salute, uno di allegria e uno di ubriachezza.",
+      "spiegazione": "Il vino fa bene e mette allegria, ma solo se si beve con misura: il terzo bicchiere è quello di troppo.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "A ciapà i muschi per lasà 'nda i tavan.",
+      "regione": "Lombardia",
+      "traduzione": "Prendere le mosche e lasciar andare i tafani.",
+      "spiegazione": "Si dice di chi punisce i piccoli colpevoli e lascia liberi i grandi.",
+      "fonte": "Wikiquote, Proverbi sangiorgesi"
+    }
+  ],
+  "prima_pagina": null
+}

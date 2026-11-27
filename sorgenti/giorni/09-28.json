@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "giorno": "09-28",
+  "santo": {
+    "nome": "San Venceslao",
+    "nota": "Duca di Boemia nel X secolo, educato cristiano dalla nonna santa Ludmilla, governò con mitezza, aiutò i poveri e favorì la diffusione della fede. Nel 935 fu ucciso davanti alla porta di una chiesa per ordine del fratello Boleslao. È il patrono della Repubblica Ceca, e nei paesi inglesi è il buon re Venceslao di un famoso canto di Natale.",
+    "altri": [
+      "San Lorenzo Ruiz e compagni",
+      "San Zama di Bologna",
+      "Beato Bernardino da Feltre"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-28-1928",
+      "anno": 1928,
+      "titolo": "La muffa della penicillina",
+      "testo": "Tornato dalle vacanze nel suo laboratorio disordinato del St Mary's Hospital di Londra, il batteriologo scozzese Alexander Fleming nota che in una piastra dimenticata una muffa ha ucciso i batteri intorno a sé. È la penicillina, il primo antibiotico.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Penicillina",
+      "tono": "leggero",
+      "indizio": "Domani: in un laboratorio disordinato un batteriologo nota una muffa che uccide i batteri."
+    },
+    {
+      "id": "09-28-2003",
+      "anno": 2003,
+      "titolo": "Il grande buio",
+      "testo": "Alle tre e mezza di notte un guasto sulle linee elettriche dalla Svizzera lascia al buio quasi tutta l'Italia, tranne la Sardegna. A Roma la gente festeggia la Notte bianca per le strade e si ritrova all'improvviso al buio, con i treni fermi.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Blackout italiano del 2003",
+      "tono": "storico",
+      "indizio": "Domani: una notte d'autunno quasi tutta l'Italia resta senza luce."
+    },
+    {
+      "id": "09-28-1066",
+      "anno": 1066,
+      "titolo": "Guglielmo sbarca in Inghilterra",
+      "testo": "Il duca Guglielmo di Normandia sbarca con il suo esercito a Pevensey, sulla costa meridionale inglese: diventerà Guglielmo il Conquistatore.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Conquista normanna dell'Inghilterra",
+      "tono": "storico",
+      "indizio": "Domani: un duca normanno sbarca in Inghilterra con il suo esercito."
+    },
+    {
+      "id": "09-28-1542",
+      "anno": 1542,
+      "titolo": "Cabrillo a San Diego",
+      "testo": "Il navigatore Juan Rodríguez Cabrillo entra nella baia dove sorgerà San Diego: è il primo europeo a toccare la costa della California.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Juan Rodríguez Cabrillo",
+      "tono": "storico",
+      "indizio": "Domani: un navigatore entra nella baia dove sorgerà San Diego."
+    },
+    {
+      "id": "09-28--48",
+      "anno": -48,
+      "titolo": "La morte di Pompeo",
+      "testo": "Sbarcato in Egitto per cercare rifugio dopo la sconfitta contro Cesare, Pompeo Magno viene ucciso su ordine del giovane re Tolomeo XIII.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Gneo Pompeo Magno",
+      "tono": "storico"
+    },
+    {
+      "id": "09-28-1864",
+      "anno": 1864,
+      "titolo": "La Prima Internazionale",
+      "testo": "A Londra, nella St Martin's Hall, i rappresentanti dei lavoratori di vari paesi fondano l'Associazione internazionale dei lavoratori.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Prima Internazionale",
+      "tono": "storico"
+    },
+    {
+      "id": "09-28-1958",
+      "anno": 1958,
+      "titolo": "La Quinta Repubblica",
+      "testo": "I francesi approvano con un referendum la nuova costituzione voluta dal generale de Gaulle.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Quinta Repubblica francese",
+      "tono": "storico"
+    },
+    {
+      "id": "09-28-1978",
+      "anno": 1978,
+      "titolo": "I trentatré giorni",
+      "testo": "Nella notte muore nel sonno papa Giovanni Paolo I, dopo soli trentatré giorni di pontificato.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Giovanni Paolo I",
+      "tono": "storico",
+      "indizio": "Domani: muore un papa dopo soli trentatré giorni."
+    },
+    {
+      "id": "09-28-1994",
+      "anno": 1994,
+      "titolo": "L'Estonia",
+      "testo": "Nel mar Baltico affonda il traghetto Estonia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Naufragio del MS Estonia",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Confucio",
+      "anno": -551,
+      "chi": "filosofo cinese",
+      "wiki": "Confucio"
+    },
+    {
+      "nome": "Prosper Mérimée",
+      "anno": 1803,
+      "chi": "scrittore di Carmen",
+      "wiki": "Prosper Mérimée"
+    },
+    {
+      "nome": "Marcello Mastroianni",
+      "anno": 1924,
+      "chi": "attore",
+      "wiki": "Marcello Mastroianni"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "La fortuna del disordine",
+      "testo": "La piastra di Fleming si contaminò per caso con una spora di muffa forse arrivata dal laboratorio del piano di sotto, mentre a Londra faceva fresco. Fleming non riuscì a produrre la penicillina in quantità: ci riuscirono dieci anni dopo Florey e Chain, e i tre ebbero insieme il Nobel."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il frate dei monti di pietà",
+      "testo": "Il beato Bernardino da Feltre, ricordato oggi, fu un frate francescano che predicava in tutta l'Italia del Quattrocento. Fondò molti monti di pietà, banche che prestavano denaro ai poveri con un pegno e un interesse bassissimo, per salvarli dagli usurai."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Mastroianni nella fontana",
+      "testo": "Marcello Mastroianni, nato oggi a Fontana Liri, in Ciociaria, è il volto della Dolce vita di Fellini, con Anita Ekberg nella fontana di Trevi. La scena fu girata a marzo: Mastroianni entrò in acqua con una muta sotto il vestito e una bottiglia di vodka."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Studiare senza pensare è inutile; pensare senza studiare è pericoloso.",
+      "autore": "Confucio",
+      "fonte": "Dialoghi"
+    },
+    {
+      "testo": "Non ho inventato la penicillina: l'ha fatta la natura, io l'ho solo trovata per caso.",
+      "autore": "attribuita ad Alexander Fleming",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Primum non nocere.",
+      "autore": "principio della medicina",
+      "fonte": "tradizione ippocratica"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Nun ngè mangiat r' re cchiù sapurit' r' rippan.",
+      "regione": "Basilicata",
+      "traduzione": "Non c'è cibo da re più saporito del pane.",
+      "spiegazione": "Il pane, il cibo più semplice, è anche il più buono: un elogio della cucina povera.",
+      "fonte": "Wikiquote, Proverbi lucani"
+    },
+    {
+      "testo": "A basta nen avèj ëd sòld, a venta dcò savèj-je spende.",
+      "regione": "Piemonte",
+      "traduzione": "Non basta avere i soldi, bisogna anche saperli spendere.",
+      "spiegazione": "La ricchezza non serve a niente a chi non sa usarla con giudizio.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

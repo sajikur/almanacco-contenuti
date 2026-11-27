@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "09-22",
+  "santo": {
+    "nome": "San Maurizio e compagni",
+    "nota": "Secondo la tradizione Maurizio era il comandante della Legione tebana, soldati cristiani venuti dall'Egitto, che verso il 287 ad Agauno, nell'attuale Svizzera, si rifiutarono di perseguitare i cristiani e furono uccisi. È il patrono dei soldati e degli alpini, e dei Savoia, che ne fecero il santo di un loro ordine cavalleresco, l'Ordine dei santi Maurizio e Lazzaro.",
+    "altri": [
+      "Sant'Ignazio da Santhià",
+      "San Settimio di Jesi",
+      "San Felice IV papa"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-22-1994",
+      "anno": 1994,
+      "titolo": "Comincia Friends",
+      "testo": "Sulla rete americana NBC va in onda il primo episodio di Friends: sei amici trentenni di New York, un divano arancione e un bar chiamato Central Perk. La serie durerà dieci stagioni.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Friends",
+      "tono": "leggero",
+      "indizio": "Domani: sei amici di New York si siedono per la prima volta su un divano arancione."
+    },
+    {
+      "id": "09-22-2000",
+      "anno": 2000,
+      "titolo": "L'ultima 126",
+      "testo": "In Polonia, nello stabilimento di Bielsko-Biała, esce l'ultima Fiat 126, l'erede della Cinquecento. Ne sono state costruite più di quattro milioni e mezzo: i polacchi la chiamano maluch, il piccolino.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Fiat 126",
+      "tono": "leggero",
+      "indizio": "Domani: in Polonia esce di fabbrica l'ultimo esemplare di una piccola utilitaria italiana."
+    },
+    {
+      "id": "09-22-1907",
+      "anno": 1907,
+      "titolo": "La nave che affondò al varo",
+      "testo": "Nel cantiere di Riva Trigoso, in Liguria, davanti a una folla di invitati, il transatlantico Principessa Jolanda scende in mare per il varo, si inclina su un fianco e affonda in pochi minuti. Non ci sono vittime.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Principessa Jolanda",
+      "tono": "leggero",
+      "indizio": "Domani: un transatlantico affonda nel giorno del suo varo davanti agli invitati."
+    },
+    {
+      "id": "09-22-2015",
+      "anno": 2015,
+      "titolo": "Tanti auguri a te",
+      "testo": "Un giudice americano stabilisce che la società musicale che da decenni incassava i diritti su Happy Birthday to You non ne era la vera proprietaria: la canzone più cantata del mondo diventa di fatto libera.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Happy Birthday to You",
+      "tono": "leggero",
+      "indizio": "Domani: un tribunale libera dai diritti d'autore la canzone più cantata del mondo."
+    },
+    {
+      "id": "09-22-1981",
+      "anno": 1981,
+      "titolo": "Il treno ad alta velocità",
+      "testo": "Il presidente francese Mitterrand inaugura il TGV tra Parigi e Lione, il primo treno ad alta velocità d'Europa: corre a duecentosessanta chilometri all'ora.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "TGV",
+      "tono": "leggero",
+      "indizio": "Domani: in Francia si inaugura il primo treno ad alta velocità d'Europa."
+    },
+    {
+      "id": "09-22-1862",
+      "anno": 1862,
+      "titolo": "Il proclama di emancipazione",
+      "testo": "Abraham Lincoln annuncia che dal primo gennaio gli schiavi degli stati ribelli saranno liberi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Proclama di emancipazione",
+      "tono": "storico",
+      "indizio": "Domani: un presidente annuncia la liberazione degli schiavi."
+    },
+    {
+      "id": "09-22-1869",
+      "anno": 1869,
+      "titolo": "L'oro del Reno",
+      "testo": "Al teatro di corte di Monaco di Baviera va in scena per la prima volta L'oro del Reno di Richard Wagner, voluto dal re Ludovico II contro la volontà del compositore.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "L'oro del Reno",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-22-1499",
+      "anno": 1499,
+      "titolo": "La pace di Basilea",
+      "testo": "Con la pace di Basilea la Confederazione svizzera diventa di fatto indipendente dal Sacro Romano Impero.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Pace di Basilea (1499)",
+      "tono": "storico"
+    },
+    {
+      "id": "09-22-1792",
+      "anno": 1792,
+      "titolo": "L'anno primo",
+      "testo": "In Francia comincia l'anno primo della Repubblica: il nuovo calendario rivoluzionario conterà gli anni da questo giorno.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Calendario rivoluzionario francese",
+      "tono": "storico",
+      "indizio": "Domani: comincia l'anno primo della Repubblica francese."
+    },
+    {
+      "id": "09-22-1961",
+      "anno": 1961,
+      "titolo": "I Corpi della pace",
+      "testo": "Il presidente Kennedy firma la legge che crea i Corpi della pace, volontari americani mandati ad aiutare i paesi poveri.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Peace Corps",
+      "tono": "storico"
+    },
+    {
+      "id": "09-22-1776",
+      "anno": 1776,
+      "titolo": "Nathan Hale",
+      "testo": "A New York gli inglesi impiccano come spia il giovane maestro americano Nathan Hale.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Nathan Hale",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Michael Faraday",
+      "anno": 1791,
+      "chi": "fisico e chimico",
+      "wiki": "Michael Faraday"
+    },
+    {
+      "nome": "Erich von Stroheim",
+      "anno": 1885,
+      "chi": "regista e attore",
+      "wiki": "Erich von Stroheim"
+    },
+    {
+      "nome": "Andrea Bocelli",
+      "anno": 1958,
+      "chi": "tenore",
+      "wiki": "Andrea Bocelli"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il bar più famoso",
+      "testo": "Il Central Perk di Friends non è mai esistito: era un set negli studi della Warner, in California. Il divano arancione era stato trovato nel magazzino degli studi. Nel 2019, per i venticinque anni, sono stati aperti dei bar con lo stesso nome."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Un varo troppo carico",
+      "testo": "Il Principessa Jolanda era stato varato già con le caldaie, gli arredi e le stoviglie a bordo, per stupire gli invitati. Il peso mal distribuito lo fece rovesciare appena entrato in acqua. Il relitto fu demolito sul posto."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Buongiorno a tutti",
+      "testo": "La melodia di Happy Birthday era nata nel 1893 in una scuola del Kentucky come canzone del buongiorno: le sorelle Mildred e Patty Hill la scrissero per i loro alunni con le parole good morning to all, buongiorno a tutti."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Rimpiango soltanto di avere una sola vita da perdere per il mio paese.",
+      "autore": "attribuita a Nathan Hale",
+      "fonte": "1776"
+    },
+    {
+      "testo": "Niente è troppo meraviglioso per essere vero.",
+      "autore": "Michael Faraday",
+      "fonte": "diario di laboratorio"
+    },
+    {
+      "testo": "Saranno allora, da quel momento e per sempre, liberi.",
+      "autore": "Abraham Lincoln",
+      "fonte": "Proclama di emancipazione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quannə jessə 'a fichə 'u cucomərə sə 'mbichə.",
+      "regione": "Puglia",
+      "traduzione": "Quando esce il fico il cocomero si impicca.",
+      "spiegazione": "Quando arrivano i fichi, a fine estate, i cocomeri non sono più buoni: ogni frutto ha la sua stagione.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Ra lin-na ra fa ceer ai ladr, ai viandant, ma nenta ai lavurant.",
+      "regione": "Piemonte",
+      "traduzione": "La luna fa luce ai ladri e ai viandanti, ma non a chi lavora.",
+      "spiegazione": "Alla luce della luna si può camminare o rubare, ma non lavorare bene la terra: il lavoro si fa di giorno.",
+      "fonte": "Wikiquote, Proverbi monferrini"
+    }
+  ],
+  "prima_pagina": null
+}

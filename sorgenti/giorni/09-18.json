@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "giorno": "09-18",
+  "santo": {
+    "nome": "San Giuseppe da Copertino",
+    "nota": "Nato a Copertino, nel Salento, nel 1603, era un ragazzo distratto e lento a imparare, scacciato da vari conventi. Diventato frate francescano, era famoso perché durante la preghiera si sollevava da terra: lo chiamarono il santo dei voli. È il patrono degli studenti, perché secondo la tradizione all'esame per diventare prete gli fecero proprio l'unica domanda che sapeva, e anche degli aviatori.",
+    "altri": [
+      "Sant'Eustorgio di Milano",
+      "Santa Riccarda di Svevia",
+      "San Giovanni Macías"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-18-1977",
+      "anno": 1977,
+      "titolo": "La Terra e la Luna insieme",
+      "testo": "Da undici milioni di chilometri di distanza la sonda Voyager 1, partita da pochi giorni, si volta indietro e fotografa la Terra e la Luna insieme: è la prima volta che i due corpi compaiono nella stessa fotografia, due falci sottili nel buio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Voyager 1",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda si volta indietro e fotografa la Terra e la Luna nella stessa immagine."
+    },
+    {
+      "id": "09-18-1984",
+      "anno": 1984,
+      "titolo": "In pallone fino in Italia",
+      "testo": "Dopo ottantasei ore di volo dal Maine, l'americano Joe Kittinger atterra con il suo pallone tra gli alberi di Montenotte, vicino a Savona: è il primo ad attraversare l'Atlantico da solo in mongolfiera.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Joseph Kittinger",
+      "tono": "leggero",
+      "indizio": "Domani: un pallone partito dall'America atterra tra i boschi del Savonese."
+    },
+    {
+      "id": "09-18-1851",
+      "anno": 1851,
+      "titolo": "Il New York Times",
+      "testo": "A New York esce il primo numero del New-York Daily Times, che diventerà il New York Times. Costa un centesimo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "The New York Times",
+      "tono": "leggero",
+      "indizio": "Domani: esce a New York il primo numero di un giornale che costa un centesimo."
+    },
+    {
+      "id": "09-18-1860",
+      "anno": 1860,
+      "titolo": "Castelfidardo",
+      "testo": "Nelle Marche, vicino a Loreto, l'esercito piemontese del generale Cialdini sconfigge le truppe del papa: le Marche e l'Umbria entreranno nel Regno d'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Castelfidardo",
+      "tono": "storico",
+      "indizio": "Domani: nelle Marche i piemontesi sconfiggono l'esercito del papa."
+    },
+    {
+      "id": "09-18-1970",
+      "anno": 1970,
+      "titolo": "Muore Jimi Hendrix",
+      "testo": "A Londra muore a ventisette anni Jimi Hendrix, il chitarrista che suonava con i denti e dietro la schiena e che ha cambiato il rock.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Jimi Hendrix",
+      "tono": "storico",
+      "indizio": "Domani: muore a Londra il chitarrista che suonava con i denti."
+    },
+    {
+      "id": "09-18-96",
+      "anno": 96,
+      "titolo": "La fine dei Flavi",
+      "testo": "A Roma l'imperatore Domiziano viene ucciso in una congiura di palazzo. Il senato elegge il vecchio Nerva: comincia l'epoca degli imperatori adottivi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Domiziano",
+      "tono": "storico",
+      "indizio": "Domani: una congiura di palazzo chiude la dinastia dei Flavi."
+    },
+    {
+      "id": "09-18-1981",
+      "anno": 1981,
+      "titolo": "Via la pena di morte",
+      "testo": "L'Assemblea nazionale francese vota l'abolizione della pena di morte, dopo il discorso del ministro Robert Badinter.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Pena di morte in Francia",
+      "tono": "storico",
+      "indizio": "Domani: la Francia vota l'abolizione della pena di morte."
+    },
+    {
+      "id": "09-18-1997",
+      "anno": 1997,
+      "titolo": "Il miliardo di Turner",
+      "testo": "Il fondatore della CNN, Ted Turner, annuncia che regalerà un miliardo di dollari alle Nazioni Unite.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Ted Turner",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-18-2014",
+      "anno": 2014,
+      "titolo": "La Scozia resta",
+      "testo": "Gli scozzesi votano in un referendum: il 55 per cento sceglie di restare nel Regno Unito.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Referendum sull'indipendenza della Scozia del 2014",
+      "tono": "storico"
+    },
+    {
+      "id": "09-18-1938",
+      "anno": 1938,
+      "titolo": "Le leggi razziali a Trieste",
+      "testo": "Dal balcone del municipio di Trieste Mussolini annuncia le leggi razziali contro gli ebrei.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Leggi razziali fasciste",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Samuel Johnson",
+      "anno": 1709,
+      "chi": "scrittore del primo grande dizionario inglese",
+      "wiki": "Samuel Johnson"
+    },
+    {
+      "nome": "Léon Foucault",
+      "anno": 1819,
+      "chi": "fisico del pendolo",
+      "wiki": "Léon Foucault"
+    },
+    {
+      "nome": "Greta Garbo",
+      "anno": 1905,
+      "chi": "attrice",
+      "wiki": "Greta Garbo"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il frate volante",
+      "testo": "Si racconta che Giuseppe da Copertino volasse fino ai rami degli alberi e all'altare, e che per questo i superiori lo tenessero lontano dalle celebrazioni pubbliche. Morì a Osimo, nelle Marche, dove è sepolto."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il pallone Rosie",
+      "testo": "Il pallone di Kittinger si chiamava Rosie O'Grady, come una vecchia canzone. Kittinger era già famoso: nel 1960 si era lanciato con il paracadute da più di trentunomila metri d'altezza, un record durato cinquantadue anni."
+    },
+    {
+      "categoria": "spazio",
+      "titolo": "La foto di famiglia",
+      "testo": "Voyager 1 tredici anni dopo, nel 1990, scatterà un'altra foto famosa: la Terra vista da sei miliardi di chilometri, un puntino azzurro pallido in un raggio di luce. L'astronomo Carl Sagan ci scrisse un libro."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Chi è stanco di Londra è stanco della vita.",
+      "autore": "Samuel Johnson",
+      "fonte": "dalla Vita di Johnson di James Boswell"
+    },
+    {
+      "testo": "Voglio essere lasciata sola.",
+      "autore": "Greta Garbo",
+      "fonte": "Grand Hotel, 1932"
+    },
+    {
+      "testo": "Tutte le notizie che vale la pena stampare.",
+      "autore": "The New York Times",
+      "fonte": "motto del giornale"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A vurpe quannu 'un junge all'uva dice ch'è amara.",
+      "regione": "Calabria",
+      "traduzione": "La volpe quando non arriva all'uva dice che è acerba.",
+      "spiegazione": "Chi non riesce a ottenere una cosa finge di non volerla, come la volpe della favola.",
+      "fonte": "Wikiquote, Proverbi calabresi"
+    },
+    {
+      "testo": "Chi desfa bosco e desfa pra', se fa dano e non lo sa.",
+      "regione": "Veneto",
+      "traduzione": "Chi distrugge boschi e prati si fa del danno e non lo sa.",
+      "spiegazione": "Chi rovina la natura per un guadagno immediato finisce per danneggiare se stesso.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

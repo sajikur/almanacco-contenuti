@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "09-09",
+  "santo": {
+    "nome": "San Pietro Claver",
+    "nota": "Gesuita nato in Catalogna nel 1580, passò quasi quarant'anni nel porto di Cartagena, in Colombia, dove arrivavano le navi cariche di schiavi africani. Saliva a bordo con acqua, cibo e medicine, curava i malati e li battezzava: si firmava schiavo degli schiavi neri per sempre. È il patrono delle missioni tra i neri.",
+    "altri": [
+      "San Gorgonio",
+      "San Ciarán di Clonmacnoise",
+      "Beata Maria de la Cabeza"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-09-1947",
+      "anno": 1947,
+      "titolo": "Il primo bug",
+      "testo": "All'università di Harvard il calcolatore Mark II si blocca: gli operatori del gruppo di Grace Hopper trovano una falena incastrata in un relè, la tolgono e la incollano sul registro con la scritta primo caso reale di bug trovato. Da allora gli errori dei computer si chiamano bug, insetti.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Bug",
+      "tono": "leggero",
+      "indizio": "Domani: una falena blocca un calcolatore e dà il nome agli errori dei computer."
+    },
+    {
+      "id": "09-09-1956",
+      "anno": 1956,
+      "titolo": "Elvis da Ed Sullivan",
+      "testo": "Elvis Presley canta per la prima volta all'Ed Sullivan Show, il varietà più visto d'America: lo guardano sessanta milioni di spettatori, più di un americano su tre.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Elvis Presley",
+      "tono": "leggero",
+      "indizio": "Domani: un giovane cantante col ciuffo fa il pieno di spettatori in televisione."
+    },
+    {
+      "id": "09-09-1776",
+      "anno": 1776,
+      "titolo": "Si chiamano Stati Uniti",
+      "testo": "Il Congresso continentale decide che le colonie che hanno dichiarato l'indipendenza non si chiameranno più Colonie unite, ma Stati Uniti d'America.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Stati Uniti d'America",
+      "tono": "storico",
+      "indizio": "Domani: un congresso dà il nome a un nuovo paese."
+    },
+    {
+      "id": "09-09-9",
+      "anno": 9,
+      "titolo": "Teutoburgo",
+      "testo": "Secondo la data tradizionale si conclude nella foresta di Teutoburgo, in Germania, la battaglia in cui i Germani di Arminio distruggono tre legioni romane guidate da Varo. Augusto, si racconta, gridava: Varo, rendimi le mie legioni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia della foresta di Teutoburgo",
+      "tono": "storico",
+      "indizio": "Domani: in una foresta germanica Roma perde tre legioni."
+    },
+    {
+      "id": "09-09-1943",
+      "anno": 1943,
+      "titolo": "Nasce il CLN",
+      "testo": "Mentre il re e il governo lasciano Roma per il Sud e gli Alleati sbarcano a Salerno, a Roma i rappresentanti dei partiti antifascisti fondano il Comitato di liberazione nazionale.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Comitato di Liberazione Nazionale",
+      "tono": "storico",
+      "indizio": "Domani: a Roma i partiti antifascisti si uniscono in un comitato."
+    },
+    {
+      "id": "09-09-1839",
+      "anno": 1839,
+      "titolo": "La prima foto su vetro",
+      "testo": "L'astronomo inglese John Herschel fotografa su una lastra di vetro il grande telescopio di suo padre, nel giardino di casa. A lui si devono anche le parole fotografia, negativo e positivo.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 3,
+      "wiki": "John Herschel",
+      "tono": "leggero",
+      "indizio": "Domani: un astronomo inglese scatta la prima fotografia su vetro."
+    },
+    {
+      "id": "09-09-1850",
+      "anno": 1850,
+      "titolo": "La California",
+      "testo": "La California diventa il trentunesimo stato degli Stati Uniti, due anni dopo la scoperta dell'oro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "California",
+      "tono": "storico"
+    },
+    {
+      "id": "09-09-1886",
+      "anno": 1886,
+      "titolo": "La convenzione di Berna",
+      "testo": "A Berna dieci paesi firmano la prima convenzione internazionale sul diritto d'autore.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Convenzione di Berna per la protezione delle opere letterarie e artistiche",
+      "tono": "storico",
+      "indizio": "Domani: dieci paesi firmano la prima convenzione sul diritto d'autore."
+    },
+    {
+      "id": "09-09-1942",
+      "anno": 1942,
+      "titolo": "Una bomba sull'Oregon",
+      "testo": "Un idrovolante decollato da un sommergibile giapponese sgancia bombe incendiarie sui boschi dell'Oregon: è l'unico bombardamento aereo del territorio continentale americano. Il bosco era bagnato e non prese fuoco.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Nobuo Fujita",
+      "tono": "leggero",
+      "indizio": "Domani: un idrovolante giapponese sgancia bombe sui boschi dell'Oregon."
+    },
+    {
+      "id": "09-09-2015",
+      "anno": 2015,
+      "titolo": "Come la regina Vittoria",
+      "testo": "Elisabetta II raggiunge la durata del regno della sua trisavola Vittoria, il più lungo della storia britannica.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Elisabetta II del Regno Unito",
+      "tono": "leggero"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Armand-Jean du Plessis de Richelieu",
+      "anno": 1585,
+      "chi": "cardinale e primo ministro di Francia",
+      "wiki": "Armand-Jean du Plessis de Richelieu"
+    },
+    {
+      "nome": "Luigi Galvani",
+      "anno": 1737,
+      "chi": "medico e fisico",
+      "wiki": "Luigi Galvani"
+    },
+    {
+      "nome": "Lev Tolstoj",
+      "anno": 1828,
+      "chi": "scrittore di Guerra e pace",
+      "wiki": "Lev Tolstoj"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "La falena del museo",
+      "testo": "La pagina del registro con la falena incollata è conservata allo Smithsonian di Washington. La parola bug per indicare un difetto esisteva già tra gli ingegneri, anche Edison la usava: la falena di Harvard la rese famosa."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il conduttore assente",
+      "testo": "La sera della prima apparizione di Elvis, Ed Sullivan non c'era: si stava riprendendo da un incidente d'auto, e al suo posto presentò l'attore Charles Laughton."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La spada restituita",
+      "testo": "Il pilota dell'idrovolante, Nobuo Fujita, tornò nel 1962 a Brookings, la cittadina dell'Oregon che aveva bombardato, e regalò alla città la spada da samurai della sua famiglia in segno di pace."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Tutte le famiglie felici si somigliano; ogni famiglia infelice è infelice a modo suo.",
+      "autore": "Lev Tolstoj",
+      "fonte": "Anna Karenina"
+    },
+    {
+      "testo": "Varo, rendimi le mie legioni!",
+      "autore": "attribuita ad Augusto",
+      "fonte": "Svetonio, Vite dei Cesari"
+    },
+    {
+      "testo": "È più facile chiedere perdono che chiedere il permesso.",
+      "autore": "attribuita a Grace Hopper",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quandu canta la cicala, addunati ala ficara.",
+      "regione": "Calabria",
+      "traduzione": "Quando canta la cicala, guarda al fico.",
+      "spiegazione": "Quando le cicale cantano forte, a fine estate, i fichi sono maturi e si possono cogliere.",
+      "fonte": "Wikiquote, Proverbi catanzaresi"
+    },
+    {
+      "testo": "Vino amaro tièttelo caro.",
+      "regione": "Lazio",
+      "traduzione": "Vino amaro tienitelo caro.",
+      "spiegazione": "Il vino un po' aspro, non dolciastro, è quello buono e sincero: conservalo con cura.",
+      "fonte": "Wikiquote, Proverbi romani"
+    }
+  ],
+  "prima_pagina": null
+}

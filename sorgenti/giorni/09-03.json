@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "giorno": "09-03",
+  "santo": {
+    "nome": "San Gregorio Magno",
+    "nota": "Nobile romano, fu prefetto di Roma e poi lasciò tutto per farsi monaco nella sua casa sul Celio. Eletto papa nel 590 mentre la città era colpita dalla peste, governò Roma quasi da solo, sfamò i poveri, trattò con i Longobardi e mandò missionari in Inghilterra. Si chiamava servo dei servi di Dio, e da lui prende il nome il canto gregoriano.",
+    "altri": [
+      "San Marino diacono",
+      "Santa Febe",
+      "Sant'Ausano di Milano"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa di San Marino e della Repubblica",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Trasporto della Macchina di Santa Rosa a Viterbo",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-03-1950",
+      "anno": 1950,
+      "titolo": "Farina primo campione del mondo",
+      "testo": "A Monza il torinese Nino Farina vince il Gran Premio d'Italia con l'Alfa Romeo 158 e diventa il primo campione del mondo di Formula 1 della storia.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Nino Farina",
+      "tono": "leggero",
+      "indizio": "Domani: a Monza si incorona il primo campione del mondo di Formula 1."
+    },
+    {
+      "id": "09-03-1967",
+      "anno": 1967,
+      "titolo": "Il giorno H",
+      "testo": "Alle cinque del mattino tutta la Svezia smette di guidare a sinistra e comincia a guidare a destra. Per prepararsi il paese ha cambiato in una notte migliaia di cartelli e ha fermato il traffico per ore.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Dagen H",
+      "tono": "leggero",
+      "indizio": "Domani: un paese intero cambia lato della strada alle cinque del mattino."
+    },
+    {
+      "id": "09-03-301",
+      "anno": 301,
+      "titolo": "Nasce San Marino",
+      "testo": "Secondo la tradizione il tagliapietre Marino, fuggito dalla Dalmazia, si ritira sul monte Titano e vi fonda una piccola comunità di cristiani: è l'origine della Repubblica di San Marino, la più antica del mondo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Storia di San Marino",
+      "tono": "storico",
+      "indizio": "Domani: un tagliapietre fonda una comunità sul monte Titano."
+    },
+    {
+      "id": "09-03-1976",
+      "anno": 1976,
+      "titolo": "Viking 2 su Marte",
+      "testo": "Il lander americano Viking 2 si posa nella pianura di Utopia, su Marte, e manda a Terra le sue fotografie: un deserto di sassi rossi sotto un cielo rosato. L'inverno seguente vi fotograferà la brina.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Viking 2",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda si posa in una pianura marziana chiamata Utopia."
+    },
+    {
+      "id": "09-03-1943",
+      "anno": 1943,
+      "titolo": "Firmato a Cassibile",
+      "testo": "In un uliveto vicino a Siracusa il generale Castellano firma per l'Italia l'armistizio con gli Alleati. Rimarrà segreto per cinque giorni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Armistizio di Cassibile",
+      "tono": "storico",
+      "indizio": "Domani: in un uliveto siciliano si firma in segreto la resa dell'Italia."
+    },
+    {
+      "id": "09-03-1783",
+      "anno": 1783,
+      "titolo": "Il trattato di Parigi",
+      "testo": "A Parigi il Regno Unito riconosce l'indipendenza degli Stati Uniti: finisce la guerra d'indipendenza americana.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Parigi (1783)",
+      "tono": "storico",
+      "indizio": "Domani: l'Inghilterra riconosce l'indipendenza delle sue colonie americane."
+    },
+    {
+      "id": "09-03-1960",
+      "anno": 1960,
+      "titolo": "Berruti vola sui duecento",
+      "testo": "Allo stadio Olimpico di Roma il torinese Livio Berruti, con i suoi occhiali scuri e i calzini bianchi, vince i duecento metri eguagliando il record del mondo: è il primo europeo a vincere la gara olimpica.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Livio Berruti",
+      "tono": "leggero",
+      "indizio": "Domani: un velocista torinese con gli occhiali scuri vince l'oro olimpico a Roma."
+    },
+    {
+      "id": "09-03-1935",
+      "anno": 1935,
+      "titolo": "Trecento miglia all'ora",
+      "testo": "Sul lago salato di Bonneville, nello Utah, l'inglese Malcolm Campbell supera con la sua Bluebird le trecento miglia orarie in automobile.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Malcolm Campbell",
+      "tono": "leggero",
+      "indizio": "Domani: su un lago salato un'auto supera le trecento miglia orarie."
+    },
+    {
+      "id": "09-03-1914",
+      "anno": 1914,
+      "titolo": "Benedetto XV",
+      "testo": "Il cardinale genovese Giacomo Della Chiesa viene eletto papa con il nome di Benedetto XV, un mese dopo l'inizio della Grande guerra.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Benedetto XV",
+      "tono": "storico"
+    },
+    {
+      "id": "09-03-1978",
+      "anno": 1978,
+      "titolo": "Un papa senza corona",
+      "testo": "Giovanni Paolo I inizia il pontificato con una messa in piazza San Pietro: è il primo papa a rinunciare all'incoronazione con la tiara.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Papa Giovanni Paolo I",
+      "tono": "storico",
+      "indizio": "Domani: un papa comincia il suo pontificato rinunciando alla corona."
+    },
+    {
+      "id": "09-03-1929",
+      "anno": 1929,
+      "titolo": "Il massimo di Wall Street",
+      "testo": "L'indice Dow Jones tocca il suo record: 381 punti. Due mesi dopo arriverà il grande crollo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Grande depressione",
+      "tono": "storico",
+      "indizio": "Domani: la borsa di New York tocca il suo massimo prima del grande crollo."
+    },
+    {
+      "id": "09-03-1982",
+      "anno": 1982,
+      "titolo": "Carlo Alberto dalla Chiesa",
+      "testo": "A Palermo la mafia uccide il prefetto Carlo Alberto dalla Chiesa, la moglie e l'agente di scorta.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Carlo Alberto dalla Chiesa",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Louis Sullivan",
+      "anno": 1856,
+      "chi": "architetto dei grattacieli",
+      "wiki": "Louis Sullivan"
+    },
+    {
+      "nome": "Ferdinand Porsche",
+      "anno": 1875,
+      "chi": "ingegnere del Maggiolino",
+      "wiki": "Ferdinand Porsche"
+    },
+    {
+      "nome": "Carl David Anderson",
+      "anno": 1905,
+      "chi": "fisico, scoprì il positrone",
+      "wiki": "Carl David Anderson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il paese che cambiò lato",
+      "testo": "In Svezia, prima del giorno H, quasi tutte le auto avevano già il volante a sinistra, come nei paesi dove si guida a destra: per questo i sorpassi erano pericolosi. Nei giorni dopo il cambio gli incidenti diminuirono, perché tutti guidavano con prudenza."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Liberi da entrambi",
+      "testo": "Secondo la leggenda, morendo, il santo Marino disse ai suoi: vi lascio liberi da entrambi gli uomini, cioè dal papa e dall'imperatore. San Marino ha ancora oggi due capi di stato, i capitani reggenti, che cambiano ogni sei mesi."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "L'Alfetta",
+      "testo": "L'Alfa Romeo 158 con cui Farina vinse il mondiale era stata progettata nel 1937, prima della guerra, e durante il conflitto secondo il racconto dei meccanici era stata nascosta in una fabbrica di formaggi per salvarla dai tedeschi. I piloti la chiamavano Alfetta."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "La forma segue la funzione.",
+      "autore": "Louis Sullivan",
+      "fonte": "1896"
+    },
+    {
+      "testo": "Non Angli, sed angeli.",
+      "autore": "attribuita a Gregorio Magno",
+      "fonte": "Beda il Venerabile"
+    },
+    {
+      "testo": "Vi lascio liberi da entrambi gli uomini.",
+      "autore": "attribuita al santo Marino",
+      "fonte": "tradizione sammarinese"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Braje 'd tèila e mlon a stèmber a son pì nen bon.",
+      "regione": "Piemonte",
+      "traduzione": "Brache di tela e meloni a settembre non sono più buoni.",
+      "spiegazione": "A settembre finisce l'estate: i pantaloni leggeri vanno messi via e i meloni hanno perso il loro sapore.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    },
+    {
+      "testo": "Vign' e ort' òmmen' mort'.",
+      "regione": "Abruzzo",
+      "traduzione": "Vigna e orto, uomo morto.",
+      "spiegazione": "La vigna e l'orto chiedono un lavoro continuo, che sfianca chi li cura.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "09-12",
+  "santo": {
+    "nome": "Santissimo Nome di Maria",
+    "nota": "La festa fu estesa a tutta la Chiesa da papa Innocenzo XI per ringraziare della vittoria di Vienna del 12 settembre 1683, quando l'esercito cristiano guidato dal re di Polonia liberò la città assediata dai turchi. Il nome di Maria, in ebraico Miriam, è stato portato da milioni di donne in tutto il mondo.",
+    "altri": [
+      "San Guido di Anderlecht",
+      "San Silvino di Verona",
+      "San Serapione di Catania"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-12-1940",
+      "anno": 1940,
+      "titolo": "La grotta di Lascaux",
+      "testo": "Quattro ragazzi che cercano un passaggio segreto nei boschi vicino a Montignac, in Francia, si calano in un buco e scoprono una grotta coperta di cavalli, tori e cervi dipinti diciassettemila anni fa: è la grotta di Lascaux.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Grotta di Lascaux",
+      "tono": "leggero",
+      "indizio": "Domani: quattro ragazzi si calano in un buco nel bosco e trovano dei cavalli dipinti."
+    },
+    {
+      "id": "09-12-1979",
+      "anno": 1979,
+      "titolo": "Il record di Mennea",
+      "testo": "Nell'aria sottile di Città del Messico, alle Universiadi, il barlettano Pietro Mennea corre i duecento metri in diciannove secondi e settantadue: è il record del mondo, e resterà imbattuto per diciassette anni.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Pietro Mennea",
+      "tono": "leggero",
+      "indizio": "Domani: un velocista pugliese corre i duecento metri più veloce di tutti."
+    },
+    {
+      "id": "09-12-1683",
+      "anno": 1683,
+      "titolo": "La battaglia di Vienna",
+      "testo": "Sulle colline del Kahlenberg la carica degli ussari alati del re polacco Giovanni Sobieski mette in fuga l'esercito turco che assediava Vienna da due mesi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Vienna",
+      "tono": "storico",
+      "indizio": "Domani: la carica di cavalieri con le ali libera una capitale assediata."
+    },
+    {
+      "id": "09-12-1919",
+      "anno": 1919,
+      "titolo": "D'Annunzio a Fiume",
+      "testo": "Partito da Ronchi con alcune centinaia di granatieri ribelli, che lungo la strada diventano migliaia, Gabriele D'Annunzio entra a Fiume e la occupa per farla annettere all'Italia: vi resterà più di un anno.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Impresa di Fiume",
+      "tono": "storico",
+      "indizio": "Domani: un poeta in divisa occupa una città sul Quarnaro."
+    },
+    {
+      "id": "09-12-1933",
+      "anno": 1933,
+      "titolo": "L'idea al semaforo",
+      "testo": "A Londra il fisico ungherese Leó Szilárd, fermo a un semaforo in Southampton Row, ha l'idea della reazione a catena nucleare: un neutrone che spacca un atomo e ne libera altri due.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Leó Szilárd",
+      "tono": "leggero",
+      "indizio": "Domani: a un semaforo di Londra un fisico ha un'idea che cambierà il secolo."
+    },
+    {
+      "id": "09-12-1846",
+      "anno": 1846,
+      "titolo": "Il matrimonio segreto dei poeti",
+      "testo": "A Londra la poetessa Elizabeth Barrett, tenuta chiusa in casa dal padre, sposa in segreto il poeta Robert Browning. Una settimana dopo fuggiranno insieme in Italia, prima a Pisa e poi a Firenze.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Elizabeth Barrett Browning",
+      "tono": "leggero",
+      "indizio": "Domani: due poeti inglesi si sposano in segreto."
+    },
+    {
+      "id": "09-12-1848",
+      "anno": 1848,
+      "titolo": "La costituzione svizzera",
+      "testo": "La Confederazione svizzera adotta la sua prima costituzione federale.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Costituzione federale della Confederazione Svizzera",
+      "tono": "storico"
+    },
+    {
+      "id": "09-12-1953",
+      "anno": 1953,
+      "titolo": "John e Jackie",
+      "testo": "A Newport, nel Rhode Island, il senatore John Kennedy sposa Jacqueline Bouvier.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Jacqueline Kennedy Onassis",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-12-1959",
+      "anno": 1959,
+      "titolo": "Luna 2",
+      "testo": "Parte la sonda sovietica Luna 2: due giorni dopo sarà il primo oggetto umano a toccare la Luna.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Luna 2",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-12-1992",
+      "anno": 1992,
+      "titolo": "Mae Jemison nello spazio",
+      "testo": "Con lo shuttle Endeavour Mae Jemison diventa la prima donna afroamericana nello spazio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mae Jemison",
+      "tono": "leggero",
+      "indizio": "Domani: una donna afroamericana va per la prima volta nello spazio."
+    },
+    {
+      "id": "09-12-1943",
+      "anno": 1943,
+      "titolo": "Campo Imperatore",
+      "testo": "Un commando tedesco atterrato con gli alianti libera Mussolini, prigioniero all'albergo di Campo Imperatore, sul Gran Sasso.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Operazione Quercia",
+      "tono": "storico",
+      "indizio": "Domani: un commando tedesco atterra con gli alianti sul Gran Sasso."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Irène Joliot-Curie",
+      "anno": 1897,
+      "chi": "chimica, premio Nobel",
+      "wiki": "Irène Joliot-Curie"
+    },
+    {
+      "nome": "Jesse Owens",
+      "anno": 1913,
+      "chi": "velocista",
+      "wiki": "Jesse Owens"
+    },
+    {
+      "nome": "Stanisław Lem",
+      "anno": 1921,
+      "chi": "scrittore di fantascienza",
+      "wiki": "Stanisław Lem"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il cane Robot",
+      "testo": "Secondo il racconto più famoso, a trovare il buco di Lascaux fu il cane di uno dei ragazzi, che si chiamava Robot. La grotta fu chiusa al pubblico nel 1963 perché il fiato dei visitatori rovinava le pitture: oggi si visitano delle copie perfette."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il cornetto di Vienna",
+      "testo": "Secondo una leggenda, dopo la vittoria del 1683 i fornai di Vienna inventarono un panino a forma di mezzaluna, il simbolo dei turchi, per mangiarselo a colazione: sarebbe l'antenato del croissant. Gli storici la considerano una bella invenzione."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Diciassette anni",
+      "testo": "Il record di Mennea restò il primato del mondo dei duecento metri fino al 1996 e quello europeo fino al 2018. Era stato corso in altura, dove l'aria sottile aiuta i velocisti, ma l'anno dopo, a Barletta, Mennea corse in diciannove e novantasei anche al livello del mare."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Venimmo, vedemmo, Dio vinse.",
+      "autore": "Giovanni III Sobieski",
+      "fonte": "lettera al papa, 1683"
+    },
+    {
+      "testo": "Nulla dies sine linea.",
+      "autore": "detto attribuito al pittore Apelle",
+      "fonte": "Plinio il Vecchio, Storia naturale"
+    },
+    {
+      "testo": "Ti amo per la profondità e la larghezza e l'altezza che l'anima mia può raggiungere.",
+      "autore": "Elizabeth Barrett Browning",
+      "fonte": "Sonetti dal portoghese"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "L'àseno pota e Dio fa l'uva.",
+      "regione": "Campania",
+      "traduzione": "L'asino pota e Dio fa l'uva.",
+      "spiegazione": "Anche quando il lavoro dell'uomo è fatto male, la Provvidenza rimedia e porta comunque il raccolto.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Chentu concas, chentu berrittas.",
+      "regione": "Sardegna",
+      "traduzione": "Cento teste, cento berrette.",
+      "spiegazione": "Ognuno ha le sue idee, come ognuno porta il suo copricapo: tante teste, tanti pareri.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "giorno": "09-01",
+  "santo": {
+    "nome": "Sant'Egidio abate",
+    "nota": "Secondo la tradizione era un ateniese di nobile famiglia che si ritirò a vivere da eremita in un bosco della Provenza, nutrito dal latte di una cerva. Durante una caccia del re una freccia destinata alla cerva colpì lui, e il re, pentito, gli fece costruire l'abbazia da cui nacque la città di Saint-Gilles. È uno dei quattordici santi ausiliatori, invocato da storpi e mendicanti.",
+    "altri": [
+      "San Giosuè",
+      "Santa Verena di Zurzach",
+      "San Terenziano di Todi"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata per la custodia del creato",
+      "ambito": "italia"
+    },
+    {
+      "nome": "Inizio dell'anno liturgico ortodosso",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-01-1902",
+      "anno": 1902,
+      "titolo": "Il viaggio nella Luna",
+      "testo": "A Parigi esce Il viaggio nella Luna di Georges Méliès, un ex prestigiatore: un gruppo di astronomi in tuba viene sparato da un cannone e il proiettile si pianta nell'occhio della Luna. È il primo film di fantascienza della storia.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Il viaggio nella Luna",
+      "tono": "leggero",
+      "indizio": "Domani: un prestigiatore francese fa atterrare un proiettile nell'occhio della Luna."
+    },
+    {
+      "id": "09-01-1985",
+      "anno": 1985,
+      "titolo": "Il Titanic ritrovato",
+      "testo": "Nella notte, a quasi quattromila metri di profondità nell'Atlantico, le telecamere di un robot trainato dalla nave americana Knorr inquadrano una caldaia del Titanic. La spedizione franco-americana di Robert Ballard ha trovato il relitto settantatré anni dopo il naufragio.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Relitto del Titanic",
+      "tono": "storico",
+      "indizio": "Domani: sul fondo dell'Atlantico un robot inquadra la caldaia di una nave famosa."
+    },
+    {
+      "id": "09-01-1979",
+      "anno": 1979,
+      "titolo": "Pioneer 11 da Saturno",
+      "testo": "La sonda americana Pioneer 11 passa a ventimila chilometri dalle nubi di Saturno: è la prima volta che un oggetto costruito dall'uomo arriva al pianeta degli anelli. Le sue foto scoprono un nuovo anello e una piccola luna.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Pioneer 11",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda arriva per la prima volta al pianeta degli anelli."
+    },
+    {
+      "id": "09-01-1914",
+      "anno": 1914,
+      "titolo": "L'ultima colomba migratrice",
+      "testo": "Allo zoo di Cincinnati muore Martha, l'ultima colomba migratrice del mondo. Solo cinquant'anni prima stormi di miliardi di questi uccelli oscuravano il cielo del Nord America per ore: la caccia li ha fatti sparire.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Ectopistes migratorius",
+      "tono": "storico",
+      "indizio": "Domani: in uno zoo americano muore l'ultimo esemplare di un uccello un tempo numerosissimo."
+    },
+    {
+      "id": "09-01-1715",
+      "anno": 1715,
+      "titolo": "Muore il Re Sole",
+      "testo": "A Versailles muore Luigi XIV, il Re Sole, quattro giorni prima di compiere settantasette anni: ha regnato settantadue anni, il regno più lungo della storia europea. Gli succede il bisnipote, un bambino di cinque anni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Luigi XIV di Francia",
+      "tono": "storico",
+      "indizio": "Domani: muore il re che ha regnato più a lungo nella storia d'Europa."
+    },
+    {
+      "id": "09-01-1897",
+      "anno": 1897,
+      "titolo": "La prima metropolitana d'America",
+      "testo": "A Boston apre la galleria di Tremont Street, il primo tratto di metropolitana degli Stati Uniti: i tram passano sotto terra per evitare il traffico delle strade.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Tremont Street Subway",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-01-1804",
+      "anno": 1804,
+      "titolo": "Giunone nel cielo",
+      "testo": "L'astronomo tedesco Karl Harding scopre Giunone, il terzo asteroide conosciuto.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "3 Juno",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-01-1752",
+      "anno": 1752,
+      "titolo": "La campana della Libertà",
+      "testo": "Arriva a Filadelfia dall'Inghilterra la grande campana che diventerà il simbolo dell'indipendenza americana. Al primo rintocco di prova si crepa.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Campana della Libertà",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-01-1958",
+      "anno": 1958,
+      "titolo": "La guerra del merluzzo",
+      "testo": "L'Islanda allarga a dodici miglia le sue acque di pesca: comincia la prima guerra del merluzzo con i pescherecci inglesi, combattuta a speronate e reti tagliate.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Guerre del merluzzo",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-01-1980",
+      "anno": 1980,
+      "titolo": "La maratona della speranza",
+      "testo": "Vicino a Thunder Bay, in Canada, il ragazzo Terry Fox, che corre con una gamba artificiale per raccogliere fondi contro il cancro, deve fermarsi dopo più di cinquemila chilometri.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Terry Fox",
+      "tono": "storico",
+      "indizio": "Domani: un ragazzo con una gamba artificiale deve fermare la sua corsa attraverso il Canada."
+    },
+    {
+      "id": "09-01-1939",
+      "anno": 1939,
+      "titolo": "L'attacco alla Polonia",
+      "testo": "La Germania invade la Polonia: comincia la seconda guerra mondiale. L'Italia si dichiara non belligerante.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Invasione della Polonia",
+      "tono": "tragico"
+    },
+    {
+      "id": "09-01-1923",
+      "anno": 1923,
+      "titolo": "Il terremoto del Kantō",
+      "testo": "Un terremoto e gli incendi che seguono distruggono Tokyo e Yokohama.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Grande terremoto del Kantō del 1923",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Engelbert Humperdinck",
+      "anno": 1854,
+      "chi": "compositore di Hänsel e Gretel",
+      "wiki": "Engelbert Humperdinck"
+    },
+    {
+      "nome": "Edgar Rice Burroughs",
+      "anno": 1875,
+      "chi": "scrittore, inventore di Tarzan",
+      "wiki": "Edgar Rice Burroughs"
+    },
+    {
+      "nome": "Rocky Marciano",
+      "anno": 1923,
+      "chi": "pugile mai sconfitto da professionista",
+      "wiki": "Rocky Marciano"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il nome di una first lady",
+      "testo": "La colomba Martha si chiamava così in onore di Martha Washington, la moglie del primo presidente americano. Dopo la morte fu congelata in un blocco di ghiaccio e spedita allo Smithsonian di Washington, dove è ancora conservata."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il trucco di Méliès",
+      "testo": "Méliès scoprì i trucchi del cinema per caso: la sua cinepresa si inceppò mentre riprendeva un omnibus a Parigi e, quando riprese a girare, al suo posto c'era un carro funebre. Rivedendo la pellicola gli parve che l'omnibus si fosse trasformato."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Il re dei quattordici",
+      "testo": "Luigi XIV salì al trono a quattro anni e morì a quasi settantasette: sopravvisse al figlio e al nipote, e il regno passò al bisnipote Luigi XV. Si attribuisce a lui la frase lo Stato sono io, che probabilmente non disse mai."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Settembre, andiamo. È tempo di migrare.",
+      "autore": "Gabriele D'Annunzio",
+      "fonte": "I pastori"
+    },
+    {
+      "testo": "Lo Stato sono io.",
+      "autore": "attribuita a Luigi XIV",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Me ne vado, ma lo Stato resterà sempre.",
+      "autore": "attribuita a Luigi XIV",
+      "fonte": "1715"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Settembre, l'uva e il fico pende.",
+      "regione": "Toscana",
+      "traduzione": "Settembre, l'uva e il fico pendono dai rami.",
+      "spiegazione": "A settembre la campagna è carica di frutti maturi: è il mese dell'abbondanza.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Settember al dovaria vessegh semper.",
+      "regione": "Lombardia",
+      "traduzione": "Settembre dovrebbe esserci sempre.",
+      "spiegazione": "Con le giornate miti, i frutti e la vendemmia, settembre è il mese più bello: lo si vorrebbe tutto l'anno.",
+      "fonte": "Wikiquote, Proverbi brianzoli"
+    }
+  ],
+  "prima_pagina": null
+}

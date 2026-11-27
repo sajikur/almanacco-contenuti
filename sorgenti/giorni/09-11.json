@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "09-11",
+  "santo": {
+    "nome": "Sant'Elia lo Speleota",
+    "nota": "Nato a Reggio Calabria verso l'864, si fece monaco basiliano e visse per anni in una grotta vicino a Melicuccà, sull'Aspromonte, con altri eremiti: per questo è chiamato speleota, abitante delle grotte. Morì quasi centenario ed è uno dei santi più venerati della Calabria greca.",
+    "altri": [
+      "Santi Proto e Giacinto",
+      "San Giovanni Gabriele Perboyre",
+      "Santa Sperandea di Cingoli"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-11-1988",
+      "anno": 1988,
+      "titolo": "La doppietta di Monza",
+      "testo": "Meno di un mese dopo la morte di Enzo Ferrari, a Monza Gerhard Berger e Michele Alboreto arrivano primo e secondo con le Ferrari, grazie a un incidente a due giri dalla fine della McLaren di Senna, l'unica corsa non vinta dalla McLaren in tutta la stagione.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Gran Premio d'Italia 1988",
+      "tono": "leggero",
+      "indizio": "Domani: a Monza le Ferrari arrivano prima e seconda pochi giorni dopo la morte del loro fondatore."
+    },
+    {
+      "id": "09-11-1951",
+      "anno": 1951,
+      "titolo": "Andata e ritorno sulla Manica",
+      "testo": "L'americana Florence Chadwick attraversa la Manica a nuoto dall'Inghilterra alla Francia: un anno prima l'aveva attraversata nell'altro senso ed è la prima donna a farcela in entrambe le direzioni.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Florence Chadwick",
+      "tono": "leggero",
+      "indizio": "Domani: una nuotatrice americana attraversa la Manica nel senso più difficile."
+    },
+    {
+      "id": "09-11-1961",
+      "anno": 1961,
+      "titolo": "Nasce il WWF",
+      "testo": "In Svizzera nasce il World Wildlife Fund, il fondo mondiale per la natura. Il suo simbolo è un panda, disegnato dal naturalista Peter Scott.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "WWF",
+      "tono": "leggero",
+      "indizio": "Domani: nasce un'associazione per la natura che ha un panda come simbolo."
+    },
+    {
+      "id": "09-11-1906",
+      "anno": 1906,
+      "titolo": "Gandhi e la satyagraha",
+      "testo": "Al teatro Empire di Johannesburg un giovane avvocato indiano, Mohandas Gandhi, chiede ai suoi connazionali di disobbedire alle leggi ingiuste senza violenza: è la nascita della satyagraha, la forza della verità.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Satyagraha",
+      "tono": "storico",
+      "indizio": "Domani: in un teatro sudafricano un giovane avvocato indiano propone la disobbedienza senza violenza."
+    },
+    {
+      "id": "09-11-1297",
+      "anno": 1297,
+      "titolo": "Stirling Bridge",
+      "testo": "In Scozia William Wallace e Andrew Moray sconfiggono gli inglesi al ponte di Stirling, facendoli passare sul ponte stretto a pochi per volta.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Stirling Bridge",
+      "tono": "storico",
+      "indizio": "Domani: gli scozzesi di William Wallace vincono una battaglia su un ponte stretto."
+    },
+    {
+      "id": "09-11-1989",
+      "anno": 1989,
+      "titolo": "Si apre la cortina di ferro",
+      "testo": "A mezzanotte l'Ungheria apre il confine con l'Austria ai tedeschi dell'Est: migliaia di famiglie con le loro Trabant passano in Occidente. Due mesi dopo cadrà il muro di Berlino.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Rivoluzioni del 1989",
+      "tono": "storico",
+      "indizio": "Domani: un confine si apre a mezzanotte e passano migliaia di piccole automobili."
+    },
+    {
+      "id": "09-11-1847",
+      "anno": 1847,
+      "titolo": "Oh! Susanna",
+      "testo": "In una taverna di Pittsburgh si canta per la prima volta Oh! Susanna di Stephen Foster: diventerà la canzone dei cercatori d'oro della California.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Oh! Susanna",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-11-1940",
+      "anno": 1940,
+      "titolo": "Il computer al telefono",
+      "testo": "George Stibitz fa calcolare al suo calcolatore di New York delle operazioni inviate per telegrafo da una conferenza a Hanover, nel New Hampshire: il primo uso a distanza di un computer.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "George Stibitz",
+      "tono": "leggero",
+      "indizio": "Domani: un calcolatore lavora per la prima volta a distanza, via telegrafo."
+    },
+    {
+      "id": "09-11-1997",
+      "anno": 1997,
+      "titolo": "Il parlamento scozzese",
+      "testo": "Con un referendum la Scozia vota per riavere un suo parlamento, dopo quasi trecento anni.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Parlamento scozzese",
+      "tono": "storico"
+    },
+    {
+      "id": "09-11-1973",
+      "anno": 1973,
+      "titolo": "Il golpe in Cile",
+      "testo": "In Cile i militari di Pinochet rovesciano il governo di Salvador Allende, che muore nel palazzo presidenziale.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Colpo di Stato in Cile del 1973",
+      "tono": "tragico"
+    },
+    {
+      "id": "09-11-2001",
+      "anno": 2001,
+      "titolo": "Gli attacchi dell'11 settembre",
+      "testo": "Aerei dirottati da terroristi di al Qaida colpiscono le Torri gemelle di New York e il Pentagono.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Attentati dell'11 settembre 2001",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "O. Henry",
+      "anno": 1862,
+      "chi": "scrittore di racconti",
+      "wiki": "O. Henry"
+    },
+    {
+      "nome": "D. H. Lawrence",
+      "anno": 1885,
+      "chi": "scrittore",
+      "wiki": "D. H. Lawrence"
+    },
+    {
+      "nome": "Franz Beckenbauer",
+      "anno": 1945,
+      "chi": "calciatore",
+      "wiki": "Franz Beckenbauer"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il panda di Londra",
+      "testo": "Il panda del WWF fu disegnato pensando a Chi Chi, una femmina di panda gigante arrivata allo zoo di Londra nel 1958. Il panda fu scelto anche perché, in bianco e nero, si stampava con poca spesa."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "L'ultimo regalo",
+      "testo": "Nel 1988 le McLaren di Senna e Prost vinsero quindici gare su sedici. L'unica sfuggita fu proprio Monza, la gara di casa della Ferrari, poche settimane dopo la morte del suo fondatore: i tifosi la chiamarono l'ultimo regalo del Drake."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il re dei finali a sorpresa",
+      "testo": "O. Henry, nato oggi, scrisse centinaia di racconti, quasi tutti con un finale inaspettato. Cominciò a scriverli in carcere, dove era finito per una storia di soldi spariti dalla banca in cui lavorava."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Libertà va cercando, ch'è sì cara.",
+      "autore": "Dante Alighieri",
+      "fonte": "Purgatorio, canto I"
+    },
+    {
+      "testo": "Il secondo è il primo dei perdenti.",
+      "autore": "attribuita a Enzo Ferrari",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "La non violenza è la più grande forza a disposizione dell'umanità.",
+      "autore": "attribuita a Mohandas Gandhi",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quannə jé tiəmbə də vənnegnə: zi' ca vegnə, zi' ca vegnə; quannə jé tiəmbə də zappə e putə no sə canoscənə lə nəputə.",
+      "regione": "Puglia",
+      "traduzione": "Quando è tempo di vendemmia: zio, vengo, zio, vengo; quando è tempo di zappare e potare non si conoscono i nipoti.",
+      "spiegazione": "Alla vendemmia, che è festa, tutti corrono ad aiutare; quando c'è da faticare nei campi i parenti spariscono.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Woul geordnud, halb g'arbaited.",
+      "regione": "Piemonte",
+      "traduzione": "Ben ordinato, mezzo fatto.",
+      "spiegazione": "Chi organizza bene un lavoro ne ha già fatto metà. È un proverbio dei walser di Alagna, in Valsesia.",
+      "fonte": "Wikiquote, Proverbi walser"
+    }
+  ],
+  "prima_pagina": null
+}

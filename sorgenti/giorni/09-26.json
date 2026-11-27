@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "giorno": "09-26",
+  "santo": {
+    "nome": "Santi Cosma e Damiano",
+    "nota": "Secondo la tradizione erano due fratelli gemelli arabi, medici, che curavano i malati senza farsi pagare: per questo li chiamano anargiri, senza denaro. Furono martirizzati in Siria all'inizio del IV secolo. Sono i patroni di medici, chirurghi e farmacisti, e in Italia sono festeggiati con grandi pellegrinaggi, da Alberobello a Bitonto a Isernia.",
+    "altri": [
+      "San Nilo da Rossano",
+      "Sant'Eusebio di Bologna",
+      "San Vigilio di Brescia"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-26-1969",
+      "anno": 1969,
+      "titolo": "Abbey Road",
+      "testo": "Esce in Inghilterra Abbey Road, l'ultimo album registrato dai Beatles. In copertina i quattro attraversano sulle strisce pedonali la strada davanti agli studi di registrazione, a Londra: Paul è a piedi nudi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Abbey Road",
+      "tono": "leggero",
+      "indizio": "Domani: quattro musicisti attraversano le strisce pedonali sulla copertina di un disco."
+    },
+    {
+      "id": "09-26-1960",
+      "anno": 1960,
+      "titolo": "Il primo dibattito in televisione",
+      "testo": "A Chicago John Kennedy e Richard Nixon si affrontano nel primo dibattito televisivo tra candidati alla presidenza degli Stati Uniti. Kennedy è abbronzato e tranquillo, Nixon pallido e sudato: chi lo ascolta alla radio pensa che abbia vinto Nixon, chi lo guarda in televisione pensa il contrario.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Dibattiti presidenziali americani del 1960",
+      "tono": "leggero",
+      "indizio": "Domani: due candidati alla presidenza si sfidano per la prima volta davanti alle telecamere."
+    },
+    {
+      "id": "09-26-1986",
+      "anno": 1986,
+      "titolo": "Arriva Dylan Dog",
+      "testo": "Esce in edicola L'alba dei morti viventi, il primo albo di Dylan Dog, l'indagatore dell'incubo creato da Tiziano Sclavi per l'editore Bonelli: un investigatore londinese che suona il clarinetto, costruisce un galeone e ha per assistente un sosia di Groucho Marx.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Dylan Dog",
+      "tono": "leggero",
+      "indizio": "Domani: in edicola arriva un investigatore londinese che dà la caccia agli incubi."
+    },
+    {
+      "id": "09-26-1957",
+      "anno": 1957,
+      "titolo": "West Side Story",
+      "testo": "A Broadway debutta il musical West Side Story di Leonard Bernstein: Romeo e Giulietta diventano due ragazzi di bande rivali dei quartieri poveri di New York.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "West Side Story",
+      "tono": "leggero",
+      "indizio": "Domani: a Broadway Romeo e Giulietta diventano due ragazzi di New York."
+    },
+    {
+      "id": "09-26-1580",
+      "anno": 1580,
+      "titolo": "Drake torna a Plymouth",
+      "testo": "Dopo quasi tre anni la nave Golden Hind del corsaro Francis Drake rientra a Plymouth carica d'oro spagnolo: è il secondo giro del mondo della storia e il primo guidato dallo stesso capitano dall'inizio alla fine.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Francis Drake",
+      "tono": "storico",
+      "indizio": "Domani: un corsaro inglese torna a casa dopo il giro del mondo con la nave piena d'oro."
+    },
+    {
+      "id": "09-26-1983",
+      "anno": 1983,
+      "titolo": "L'uomo che evitò la guerra",
+      "testo": "In un bunker vicino a Mosca il computer avvisa che dagli Stati Uniti sono partiti cinque missili nucleari. L'ufficiale di turno, Stanislav Petrov, pensa che sia un errore e non dà l'allarme: aveva ragione, era un riflesso del sole sulle nuvole.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Stanislav Petrov",
+      "tono": "storico",
+      "indizio": "Domani: un ufficiale sovietico decide che l'allarme del suo computer è sbagliato."
+    },
+    {
+      "id": "09-26-1983b",
+      "anno": 1983,
+      "titolo": "L'America's Cup in Australia",
+      "testo": "Al largo di Newport la barca Australia II, con la sua chiglia segreta ad alette, batte gli americani nell'ultima regata e vince l'America's Cup: gli Stati Uniti la tenevano da centotrentadue anni.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "America's Cup 1983",
+      "tono": "leggero",
+      "indizio": "Domani: una barca australiana strappa agli americani il trofeo che tenevano da più di un secolo."
+    },
+    {
+      "id": "09-26-1687",
+      "anno": 1687,
+      "titolo": "L'esplosione del Partenone",
+      "testo": "Durante l'assedio di Atene un colpo di mortaio dell'esercito veneziano di Francesco Morosini colpisce il Partenone, che i turchi usavano come deposito di polvere da sparo: il tempio salta in aria.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Partenone",
+      "tono": "storico",
+      "indizio": "Domani: un colpo di mortaio veneziano fa saltare il Partenone."
+    },
+    {
+      "id": "09-26-1934",
+      "anno": 1934,
+      "titolo": "Il varo della Queen Mary",
+      "testo": "A Clydebank, in Scozia, la regina Mary vara il transatlantico che porta il suo nome.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "RMS Queen Mary",
+      "tono": "leggero",
+      "indizio": "Domani: in Scozia si vara il transatlantico Queen Mary."
+    },
+    {
+      "id": "09-26--52",
+      "anno": -52,
+      "titolo": "Vercingetorige si arrende",
+      "testo": "Secondo una delle date proposte, ad Alesia, in Gallia, Vercingetorige depone le armi ai piedi di Giulio Cesare.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Alesia",
+      "tono": "storico"
+    },
+    {
+      "id": "09-26-1997",
+      "anno": 1997,
+      "titolo": "Il terremoto di Colfiorito",
+      "testo": "Un terremoto colpisce l'Umbria e le Marche; ad Assisi crolla parte della volta della basilica superiore di San Francesco.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Terremoto dell'Umbria e delle Marche del 1997",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "T. S. Eliot",
+      "anno": 1888,
+      "chi": "poeta, premio Nobel",
+      "wiki": "T. S. Eliot"
+    },
+    {
+      "nome": "Paolo VI",
+      "anno": 1897,
+      "chi": "papa",
+      "wiki": "Paolo VI"
+    },
+    {
+      "nome": "George Gershwin",
+      "anno": 1898,
+      "chi": "compositore di Rapsodia in blu",
+      "wiki": "George Gershwin"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Paul a piedi nudi",
+      "testo": "La foto di Abbey Road fu scattata in dieci minuti, una mattina d'agosto, con un poliziotto che fermava il traffico. Per Paul McCartney a piedi nudi, alcuni fan si convinsero che fosse morto e sostituito da un sosia, e cercarono altri indizi nelle copertine. Le strisce sono oggi un bene tutelato."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Il nome del poeta",
+      "testo": "Il nome di Dylan Dog viene dal poeta gallese Dylan Thomas, e il volto è ispirato all'attore Rupert Everett. La sua esclamazione preferita è Giuda ballerino!, e abita a Londra al numero 7 di Craven Road."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Un riflesso sulle nuvole",
+      "testo": "Il falso allarme del 1983 fu causato dal sole che si rifletteva su nuvole d'alta quota sopra gli Stati Uniti, scambiato dai satelliti per il lampo dei missili. Petrov per anni non ebbe riconoscimenti: la storia divenne pubblica solo dopo la fine dell'URSS."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Aprile è il più crudele dei mesi.",
+      "autore": "T. S. Eliot",
+      "fonte": "La terra desolata"
+    },
+    {
+      "testo": "La vita è breve, l'arte è lunga.",
+      "autore": "Ippocrate",
+      "fonte": "Aforismi"
+    },
+    {
+      "testo": "Giuda ballerino!",
+      "autore": "Dylan Dog",
+      "fonte": "esclamazione del personaggio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Mejo che la panza mia crepi che la bbontà de Ddio se sprechi.",
+      "regione": "Lazio",
+      "traduzione": "Meglio che crepi la mia pancia piuttosto che si sprechi la bontà di Dio.",
+      "spiegazione": "Il cibo non si butta: a costo di fare indigestione, quello che c'è in tavola si finisce.",
+      "fonte": "Wikiquote, Proverbi romani"
+    },
+    {
+      "testo": "I megghiu fica si' mangianu i porci.",
+      "regione": "Calabria",
+      "traduzione": "I fichi migliori se li mangiano i maiali.",
+      "spiegazione": "Spesso le cose più belle finiscono a chi non le merita.",
+      "fonte": "Wikiquote, Proverbi reggini"
+    }
+  ],
+  "prima_pagina": null
+}

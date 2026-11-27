@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "giorno": "09-14",
+  "santo": {
+    "nome": "Esaltazione della Santa Croce",
+    "nota": "La festa ricorda il ritrovamento della croce di Gesù a Gerusalemme, attribuito dalla tradizione a sant'Elena, madre di Costantino, e il ritorno della reliquia a Gerusalemme nel 629, dopo che l'imperatore Eraclio l'aveva ripresa ai Persiani. A Lucca la sera del 13 settembre si svolge la Luminara: la città si illumina di migliaia di candele per la processione del Volto Santo.",
+    "altri": [
+      "San Materno di Colonia",
+      "Santa Notburga",
+      "San Pietro II di Tarantasia"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa del Volto Santo e Luminara a Lucca",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-14-1321",
+      "anno": 1321,
+      "titolo": "La morte di Dante",
+      "testo": "Nella notte, a Ravenna, muore Dante Alighieri, a cinquantasei anni, di ritorno da un'ambasceria a Venezia. Era in esilio da vent'anni e aveva appena finito il Paradiso. Viene sepolto nel convento di San Francesco.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Dante Alighieri",
+      "tono": "storico",
+      "indizio": "Domani: a Ravenna muore in esilio il poeta della Divina Commedia."
+    },
+    {
+      "id": "09-14-2015",
+      "anno": 2015,
+      "titolo": "Le onde gravitazionali",
+      "testo": "Alle 11 e 50, ora italiana, i due rivelatori americani LIGO registrano per la prima volta un'onda gravitazionale, un tremolio dello spazio prodotto dalla fusione di due buchi neri a più di un miliardo di anni luce. All'analisi partecipano anche gli scienziati dell'europeo Virgo, vicino a Pisa.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Onda gravitazionale",
+      "tono": "leggero",
+      "indizio": "Domani: due antenne americane sentono per la prima volta tremare lo spazio."
+    },
+    {
+      "id": "09-14-1224",
+      "anno": 1224,
+      "titolo": "Le stimmate della Verna",
+      "testo": "Secondo la tradizione, mentre prega sul monte della Verna, nel Casentino, san Francesco d'Assisi riceve sulle mani, sui piedi e sul costato le ferite di Cristo: è il primo santo con le stimmate.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Stimmate di San Francesco",
+      "tono": "storico",
+      "indizio": "Domani: su un monte toscano san Francesco riceve le ferite di Cristo."
+    },
+    {
+      "id": "09-14-1814",
+      "anno": 1814,
+      "titolo": "La bandiera di stelle",
+      "testo": "Dopo una notte di bombardamento inglese sul forte McHenry, a Baltimora, l'avvocato Francis Scott Key vede all'alba che la bandiera americana sventola ancora e scrive una poesia: diventerà l'inno degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "The Star-Spangled Banner",
+      "tono": "leggero",
+      "indizio": "Domani: un avvocato vede all'alba una bandiera e scrive i versi di un inno."
+    },
+    {
+      "id": "09-14-1959",
+      "anno": 1959,
+      "titolo": "Luna 2 tocca la Luna",
+      "testo": "La sonda sovietica Luna 2 si schianta sulla Luna, tra il mare della Serenità e il mare delle Piogge: è il primo oggetto costruito dall'uomo ad arrivare su un altro corpo celeste. Porta con sé delle medagliette con lo stemma dell'URSS.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 4,
+      "wiki": "Luna 2",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda sovietica è il primo oggetto umano a toccare la Luna."
+    },
+    {
+      "id": "09-14-1812",
+      "anno": 1812,
+      "titolo": "Mosca brucia",
+      "testo": "Napoleone entra a Mosca, ma trova la città deserta. Nella notte cominciano gli incendi appiccati dai russi, che in pochi giorni la distruggono quasi tutta.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Incendio di Mosca del 1812",
+      "tono": "storico"
+    },
+    {
+      "id": "09-14-1901",
+      "anno": 1901,
+      "titolo": "Il presidente più giovane",
+      "testo": "Dopo la morte di McKinley, a quarantadue anni Theodore Roosevelt diventa il presidente più giovane della storia degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Theodore Roosevelt",
+      "tono": "storico"
+    },
+    {
+      "id": "09-14-1960",
+      "anno": 1960,
+      "titolo": "Nasce l'OPEC",
+      "testo": "A Baghdad cinque paesi produttori di petrolio fondano l'OPEC.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "OPEC",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Luigi Cherubini",
+      "anno": 1760,
+      "chi": "compositore",
+      "wiki": "Luigi Cherubini"
+    },
+    {
+      "nome": "Alexander von Humboldt",
+      "anno": 1769,
+      "chi": "naturalista ed esploratore",
+      "wiki": "Alexander von Humboldt"
+    },
+    {
+      "nome": "Ivan Pavlov",
+      "anno": 1849,
+      "chi": "fisiologo, premio Nobel",
+      "wiki": "Ivan Pavlov"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Le ossa nascoste",
+      "testo": "Per paura che i fiorentini se le portassero via, nel Cinquecento i frati di Ravenna nascosero le ossa di Dante in un muro del convento. Furono ritrovate per caso nel 1865 da un muratore, durante i lavori per il sesto centenario della nascita del poeta."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il cinguettio",
+      "testo": "Trasformata in suono, l'onda gravitazionale del 2015 dura meno di un secondo e somiglia al cinguettio di un uccellino che sale di tono. I fisici l'hanno chiamata proprio così, chirp, cinguettio. La scoperta valse il premio Nobel per la fisica del 2017."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il Volto Santo",
+      "testo": "Il Volto Santo di Lucca è un grande crocifisso di legno che secondo la leggenda fu scolpito da Nicodemo e arrivò dal mare su una barca senza equipaggio. Nel Medioevo era così famoso che il re d'Inghilterra Guglielmo il Rosso giurava per il Volto di Lucca."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "E quindi uscimmo a riveder le stelle.",
+      "autore": "Dante Alighieri",
+      "fonte": "Inferno, canto XXXIV"
+    },
+    {
+      "testo": "La terra dei liberi e la casa dei coraggiosi.",
+      "autore": "Francis Scott Key",
+      "fonte": "The Star-Spangled Banner"
+    },
+    {
+      "testo": "Considerate la vostra semenza.",
+      "autore": "Dante Alighieri",
+      "fonte": "Inferno, canto XXVI"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Per Santa Croce, pane e noce.",
+      "regione": "Toscana",
+      "traduzione": "Per Santa Croce, pane e noci.",
+      "spiegazione": "A metà settembre le noci sono mature e si mangiano con il pane: una merenda contadina di stagione.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Al mange plui vene chel mus ca nol tire la carete.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "Mangia più avena l'asino che non tira la carretta.",
+      "spiegazione": "Spesso chi lavora meno è quello che pretende e ottiene di più.",
+      "fonte": "Wikiquote, Proverbi friulani"
+    }
+  ],
+  "prima_pagina": null
+}

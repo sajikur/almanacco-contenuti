@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "giorno": "09-23",
+  "santo": {
+    "nome": "San Pio da Pietrelcina",
+    "nota": "Francesco Forgione nacque a Pietrelcina, nel Beneventano, nel 1887, figlio di contadini, e diventò frate cappuccino con il nome di padre Pio. Visse cinquant'anni a San Giovanni Rotondo, sul Gargano, confessando migliaia di persone che arrivavano da tutta Italia, e vi fece costruire un grande ospedale, la Casa Sollievo della Sofferenza. Morì il 23 settembre 1968 e fu proclamato santo nel 2002.",
+    "altri": [
+      "San Lino papa",
+      "Santa Tecla",
+      "San Costanzo di Ancona"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-23-1846",
+      "anno": 1846,
+      "titolo": "La scoperta di Nettuno",
+      "testo": "A Berlino l'astronomo Johann Galle punta il telescopio dove il francese Urbain Le Verrier, con soli calcoli, ha previsto che si trovi un pianeta sconosciuto. In meno di un'ora lo trova, a un grado dal punto indicato: è Nettuno, il primo pianeta scoperto con la matematica.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Nettuno (astronomia)",
+      "tono": "leggero",
+      "indizio": "Domani: un astronomo trova un pianeta nel punto del cielo indicato da un calcolo."
+    },
+    {
+      "id": "09-23-1999",
+      "anno": 1999,
+      "titolo": "Libbre e newton",
+      "testo": "La sonda americana Mars Climate Orbiter, arrivata a Marte, si avvicina troppo al pianeta e si perde. Si scoprirà che una squadra di ingegneri aveva fatto i calcoli in libbre e l'altra in newton, l'unità del sistema metrico.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Mars Climate Orbiter",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda si perde su Marte per un errore nelle unità di misura."
+    },
+    {
+      "id": "09-23-2011",
+      "anno": 2011,
+      "titolo": "Neutrini più veloci della luce",
+      "testo": "I fisici dell'esperimento OPERA, nei laboratori sotto il Gran Sasso, annunciano che i neutrini sparati dal CERN di Ginevra sembrano arrivare prima della luce. Mesi dopo si scoprirà la colpa: un cavo in fibra ottica collegato male.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Anomalia dei neutrini più veloci della luce",
+      "tono": "leggero",
+      "indizio": "Domani: sotto il Gran Sasso sembra che delle particelle corrano più veloci della luce."
+    },
+    {
+      "id": "09-23-1806",
+      "anno": 1806,
+      "titolo": "Tornano Lewis e Clark",
+      "testo": "Dopo più di due anni e dodicimila chilometri di viaggio fino al Pacifico, gli esploratori Meriwether Lewis e William Clark tornano a Saint Louis: molti li credevano morti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Spedizione di Lewis e Clark",
+      "tono": "storico",
+      "indizio": "Domani: due esploratori tornano dal Pacifico quando molti li credevano morti."
+    },
+    {
+      "id": "09-23-1889",
+      "anno": 1889,
+      "titolo": "Nasce la Nintendo",
+      "testo": "A Kyoto l'artigiano Fusajiro Yamauchi apre una piccola bottega che produce carte da gioco hanafuda, dipinte a mano: è la Nintendo, che un secolo dopo diventerà una delle più grandi case di videogiochi del mondo.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Nintendo",
+      "tono": "leggero",
+      "indizio": "Domani: a Kyoto apre una bottega di carte da gioco che un giorno farà videogiochi."
+    },
+    {
+      "id": "09-23-1779",
+      "anno": 1779,
+      "titolo": "Non ho ancora cominciato",
+      "testo": "Al largo dell'Inghilterra il capitano americano John Paul Jones, con la nave che sta affondando, alla richiesta di arrendersi risponde che non ha ancora cominciato a combattere. Vincerà lo scontro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "John Paul Jones",
+      "tono": "storico",
+      "indizio": "Domani: un capitano americano risponde che non ha ancora cominciato a combattere."
+    },
+    {
+      "id": "09-23-1122",
+      "anno": 1122,
+      "titolo": "Il concordato di Worms",
+      "testo": "Il papa Callisto II e l'imperatore Enrico V firmano il concordato di Worms, che chiude la lotta per le investiture dei vescovi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Concordato di Worms",
+      "tono": "storico"
+    },
+    {
+      "id": "09-23-1845",
+      "anno": 1845,
+      "titolo": "Il primo club di baseball",
+      "testo": "A New York nasce il Knickerbocker Base Ball Club, che scriverà le prime regole moderne del baseball.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Knickerbocker Base Ball Club",
+      "tono": "leggero",
+      "indizio": "Domani: a New York nasce un club che scriverà le regole del baseball."
+    },
+    {
+      "id": "09-23-1910",
+      "anno": 1910,
+      "titolo": "Il volo sulle Alpi",
+      "testo": "Il peruviano Jorge Chávez attraversa per primo le Alpi in aereo, dal Sempione a Domodossola, ma all'atterraggio l'aereo si spezza. Morirà quattro giorni dopo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Jorge Chávez",
+      "tono": "storico"
+    },
+    {
+      "id": "09-23-2002",
+      "anno": 2002,
+      "titolo": "Nasce Firefox",
+      "testo": "Esce la prima versione del browser che diventerà Firefox: allora si chiama Phoenix.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Mozilla Firefox",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-23-1943",
+      "anno": 1943,
+      "titolo": "Salvo D'Acquisto",
+      "testo": "Vicino a Roma il vicebrigadiere dei carabinieri Salvo D'Acquisto si accusa di un attentato mai avvenuto e si fa fucilare dai tedeschi per salvare ventidue ostaggi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Salvo D'Acquisto",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Augusto",
+      "anno": -63,
+      "chi": "primo imperatore di Roma",
+      "wiki": "Augusto"
+    },
+    {
+      "nome": "Ray Charles",
+      "anno": 1930,
+      "chi": "musicista soul",
+      "wiki": "Ray Charles"
+    },
+    {
+      "nome": "Bruce Springsteen",
+      "anno": 1949,
+      "chi": "cantautore rock",
+      "wiki": "Bruce Springsteen"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "scienza",
+      "titolo": "Galileo l'aveva visto",
+      "testo": "Nel dicembre del 1612 e nel gennaio del 1613 Galileo, osservando Giove, disegnò accanto al pianeta una stellina che si era spostata: era Nettuno. Non capì che si trattava di un pianeta, e la scoperta aspettò più di due secoli."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il cavo allentato",
+      "testo": "L'anticipo dei neutrini di OPERA era di sessanta miliardesimi di secondo. A causarlo era un connettore di fibra ottica non avvitato bene a un orologio: una volta sistemato, i neutrini tornarono a essere più lenti della luce, come voleva Einstein."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le carte dei fiori",
+      "testo": "Le hanafuda della prima Nintendo hanno dodici serie, una per ogni mese, e ogni mese ha il suo fiore o la sua pianta: il pino a gennaio, il ciliegio a marzo, il crisantemo a settembre. Si usavano soprattutto per giocare d'azzardo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non ho ancora cominciato a combattere.",
+      "autore": "attribuita a John Paul Jones",
+      "fonte": "1779"
+    },
+    {
+      "testo": "Ho trovato una Roma di mattoni e la lascio di marmo.",
+      "autore": "Augusto",
+      "fonte": "Svetonio, Vite dei Cesari"
+    },
+    {
+      "testo": "Prega, spera e non agitarti.",
+      "autore": "San Pio da Pietrelcina",
+      "fonte": "lettere"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Amice e vino hann' 'a essere viecchie.",
+      "regione": "Campania",
+      "traduzione": "Amici e vino devono essere vecchi.",
+      "spiegazione": "Come il vino migliora invecchiando, così l'amicizia vale di più quando è stata messa alla prova dal tempo.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "Inue non bi hat maccos non rient sabios.",
+      "regione": "Sardegna",
+      "traduzione": "Dove non ci sono matti non ridono i savi.",
+      "spiegazione": "Ci vogliono anche gli strambi per tenere allegra la compagnia: senza di loro anche i saggi si annoierebbero.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

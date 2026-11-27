@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "giorno": "09-16",
+  "santo": {
+    "nome": "Santi Cornelio e Cipriano",
+    "nota": "Cornelio fu papa a Roma dal 251 e morì in esilio a Centumcellae, l'odierna Civitavecchia. Cipriano, vescovo di Cartagine e suo amico, lo difese contro i suoi avversari e fu decapitato nel 258 durante la persecuzione di Valeriano. La Chiesa li ricorda insieme, come le colonne dell'unità tra Roma e l'Africa.",
+    "altri": [
+      "Sant'Eufemia di Calcedonia",
+      "San Vittore III papa",
+      "Santa Ludmilla"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa dell'indipendenza del Messico",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-16-1893",
+      "anno": 1893,
+      "titolo": "La corsa alla terra",
+      "testo": "A mezzogiorno, al colpo di cannone, centomila persone a cavallo, sui carri e in bicicletta si lanciano nel Cherokee Strip, in Oklahoma, per conquistare un pezzo di terra gratuito: è la più grande corsa alla terra della storia americana.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Cherokee Strip Land Run",
+      "tono": "leggero",
+      "indizio": "Domani: centomila persone partono al colpo di cannone per prendersi un pezzo di terra."
+    },
+    {
+      "id": "09-16-1977",
+      "anno": 1977,
+      "titolo": "Muore Maria Callas",
+      "testo": "A Parigi muore a cinquantatré anni Maria Callas, la Divina, il soprano che ha cambiato il modo di cantare e recitare l'opera. Le sue ceneri saranno disperse nel mar Egeo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Maria Callas",
+      "tono": "storico",
+      "indizio": "Domani: muore a Parigi la cantante d'opera chiamata la Divina."
+    },
+    {
+      "id": "09-16-1810",
+      "anno": 1810,
+      "titolo": "Il grido di Dolores",
+      "testo": "Nel paese di Dolores il prete Miguel Hidalgo suona la campana della chiesa e chiama i messicani alla rivolta contro la Spagna: è l'inizio della guerra d'indipendenza del Messico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Grito de Dolores",
+      "tono": "storico",
+      "indizio": "Domani: un prete suona la campana e chiama il Messico alla rivolta."
+    },
+    {
+      "id": "09-16-1904",
+      "anno": 1904,
+      "titolo": "Il primo sciopero generale",
+      "testo": "Dopo le uccisioni di minatori e contadini a Buggerru e Castelluzzo, Milano e poi tutta Italia si fermano per giorni: è il primo sciopero generale della storia del paese.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Sciopero generale del 1904",
+      "tono": "storico",
+      "indizio": "Domani: l'Italia si ferma per il primo sciopero generale."
+    },
+    {
+      "id": "09-16-1908",
+      "anno": 1908,
+      "titolo": "Nasce la General Motors",
+      "testo": "A Flint, nel Michigan, William Durant fonda la General Motors, che riunisce Buick e altre case automobilistiche.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "General Motors",
+      "tono": "storico"
+    },
+    {
+      "id": "09-16-1866",
+      "anno": 1866,
+      "titolo": "Il sette e mezzo",
+      "testo": "A Palermo scoppia una rivolta contro il nuovo governo italiano: durerà sette giorni e mezzo, da cui il nome.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Rivolta del sette e mezzo",
+      "tono": "storico"
+    },
+    {
+      "id": "09-16-1966",
+      "anno": 1966,
+      "titolo": "Il nuovo Metropolitan",
+      "testo": "A New York apre il nuovo teatro del Metropolitan Opera al Lincoln Center.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Metropolitan Opera House (Lincoln Center)",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-16-1981",
+      "anno": 1981,
+      "titolo": "Leonard contro Hearns",
+      "testo": "A Las Vegas Sugar Ray Leonard batte Thomas Hearns al quattordicesimo round in uno degli incontri di pugilato più famosi.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Sugar Ray Leonard",
+      "tono": "leggero",
+      "indizio": "Domani: a Las Vegas si combatte uno degli incontri di pugilato più famosi."
+    },
+    {
+      "id": "09-16-1992",
+      "anno": 1992,
+      "titolo": "Il mercoledì nero",
+      "testo": "La sterlina, travolta dalla speculazione, esce dal Sistema monetario europeo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Mercoledì nero",
+      "tono": "storico",
+      "indizio": "Domani: la sterlina esce dal sistema monetario europeo."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Lauren Bacall",
+      "anno": 1924,
+      "chi": "attrice",
+      "wiki": "Lauren Bacall"
+    },
+    {
+      "nome": "B. B. King",
+      "anno": 1925,
+      "chi": "chitarrista blues",
+      "wiki": "B. B. King"
+    },
+    {
+      "nome": "Peter Falk",
+      "anno": 1927,
+      "chi": "attore, il tenente Colombo",
+      "wiki": "Peter Falk"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "I furbi della corsa",
+      "testo": "Nelle corse alla terra dell'Oklahoma alcuni entravano di nascosto la notte prima, per piantare il paletto sui terreni migliori: li chiamavano sooners, quelli del prima. Ancora oggi l'Oklahoma è chiamato lo stato dei sooners."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "La campana del presidente",
+      "testo": "La campana suonata da Hidalgo oggi è appesa al Palazzo nazionale di Città del Messico. Ogni anno, la notte del 15 settembre, il presidente la fa suonare dal balcone e ripete il grido davanti a una folla immensa."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "La Divina di Verona",
+      "testo": "La carriera italiana di Maria Callas cominciò nel 1947 all'Arena di Verona, con La Gioconda di Ponchielli. Alla Scala, negli anni Cinquanta, formò con il regista Luchino Visconti una coppia che riportò in vita opere dimenticate."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non può avere Dio per padre chi non ha la Chiesa per madre.",
+      "autore": "San Cipriano di Cartagine",
+      "fonte": "L'unità della Chiesa"
+    },
+    {
+      "testo": "La cosa bella dell'imparare è che nessuno può portartelo via.",
+      "autore": "attribuita a B. B. King",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Sai come si fischia, vero?",
+      "autore": "Lauren Bacall",
+      "fonte": "Acque del Sud, 1944"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Di settembre e d'agosto, bevi il vin vecchio e lascia stare il mosto.",
+      "regione": "Toscana",
+      "traduzione": "A settembre e ad agosto bevi il vino vecchio e lascia stare il mosto.",
+      "spiegazione": "Non bisogna avere fretta di bere il vino nuovo: il mosto deve fermentare con calma.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "A cavallo giastemmôu, ghe lûxe o peì.",
+      "regione": "Liguria",
+      "traduzione": "Al cavallo maledetto riluce il pelo.",
+      "spiegazione": "Le maledizioni e le maldicenze non fanno male a chi le riceve, ma ricadono su chi le dice.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    }
+  ],
+  "prima_pagina": null
+}

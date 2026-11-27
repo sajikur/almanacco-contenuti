@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "giorno": "09-29",
+  "santo": {
+    "nome": "Santi Arcangeli Michele, Gabriele e Raffaele",
+    "nota": "Michele, il cui nome vuol dire chi è come Dio?, è il capo delle schiere celesti che sconfigge il drago; Gabriele è l'angelo dell'annunciazione; Raffaele accompagna il giovane Tobia nel suo viaggio. In Italia il santuario più antico dedicato a san Michele è la grotta di Monte Sant'Angelo, sul Gargano, e in Piemonte la Sacra di San Michele domina la val di Susa.",
+    "altri": [
+      "San Grimoaldo di Pontecorvo",
+      "San Lotario I",
+      "Beato Nicola da Forca Palena"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-29-1222",
+      "anno": 1222,
+      "titolo": "Nasce l'università di Padova",
+      "testo": "Secondo la data tradizionale, un gruppo di studenti e professori arrivati da Bologna per avere più libertà fonda a Padova una nuova università. Vi studierà Copernico e vi insegnerà Galileo, e nel 1678 vi si laureerà Elena Lucrezia Cornaro Piscopia, la prima donna laureata al mondo.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Università degli Studi di Padova",
+      "tono": "leggero",
+      "indizio": "Domani: studenti e professori in fuga da Bologna fondano una nuova università."
+    },
+    {
+      "id": "09-29-1964",
+      "anno": 1964,
+      "titolo": "Arriva Mafalda",
+      "testo": "Sul settimanale argentino Primera Plana compare la prima striscia di Mafalda, la bambina disegnata da Quino che odia la minestra, ama i Beatles e si preoccupa per il destino del mondo.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Mafalda",
+      "tono": "leggero",
+      "indizio": "Domani: una bambina argentina che odia la minestra compare per la prima volta su un giornale."
+    },
+    {
+      "id": "09-29-1538",
+      "anno": 1538,
+      "titolo": "Il monte nato in una settimana",
+      "testo": "Nei Campi Flegrei, vicino a Pozzuoli, la terra si apre e comincia un'eruzione: in una settimana si forma il Monte Nuovo, una montagna di più di cento metri, la più giovane d'Europa.",
+      "ambito": "italia",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Monte Nuovo",
+      "tono": "leggero",
+      "indizio": "Domani: nei Campi Flegrei nasce in una settimana una montagna nuova."
+    },
+    {
+      "id": "09-29-1829",
+      "anno": 1829,
+      "titolo": "I bobbies di Londra",
+      "testo": "Per le strade di Londra cominciano a girare i poliziotti della nuova Polizia metropolitana voluta dal ministro Robert Peel, in cappello a cilindro e giacca blu: dal suo nome li chiameranno bobbies.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Metropolitan Police Service",
+      "tono": "leggero",
+      "indizio": "Domani: per le strade di Londra compaiono i primi poliziotti in cilindro."
+    },
+    {
+      "id": "09-29-1954",
+      "anno": 1954,
+      "titolo": "Nasce il CERN",
+      "testo": "Con la ratifica della convenzione da parte di dodici paesi europei nasce ufficialmente il CERN, il laboratorio europeo di fisica delle particelle, vicino a Ginevra.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "CERN",
+      "tono": "leggero",
+      "indizio": "Domani: dodici paesi europei fondano un laboratorio di fisica vicino a Ginevra."
+    },
+    {
+      "id": "09-29-1995",
+      "anno": 1995,
+      "titolo": "La PlayStation in Europa",
+      "testo": "La Sony mette in vendita in Europa la sua prima console di videogiochi, la PlayStation.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "PlayStation (console)",
+      "tono": "leggero",
+      "indizio": "Domani: arriva nei negozi europei la prima console di videogiochi della Sony."
+    },
+    {
+      "id": "09-29-1911",
+      "anno": 1911,
+      "titolo": "La guerra di Libia",
+      "testo": "L'Italia dichiara guerra all'Impero ottomano per conquistare la Libia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Guerra italo-turca",
+      "tono": "storico"
+    },
+    {
+      "id": "09-29-1961",
+      "anno": 1961,
+      "titolo": "Il giovane Dylan",
+      "testo": "Il New York Times pubblica la prima recensione di un concerto di un ventenne sconosciuto, Bob Dylan, al Gerde's Folk City del Greenwich Village.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Bob Dylan",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-29-1988",
+      "anno": 1988,
+      "titolo": "Lo Shuttle torna a volare",
+      "testo": "Due anni e mezzo dopo la perdita del Challenger, lo Space Shuttle Discovery torna nello spazio.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "STS-26",
+      "tono": "storico",
+      "indizio": "Domani: lo Space Shuttle torna a volare dopo il Challenger."
+    },
+    {
+      "id": "09-29-1944",
+      "anno": 1944,
+      "titolo": "Marzabotto",
+      "testo": "Sull'Appennino bolognese le SS cominciano la strage di Monte Sole e Marzabotto.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Strage di Marzabotto",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Miguel de Cervantes",
+      "anno": 1547,
+      "chi": "scrittore del Don Chisciotte",
+      "wiki": "Miguel de Cervantes"
+    },
+    {
+      "nome": "Caravaggio",
+      "anno": 1571,
+      "chi": "pittore",
+      "wiki": "Caravaggio"
+    },
+    {
+      "nome": "Enrico Fermi",
+      "anno": 1901,
+      "chi": "fisico, premio Nobel",
+      "wiki": "Enrico Fermi"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "La prima laureata",
+      "testo": "Elena Lucrezia Cornaro Piscopia, veneziana, sapeva sette lingue. Voleva laurearsi in teologia, ma la Chiesa si oppose: si laureò in filosofia nel 1678, nella cattedrale di Padova perché l'aula era troppo piccola per il pubblico accorso."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Mafalda e la minestra",
+      "testo": "Quino aveva disegnato Mafalda per la pubblicità di una marca di elettrodomestici che non se ne fece niente. A Buenos Aires, nel quartiere di San Telmo, c'è una statua di Mafalda seduta su una panchina, dove si fanno la foto i turisti di tutto il mondo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le castagne di san Michele",
+      "testo": "San Michele, a fine settembre, segnava nelle campagne la fine dell'estate: si chiudevano i contratti dei contadini, le mandrie scendevano dagli alpeggi e cominciava la raccolta delle castagne. In Inghilterra il giorno si chiama Michaelmas e si mangia l'oca."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Universa universis patavina libertas.",
+      "autore": "motto dell'università di Padova",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Chi è come Dio?",
+      "autore": "significato del nome Michele",
+      "fonte": "tradizione biblica"
+    },
+    {
+      "testo": "La penna è la lingua dell'anima.",
+      "autore": "Miguel de Cervantes",
+      "fonte": "Don Chisciotte"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A San Miché træ castagne pè sentë.",
+      "regione": "Liguria",
+      "traduzione": "A San Michele tre castagne per sentiero.",
+      "spiegazione": "A fine settembre cominciano a cadere le prime castagne: se ne trovano poche, tre per sentiero, ma la stagione è cominciata.",
+      "fonte": "Wikiquote, Proverbi liguri"
+    },
+    {
+      "testo": "Le vache San Bernardin a-j pija, e San Michel a-j rend.",
+      "regione": "Piemonte",
+      "traduzione": "Le mucche San Bernardino le prende e San Michele le rende.",
+      "spiegazione": "Il 20 maggio, per San Bernardino, le mucche salgono all'alpeggio; il 29 settembre, per San Michele, tornano a valle nelle stalle.",
+      "fonte": "Wikiquote, Proverbi piemontesi"
+    }
+  ],
+  "prima_pagina": null
+}

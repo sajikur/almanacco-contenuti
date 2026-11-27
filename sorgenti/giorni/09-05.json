@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "giorno": "09-05",
+  "santo": {
+    "nome": "Santa Teresa di Calcutta",
+    "nota": "Nata a Skopje nel 1910 da una famiglia albanese, a diciott'anni partì per l'India come suora di Loreto e insegnò per vent'anni a Calcutta. Nel 1948 uscì dal convento per vivere tra i più poveri e fondò le Missionarie della carità, con il sari bianco orlato d'azzurro. Ricevette il premio Nobel per la pace nel 1979 e morì il 5 settembre 1997.",
+    "altri": [
+      "San Quinto di Capua",
+      "Sant'Alberto di Butrio",
+      "Beato Gentile da Matelica"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-05-1977",
+      "anno": 1977,
+      "titolo": "Parte Voyager 1",
+      "testo": "Da Cape Canaveral parte la sonda americana Voyager 1: visiterà Giove e Saturno e poi continuerà il viaggio fino a diventare il primo oggetto umano a uscire dal sistema solare. A bordo porta un disco d'oro con i suoni della Terra.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 5,
+      "wiki": "Voyager 1",
+      "tono": "leggero",
+      "indizio": "Domani: parte una sonda con un disco d'oro a bordo, destinata alle stelle."
+    },
+    {
+      "id": "09-05-1698",
+      "anno": 1698,
+      "titolo": "La tassa sulla barba",
+      "testo": "Tornato dal suo lungo viaggio in Europa, lo zar Pietro il Grande riceve i nobili a corte e taglia loro la barba con le sue mani: vuole che i russi somiglino agli europei. Chi vorrà tenersela dovrà pagare una tassa.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Tassa sulla barba",
+      "tono": "leggero",
+      "indizio": "Domani: uno zar taglia con le sue mani la barba ai nobili di corte."
+    },
+    {
+      "id": "09-05-1980",
+      "anno": 1980,
+      "titolo": "Il traforo del San Gottardo",
+      "testo": "Si apre la galleria stradale del San Gottardo, tra il Canton Ticino e il Canton Uri: con quasi diciassette chilometri è per vent'anni il tunnel stradale più lungo del mondo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Galleria stradale del San Gottardo",
+      "tono": "leggero",
+      "indizio": "Domani: si apre sotto le Alpi svizzere il tunnel stradale più lungo del mondo."
+    },
+    {
+      "id": "09-05-1840",
+      "anno": 1840,
+      "titolo": "Il fiasco di Verdi",
+      "testo": "Alla Scala va in scena Un giorno di regno, l'opera comica del giovane Giuseppe Verdi: è un fiasco e viene tolta dopo una sola sera. Verdi, che ha appena perso moglie e figli, pensa di smettere di comporre.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Un giorno di regno",
+      "tono": "storico",
+      "indizio": "Domani: un giovane compositore emiliano incassa un fiasco alla Scala."
+    },
+    {
+      "id": "09-05-1946",
+      "anno": 1946,
+      "titolo": "L'accordo De Gasperi-Gruber",
+      "testo": "A Parigi il presidente del Consiglio Alcide De Gasperi e il ministro austriaco Karl Gruber firmano l'accordo che garantisce l'autonomia alla minoranza di lingua tedesca dell'Alto Adige.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Accordo De Gasperi-Gruber",
+      "tono": "storico",
+      "indizio": "Domani: a Parigi Italia e Austria si accordano sull'Alto Adige."
+    },
+    {
+      "id": "09-05-1395",
+      "anno": 1395,
+      "titolo": "Il ducato di Milano",
+      "testo": "Nella basilica di Sant'Ambrogio Gian Galeazzo Visconti riceve dall'inviato dell'imperatore il titolo di duca: nasce il Ducato di Milano.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Ducato di Milano",
+      "tono": "storico",
+      "indizio": "Domani: a Milano un Visconti riceve il titolo di duca."
+    },
+    {
+      "id": "09-05-1982",
+      "anno": 1982,
+      "titolo": "La fucilata di Goodwood",
+      "testo": "Sul circuito inglese di Goodwood Giuseppe Saronni scatta in salita a poche centinaia di metri dal traguardo e vince il mondiale di ciclismo. Lo scatto sarà ricordato come la fucilata di Goodwood.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Giuseppe Saronni",
+      "tono": "leggero",
+      "indizio": "Domani: uno scatto in salita regala all'Italia la maglia iridata in Inghilterra."
+    },
+    {
+      "id": "09-05-1882",
+      "anno": 1882,
+      "titolo": "Il primo Labor Day",
+      "testo": "A New York diecimila operai sfilano nella prima parata della festa del lavoro americana.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Labor Day",
+      "tono": "storico",
+      "indizio": "Domani: a New York sfila la prima parata della festa del lavoro."
+    },
+    {
+      "id": "09-05-1774",
+      "anno": 1774,
+      "titolo": "Il primo Congresso continentale",
+      "testo": "A Filadelfia si riuniscono i delegati di dodici colonie americane: è il primo passo verso l'indipendenza.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Primo congresso continentale",
+      "tono": "storico"
+    },
+    {
+      "id": "09-05-1997",
+      "anno": 1997,
+      "titolo": "Muore Madre Teresa",
+      "testo": "A Calcutta muore Madre Teresa, a 87 anni. L'India le concede i funerali di stato.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Madre Teresa di Calcutta",
+      "tono": "storico"
+    },
+    {
+      "id": "09-05-1972",
+      "anno": 1972,
+      "titolo": "Il massacro di Monaco",
+      "testo": "Alle Olimpiadi di Monaco un commando palestinese prende in ostaggio gli atleti israeliani.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Massacro di Monaco",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Caspar David Friedrich",
+      "anno": 1774,
+      "chi": "pittore del Viandante sul mare di nebbia",
+      "wiki": "Caspar David Friedrich"
+    },
+    {
+      "nome": "John Cage",
+      "anno": 1912,
+      "chi": "compositore",
+      "wiki": "John Cage"
+    },
+    {
+      "nome": "Freddie Mercury",
+      "anno": 1946,
+      "chi": "cantante dei Queen",
+      "wiki": "Freddie Mercury"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "spazio",
+      "titolo": "Saluti in cinquantacinque lingue",
+      "testo": "Il disco d'oro di Voyager contiene saluti in cinquantacinque lingue, compreso il latino, suoni come la pioggia, un bacio e il pianto di un neonato, e musica da Bach a Chuck Berry. Sulla copertina c'è inciso come suonarlo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il gettone della barba",
+      "testo": "Chi pagava la tassa sulla barba in Russia riceveva un gettone di rame da portare sempre con sé, con l'immagine di una barba e la scritta: il denaro è stato preso. I contadini però potevano entrare in città con la barba pagando una piccola somma."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Dopo il fiasco",
+      "testo": "Dopo Un giorno di regno, Verdi giurò che non avrebbe più scritto musica. L'impresario della Scala gli infilò in tasca il libretto di Nabucco: lo aprì per caso al verso va, pensiero, e ricominciò a comporre."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non ho niente da dire e lo sto dicendo.",
+      "autore": "John Cage",
+      "fonte": "Conferenza sul niente"
+    },
+    {
+      "testo": "Quello che facciamo è solo una goccia nell'oceano.",
+      "autore": "attribuita a Madre Teresa di Calcutta",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Il pittore deve dipingere non solo ciò che vede davanti a sé, ma anche ciò che vede in sé.",
+      "autore": "Caspar David Friedrich",
+      "fonte": "appunti sulla pittura"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Travagghiu di vinnigna, ti 'signa, ti sgrigna, t'alligna e ti spigna.",
+      "regione": "Sicilia",
+      "traduzione": "Il lavoro della vendemmia ti ammaestra, ti diletta, ti rinvigorisce e ti leva i debiti.",
+      "spiegazione": "La vendemmia è fatica, ma anche festa: si impara, si ride insieme e con il raccolto si pagano i debiti dell'anno.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "El diavolo insegna a robar, ma no l'insegna a sconder.",
+      "regione": "Veneto",
+      "traduzione": "Il diavolo insegna a rubare, ma non a nascondere.",
+      "spiegazione": "Chi fa del male prima o poi viene scoperto.",
+      "fonte": "Wikiquote, Proverbi veneziani"
+    }
+  ],
+  "prima_pagina": null
+}

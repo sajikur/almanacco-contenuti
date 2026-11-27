@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "giorno": "09-10",
+  "santo": {
+    "nome": "San Nicola da Tolentino",
+    "nota": "Nato nel 1245 a Sant'Angelo in Pontano, nelle Marche, frate agostiniano, visse trent'anni a Tolentino predicando e aiutando i poveri. Si racconta che, malato e costretto a mangiare carne, fece volare via dalla tavola due pernici arrosto. Il giorno della sua festa si distribuiscono i panini benedetti di san Nicola, ed è il protettore delle anime del Purgatorio.",
+    "altri": [
+      "Santa Pulcheria imperatrice",
+      "Sant'Agabio di Novara",
+      "Beato Oglerio di Lucedio"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-10-1960",
+      "anno": 1960,
+      "titolo": "Bikila scalzo a Roma",
+      "testo": "Di sera, alla luce delle fiaccole, l'etiope Abebe Bikila vince la maratona delle Olimpiadi di Roma correndo a piedi nudi sui sampietrini dell'Appia antica. Arriva sotto l'Arco di Costantino con il record del mondo.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Abebe Bikila",
+      "tono": "leggero",
+      "indizio": "Domani: un maratoneta africano vince a Roma correndo scalzo."
+    },
+    {
+      "id": "09-10-2008",
+      "anno": 2008,
+      "titolo": "Si accende LHC",
+      "testo": "A Ginevra, al CERN, il primo fascio di protoni fa il giro completo del Large Hadron Collider, l'acceleratore di particelle più grande del mondo, un anello di ventisette chilometri sotto la campagna tra Francia e Svizzera.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 5,
+      "wiki": "Large Hadron Collider",
+      "tono": "leggero",
+      "indizio": "Domani: sotto la campagna di Ginevra si accende un anello di ventisette chilometri."
+    },
+    {
+      "id": "09-10-1846",
+      "anno": 1846,
+      "titolo": "La macchina da cucire",
+      "testo": "L'americano Elias Howe ottiene il brevetto della sua macchina da cucire con l'ago che ha la cruna sulla punta. Secondo una leggenda di famiglia, l'idea gli venne in sogno.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Macchina per cucire",
+      "tono": "leggero",
+      "indizio": "Domani: un inventore americano brevetta una macchina che cuce da sola."
+    },
+    {
+      "id": "09-10-1919",
+      "anno": 1919,
+      "titolo": "Il trattato di Saint-Germain",
+      "testo": "Nel castello di Saint-Germain, vicino a Parigi, l'Austria firma la pace con i vincitori della Grande guerra: all'Italia vanno il Trentino, l'Alto Adige, Trieste e l'Istria.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Trattato di Saint-Germain-en-Laye (1919)",
+      "tono": "storico",
+      "indizio": "Domani: un trattato di pace disegna il nuovo confine nordorientale d'Italia."
+    },
+    {
+      "id": "09-10-1897",
+      "anno": 1897,
+      "titolo": "La prima multa per ubriachezza",
+      "testo": "A Londra il tassista George Smith va a sbattere con la sua auto elettrica contro un palazzo: è la prima persona al mondo arrestata per guida in stato di ebbrezza. Paga venticinque scellini.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Guida in stato di ebbrezza",
+      "tono": "leggero",
+      "indizio": "Domani: un tassista londinese viene arrestato per una ragione mai vista prima."
+    },
+    {
+      "id": "09-10-1813",
+      "anno": 1813,
+      "titolo": "La battaglia del lago Erie",
+      "testo": "Sul lago Erie la flotta americana di Oliver Perry sconfigge quella inglese. Perry scrive al suo generale: abbiamo incontrato il nemico, ed è nostro.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia del lago Erie",
+      "tono": "storico"
+    },
+    {
+      "id": "09-10-1943",
+      "anno": 1943,
+      "titolo": "Porta San Paolo",
+      "testo": "Soldati e civili romani combattono a Porta San Paolo contro i tedeschi, che occupano Roma.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Mancata difesa di Roma",
+      "tono": "storico",
+      "indizio": "Domani: soldati e civili romani combattono a una porta della città."
+    },
+    {
+      "id": "09-10-1967",
+      "anno": 1967,
+      "titolo": "Gibilterra resta inglese",
+      "testo": "Gli abitanti di Gibilterra votano in un referendum: 12.138 vogliono restare britannici, 44 passare alla Spagna.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Gibilterra",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-10-2002",
+      "anno": 2002,
+      "titolo": "La Svizzera all'ONU",
+      "testo": "Dopo un referendum, la Svizzera entra nelle Nazioni Unite.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Svizzera",
+      "tono": "storico"
+    },
+    {
+      "id": "09-10-1898",
+      "anno": 1898,
+      "titolo": "La morte di Sissi",
+      "testo": "A Ginevra l'anarchico Luigi Lucheni uccide l'imperatrice Elisabetta d'Austria, Sissi.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Elisabetta di Baviera",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Mungo Park",
+      "anno": 1771,
+      "chi": "esploratore del fiume Niger",
+      "wiki": "Mungo Park"
+    },
+    {
+      "nome": "Arnold Palmer",
+      "anno": 1929,
+      "chi": "golfista",
+      "wiki": "Arnold Palmer"
+    },
+    {
+      "nome": "Karl Lagerfeld",
+      "anno": 1933,
+      "chi": "stilista",
+      "wiki": "Karl Lagerfeld"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "sport",
+      "titolo": "Perché scalzo",
+      "testo": "Bikila corse scalzo perché le scarpe che gli avevano dato a Roma gli facevano venire le vesciche, e in Etiopia si era sempre allenato a piedi nudi. Lo scatto decisivo lo fece vicino all'obelisco di Axum, portato via dall'Etiopia dagli italiani e allora ancora a Roma."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Le pernici di san Nicola",
+      "testo": "Nelle immagini san Nicola da Tolentino ha spesso un piatto con una pernice e una stella sul petto. I panini di san Nicola, piccoli e benedetti, si conservavano in casa tutto l'anno e si mettevano nell'acqua da dare ai malati."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il buco nero che non c'è",
+      "testo": "Prima dell'accensione di LHC qualcuno temeva che l'acceleratore potesse creare un buco nero capace di inghiottire la Terra. I fisici spiegarono che i raggi cosmici producono da miliardi di anni urti molto più forti, senza conseguenze."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Abbiamo incontrato il nemico, ed è nostro.",
+      "autore": "Oliver Hazard Perry",
+      "fonte": "lettera al generale Harrison, 1813"
+    },
+    {
+      "testo": "Ama, e fa' ciò che vuoi.",
+      "autore": "Sant'Agostino",
+      "fonte": "Commento alla prima lettera di Giovanni"
+    },
+    {
+      "testo": "Ciò che hai ereditato dai padri, riconquistalo, se vuoi possederlo davvero.",
+      "autore": "Johann Wolfgang von Goethe",
+      "fonte": "Faust"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Il vecchio pianta la vigna, e il giovine la vendemmia.",
+      "regione": "Toscana",
+      "traduzione": "Il vecchio pianta la vigna e il giovane la vendemmia.",
+      "spiegazione": "Chi pianta una vigna lavora per chi verrà dopo: i frutti del lavoro di oggi li raccolgono i figli.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Sa żèint ân a vôt campêr, i tô fàt agh èt da fêr.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Se vuoi vivere cent'anni, fatti i fatti tuoi.",
+      "spiegazione": "Chi non si immischia negli affari degli altri vive tranquillo e a lungo.",
+      "fonte": "Wikiquote, Proverbi modenesi"
+    }
+  ],
+  "prima_pagina": null
+}

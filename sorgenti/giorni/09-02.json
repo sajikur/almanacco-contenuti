@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "giorno": "09-02",
+  "santo": {
+    "nome": "Sant'Elpidio abate",
+    "nota": "Monaco della Cappadocia vissuto nel IV secolo, passò gran parte della vita in una grotta, pregando giorno e notte. Le sue reliquie furono portate nelle Marche, dove un paese del Fermano prese il suo nome: Sant'Elpidio a Mare, di cui è patrono.",
+    "altri": [
+      "San Nonnoso del Soratte",
+      "Sant'Agricola di Avignone",
+      "San Guido di Pontida"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Festa nazionale del Vietnam",
+      "ambito": "mondo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-02-1752",
+      "anno": 1752,
+      "titolo": "Gli undici giorni scomparsi",
+      "testo": "Il Regno Unito e le sue colonie americane adottano il calendario gregoriano: dopo mercoledì 2 settembre viene direttamente giovedì 14. Undici giorni spariscono dal calendario e nessuno li vive.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Calendar (New Style) Act 1750",
+      "tono": "leggero",
+      "indizio": "Domani: un paese intero salta undici giorni del calendario."
+    },
+    {
+      "id": "09-02-1967",
+      "anno": 1967,
+      "titolo": "Il principato di Sealand",
+      "testo": "Su una vecchia piattaforma militare abbandonata nel Mare del Nord, al largo dell'Inghilterra, l'ex maggiore Roy Bates si proclama principe e fonda il Principato di Sealand, con bandiera, francobolli e passaporti. Nessuno stato lo ha mai riconosciuto.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 5,
+      "wiki": "Principato di Sealand",
+      "tono": "leggero",
+      "indizio": "Domani: su una piattaforma in mezzo al mare nasce un principato."
+    },
+    {
+      "id": "09-02-1973",
+      "anno": 1973,
+      "titolo": "Gimondi campione del mondo",
+      "testo": "Sul circuito del Montjuïc, a Barcellona, Felice Gimondi batte allo sprint il belga Freddy Maertens e vince il mondiale di ciclismo su strada. Eddy Merckx, il Cannibale, arriva quarto.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Felice Gimondi",
+      "tono": "leggero",
+      "indizio": "Domani: un ciclista bergamasco batte i belgi a Barcellona e si mette la maglia iridata."
+    },
+    {
+      "id": "09-02-1882",
+      "anno": 1882,
+      "titolo": "Il primo fulmine fotografato",
+      "testo": "A Filadelfia il fotografo William Jennings riesce per la prima volta a fotografare un fulmine. La foto mostra che i fulmini non sono a zig zag come li disegnano i pittori, ma ramificati come un fiume.",
+      "ambito": "mondo",
+      "categoria": "scienza",
+      "peso": 4,
+      "wiki": "Fulmine",
+      "tono": "leggero",
+      "indizio": "Domani: un fotografo di Filadelfia cattura un fulmine sulla lastra."
+    },
+    {
+      "id": "09-02--31",
+      "anno": -31,
+      "titolo": "La battaglia di Azio",
+      "testo": "Nel mare davanti ad Azio, in Grecia, la flotta di Ottaviano guidata da Agrippa sconfigge quella di Marco Antonio e Cleopatra. Ottaviano diventerà Augusto, il primo imperatore di Roma.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Azio",
+      "tono": "storico",
+      "indizio": "Domani: una battaglia navale decide chi comanderà a Roma."
+    },
+    {
+      "id": "09-02-1945",
+      "anno": 1945,
+      "titolo": "La fine della guerra",
+      "testo": "Sulla corazzata americana Missouri, ancorata nella baia di Tokyo, il Giappone firma la resa: la seconda guerra mondiale è finita. Lo stesso giorno, ad Hanoi, Ho Chi Minh proclama l'indipendenza del Vietnam.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Resa del Giappone",
+      "tono": "storico",
+      "indizio": "Domani: su una nave nella baia di Tokyo finisce la seconda guerra mondiale."
+    },
+    {
+      "id": "09-02-1666",
+      "anno": 1666,
+      "titolo": "Il forno di Pudding Lane",
+      "testo": "Poco dopo mezzanotte prende fuoco il forno del panettiere Thomas Farriner, a Londra: è l'inizio del grande incendio che in quattro giorni distrugge gran parte della città.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Grande incendio di Londra",
+      "tono": "storico"
+    },
+    {
+      "id": "09-02-1927",
+      "anno": 1927,
+      "titolo": "Borg sotto i venti minuti",
+      "testo": "Agli Europei di nuoto di Bologna lo svedese Arne Borg è il primo a nuotare i 1500 metri stile libero in meno di venti minuti, due ore dopo una partita di pallanuoto in cui ha perso due denti.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Arne Borg",
+      "tono": "leggero",
+      "indizio": "Domani: a Bologna un nuotatore svedese scende sotto i venti minuti nei 1500 metri."
+    },
+    {
+      "id": "09-02-1990",
+      "anno": 1990,
+      "titolo": "I diritti dei bambini",
+      "testo": "Entra in vigore la Convenzione delle Nazioni Unite sui diritti dell'infanzia, il trattato più ratificato della storia.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Convenzione sui diritti dell'infanzia",
+      "tono": "storico",
+      "indizio": "Domani: entra in vigore il trattato sui diritti dei bambini."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Giovanni Verga",
+      "anno": 1840,
+      "chi": "scrittore dei Malavoglia",
+      "wiki": "Giovanni Verga"
+    },
+    {
+      "nome": "Frederick Soddy",
+      "anno": 1877,
+      "chi": "chimico, scoprì gli isotopi",
+      "wiki": "Frederick Soddy"
+    },
+    {
+      "nome": "Jimmy Connors",
+      "anno": 1952,
+      "chi": "tennista",
+      "wiki": "Jimmy Connors"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Ridateci i nostri undici giorni",
+      "testo": "Si racconta che in Inghilterra la gente scese in piazza gridando ridateci i nostri undici giorni, convinta che il governo le avesse rubato un pezzo di vita. Gli storici pensano che le proteste siano in gran parte una leggenda nata da una stampa satirica."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La nazionale di Sealand",
+      "testo": "Sealand ha una superficie più piccola di un campo da calcio, ma ha avuto una squadra di calcio, una moneta e perfino un tentato colpo di stato, nel 1978, quando un gruppo di uomini d'affari prese la piattaforma e il figlio del principe la riconquistò calandosi da un elicottero."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Felice e il Cannibale",
+      "testo": "Gimondi corse negli anni di Eddy Merckx, che vinceva quasi tutto. Eppure riuscì a vincere Giro, Tour e Vuelta, uno dei pochi corridori ad aver vinto tutti e tre i grandi giri."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Per menare il remo bisogna che le cinque dita s'aiutino l'un l'altro.",
+      "autore": "Giovanni Verga",
+      "fonte": "I Malavoglia"
+    },
+    {
+      "testo": "Tempus edax rerum.",
+      "autore": "Ovidio",
+      "fonte": "Metamorfosi"
+    },
+    {
+      "testo": "Il tempo è il più saggio dei consiglieri.",
+      "autore": "attribuita a Pericle",
+      "fonte": "Plutarco, Vite parallele"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Cə settemmrə jé amichə, japrə amenələ e fichə.",
+      "regione": "Puglia",
+      "traduzione": "Se settembre è amico, apri mandorle e fichi.",
+      "spiegazione": "Se settembre porta bel tempo si possono aprire e seccare al sole le mandorle e i fichi, la scorta per l'inverno.",
+      "fonte": "Wikiquote, Proverbi tarantini"
+    },
+    {
+      "testo": "Chi de gagina nassa tera raspa.",
+      "regione": "Liguria",
+      "traduzione": "Chi nasce da gallina raspa la terra.",
+      "spiegazione": "Ognuno si porta dietro le abitudini della famiglia da cui viene.",
+      "fonte": "Wikiquote, Proverbi spezzini"
+    }
+  ],
+  "prima_pagina": null
+}

@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "giorno": "09-13",
+  "santo": {
+    "nome": "San Giovanni Crisostomo",
+    "nota": "Nato ad Antiochia verso il 349, fu un predicatore così bravo che lo chiamarono Crisostomo, bocca d'oro. Diventato vescovo di Costantinopoli, criticò il lusso della corte e dell'imperatrice Eudossia, che lo fece esiliare due volte: morì durante il viaggio verso l'ultimo esilio, sulle montagne del Caucaso. È dottore della Chiesa e patrono dei predicatori.",
+    "altri": [
+      "San Venerio eremita",
+      "Sant'Amato di Remiremont",
+      "San Maurilio di Angers"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-13-1985",
+      "anno": 1985,
+      "titolo": "Super Mario Bros.",
+      "testo": "In Giappone esce per la console Nintendo il videogioco Super Mario Bros.: un idraulico con i baffi e la salopette corre e salta tra tubi verdi e funghi per salvare una principessa. Diventerà uno dei videogiochi più venduti di tutti i tempi.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Super Mario Bros.",
+      "tono": "leggero",
+      "indizio": "Domani: un idraulico con i baffi comincia a saltare tra tubi verdi e funghi."
+    },
+    {
+      "id": "09-13-1922",
+      "anno": 1922,
+      "titolo": "Cinquantotto gradi",
+      "testo": "Ad Al Aziziyah, in Libia, allora colonia italiana, un osservatore registra cinquantotto gradi all'ombra: per novant'anni sarà il record di caldo del pianeta. Nel 2012 l'Organizzazione meteorologica mondiale lo cancellerà perché lo strumento era stato letto male.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Al Aziziyah",
+      "tono": "leggero",
+      "indizio": "Domani: in Libia si registra un record di caldo che novant'anni dopo verrà cancellato."
+    },
+    {
+      "id": "09-13-1970",
+      "anno": 1970,
+      "titolo": "La prima maratona di New York",
+      "testo": "Centoventisette corridori si iscrivono, pagando un dollaro, alla prima maratona di New York: corrono quattro giri e mezzo di Central Park e ne arrivano al traguardo cinquantacinque. Oggi è la maratona più grande del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Maratona di New York",
+      "tono": "leggero",
+      "indizio": "Domani: centoventisette corridori girano in tondo per Central Park."
+    },
+    {
+      "id": "09-13-1759",
+      "anno": 1759,
+      "titolo": "Le pianure di Abramo",
+      "testo": "Sulle pianure di Abramo, davanti a Québec, gli inglesi del generale Wolfe sconfiggono i francesi di Montcalm in meno di un'ora: entrambi i generali muoiono per le ferite. Il Canada diventerà inglese.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia delle Piane di Abramo",
+      "tono": "storico",
+      "indizio": "Domani: una battaglia di un'ora decide il destino del Canada."
+    },
+    {
+      "id": "09-13-1993",
+      "anno": 1993,
+      "titolo": "La stretta di mano",
+      "testo": "Nel giardino della Casa Bianca il primo ministro israeliano Yitzhak Rabin e il leader palestinese Yasser Arafat firmano gli accordi di Oslo e si stringono la mano davanti al presidente Clinton.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Accordi di Oslo",
+      "tono": "storico",
+      "indizio": "Domani: due nemici di lunga data si stringono la mano alla Casa Bianca."
+    },
+    {
+      "id": "09-13--509",
+      "anno": -509,
+      "titolo": "Il tempio di Giove",
+      "testo": "Secondo la tradizione, alle Idi di settembre il console Marco Orazio Pulvillo dedica sul Campidoglio il grande tempio di Giove Ottimo Massimo, il più importante di Roma.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Tempio di Giove Ottimo Massimo",
+      "tono": "storico",
+      "indizio": "Domani: a Roma si dedica il tempio di Giove sul Campidoglio."
+    },
+    {
+      "id": "09-13-1898",
+      "anno": 1898,
+      "titolo": "La pellicola di celluloide",
+      "testo": "Il pastore americano Hannibal Goodwin ottiene il brevetto della pellicola fotografica flessibile di celluloide, dopo undici anni di attesa.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Hannibal Goodwin",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-13-1906",
+      "anno": 1906,
+      "titolo": "Il primo saltello in Europa",
+      "testo": "A Parigi il brasiliano Alberto Santos-Dumont si alza da terra per pochi metri con il suo aereo 14-bis, a forma di aquilone.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Santos-Dumont 14-bis",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-13-1944",
+      "anno": 1944,
+      "titolo": "L'arresto di Palatucci",
+      "testo": "A Fiume i tedeschi arrestano il questore Giovanni Palatucci, che ha aiutato molti ebrei a salvarsi. Morirà a Dachau.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Giovanni Palatucci",
+      "tono": "storico",
+      "indizio": "Domani: i tedeschi arrestano a Fiume un questore che salvava gli ebrei."
+    },
+    {
+      "id": "09-13-1982",
+      "anno": 1982,
+      "titolo": "La legge Rognoni-La Torre",
+      "testo": "Il Parlamento approva la legge che introduce il reato di associazione mafiosa e permette di confiscare i beni dei boss.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Legge Rognoni-La Torre",
+      "tono": "storico",
+      "indizio": "Domani: il Parlamento introduce il reato di associazione mafiosa."
+    },
+    {
+      "id": "09-13-1994",
+      "anno": 1994,
+      "titolo": "Sopra il polo del Sole",
+      "testo": "La sonda europea Ulysses passa per la prima volta sopra il polo sud del Sole.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Ulysses (sonda spaziale)",
+      "tono": "leggero",
+      "indizio": "Domani: una sonda europea passa sopra il polo sud del Sole."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Clara Schumann",
+      "anno": 1819,
+      "chi": "pianista e compositrice",
+      "wiki": "Clara Schumann"
+    },
+    {
+      "nome": "Arnold Schönberg",
+      "anno": 1874,
+      "chi": "compositore",
+      "wiki": "Arnold Schönberg"
+    },
+    {
+      "nome": "Roald Dahl",
+      "anno": 1916,
+      "chi": "scrittore della Fabbrica di cioccolato",
+      "wiki": "Roald Dahl"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Il signor Segale",
+      "testo": "All'inizio il personaggio si chiamava Jumpman, saltatore. Secondo il racconto più diffuso, i dipendenti americani della Nintendo lo ribattezzarono Mario per la somiglianza con Mario Segale, il padrone di casa del loro magazzino, un italoamericano di Seattle."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il termometro sbagliato",
+      "testo": "Gli studiosi che nel 2012 riesaminarono il record di Al Aziziyah scoprirono che l'osservatore era inesperto, che usava un termometro inadatto e che probabilmente aveva sbagliato a leggere la scala. Oggi il record è della Valle della Morte, in California."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "L'eremita dello Spezzino",
+      "testo": "San Venerio, festeggiato oggi, visse da eremita sull'isola del Tino, nel golfo della Spezia, dove accendeva fuochi per aiutare i naviganti. È il patrono dei fanalisti e del golfo, e sull'isola restano le rovine del monastero a lui dedicato."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Non far parte dei propri beni ai poveri significa derubarli.",
+      "autore": "San Giovanni Crisostomo",
+      "fonte": "Omelie su Lazzaro"
+    },
+    {
+      "testo": "Chi non crede nella magia non la troverà mai.",
+      "autore": "Roald Dahl",
+      "fonte": "I Minipin"
+    },
+    {
+      "testo": "L'uomo è completamente uomo solo quando gioca.",
+      "autore": "Friedrich Schiller",
+      "fonte": "Lettere sull'educazione estetica"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Bonu vinu fa bonu sangu.",
+      "regione": "Sicilia",
+      "traduzione": "Buon vino fa buon sangue.",
+      "spiegazione": "Un bicchiere di vino buono, bevuto con misura, mette di buon umore e dà forza.",
+      "fonte": "Wikiquote, Proverbi siciliani"
+    },
+    {
+      "testo": "El vin el fa dì quel che se dovariss minga dì.",
+      "regione": "Lombardia",
+      "traduzione": "Il vino fa dire quello che non si dovrebbe dire.",
+      "spiegazione": "Chi beve troppo perde il freno della lingua e si lascia sfuggire i segreti.",
+      "fonte": "Wikiquote, Proverbi milanesi"
+    }
+  ],
+  "prima_pagina": null
+}

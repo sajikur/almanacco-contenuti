@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "giorno": "09-27",
+  "santo": {
+    "nome": "San Vincenzo de' Paoli",
+    "nota": "Figlio di contadini della Guascogna, nato nel 1581, si fece prete per uscire dalla povertà, ma la vita da cappellano di nobili lo portò a scoprire la miseria delle campagne e delle galere. Fondò i preti della Missione e, con santa Luisa de Marillac, le Figlie della carità, le suore dal grande copricapo bianco. È il patrono di tutte le opere di carità.",
+    "altri": [
+      "San Bonfiglio di Foligno",
+      "San Caio di Milano",
+      "Beato Lorenzo da Ripafratta"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-27-1908",
+      "anno": 1908,
+      "titolo": "La prima Ford T",
+      "testo": "Nella fabbrica di Piquette Avenue, a Detroit, esce la prima Ford modello T, l'automobile semplice e robusta che Henry Ford vuole vendere a tutti. In diciannove anni ne saranno costruite più di quindici milioni.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Ford Model T",
+      "tono": "leggero",
+      "indizio": "Domani: a Detroit esce la prima automobile pensata per essere comprata da tutti."
+    },
+    {
+      "id": "09-27-1825",
+      "anno": 1825,
+      "titolo": "La Stockton-Darlington",
+      "testo": "Nel nord dell'Inghilterra la locomotiva Locomotion numero 1 di George Stephenson traina il primo treno pubblico a vapore, carico di carbone, farina e seicento passeggeri, molti seduti sui vagoni del carbone.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Ferrovia Stockton-Darlington",
+      "tono": "leggero",
+      "indizio": "Domani: una locomotiva a vapore traina il primo treno pubblico della storia."
+    },
+    {
+      "id": "09-27-1804",
+      "anno": 1804,
+      "titolo": "La prima salita all'Ortles",
+      "testo": "Il cacciatore di camosci Josef Pichler, della val Passiria, con due compagni raggiunge per primo la vetta dell'Ortles, la cima più alta del Tirolo, che allora sfiorava i quattromila metri.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Ortles",
+      "tono": "leggero",
+      "indizio": "Domani: un cacciatore di camosci raggiunge per primo la vetta più alta del Tirolo."
+    },
+    {
+      "id": "09-27-1943",
+      "anno": 1943,
+      "titolo": "Le quattro giornate di Napoli",
+      "testo": "Il popolo di Napoli, ragazzi compresi, insorge contro i tedeschi che occupano la città: dopo quattro giorni di combattimenti per le strade, i tedeschi se ne vanno prima dell'arrivo degli Alleati.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Quattro giornate di Napoli",
+      "tono": "storico",
+      "indizio": "Domani: una grande città del Sud insorge da sola contro gli occupanti."
+    },
+    {
+      "id": "09-27-1590",
+      "anno": 1590,
+      "titolo": "Il papa di tredici giorni",
+      "testo": "Muore Urbano VII, eletto papa solo tredici giorni prima: è il pontificato più breve della storia. Fece in tempo a emanare il primo divieto di fumo del mondo, che proibiva il tabacco nelle chiese.",
+      "ambito": "italia",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Papa Urbano VII",
+      "tono": "leggero",
+      "indizio": "Domani: muore un papa dopo tredici giorni, lasciando il primo divieto di fumo della storia."
+    },
+    {
+      "id": "09-27-1540",
+      "anno": 1540,
+      "titolo": "Nascono i gesuiti",
+      "testo": "Con una bolla papa Paolo III approva la Compagnia di Gesù fondata da Ignazio di Loyola.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Compagnia di Gesù",
+      "tono": "storico",
+      "indizio": "Domani: un papa approva la Compagnia di Gesù."
+    },
+    {
+      "id": "09-27-1983",
+      "anno": 1983,
+      "titolo": "Il progetto GNU",
+      "testo": "Il programmatore americano Richard Stallman annuncia il progetto GNU, un sistema operativo libero che chiunque potrà copiare e modificare.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Progetto GNU",
+      "tono": "leggero",
+      "indizio": "Domani: un programmatore annuncia un sistema operativo libero."
+    },
+    {
+      "id": "09-27-1130",
+      "anno": 1130,
+      "titolo": "Il re di Sicilia",
+      "testo": "Un documento dell'antipapa Anacleto II concede a Ruggero II d'Altavilla il titolo di re di Sicilia: nasce il Regno di Sicilia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Ruggero II di Sicilia",
+      "tono": "storico",
+      "indizio": "Domani: nasce il Regno di Sicilia."
+    },
+    {
+      "id": "09-27-1997",
+      "anno": 1997,
+      "titolo": "Silenzio da Marte",
+      "testo": "La sonda Mars Pathfinder, che con il robottino Sojourner esplorava Marte, invia il suo ultimo segnale.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Mars Pathfinder",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-27-1821",
+      "anno": 1821,
+      "titolo": "L'indipendenza del Messico",
+      "testo": "L'esercito ribelle di Agustín de Iturbide entra a Città del Messico: il Messico è indipendente.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Guerra d'indipendenza del Messico",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Jacques-Bénigne Bossuet",
+      "anno": 1627,
+      "chi": "vescovo e oratore",
+      "wiki": "Jacques-Bénigne Bossuet"
+    },
+    {
+      "nome": "Samuel Adams",
+      "anno": 1722,
+      "chi": "patriota americano",
+      "wiki": "Samuel Adams"
+    },
+    {
+      "nome": "Thomas Nast",
+      "anno": 1840,
+      "chi": "disegnatore, inventò il Babbo Natale moderno",
+      "wiki": "Thomas Nast"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "tecnologia",
+      "titolo": "Purché sia nero",
+      "testo": "Le prime Ford T si potevano avere in vari colori. Solo dal 1914 Ford le fece tutte nere, perché la vernice nera asciugava più in fretta e la catena di montaggio non doveva fermarsi: da lì la sua frase sul colore a scelta, purché nero."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "Gennarino",
+      "testo": "Tra gli eroi delle quattro giornate di Napoli c'era Gennaro Capuozzo, un ragazzo di undici anni che combatté con un fucile e morì negli scontri: è la più giovane medaglia d'oro al valor militare della storia italiana."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il compleanno di Google",
+      "testo": "Google, fondata il 4 settembre 1998, festeggia il suo compleanno il 27 settembre, una data scelta negli anni successivi. Nel tempo ha festeggiato in giorni diversi, fino a fissarsi su questo."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Che tu creda di farcela o di non farcela, avrai comunque ragione.",
+      "autore": "attribuita a Henry Ford",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "La carità è inventiva all'infinito.",
+      "autore": "San Vincenzo de' Paoli",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Non perché le cose sono difficili non osiamo, ma perché non osiamo sono difficili.",
+      "autore": "Seneca",
+      "fonte": "Lettere a Lucilio"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Picca pani, picca vinu: picca travagghiu Ninu.",
+      "regione": "Sicilia",
+      "traduzione": "Poco pane, poco vino: poco lavora Nino.",
+      "spiegazione": "Se la paga è scarsa anche il lavoro sarà scarso: chi è pagato male non si ammazza di fatica.",
+      "fonte": "Wikiquote, Proverbi aliminusani"
+    },
+    {
+      "testo": "Chi va al molin, s'infarina.",
+      "regione": "Veneto",
+      "traduzione": "Chi va al mulino si infarina.",
+      "spiegazione": "Chi frequenta certi ambienti o certe persone finisce per prenderne le abitudini, belle o brutte.",
+      "fonte": "Wikiquote, Proverbi veneti"
+    }
+  ],
+  "prima_pagina": null
+}

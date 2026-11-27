@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "giorno": "09-24",
+  "santo": {
+    "nome": "Madonna della Mercede",
+    "nota": "La festa ricorda la fondazione, nel 1218 a Barcellona, dell'Ordine dei mercedari, creato da san Pietro Nolasco per riscattare i cristiani fatti schiavi dai pirati saraceni. I frati raccoglievano denaro per pagare il prezzo del riscatto, la mercede, e facevano un voto speciale: offrire se stessi al posto dei prigionieri, se fosse stato necessario.",
+    "altri": [
+      "San Pacifico da San Severino",
+      "San Gerardo Sagredo",
+      "San Terenzio di Pesaro"
+    ]
+  },
+  "ricorrenze": [],
+  "eventi": [
+    {
+      "id": "09-24-1959",
+      "anno": 1959,
+      "titolo": "Il primo Zecchino d'Oro",
+      "testo": "Alla Fiera di Milano si tiene la prima edizione dello Zecchino d'Oro, il festival delle canzoni per bambini cantate da bambini, ideato da Cino Tortorella, il Mago Zurlì. Dal 1961 si trasferirà all'Antoniano di Bologna.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Zecchino d'Oro",
+      "tono": "leggero",
+      "indizio": "Domani: a Milano dei bambini cantano canzoni per bambini in un nuovo festival."
+    },
+    {
+      "id": "09-24-1852",
+      "anno": 1852,
+      "titolo": "Il primo dirigibile",
+      "testo": "L'ingegnere francese Henri Giffard vola da Parigi a Trappes, per ventisette chilometri, su un pallone a forma di sigaro spinto da un'elica e da un motore a vapore: è il primo dirigibile della storia.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Henri Giffard",
+      "tono": "leggero",
+      "indizio": "Domani: un ingegnere francese vola su un pallone a sigaro spinto da un motore a vapore."
+    },
+    {
+      "id": "09-24-1961",
+      "anno": 1961,
+      "titolo": "La marcia Perugia-Assisi",
+      "testo": "Il filosofo Aldo Capitini guida la prima marcia per la pace da Perugia ad Assisi: ventiquattro chilometri a piedi tra le colline umbre. Da allora la marcia si ripete quasi ogni anno.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Marcia per la pace Perugia-Assisi",
+      "tono": "storico",
+      "indizio": "Domani: un filosofo cammina da Perugia ad Assisi per la pace."
+    },
+    {
+      "id": "09-24-1948",
+      "anno": 1948,
+      "titolo": "Nasce la Honda",
+      "testo": "A Hamamatsu, in Giappone, il meccanico Soichiro Honda fonda la sua azienda: all'inizio monta piccoli motori su biciclette.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Honda",
+      "tono": "leggero",
+      "indizio": "Domani: un meccanico giapponese comincia a montare motorini sulle biciclette."
+    },
+    {
+      "id": "09-24-1991",
+      "anno": 1991,
+      "titolo": "Nevermind",
+      "testo": "Esce Nevermind dei Nirvana, l'album con il neonato che nuota verso una banconota sulla copertina: porterà il rock alternativo in cima alle classifiche.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Nevermind",
+      "tono": "leggero",
+      "indizio": "Domani: esce un album con un neonato che nuota in copertina."
+    },
+    {
+      "id": "09-24-1929",
+      "anno": 1929,
+      "titolo": "Il volo alla cieca",
+      "testo": "A Long Island il pilota americano Jimmy Doolittle decolla, vola e atterra chiuso sotto un cappuccio, senza vedere fuori, guidandosi solo con gli strumenti di bordo: è il primo volo strumentale della storia.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 3,
+      "wiki": "Jimmy Doolittle",
+      "tono": "leggero",
+      "indizio": "Domani: un pilota vola e atterra senza vedere fuori, solo con gli strumenti."
+    },
+    {
+      "id": "09-24-1877",
+      "anno": 1877,
+      "titolo": "L'ultimo samurai",
+      "testo": "Sulla collina di Shiroyama, in Giappone, muore Saigō Takamori con gli ultimi samurai ribelli contro l'esercito moderno dell'imperatore.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Shiroyama",
+      "tono": "storico",
+      "indizio": "Domani: muoiono gli ultimi samurai ribelli."
+    },
+    {
+      "id": "09-24-1869",
+      "anno": 1869,
+      "titolo": "Il venerdì nero",
+      "testo": "Due speculatori, Jay Gould e James Fisk, cercano di accaparrarsi tutto l'oro di Wall Street: il governo vende le sue riserve e il prezzo crolla.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Black Friday (1869)",
+      "tono": "storico"
+    },
+    {
+      "id": "09-24-1906",
+      "anno": 1906,
+      "titolo": "La Torre del Diavolo",
+      "testo": "Il presidente Theodore Roosevelt fa della Devils Tower, nel Wyoming, il primo monumento nazionale degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Devils Tower",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-24-622",
+      "anno": 622,
+      "titolo": "L'Egira",
+      "testo": "Secondo la tradizione, Maometto arriva a Medina dopo la fuga dalla Mecca: da questo viaggio, l'Egira, si contano gli anni del calendario islamico.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Egira",
+      "tono": "storico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Girolamo Cardano",
+      "anno": 1501,
+      "chi": "medico e matematico",
+      "wiki": "Girolamo Cardano"
+    },
+    {
+      "nome": "Francis Scott Fitzgerald",
+      "anno": 1896,
+      "chi": "scrittore del Grande Gatsby",
+      "wiki": "Francis Scott Fitzgerald"
+    },
+    {
+      "nome": "Jim Henson",
+      "anno": 1936,
+      "chi": "creatore dei Muppet",
+      "wiki": "Jim Henson"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "Il Mago Zurlì",
+      "testo": "Il nome del festival viene dagli zecchini d'oro di Pinocchio, quelli che il burattino seminò nel campo dei miracoli. Cino Tortorella lo presentava vestito da mago, con il mantello e il cappello a punta."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "Il veneziano d'Ungheria",
+      "testo": "San Gerardo, ricordato oggi, era un veneziano della famiglia Sagredo diventato vescovo in Ungheria. Secondo la tradizione fu ucciso nel 1046 dai pagani, che lo gettarono da una collina di Buda chiusa in una botte: la collina oggi si chiama Gellért, il suo nome in ungherese."
+    },
+    {
+      "categoria": "scienza",
+      "titolo": "Il giunto cardanico",
+      "testo": "Girolamo Cardano, nato oggi a Pavia, era medico, matematico e giocatore d'azzardo. Scrisse il primo libro sul calcolo delle probabilità ai dadi e il suo nome è rimasto al giunto cardanico, il meccanismo che trasmette il movimento nelle automobili."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Così continuiamo a remare, barche controcorrente.",
+      "autore": "Francis Scott Fitzgerald",
+      "fonte": "Il grande Gatsby"
+    },
+    {
+      "testo": "La nonviolenza è il varco attuale della storia.",
+      "autore": "Aldo Capitini",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Il successo è al novantanove per cento fallimento.",
+      "autore": "attribuita a Soichiro Honda",
+      "fonte": "tradizione"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quanno siente allesse nuvelle, accuòncete 'e scarpe e accàttate 'o mbrello.",
+      "regione": "Campania",
+      "traduzione": "Quando senti gridare castagne lesse novelle, riparati le scarpe e comprati l'ombrello.",
+      "spiegazione": "Quando i venditori di strada cominciano a vendere le prime castagne lesse, l'autunno è arrivato e l'inverno non è lontano.",
+      "fonte": "Wikiquote, Proverbi napoletani"
+    },
+    {
+      "testo": "La piegura che la sbeléa la perde al bocon.",
+      "regione": "Friuli-Venezia Giulia",
+      "traduzione": "La pecora che bela perde il boccone.",
+      "spiegazione": "Chi chiacchiera troppo invece di badare a quello che fa si lascia sfuggire le occasioni.",
+      "fonte": "Wikiquote, Proverbi bisiachi"
+    }
+  ],
+  "prima_pagina": null
+}

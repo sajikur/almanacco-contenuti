@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "giorno": "09-20",
+  "santo": {
+    "nome": "Sant'Andrea Kim Taegon e compagni",
+    "nota": "Andrea Kim Taegon fu il primo sacerdote coreano: studiò in segreto a Macao, tornò in patria travestito e fu decapitato a Seul nel 1846, a venticinque anni. Con lui la Chiesa ricorda centotré martiri coreani dell'Ottocento, in gran parte laici, uccisi perché cristiani. La Chiesa coreana era nata senza missionari, da studiosi che avevano letto libri cristiani arrivati dalla Cina.",
+    "altri": [
+      "Sant'Eustachio",
+      "Santa Candida di Ventotene",
+      "Santa Fausta di Narni"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Anniversario della presa di Roma",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-20-1870",
+      "anno": 1870,
+      "titolo": "La breccia di Porta Pia",
+      "testo": "Dopo alcune ore di cannoneggiamento, l'artiglieria italiana apre una breccia nelle mura di Roma accanto a Porta Pia e i bersaglieri entrano in città. Il papa fa alzare la bandiera bianca: finisce il potere temporale dei papi e Roma diventerà la capitale d'Italia.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Presa di Roma",
+      "tono": "storico",
+      "indizio": "Domani: i bersaglieri entrano a Roma da un buco nelle mura."
+    },
+    {
+      "id": "09-20-1973",
+      "anno": 1973,
+      "titolo": "La battaglia dei sessi",
+      "testo": "Allo stadio Astrodome di Houston, davanti a trentamila spettatori e a cinquanta milioni di telespettatori, la campionessa di tennis Billie Jean King batte in tre set l'ex campione Bobby Riggs, che si era vantato che una donna non avrebbe mai potuto batterlo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 5,
+      "wiki": "Battaglia dei sessi",
+      "tono": "leggero",
+      "indizio": "Domani: una campionessa di tennis zittisce un campione che diceva che le donne non possono vincere."
+    },
+    {
+      "id": "09-20-1905",
+      "anno": 1905,
+      "titolo": "Il primo film italiano",
+      "testo": "Proprio davanti a Porta Pia, a Roma, si proietta all'aperto La presa di Roma di Filoteo Alberini, il primo film italiano con una storia: dura una decina di minuti e ricostruisce la breccia di trentacinque anni prima.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "La presa di Roma (film)",
+      "tono": "leggero",
+      "indizio": "Domani: a Roma si proietta all'aperto il primo film italiano con una trama."
+    },
+    {
+      "id": "09-20-1519",
+      "anno": 1519,
+      "titolo": "Parte Magellano",
+      "testo": "Cinque navi con più di duecento uomini lasciano il porto spagnolo di Sanlúcar de Barrameda agli ordini del portoghese Ferdinando Magellano: vogliono arrivare alle isole delle spezie navigando verso ovest. Sarà il primo giro del mondo.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Spedizione di Magellano",
+      "tono": "storico",
+      "indizio": "Domani: cinque navi partono dalla Spagna per arrivare in Oriente da ovest."
+    },
+    {
+      "id": "09-20-1946",
+      "anno": 1946,
+      "titolo": "Il primo festival di Cannes",
+      "testo": "Si apre in Costa Azzurra il primo festival del cinema di Cannes, che doveva cominciare nel 1939 ed era stato fermato dalla guerra. Tra i film premiati c'è Roma città aperta di Rossellini.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Festival di Cannes 1946",
+      "tono": "leggero",
+      "indizio": "Domani: in Costa Azzurra si apre per la prima volta un festival del cinema."
+    },
+    {
+      "id": "09-20-1918",
+      "anno": 1918,
+      "titolo": "Le stimmate di padre Pio",
+      "testo": "Nel convento di San Giovanni Rotondo, sul Gargano, il cappuccino padre Pio, trentunenne, riceve secondo il suo racconto le stimmate mentre prega nel coro della chiesa. Le porterà per cinquant'anni.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Padre Pio",
+      "tono": "storico",
+      "indizio": "Domani: un giovane frate del Gargano racconta di aver ricevuto le ferite di Cristo."
+    },
+    {
+      "id": "09-20-1958",
+      "anno": 1958,
+      "titolo": "La legge Merlin",
+      "testo": "Entra in vigore la legge proposta dalla senatrice socialista Lina Merlin: chiudono in Italia le case di tolleranza.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Legge Merlin",
+      "tono": "storico"
+    },
+    {
+      "id": "09-20-1792",
+      "anno": 1792,
+      "titolo": "Valmy",
+      "testo": "A Valmy, in Champagne, l'esercito della Francia rivoluzionaria ferma i prussiani. Il giorno dopo la Francia diventerà una repubblica.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Battaglia di Valmy",
+      "tono": "storico",
+      "indizio": "Domani: la Francia rivoluzionaria ferma i prussiani a Valmy."
+    },
+    {
+      "id": "09-20-1378",
+      "anno": 1378,
+      "titolo": "Lo scisma d'Occidente",
+      "testo": "A Fondi i cardinali francesi eleggono un antipapa, Clemente VII: per quarant'anni la Chiesa avrà due papi, uno a Roma e uno ad Avignone.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Scisma d'Occidente",
+      "tono": "storico",
+      "indizio": "Domani: dei cardinali eleggono un secondo papa: comincia uno scisma."
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Upton Sinclair",
+      "anno": 1878,
+      "chi": "scrittore",
+      "wiki": "Upton Sinclair"
+    },
+    {
+      "nome": "Red Auerbach",
+      "anno": 1917,
+      "chi": "allenatore di basket",
+      "wiki": "Red Auerbach"
+    },
+    {
+      "nome": "Sophia Loren",
+      "anno": 1934,
+      "chi": "attrice",
+      "wiki": "Sophia Loren"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "storia",
+      "titolo": "Il bersagliere di Porta Pia",
+      "testo": "Tra i primi a entrare dalla breccia c'era il maggiore dei bersaglieri Giacomo Pagliari, che morì nell'assalto. Il XX settembre fu festa nazionale fino al 1930: per questo in moltissime città italiane c'è ancora una via XX Settembre."
+    },
+    {
+      "categoria": "sport",
+      "titolo": "Il maialino e il lecca-lecca",
+      "testo": "King e Riggs entrarono in campo come in un circo: lei su una portantina sorretta da uomini a torso nudo, lui su un risciò tirato da ragazze. Lui le regalò un enorme lecca-lecca, lei gli regalò un maialino."
+    },
+    {
+      "categoria": "cultura",
+      "titolo": "Un film di dieci minuti",
+      "testo": "Della Presa di Roma di Alberini sono rimasti solo pochi minuti di pellicola. Alberini aveva inventato e brevettato il kinetografo, un apparecchio per girare e proiettare film, e aprì a Roma il primo cinema stabile della città."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Da qui e da oggi comincia una nuova epoca della storia del mondo.",
+      "autore": "Johann Wolfgang von Goethe",
+      "fonte": "Campagna di Francia"
+    },
+    {
+      "testo": "La pressione è un privilegio.",
+      "autore": "attribuita a Billie Jean King",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Roma o morte!",
+      "autore": "Giuseppe Garibaldi",
+      "fonte": "1862"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Chi vuole tutta l'uva non ha buon vino.",
+      "regione": "Toscana",
+      "traduzione": "Chi vuole tutta l'uva non ha buon vino.",
+      "spiegazione": "Chi vendemmia in fretta, prima che l'uva sia matura, per paura di perderne qualche grappolo, ottiene un vino cattivo: l'avidità rovina il risultato.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Al vén l'è la tatta di vîc.",
+      "regione": "Emilia-Romagna",
+      "traduzione": "Il vino è il latte dei vecchi.",
+      "spiegazione": "Un bicchiere di vino dà forza e conforto agli anziani, come il latte ai bambini.",
+      "fonte": "Wikiquote, Proverbi bolognesi"
+    }
+  ],
+  "prima_pagina": null
+}

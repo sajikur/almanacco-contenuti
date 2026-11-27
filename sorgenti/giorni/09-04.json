@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "giorno": "09-04",
+  "santo": {
+    "nome": "Santa Rosa da Viterbo",
+    "nota": "Nata a Viterbo nel 1233 in una famiglia povera, ancora ragazzina predicava per le strade contro i partigiani dell'imperatore Federico II, e per questo fu esiliata con i genitori. Tornata in città, morì a diciott'anni. La sera del 3 settembre cento facchini portano a spalla per Viterbo la Macchina di Santa Rosa, una torre illuminata alta trenta metri.",
+    "altri": [
+      "Santa Rosalia",
+      "San Mosè profeta",
+      "Sant'Ida di Herzfeld"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Acchianata a Santa Rosalia sul Monte Pellegrino, a Palermo",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-04-476",
+      "anno": 476,
+      "titolo": "La fine dell'Impero d'Occidente",
+      "testo": "A Ravenna il capo germanico Odoacre depone il giovanissimo imperatore Romolo Augusto e manda le insegne imperiali a Costantinopoli: è la data con cui i libri di scuola fanno finire l'Impero romano d'Occidente e cominciare il Medioevo.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 5,
+      "wiki": "Caduta dell'Impero romano d'Occidente",
+      "tono": "storico",
+      "indizio": "Domani: un capo germanico manda in pensione l'ultimo imperatore di Roma."
+    },
+    {
+      "id": "09-04-1882",
+      "anno": 1882,
+      "titolo": "Le luci di Pearl Street",
+      "testo": "A New York Thomas Edison accende la centrale di Pearl Street, la prima rete elettrica pubblica: si illuminano le lampadine di un intero quartiere di Manhattan, compresa la redazione del New York Times.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Pearl Street Station",
+      "tono": "leggero",
+      "indizio": "Domani: a New York si accendono insieme le lampadine di un intero quartiere."
+    },
+    {
+      "id": "09-04-1998",
+      "anno": 1998,
+      "titolo": "Nasce Google",
+      "testo": "Due dottorandi dell'Università di Stanford, Larry Page e Sergey Brin, fondano ufficialmente Google Inc. Il loro primo ufficio è un garage affittato a Menlo Park, in California.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Google",
+      "tono": "leggero",
+      "indizio": "Domani: due studenti californiani fondano una società in un garage."
+    },
+    {
+      "id": "09-04-1888",
+      "anno": 1888,
+      "titolo": "Voi premete il bottone",
+      "testo": "L'americano George Eastman registra il marchio Kodak e brevetta una macchina fotografica a rullino: chiunque può scattare cento foto e spedire la macchina in fabbrica per lo sviluppo.",
+      "ambito": "mondo",
+      "categoria": "tecnologia",
+      "peso": 4,
+      "wiki": "Kodak",
+      "tono": "leggero",
+      "indizio": "Domani: nasce la prima macchina fotografica per tutti."
+    },
+    {
+      "id": "09-04-1260",
+      "anno": 1260,
+      "titolo": "Montaperti",
+      "testo": "Vicino a Siena i ghibellini senesi sconfiggono i guelfi di Firenze in una delle battaglie più sanguinose del Medioevo italiano. Dante la ricorderà nell'Inferno.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Battaglia di Montaperti",
+      "tono": "storico",
+      "indizio": "Domani: Siena batte Firenze in una battaglia che Dante ricorderà."
+    },
+    {
+      "id": "09-04-1781",
+      "anno": 1781,
+      "titolo": "Nasce Los Angeles",
+      "testo": "Quarantaquattro coloni spagnoli, arrivati dal Messico, fondano un villaggio sul fiume Porciúncula: El Pueblo de Nuestra Señora la Reina de los Ángeles.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 4,
+      "wiki": "Los Angeles",
+      "tono": "leggero",
+      "indizio": "Domani: quarantaquattro coloni fondano un villaggio dedicato alla Regina degli angeli."
+    },
+    {
+      "id": "09-04-1972",
+      "anno": 1972,
+      "titolo": "Sette ori di Spitz",
+      "testo": "Alle Olimpiadi di Monaco il nuotatore americano Mark Spitz vince la sua settima medaglia d'oro, sempre con il record del mondo.",
+      "ambito": "mondo",
+      "categoria": "sport",
+      "peso": 4,
+      "wiki": "Mark Spitz",
+      "tono": "leggero",
+      "indizio": "Domani: un nuotatore vince la settima medaglia d'oro della stessa Olimpiade."
+    },
+    {
+      "id": "09-04-1977",
+      "anno": 1977,
+      "titolo": "Moser campione del mondo",
+      "testo": "A San Cristóbal, in Venezuela, il trentino Francesco Moser vince il mondiale di ciclismo su strada.",
+      "ambito": "italia",
+      "categoria": "sport",
+      "peso": 3,
+      "wiki": "Francesco Moser",
+      "tono": "leggero",
+      "indizio": "Domani: un ciclista trentino vince il mondiale in Venezuela."
+    },
+    {
+      "id": "09-04-1886",
+      "anno": 1886,
+      "titolo": "La resa di Geronimo",
+      "testo": "Nello Skeleton Canyon, in Arizona, il capo apache Geronimo si arrende all'esercito americano.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Geronimo",
+      "tono": "storico",
+      "indizio": "Domani: un capo apache si arrende all'esercito americano."
+    },
+    {
+      "id": "09-04-1957",
+      "anno": 1957,
+      "titolo": "Little Rock",
+      "testo": "In Arkansas il governatore manda la guardia nazionale a impedire a nove studenti neri di entrare nel liceo di Little Rock.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Little Rock Nine",
+      "tono": "storico"
+    },
+    {
+      "id": "09-04-1618",
+      "anno": 1618,
+      "titolo": "La frana di Piuro",
+      "testo": "In Valchiavenna una frana del monte Conto seppellisce il ricco borgo di Piuro.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Frana di Piuro",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "François-René de Chateaubriand",
+      "anno": 1768,
+      "chi": "scrittore",
+      "wiki": "François-René de Chateaubriand"
+    },
+    {
+      "nome": "Anton Bruckner",
+      "anno": 1824,
+      "chi": "compositore",
+      "wiki": "Anton Bruckner"
+    },
+    {
+      "nome": "Daniel Burnham",
+      "anno": 1846,
+      "chi": "architetto del Flatiron Building",
+      "wiki": "Daniel Burnham"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "curiosita",
+      "titolo": "Sollevate e fermi",
+      "testo": "I facchini di Santa Rosa portano la Macchina, che pesa cinque tonnellate, per più di un chilometro, con tre soste e una corsa finale in salita. Al comando del capofacchino sollevate e fermi! la torre si alza tutta insieme. Dal 2013 è patrimonio dell'UNESCO."
+    },
+    {
+      "categoria": "storia",
+      "titolo": "L'imperatore in pensione",
+      "testo": "Romolo Augusto, chiamato per scherno Augustolo, aveva forse quindici anni. Odoacre non lo uccise: lo mandò a vivere in una villa sul golfo di Napoli, dove oggi c'è Castel dell'Ovo, con una ricca pensione."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Un nome sbagliato",
+      "testo": "Il nome Google viene da googol, il numero uno seguito da cento zeri. Secondo il racconto dei fondatori, il nome nacque da un errore di ortografia mentre controllavano se il dominio internet fosse libero."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Renderemo l'elettricità così economica che solo i ricchi accenderanno le candele.",
+      "autore": "attribuita a Thomas Edison",
+      "fonte": "1880"
+    },
+    {
+      "testo": "Lo strazio e 'l grande scempio che fece l'Arbia colorata in rosso.",
+      "autore": "Dante Alighieri",
+      "fonte": "Inferno, canto X"
+    },
+    {
+      "testo": "Lo scrittore originale non è quello che non imita nessuno, ma quello che nessuno può imitare.",
+      "autore": "François-René de Chateaubriand",
+      "fonte": "Genio del cristianesimo"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "A ssettembre acqua e lluna, su' dde li fungi la furtuna.",
+      "regione": "Puglia",
+      "traduzione": "A settembre acqua e luna sono la fortuna dei funghi.",
+      "spiegazione": "Le piogge di fine estate e la luna giusta fanno spuntare i funghi nei boschi.",
+      "fonte": "Wikiquote, Proverbi salentini"
+    },
+    {
+      "testo": "Zimpina in binza, malu pudadore.",
+      "regione": "Sardegna",
+      "traduzione": "Uva selvatica nella vigna, cattivo potatore.",
+      "spiegazione": "Se nella vigna cresce uva selvatica la colpa è di chi l'ha potata: così i figli maleducati rivelano chi li ha cresciuti.",
+      "fonte": "Wikiquote, Proverbi sardi"
+    }
+  ],
+  "prima_pagina": null
+}

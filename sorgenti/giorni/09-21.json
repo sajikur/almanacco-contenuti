@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "giorno": "09-21",
+  "santo": {
+    "nome": "San Matteo apostolo",
+    "nota": "Era un esattore delle tasse a Cafarnao, disprezzato come tutti i pubblicani, quando Gesù passò davanti al suo banco e gli disse seguimi: lui si alzò e lo seguì. È l'autore del primo Vangelo. Le sue reliquie, secondo la tradizione, sono nel duomo di Salerno, di cui è patrono, ed è anche il protettore di banchieri, ragionieri e finanzieri.",
+    "altri": [
+      "San Giona profeta",
+      "Sant'Ifigenia",
+      "San Panfilo di Roma"
+    ]
+  },
+  "ricorrenze": [
+    {
+      "nome": "Giornata internazionale della pace",
+      "ambito": "mondo"
+    },
+    {
+      "nome": "Festa di San Matteo a Salerno",
+      "ambito": "italia"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "09-21-1924",
+      "anno": 1924,
+      "titolo": "La prima autostrada",
+      "testo": "Si apre il primo tratto dell'autostrada dei Laghi, da Milano a Varese, voluta dall'ingegnere Piero Puricelli: è la prima autostrada del mondo, una strada riservata alle automobili e a pagamento. Ha una sola carreggiata, a doppio senso.",
+      "ambito": "italia",
+      "categoria": "tecnologia",
+      "peso": 5,
+      "wiki": "Autostrada dei Laghi",
+      "tono": "leggero",
+      "indizio": "Domani: tra Milano e Varese si apre una strada solo per le automobili, la prima del mondo."
+    },
+    {
+      "id": "09-21-1937",
+      "anno": 1937,
+      "titolo": "Lo Hobbit",
+      "testo": "A Londra esce Lo Hobbit di J. R. R. Tolkien, un professore di Oxford che aveva scritto la prima riga su un compito d'esame lasciato in bianco da uno studente. Il libro racconta il viaggio di Bilbo Baggins, uno hobbit che ama la tranquillità.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 5,
+      "wiki": "Lo Hobbit",
+      "tono": "leggero",
+      "indizio": "Domani: esce il libro di un professore di Oxford su un piccolo essere che ama stare a casa."
+    },
+    {
+      "id": "09-21-1897",
+      "anno": 1897,
+      "titolo": "Sì, Virginia",
+      "testo": "Il quotidiano New York Sun risponde nell'editoriale alla lettera di una bambina di otto anni, Virginia O'Hanlon, che chiede se Babbo Natale esiste. La risposta diventerà l'editoriale più ristampato della storia del giornalismo americano.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 4,
+      "wiki": "Yes, Virginia, there is a Santa Claus",
+      "tono": "leggero",
+      "indizio": "Domani: un giornale risponde a una bambina che chiede se Babbo Natale esiste."
+    },
+    {
+      "id": "09-21--19",
+      "anno": -19,
+      "titolo": "La morte di Virgilio",
+      "testo": "A Brindisi, di ritorno da un viaggio in Grecia, muore Publio Virgilio Marone. Aveva chiesto di bruciare l'Eneide, che non considerava finita, ma l'imperatore Augusto la fece pubblicare. È sepolto a Napoli.",
+      "ambito": "italia",
+      "categoria": "cultura",
+      "peso": 4,
+      "wiki": "Publio Virgilio Marone",
+      "tono": "storico",
+      "indizio": "Domani: muore a Brindisi il poeta dell'Eneide."
+    },
+    {
+      "id": "09-21-1765",
+      "anno": 1765,
+      "titolo": "La bestia del Gévaudan",
+      "testo": "Il tiratore del re di Francia, François Antoine, annuncia di aver ucciso la Bestia del Gévaudan, la belva che da più di un anno assaliva i contadini dell'Alvernia: è un grosso lupo. Ma gli attacchi ricominceranno.",
+      "ambito": "mondo",
+      "categoria": "curiosita",
+      "peso": 3,
+      "wiki": "Bestia del Gévaudan",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-21-1551",
+      "anno": 1551,
+      "titolo": "La prima università d'America",
+      "testo": "Un decreto dell'imperatore Carlo V fonda l'università di Città del Messico.",
+      "ambito": "mondo",
+      "categoria": "cultura",
+      "peso": 3,
+      "wiki": "Università Nazionale Autonoma del Messico",
+      "tono": "storico"
+    },
+    {
+      "id": "09-21-1964",
+      "anno": 1964,
+      "titolo": "Malta indipendente",
+      "testo": "Malta diventa indipendente dal Regno Unito.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Malta",
+      "tono": "storico"
+    },
+    {
+      "id": "09-21-1981",
+      "anno": 1981,
+      "titolo": "La prima giudice suprema",
+      "testo": "Il Senato americano approva la nomina di Sandra Day O'Connor, la prima donna alla Corte suprema degli Stati Uniti.",
+      "ambito": "mondo",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Sandra Day O'Connor",
+      "tono": "storico",
+      "indizio": "Domani: una donna entra per la prima volta nella Corte suprema americana."
+    },
+    {
+      "id": "09-21-1943",
+      "anno": 1943,
+      "titolo": "L'insurrezione di Matera",
+      "testo": "I cittadini di Matera insorgono contro i soldati tedeschi: è la prima città del Sud a ribellarsi.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 3,
+      "wiki": "Insurrezione di Matera",
+      "tono": "storico",
+      "indizio": "Domani: una città lucana insorge contro i tedeschi."
+    },
+    {
+      "id": "09-21-2003",
+      "anno": 2003,
+      "titolo": "Galileo su Giove",
+      "testo": "Dopo quattordici anni nello spazio la sonda Galileo si tuffa nell'atmosfera di Giove.",
+      "ambito": "mondo",
+      "categoria": "spazio",
+      "peso": 3,
+      "wiki": "Galileo (sonda spaziale)",
+      "tono": "leggero"
+    },
+    {
+      "id": "09-21-1990",
+      "anno": 1990,
+      "titolo": "Rosario Livatino",
+      "testo": "Vicino ad Agrigento la mafia uccide il giovane giudice Rosario Livatino.",
+      "ambito": "italia",
+      "categoria": "storia",
+      "peso": 2,
+      "wiki": "Rosario Livatino",
+      "tono": "tragico"
+    }
+  ],
+  "nati": [
+    {
+      "nome": "Girolamo Savonarola",
+      "anno": 1452,
+      "chi": "frate predicatore",
+      "wiki": "Girolamo Savonarola"
+    },
+    {
+      "nome": "H. G. Wells",
+      "anno": 1866,
+      "chi": "scrittore della Guerra dei mondi",
+      "wiki": "H. G. Wells"
+    },
+    {
+      "nome": "Stephen King",
+      "anno": 1947,
+      "chi": "scrittore",
+      "wiki": "Stephen King"
+    }
+  ],
+  "curiosita": [
+    {
+      "categoria": "cultura",
+      "titolo": "La vocazione di Caravaggio",
+      "testo": "Nella chiesa di San Luigi dei Francesi, a Roma, Caravaggio dipinse la chiamata di Matteo: il gabelliere è seduto a un tavolo con i soldi davanti, in un'osteria romana, e un raggio di luce arriva con la mano di Cristo. Gli studiosi discutono ancora su quale dei personaggi sia Matteo."
+    },
+    {
+      "categoria": "curiosita",
+      "titolo": "La bambina del giornale",
+      "testo": "Virginia O'Hanlon, la bambina della lettera, diventò maestra e preside a New York, e per tutta la vita ricevette lettere da chi aveva letto la risposta del Sun. L'autore dell'editoriale, Francis Church, rimase anonimo fino alla morte."
+    },
+    {
+      "categoria": "tecnologia",
+      "titolo": "Il pedaggio di Puricelli",
+      "testo": "Sull'autostrada dei Laghi si pagava un pedaggio, e i caselli erano piccole case con il tetto a spiovente. Puricelli la fece finanziare in gran parte da privati, che rientravano con i biglietti pagati dagli automobilisti."
+    }
+  ],
+  "citazioni": [
+    {
+      "testo": "Mantua me genuit, Calabri rapuere, tenet nunc Parthenope.",
+      "autore": "epitaffio di Virgilio",
+      "fonte": "tradizione"
+    },
+    {
+      "testo": "Sì, Virginia, Babbo Natale esiste.",
+      "autore": "Francis Church",
+      "fonte": "New York Sun, 1897"
+    },
+    {
+      "testo": "In un buco nel terreno viveva uno hobbit.",
+      "autore": "J. R. R. Tolkien",
+      "fonte": "Lo Hobbit"
+    }
+  ],
+  "proverbi": [
+    {
+      "testo": "Quando canta il merlo, chi ha padron si attenga a quello.",
+      "regione": "Toscana",
+      "traduzione": "Quando canta il merlo, chi ha un padrone se lo tenga.",
+      "spiegazione": "Il merlo canta a settembre e ottobre, quando si rinnovavano i patti agrari: il contadino non doveva restare senza padrone proprio all'arrivo dell'inverno.",
+      "fonte": "Wikiquote, Proverbi toscani"
+    },
+    {
+      "testo": "Moglie e ffόche, stuzzicale ogni poche.",
+      "regione": "Abruzzo",
+      "traduzione": "Moglie e fuoco, stuzzicali ogni tanto.",
+      "spiegazione": "Come il fuoco del camino va ravvivato spesso, così anche l'amore ha bisogno di attenzioni.",
+      "fonte": "Wikiquote, Proverbi abruzzesi"
+    }
+  ],
+  "prima_pagina": null
+}
